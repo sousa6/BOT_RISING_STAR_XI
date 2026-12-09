@@ -1,0 +1,46 @@
+name: U23 Scout
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # de 15 em 15 minutos (o GitHub pode atrasar em horas de muita carga)
+  workflow_dispatch: {}       # botão "Run workflow" para correr à mão
+
+permissions:
+  contents: write             # para gravar state/seen.json (evita notificações repetidas)
+
+concurrency:
+  group: u23-scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run scout
+        env:
+          PYTHONPATH: src
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python -m u23scout.main
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || git commit -m "chore: atualizar estado [skip ci]"
+          git pull --rebase --autostash && git push

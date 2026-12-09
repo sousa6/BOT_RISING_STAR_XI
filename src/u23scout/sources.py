@@ -1,0 +1,196 @@
+"""Recolha de notícias a partir de feeds RSS e de pesquisas no Google News."""
+
+from __future__ import annotations
+
+import calendar
+import hashlib
+import logging
+import re
+from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
+from urllib.parse import quote_plus
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+
+from .http import DEFAULT_TIMEOUT
+
+log = logging.getLogger(__name__)
+
+
+@dataclass(frozen=True)
+class NewsItem:
+    """Uma notícia candidata.
+
+    Attributes:
+        uid: Identificador estável (hash do link) usado para não repetir notificações.
+        title: Título da notícia.
+        link: URL da notícia.
+        summary: Resumo em texto simples (sem HTML).
+        source: Nome da fonte.
+        published: Data de publicação em UTC, se conhecida.
+    """
+
+    uid: str
+    title: str
+    link: str
+    summary: str
+    source: str
+    published: datetime | None
+
+
+def make_uid(link: str) -> str:
+    """Gera um identificador curto e estável a partir do link."""
+    return hashlib.sha1(link.strip().encode("utf-8")).hexdigest()[:16]
+
+
+def normalize_title(title: str) -> str:
+    """Normaliza um título para detetar a mesma notícia vinda de fontes diferentes.
+
+    Remove o sufixo " - Fonte" que o Google News acrescenta, pontuação e maiúsculas.
+    """
+    title = re.sub(r"\s+-\s+[^-]+$", "", title)
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
+def _strip_html(text: str) -> str:
+    """Converte HTML em texto simples."""
+    return BeautifulSoup(text or "", "html.parser").get_text(" ", strip=True)
+
+
+class FeedSource:
+    """Um feed RSS/Atom que sabe ir buscar e converter as suas entradas em NewsItem."""
+
+    def __init__(self, name: str, url: str) -> None:
+        """Cria a fonte.
+
+        Args:
+            name: Nome legível da fonte.
+            url: URL do feed.
+        """
+        self.name = name
+        self.url = url
+
+    def fetch(self, session: requests.Session) -> list[NewsItem]:
+        """Descarrega e interpreta o feed.
+
+        Args:
+            session: Sessão HTTP a usar.
+
+        Returns:
+            Lista de notícias; vazia se o feed falhar (o erro fica no log).
+        """
+        try:
+            response = session.get(self.url, timeout=DEFAULT_TIMEOUT)
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            log.warning("Feed %s falhou: %s", self.name, exc)
+            return []
+        return self.parse(response.content)
+
+    def parse(self, content: bytes | str) -> list[NewsItem]:
+        """Converte o conteúdo bruto do feed em notícias.
+
+        Args:
+            content: XML do feed.
+
+        Returns:
+            Notícias com título e link válidos.
+        """
+        parsed = feedparser.parse(content)
+        items: list[NewsItem] = []
+        for entry in parsed.entries:
+            link = entry.get("link")
+            title = entry.get("title")
+            if not link or not title:
+                continue
+            items.append(
+                NewsItem(
+                    uid=make_uid(link),
+                    title=_strip_html(title),
+                    link=link,
+                    summary=_strip_html(entry.get("summary", ""))[:600],
+                    source=self._entry_source(entry),
+                    published=self._entry_date(entry),
+                )
+            )
+        return items
+
+    def _entry_source(self, entry: feedparser.FeedParserDict) -> str:
+        """Nome da fonte da entrada (o Google News indica o jornal original)."""
+        source = entry.get("source")
+        if isinstance(source, dict) and source.get("title"):
+            return source["title"]
+        return self.name
+
+    @staticmethod
+    def _entry_date(entry: feedparser.FeedParserDict) -> datetime | None:
+        """Data de publicação da entrada em UTC."""
+        struct = entry.get("published_parsed") or entry.get("updated_parsed")
+        if not struct:
+            return None
+        return datetime.fromtimestamp(calendar.timegm(struct), tz=UTC)
+
+
+class GoogleNewsSource(FeedSource):
+    """Fonte baseada numa pesquisa do Google News (RSS)."""
+
+    def __init__(self, query: str, language: str, country: str) -> None:
+        """Cria a fonte para uma pesquisa.
+
+        Args:
+            query: Termos de pesquisa (sintaxe do Google News).
+            language: Código de língua, ex. "en-GB".
+            country: Código do país, ex. "GB".
+        """
+        lang_short = language.split("-")[0]
+        url = (
+            f"https://news.google.com/rss/search?q={quote_plus(query + ' when:1d')}"
+            f"&hl={language}&gl={country}&ceid={country}:{lang_short}"
+        )
+        super().__init__(name=f"Google News ({query})", url=url)
+
+
+class NewsCollector:
+    """Junta todas as fontes, filtra por data e remove duplicados."""
+
+    def __init__(self, sources: list[FeedSource], session: requests.Session) -> None:
+        """Cria o coletor.
+
+        Args:
+            sources: Fontes a consultar.
+            session: Sessão HTTP partilhada.
+        """
+        self.sources = sources
+        self.session = session
+
+    def collect(self, max_age_hours: int, now: datetime | None = None) -> list[NewsItem]:
+        """Recolhe as notícias recentes de todas as fontes.
+
+        Args:
+            max_age_hours: Idade máxima das notícias, em horas. Notícias sem data são mantidas.
+            now: Momento de referência (útil nos testes).
+
+        Returns:
+            Notícias únicas (por link e por título normalizado), das mais recentes para as mais antigas.
+        """
+        now = now or datetime.now(UTC)
+        cutoff = now - timedelta(hours=max_age_hours)
+        seen_uids: set[str] = set()
+        seen_titles: set[str] = set()
+        result: list[NewsItem] = []
+        for source in self.sources:
+            for item in source.fetch(self.session):
+                if item.published and item.published < cutoff:
+                    continue
+                norm = normalize_title(item.title)
+                if item.uid in seen_uids or norm in seen_titles:
+                    continue
+                seen_uids.add(item.uid)
+                seen_titles.add(norm)
+                result.append(item)
+        epoch = datetime.min.replace(tzinfo=UTC)
+        result.sort(key=lambda i: i.published or epoch, reverse=True)
+        log.info("Recolhidas %d notícias únicas de %d fontes", len(result), len(self.sources))
+        return result

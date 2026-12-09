@@ -1,0 +1,112 @@
+"""Carregamento da configuração (config.yaml) e dos segredos (variáveis de ambiente)."""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import yaml
+
+
+@dataclass(frozen=True)
+class FeedConfig:
+    """Um feed RSS configurado.
+
+    Attributes:
+        name: Nome legível da fonte (aparece na notificação).
+        url: URL do feed RSS/Atom.
+    """
+
+    name: str
+    url: str
+
+
+@dataclass(frozen=True)
+class Settings:
+    """Configuração completa de uma execução."""
+
+    feeds: list[FeedConfig]
+    google_news_queries: list[str]
+    google_news_language: str
+    google_news_country: str
+    max_age: int
+    max_item_age_hours: int
+    min_score: int
+    max_notifications_per_run: int
+    copy_language: str
+    max_copy_chars: int
+    bold_style: str
+    stat_cards: bool
+    card_accent: str
+    llm_model: str
+    photo_preference: list[str]
+    style_dir: Path
+    state_path: Path
+    state_retention_days: int
+    telegram_token: str | None = field(default=None, repr=False)
+    telegram_chat_id: str | None = None
+    llm_api_key: str | None = field(default=None, repr=False)
+    llm_base_url: str | None = None
+
+
+def _load_dotenv(path: Path) -> None:
+    """Carrega um ficheiro .env simples (CHAVE=valor) sem sobrepor variáveis já definidas.
+
+    Args:
+        path: Caminho do ficheiro .env; se não existir, não faz nada.
+    """
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+def _env(name: str) -> str | None:
+    """Devolve a variável de ambiente ou None se estiver vazia."""
+    value = os.environ.get(name, "").strip()
+    return value or None
+
+
+def load_settings(config_path: str | Path = "config.yaml") -> Settings:
+    """Lê o config.yaml e as variáveis de ambiente e devolve as definições.
+
+    Args:
+        config_path: Caminho do ficheiro YAML de configuração.
+
+    Returns:
+        Objeto Settings pronto a usar. Caminhos relativos são resolvidos a partir da pasta do config.
+    """
+    config_path = Path(config_path).resolve()
+    root = config_path.parent
+    _load_dotenv(root / ".env")
+    raw = yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}
+    gnews = raw.get("google_news") or {}
+    return Settings(
+        feeds=[FeedConfig(name=f["name"], url=f["url"]) for f in raw.get("feeds", [])],
+        google_news_queries=list(gnews.get("queries", [])),
+        google_news_language=gnews.get("language", "en-GB"),
+        google_news_country=gnews.get("country", "GB"),
+        max_age=int(raw.get("max_age", 23)),
+        max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
+        min_score=int(raw.get("min_score", 6)),
+        max_notifications_per_run=int(raw.get("max_notifications_per_run", 8)),
+        copy_language=raw.get("copy_language", "en"),
+        max_copy_chars=int(raw.get("max_copy_chars", 600)),
+        bold_style=raw.get("bold_style", "sans"),
+        stat_cards=bool(raw.get("stat_cards", True)),
+        card_accent=raw.get("card_accent", "#F2C14E"),
+        llm_model=_env("LLM_MODEL") or raw.get("llm_model", "gpt-4o-mini"),
+        photo_preference=list(raw.get("photo_preference", ["article", "wikimedia"])),
+        style_dir=root / raw.get("style_dir", "style"),
+        state_path=root / raw.get("state_path", "state/seen.json"),
+        state_retention_days=int(raw.get("state_retention_days", 7)),
+        telegram_token=_env("TELEGRAM_BOT_TOKEN"),
+        telegram_chat_id=_env("TELEGRAM_CHAT_ID"),
+        llm_api_key=_env("LLM_API_KEY"),
+        llm_base_url=_env("LLM_BASE_URL"),
+    )

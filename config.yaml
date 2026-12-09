@@ -1,0 +1,67 @@
+# Configuração do U23 Scout. Os segredos (tokens, API keys) NÃO vão aqui: vão em variáveis de ambiente.
+
+# Idade máxima (inclusive) para um jogador contar como "sub-23".
+max_age: 23
+
+# Só considera notícias publicadas nas últimas N horas.
+max_item_age_hours: 12
+
+# Relevância mínima (1-10, atribuída pelo LLM) para enviar notificação.
+min_score: 6
+
+# Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
+max_notifications_per_run: 8
+
+# Língua do copy gerado (ex.: "en", "pt-PT", "es").
+copy_language: "en"
+
+# Tamanho máximo do copy, contado como o X conta (emojis e negrito Unicode valem 2).
+# Os teus posts com listas passam dos 280, por isso assume-se X Premium.
+max_copy_chars: 600
+
+# Negrito no copy: "sans" (𝗚𝗥𝗨𝗗𝗔), "serif" (𝐆𝐑𝐔𝐃𝐀) ou "none" (sem negrito).
+bold_style: sans
+
+# Cartão de estatísticas (números grandes sobre a foto) para exibições/estatísticas com 2+ números.
+stat_cards: true
+card_accent: "#F2C14E"
+
+# Modelo LLM (pode ser sobreposto pela variável LLM_MODEL).
+llm_model: "gpt-4o-mini"
+
+# Feeds RSS diretos. Se algum falhar, é ignorado e fica registado no log.
+feeds:
+  - name: BBC Sport
+    url: https://feeds.bbci.co.uk/sport/football/rss.xml
+  - name: The Guardian
+    url: https://www.theguardian.com/football/rss
+  - name: ESPN
+    url: https://www.espn.com/espn/rss/soccer/news
+  - name: Sky Sports
+    url: https://www.skysports.com/rss/11095
+  - name: Record
+    url: https://www.record.pt/rss
+  - name: Marca
+    url: https://e00-marca.uecdn.es/rss/futbol/primera-division.xml
+
+# Pesquisas no Google News (cobrem muitas fontes de uma vez).
+# Os links do Google News nem sempre deixam ir buscar a foto do artigo; nesse caso usa-se a foto da Wikimedia.
+google_news:
+  language: en-GB
+  country: GB
+  queries:
+    - '"wonderkid" football'
+    - '"teenager" scores OR assist football'
+    - '"youngest" record football'
+    - '"U21" OR "under-21" call-up'
+    - '"academy graduate" debut'
+    - '"19-year-old" OR "20-year-old" OR "21-year-old" football'
+
+# Ordem de preferência para a foto: foto livre da Wikimedia Commons (limpa, sem marcas) ou imagem do artigo
+# (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.
+photo_preference: [wikimedia, article]
+
+# Ficheiros de estilo e de estado.
+style_dir: style
+state_path: state/seen.json
+state_retention_days: 7

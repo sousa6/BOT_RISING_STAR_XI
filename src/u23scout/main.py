@@ -1,0 +1,100 @@
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--config config.yaml]`."""
+
+from __future__ import annotations
+
+import argparse
+import logging
+import sys
+from pathlib import Path
+
+from .analyst import StoryAnalyst
+from .article import ArticleFetcher
+from .config import Settings, load_settings
+from .copywriter import Copywriter, StyleProfile
+from .graphics import StatCardRenderer
+from .http import build_session
+from .llm import LLMClient, LLMError
+from .media import MediaBuilder
+from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
+from .pipeline import AgeVerifier, ScoutPipeline
+from .players import ClubLookup, PlayerLookup
+from .sources import FeedSource, GoogleNewsSource, NewsCollector
+from .state import SeenStore
+
+log = logging.getLogger("u23scout")
+
+
+def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None = None) -> ScoutPipeline:
+    """Constrói o pipeline a partir das definições.
+
+    Args:
+        settings: Definições carregadas.
+        dry_run: Se True, escreve na consola em vez de enviar para o Telegram e não grava o estado.
+        preview_dir: No modo dry-run, pasta onde guardar as imagens geradas.
+    """
+    if not settings.llm_api_key:
+        raise SystemExit("Falta LLM_API_KEY")
+    session = build_session()
+    sources: list[FeedSource] = [FeedSource(f.name, f.url) for f in settings.feeds]
+    sources += [GoogleNewsSource(q, settings.google_news_language, settings.google_news_country)
+                for q in settings.google_news_queries]
+    llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url)
+    notifier: Notifier
+    if dry_run:
+        notifier = ConsoleNotifier(preview_dir)
+    else:
+        if not settings.telegram_token or not settings.telegram_chat_id:
+            raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
+        notifier = TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session)
+    store = SeenStore(settings.state_path, settings.state_retention_days)
+    if dry_run:
+        store.save = lambda now=None: None  # type: ignore[method-assign]
+    return ScoutPipeline(
+        collector=NewsCollector(sources, session),
+        analyst=StoryAnalyst(llm, settings.max_age),
+        fetcher=ArticleFetcher(session),
+        verifier=AgeVerifier(PlayerLookup(session), settings.max_age),
+        copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,
+                              settings.max_copy_chars, settings.bold_style),
+        media=MediaBuilder(session, StatCardRenderer(accent=settings.card_accent), ClubLookup(session),
+                           settings.photo_preference, settings.stat_cards),
+        notifier=notifier,
+        store=store,
+        max_item_age_hours=settings.max_item_age_hours,
+        min_score=settings.min_score,
+        max_notifications=settings.max_notifications_per_run,
+    )
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Executa o monitor uma vez.
+
+    Returns:
+        Código de saída (0 = sucesso).
+    """
+    parser = argparse.ArgumentParser(description="Monitor de jogadores sub-23 → Telegram")
+    parser.add_argument("--config", default="config.yaml")
+    parser.add_argument("--dry-run", action="store_true", help="mostra na consola, não envia nem grava estado")
+    parser.add_argument("--preview-dir", default="preview", help="pasta das imagens no modo --dry-run")
+    parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+
+    settings = load_settings(args.config)
+    if args.test_telegram:
+        if not settings.telegram_token or not settings.telegram_chat_id:
+            raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
+        ok = TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, build_session()).send_text(
+            "✅ U23 Scout ligado. As notificações vão chegar aqui."
+        )
+        return 0 if ok else 1
+    try:
+        build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
+    except LLMError as exc:
+        log.error("Erro no LLM: %s", exc)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

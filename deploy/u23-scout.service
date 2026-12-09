@@ -1,0 +1,18 @@
+[Unit]
+Description=U23 Scout: uma verificação de notícias sub-23
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=u23scout
+WorkingDirectory=/opt/u23-scout
+Environment=PYTHONPATH=/opt/u23-scout/src
+ExecStart=/opt/u23-scout/.venv/bin/python -m u23scout.main
+TimeoutStartSec=900
+# Proteções básicas: o serviço só pode escrever na sua pasta.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/u23-scout/state
+PrivateTmp=true
