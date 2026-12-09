@@ -9,6 +9,20 @@ max_item_age_hours: 12
 # Relevância mínima (1-10, atribuída pelo LLM) para enviar notificação.
 min_score: 6
 
+# Competições prioritárias: histórias nestas competições recebem um bónus de relevância.
+# Cada entrada é uma lista de nomes alternativos (comparação sem maiúsculas e por inclusão).
+priority_bonus: 2
+priority_competitions:
+  - [UEFA Youth League, Youth League, UYL]
+  - [UEFA Champions League, Champions League, UCL]
+  - [Premier League, EPL]
+  - [La Liga, LaLiga, Primera División]
+  - [Serie A]
+  - [Bundesliga]
+  - [Ligue 1]
+  - [Liga Portugal, Primeira Liga, Liga Betclic, Liga NOS]
+  - [Eredivisie]
+
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8
 
@@ -56,6 +70,10 @@ google_news:
     - '"U21" OR "under-21" call-up'
     - '"academy graduate" debut'
     - '"19-year-old" OR "20-year-old" OR "21-year-old" football'
+    - '"UEFA Youth League"'
+    - '"Youth League" goal OR hat-trick OR scored'
+    - '"Champions League" teenager OR wonderkid OR youngest'
+    - 'Eredivisie OR "Liga Portugal" OR "Primeira Liga" teenager OR wonderkid'
 
 # Ordem de preferência para a foto: foto livre da Wikimedia Commons (limpa, sem marcas) ou imagem do artigo
 # (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.

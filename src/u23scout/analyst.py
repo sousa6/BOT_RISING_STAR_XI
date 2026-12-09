@@ -36,6 +36,7 @@ Reply with JSON:
  "nationality": str|null,              // country the player represents
  "position": str|null,                 // short: GK, CB, RB, LB, CM, DM, AM, RW, LW, ST
  "category": one of {categories},
+ "competition": str|null,              // competition of the match/story (e.g. "UEFA Youth League", "Serie A")
  "opponent": str|null,                 // for a match performance
  "related_club": str|null,             // transfer: the club buying/interested; otherwise null
  "credit": str|null,                   // original data/news source named in the text (e.g. "CIES", "Opta",
@@ -71,6 +72,7 @@ class StoryFacts:
         club: Clube.
         nationality: Nacionalidade.
         position: Posição.
+        competition: Competição da história (ex.: "UEFA Youth League").
         opponent: Adversário (exibições).
         related_club: Clube comprador/interessado (transferências).
         credit: Fonte original dos dados/notícia citada no texto.
@@ -92,6 +94,7 @@ class StoryFacts:
     club: str | None = None
     nationality: str | None = None
     position: str | None = None
+    competition: str | None = None
     opponent: str | None = None
     related_club: str | None = None
     credit: str | None = None
@@ -178,6 +181,7 @@ class StoryAnalyst:
             club=data.get("club"),
             nationality=data.get("nationality"),
             position=data.get("position"),
+            competition=data.get("competition"),
             opponent=data.get("opponent"),
             related_club=data.get("related_club"),
             credit=data.get("credit"),

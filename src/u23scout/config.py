@@ -34,6 +34,8 @@ class Settings:
     max_item_age_hours: int
     min_score: int
     max_notifications_per_run: int
+    priority_competitions: list[list[str]]
+    priority_bonus: int
     copy_language: str
     max_copy_chars: int
     bold_style: str
@@ -95,6 +97,9 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
         min_score=int(raw.get("min_score", 6)),
         max_notifications_per_run=int(raw.get("max_notifications_per_run", 8)),
+        priority_competitions=[[str(a) for a in (c if isinstance(c, list) else [c])]
+                               for c in raw.get("priority_competitions", [])],
+        priority_bonus=int(raw.get("priority_bonus", 2)),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),

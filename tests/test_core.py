@@ -258,3 +258,29 @@ def test_pipeline_one_notification_per_player_per_day_across_categories(tmp_path
     assert p.run(NOW) == 1
     p2, rec2 = build(tmp_path, [b], stories)   # execução seguinte, outra notícia do mesmo feito
     assert p2.run(NOW) == 0
+
+
+def test_competition_priority_bonus_and_aliases():
+    from u23scout.pipeline import CompetitionPriority
+    rule = CompetitionPriority([["UEFA Youth League", "Youth League"], ["Liga Portugal", "Primeira Liga"]], 2)
+    assert rule.matches("UEFA Youth League") and rule.matches("primeira liga")
+    assert not rule.matches("Championship") and not rule.matches(None)
+    s = story(score=5)
+    s.competition = "UEFA Youth League"
+    rule.apply(s)
+    assert s.score == 7 and any("prioritária" in n for n in s.notes)
+    s.score = 9
+    rule.apply(s)
+    assert s.score == 10
+
+
+def test_pipeline_priority_lifts_story_above_threshold(tmp_path):
+    from u23scout.pipeline import CompetitionPriority
+    a, b = item(link="https://ex.com/a"), item(link="https://ex.com/b")
+    youth = story(score=5, name="Youth Kid", link=a.link)
+    youth.competition = "UEFA Youth League"
+    other = story(score=5, name="Other Kid", link=b.link)
+    other.competition = "Championship"
+    p, rec = build(tmp_path, [a, b], {a.link: youth, b.link: other})
+    p.priority = CompetitionPriority([["Youth League"]], 2)
+    assert p.run(NOW) == 1 and "Youth League" in rec.sent[0].details

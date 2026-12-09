@@ -16,7 +16,7 @@ from .http import build_session
 from .llm import LLMClient, LLMError
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
-from .pipeline import AgeVerifier, ScoutPipeline
+from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerLookup
 from .sources import FeedSource, GoogleNewsSource, NewsCollector
 from .state import SeenStore
@@ -63,6 +63,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         max_item_age_hours=settings.max_item_age_hours,
         min_score=settings.min_score,
         max_notifications=settings.max_notifications_per_run,
+        priority=CompetitionPriority(settings.priority_competitions, settings.priority_bonus),
     )
 
 

@@ -76,12 +76,40 @@ class AgeVerifier:
         return True
 
 
+class CompetitionPriority:
+    """Dá um bónus de relevância às histórias das competições prioritárias."""
+
+    def __init__(self, competitions: list[list[str]], bonus: int) -> None:
+        """Cria a regra.
+
+        Args:
+            competitions: Para cada competição, os seus nomes alternativos.
+            bonus: Pontos a somar à relevância (máximo 10).
+        """
+        self.aliases = [[a.lower() for a in names] for names in competitions]
+        self.bonus = bonus
+
+    def matches(self, competition: str | None) -> bool:
+        """Indica se a competição é prioritária (comparação sem maiúsculas e por inclusão)."""
+        if not competition:
+            return False
+        name = competition.lower()
+        return any(alias in name for names in self.aliases for alias in names)
+
+    def apply(self, story: StoryFacts) -> None:
+        """Soma o bónus à relevância da história, se a competição for prioritária."""
+        if self.matches(story.competition):
+            story.score = min(10, story.score + self.bonus)
+            story.notes.append(f"⭐ Competição prioritária: {story.competition}")
+
+
 class ScoutPipeline:
     """Executa um ciclo completo do monitor."""
 
     def __init__(self, collector: NewsCollector, analyst: StoryAnalyst, fetcher: ArticleFetcher,
                  verifier: AgeVerifier, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier,
-                 store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int) -> None:
+                 store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int,
+                 priority: CompetitionPriority | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -94,6 +122,7 @@ class ScoutPipeline:
         self.max_item_age_hours = max_item_age_hours
         self.min_score = min_score
         self.max_notifications = max_notifications
+        self.priority = priority or CompetitionPriority([], 0)
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -138,6 +167,8 @@ class ScoutPipeline:
             article = self.fetcher.fetch(item.link)
             story = self.analyst.extract(item, article.text, article.image_url)
             self.store.add_item(item.uid, now)
+            if story:
+                self.priority.apply(story)
             if not story or story.score < self.min_score:
                 continue
             key = story_key(story.player_name, now)
@@ -166,6 +197,7 @@ class ScoutPipeline:
         else:
             age_txt = f"{age} anos" + (" ✅" if story.verified_age is not None else "")
         lines = [
+            f"🏆 {story.competition}" if story.competition else "🏆 competição ?",
             f"🏷 {CATEGORY_LABELS.get(story.category, story.category)} · relevância {story.score}/10",
             f"👤 {story.player_name} ({age_txt})" + (f" · {story.club}" if story.club else ""),
         ]
