@@ -1,8 +1,8 @@
 [Unit]
-Description=U23 Scout: correr de 15 em 15 minutos
+Description=U23 Scout: correr de 10 em 10 minutos
 
 [Timer]
-OnCalendar=*:0/15
+OnCalendar=*:0/10
 Persistent=true
 RandomizedDelaySec=30
 

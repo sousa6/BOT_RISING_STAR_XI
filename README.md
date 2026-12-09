@@ -20,7 +20,7 @@ transferências, convocatórias, estreias…) e envia para o **Telegram**:
   e remate final (UNREAL. 🥶, MAGICIAN 🪄…). O guia completo está em `style/guide.md`.
 - O tamanho é contado como o X conta (emoji e negrito valem 2); se passar do limite, o texto é encurtado.
 
-Corre sozinho no **GitHub Actions** de 15 em 15 minutos (ou num VPS: ver `deploy/`).
+Corre sozinho no **GitHub Actions** de 10 em 10 minutos (ou num VPS: ver `deploy/`).
 
 ## Estatísticas logo após os jogos (API-Football)
 

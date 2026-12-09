@@ -2,7 +2,7 @@ name: U23 Scout
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # de 15 em 15 minutos (o GitHub pode atrasar em horas de muita carga)
+    - cron: "*/10 * * * *"   # de 10 em 10 minutos (o GitHub pode atrasar em horas de muita carga)
   workflow_dispatch: {}       # botão "Run workflow" para correr à mão
 
 permissions:
