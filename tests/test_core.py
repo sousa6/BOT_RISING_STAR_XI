@@ -85,11 +85,11 @@ def test_seen_store_roundtrip_and_prune(tmp_path):
     store = SeenStore(path, retention_days=7)
     store.add_item("old", datetime(2026, 11, 1, tzinfo=UTC))
     store.add_item("new", NOW)
-    store.add_story(story_key("Lamine Yamal", "record", NOW), NOW)
+    store.add_story(story_key("Lamine Yamal", NOW), NOW)
     store.save(NOW)
     again = SeenStore(path)
     assert again.has_item("new") and not again.has_item("old")
-    assert again.has_story("lamine-yamal:record:2026-12-09")
+    assert again.has_story("yamal:2026-12-09")
 
 
 def test_style_profile_splits_tweets_and_skips_comments(tmp_path):
@@ -234,3 +234,27 @@ def test_player_lookup_search_order(name, club, expected):
     lookup = ScriptedLookup()
     assert lookup.lookup(name, club) is None
     assert [kind for kind, _ in lookup.calls] == expected
+
+
+@pytest.mark.parametrize(("a", "b"), [
+    ("Suleiman", "Mubarak Suleiman"),
+    ("Nicolò Tresoldi", "Tresoldi"),
+    ("Iñigo Pérez", "PEREZ"),
+])
+def test_story_key_ignores_name_variants(a, b):
+    assert story_key(a, NOW) == story_key(b, NOW)
+
+
+def test_story_key_differs_by_player_and_day():
+    assert story_key("Gruda", NOW) != story_key("Nyoni", NOW)
+    assert story_key("Gruda", NOW) != story_key("Gruda", NOW.replace(day=10))
+
+
+def test_pipeline_one_notification_per_player_per_day_across_categories(tmp_path):
+    a, b = item(link="https://ex.com/a"), item(link="https://ex.com/b")
+    stories = {a.link: story(name="Suleiman", category="record", link=a.link),
+               b.link: story(name="Mubarak Suleiman", category="performance", link=b.link)}
+    p, rec = build(tmp_path, [a], stories)
+    assert p.run(NOW) == 1
+    p2, rec2 = build(tmp_path, [b], stories)   # execução seguinte, outra notícia do mesmo feito
+    assert p2.run(NOW) == 0

@@ -25,7 +25,7 @@ WIKIMEDIA_USER_AGENT = "u23-scout/0.1 (personal football news monitor; python-re
 
 
 def wikimedia_get(session: requests.Session, url: str, params: dict | None = None,
-                  retries: int = 2, max_wait: float = 10.0) -> requests.Response:
+                  retries: int = 3, max_wait: float = 20.0) -> requests.Response:
     """GET às APIs da Wikimedia com User-Agent próprio (exigido pela política deles) e nova tentativa em 429/503.
 
     Args:
@@ -44,6 +44,6 @@ def wikimedia_get(session: requests.Session, url: str, params: dict | None = Non
         if response.status_code not in (429, 503) or attempt == retries:
             break
         retry_after = response.headers.get("Retry-After", "")
-        time.sleep(min(float(retry_after) if retry_after.isdigit() else 2.0 * (attempt + 1), max_wait))
+        time.sleep(min(float(retry_after) if retry_after.isdigit() else 3.0 * (attempt + 1), max_wait))
     response.raise_for_status()
     return response

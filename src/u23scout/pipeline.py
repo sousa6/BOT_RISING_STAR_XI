@@ -126,13 +126,13 @@ class ScoutPipeline:
         sent = 0
         for story in stories[: self.max_notifications]:
             if self._notify(story):
-                self.store.add_story(story_key(story.player_name, story.category, now), now)
+                self.store.add_story(story_key(story.player_name, now), now)
                 sent += 1
         log.info("Enviadas %d notificações", sent)
         return sent
 
     def _analyse(self, candidates: list, now: datetime) -> list[StoryFacts]:
-        """Extrai e verifica as histórias; devolve a melhor por jogador+categoria, ordenadas por relevância."""
+        """Extrai e verifica as histórias; devolve a melhor por jogador e dia, ordenadas por relevância."""
         best: dict[str, StoryFacts] = {}
         for item in candidates:
             article = self.fetcher.fetch(item.link)
@@ -140,7 +140,7 @@ class ScoutPipeline:
             self.store.add_item(item.uid, now)
             if not story or story.score < self.min_score:
                 continue
-            key = story_key(story.player_name, story.category, now)
+            key = story_key(story.player_name, now)
             if self.store.has_story(key) or not self.verifier.apply(story, now.date()):
                 continue
             if key not in best or story.score > best[key].score:

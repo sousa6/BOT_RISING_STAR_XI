@@ -4,17 +4,22 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 
-def story_key(player_name: str, category: str, when: datetime) -> str:
-    """Chave de uma história: o mesmo jogador, a mesma categoria e o mesmo dia contam como uma só.
+def story_key(player_name: str, when: datetime) -> str:
+    """Chave de uma história: o mesmo jogador no mesmo dia conta como uma só.
 
-    Evita receber 5 notificações do mesmo golo vindas de 5 jornais.
+    Usa só o apelido (última palavra do nome), porque o LLM varia o nome entre notícias
+    ("Suleiman" / "Mubarak Suleiman") e também a categoria da mesma proeza (recorde / exibição).
+    Evita receber várias notificações do mesmo feito vindas de jornais diferentes.
     """
-    player = re.sub(r"[^a-z0-9]+", "-", player_name.lower()).strip("-")
-    return f"{player}:{category}:{when.date().isoformat()}"
+    words = re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", player_name.lower())
+                   .encode("ascii", "ignore").decode()).split()
+    surname = words[-1] if words else "unknown"
+    return f"{surname}:{when.date().isoformat()}"
 
 
 class SeenStore:

@@ -14,6 +14,8 @@ log = logging.getLogger(__name__)
 CATEGORIES = ("performance", "stats", "record", "transfer", "quote", "callup", "award", "debut", "injury", "news")
 
 PREFILTER_SYSTEM = """You triage football news for an X account about young players (age {max_age} or under).
+Only association football (soccer). Exclude every other sport (cricket, rugby, American football, basketball,
+tennis, Australian rules, etc.), even if the player is young.
 Select the items whose main subject is a specific individual footballer who is, or very likely is,
 {max_age} years old or younger, and the story is about: a match performance, statistics or a record,
 a transfer or contract, a national-team call-up, an award, a debut, a significant injury, or other notable news.
@@ -25,7 +27,8 @@ EXTRACT_SYSTEM = """You extract facts about a young footballer from a news artic
 Use ONLY information present in the text. Never invent numbers, ages, clubs or quotes. Use null when unknown.
 Reply with JSON:
 {{
- "is_young_player_story": bool,       // true only if the story centres on ONE footballer aged {max_age} or under
+ "is_young_player_story": bool,       // true only if the story centres on ONE association-football (soccer)
+                                       // player aged {max_age} or under; false for any other sport
  "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal")
  "full_name": str|null,                // first + last name if the text gives it (e.g. "Andreas Schjelderup")
  "age_in_text": int|null,              // only if the text states it
