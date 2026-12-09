@@ -220,7 +220,7 @@ class ScoutPipeline:
         lines = [
             f"🏆 {story.competition}" if story.competition else "🏆 competição ?",
             f"🏷 {CATEGORY_LABELS.get(story.category, story.category)} · relevância {story.score}/10",
-            f"👤 {story.player_name} ({age_txt})" + (f" · {story.club}" if story.club else ""),
+            f"👤 {story.full_name or story.player_name} ({age_txt})" + (f" · {story.club}" if story.club else ""),
         ]
         if story.stats:
             lines.append("📊 " + " · ".join(f"{label}: {value}" for label, value in story.stats))

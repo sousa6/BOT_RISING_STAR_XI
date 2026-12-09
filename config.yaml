@@ -37,7 +37,7 @@ match_stats:
   # Nomes e países tal como a API-Football os escreve.
   competitions:
     - {name: UEFA Champions League, country: World}
-    - {name: UEFA Youth League, country: World}
+    # UEFA Youth League: a API-Football não tem estatísticas por jogador (só onzes) → fica só nas notícias.
     - {name: Premier League, country: England}
     - {name: La Liga, country: Spain}
     - {name: Serie A, country: Italy}

@@ -61,6 +61,26 @@ def apply_credit(text: str, credit: str | None) -> str:
     return re.sub(r"\n{3,}", "\n\n", text)
 
 
+SUPERLATIVES = ("first", "youngest", "fastest", "record", "only", "best", "highest")
+
+
+def unsupported_claims(draft: str, facts_text: str) -> list[str]:
+    """Afirmações de superlativo no rascunho que não aparecem nos factos.
+
+    "MOST <indicador>" tem de existir nos factos com o mesmo indicador (ex.: "MOST SHOTS" só se os dados disserem
+    que foi o jogador com mais remates); FIRST, YOUNGEST, RECORD, etc. têm de aparecer nos factos.
+    """
+    text = draft.replace("*", "").lower()
+    facts = facts_text.lower()
+    claims = []
+    for match in re.finditer(r"\bmost\s+([a-z]+(?:\s+[a-z]+)?)", text):
+        words = match.group(1).split()
+        if not any(f"most {' '.join(words[:n])}" in facts for n in (len(words), 1) if n <= len(words)):
+            claims.append(f"MOST {match.group(1).upper()}")
+    claims += [w.upper() for w in SUPERLATIVES if re.search(rf"\b{w}\b", text) and not re.search(rf"\b{w}\b", facts)]
+    return list(dict.fromkeys(claims))
+
+
 def numbers_in(text: str) -> set[str]:
     """Números presentes num texto, normalizados (vírgula decimal → ponto)."""
     return {n.replace(",", ".") for n in _NUMBER.findall(text)}
@@ -165,7 +185,12 @@ class Copywriter:
         length = x_length(render_bold_markers(draft, self.bold_style))
         if length > self.max_chars:
             found.append(f"Too long ({length} > {self.max_chars}): drop the least important lines.")
-        unsupported = sorted(numbers_in(draft) - numbers_in(json.dumps(payload, ensure_ascii=False)))
+        facts_text = json.dumps(payload, ensure_ascii=False)
+        claims = unsupported_claims(draft, facts_text)
+        if claims:
+            found.append(f"Claims not supported by the facts: {', '.join(claims)}. Remove them; use only "
+                         "superlatives that appear in the facts.")
+        unsupported = sorted(numbers_in(draft) - numbers_in(facts_text))
         if unsupported:
             found.append(f"Numbers not in the facts: {', '.join(unsupported)}. Remove them or the lines using them.")
         return found

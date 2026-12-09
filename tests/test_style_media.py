@@ -215,3 +215,24 @@ def test_copywriter_payload_hides_unknown_age():
 def test_apply_credit(text, credit, expected):
     from u23scout.copywriter import apply_credit
     assert apply_credit(text, credit) == expected
+
+
+
+@pytest.mark.parametrize(("draft", "facts", "expected"), [
+    ("• MOST SHOTS (3)", '{"facts": ["MOST CHANCES CREATED in the match (5)"]}', ["MOST SHOTS"]),
+    ("• **MOST CHANCES CREATED** (5)", '{"facts": ["MOST CHANCES CREATED in the match (5)"]}', []),
+    ("The YOUNGEST scorer ever", '{"headline": "Kid becomes youngest scorer"}', []),
+    ("FIRST player to do it", '{"facts": ["2 goals"]}', ["FIRST"]),
+    ("UNREAL PERFORMANCE 🥶", '{"facts": []}', []),
+])
+def test_unsupported_claims(draft, facts, expected):
+    from u23scout.copywriter import unsupported_claims
+    assert unsupported_claims(draft, facts) == expected
+
+
+def test_copywriter_retries_on_invented_superlative():
+    story = make_story()
+    story.facts = ["3 shots", "MOST CHANCES CREATED in the match (5)"]
+    llm = ScriptedLLM(["**KID** • MOST SHOTS (3)", "**KID** • 3 SHOTS • MOST CHANCES CREATED (5)"])
+    result = Copywriter(llm, StyleProfile([], ""), "en", max_chars=600).write(story)
+    assert "MOST SHOTS" in llm.prompts[1][1] and result.warnings == []
