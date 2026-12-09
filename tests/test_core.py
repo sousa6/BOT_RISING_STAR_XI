@@ -226,8 +226,8 @@ class ScriptedLookup(PlayerLookup):
 
 
 @pytest.mark.parametrize(("name", "club", "expected"), [
-    ("Schjelderup", "Benfica", ["club", "name"]),         # só apelido: clube primeiro
-    ("Andreas Schjelderup", "Benfica", ["name", "club"]),  # nome completo: nome primeiro
+    ("Schjelderup", "Benfica", ["club", "name"]),         # com clube: clube primeiro
+    ("Will Wright", "Salford City", ["club", "name"]),     # nome comum: clube evita homónimos
     ("Trey Nyoni", None, ["name"]),                        # sem clube: só nome
 ])
 def test_player_lookup_search_order(name, club, expected):
@@ -316,3 +316,31 @@ def test_pipeline_uses_match_threshold_and_sends_stats_first(tmp_path):
     p, rec = build(tmp_path, [], {})
     p.match_source, p.match_min_score = FakeMatchSource([weak, strong]), 7
     assert p.run(NOW) == 1 and rec.sent[0].copy == "COPY Strong Stat"
+
+
+
+class EntityLookup(PlayerLookup):
+    """PlayerLookup sem rede que devolve entidades pré-definidas."""
+
+    def __init__(self, entities):
+        super().__init__(session=None)
+        self.entities = entities
+
+    def _get(self, params):
+        return {"entities": self.entities}
+
+
+def test_lookup_requires_matching_surname():
+    entities = {"Q1": _entity("Q937857", "+2004-01-01T00:00:00Z"), "Q2": _entity("Q937857", "+2006-01-01T00:00:00Z")}
+    entities["Q1"]["labels"]["en"]["value"] = "Teammate Other"
+    entities["Q2"]["labels"]["en"]["value"] = "Will Wright"
+    lookup = EntityLookup(entities)
+    assert lookup._by_ids(["Q1", "Q2"], "Will Wright").qid == "Q2"
+    assert lookup._by_ids(["Q1"], "W. Wright") is None
+    assert lookup._by_ids(["Q2"], "Iñigo WRIGHT").qid == "Q2"
+
+
+@pytest.mark.parametrize("value", [None, "null", " None ", "unknown", "N/A"])
+def test_llm_null_words_are_empty(value):
+    from u23scout.analyst import _text
+    assert _text(value) == ""

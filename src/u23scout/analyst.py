@@ -56,6 +56,15 @@ Newsworthiness scale: 9-10 historic record, standout big-match performance with 
 without a named source."""
 
 
+_NULL_WORDS = {"null", "none", "unknown", "n/a", "na", "-"}
+
+
+def _text(value: object) -> str:
+    """Texto limpo de um campo do LLM; "null", "unknown" e afins contam como vazio."""
+    text = str(value or "").strip()
+    return "" if text.lower() in _NULL_WORDS else text
+
+
 @dataclass
 class StoryFacts:
     """Factos extraídos sobre um jogador a partir de uma notícia.
@@ -167,7 +176,7 @@ class StoryAnalyst:
         body = article_text or item.summary
         user = f"TITLE: {item.title}\nSOURCE: {item.source}\n\nTEXT:\n{body}"
         data = self.llm.json(system, user)
-        name = (data.get("player_name") or "").strip()
+        name = _text(data.get("player_name"))
         if not data.get("is_young_player_story") or not name:
             return None
         category = data.get("category") if data.get("category") in CATEGORIES else "news"
@@ -180,14 +189,14 @@ class StoryAnalyst:
             stats=self._pairs(data.get("stats")),
             score=int(data.get("newsworthiness") or 0),
             age_in_text=age if isinstance(age, int) else None,
-            full_name=(data.get("full_name") or "").strip() or None,
-            club=data.get("club"),
-            nationality=data.get("nationality"),
-            position=data.get("position"),
-            competition=data.get("competition"),
-            opponent=data.get("opponent"),
-            related_club=data.get("related_club"),
-            credit=data.get("credit"),
+            full_name=_text(data.get("full_name")) or None,
+            club=_text(data.get("club")) or None,
+            nationality=_text(data.get("nationality")) or None,
+            position=_text(data.get("position")) or None,
+            competition=_text(data.get("competition")) or None,
+            opponent=_text(data.get("opponent")) or None,
+            related_club=_text(data.get("related_club")) or None,
+            credit=_text(data.get("credit")) or None,
             quotes=[str(q) for q in data.get("quotes") or []][:3],
             card_stats=self._card_stats(data.get("card_stats")),
             image_url=image_url,

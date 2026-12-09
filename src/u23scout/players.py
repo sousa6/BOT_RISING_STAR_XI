@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import re
+import unicodedata
 from dataclasses import dataclass, replace
 from datetime import date
 from urllib.parse import quote
@@ -49,6 +50,11 @@ def age_on(birth: date, today: date) -> int:
         today: Data de referência.
     """
     return today.year - birth.year - ((today.month, today.day) < (birth.month, birth.day))
+
+
+def _fold(text: str) -> str:
+    """Minúsculas sem acentos (para comparar nomes: "Pérez" == "perez")."""
+    return unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
 
 
 def strip_initials(name: str) -> str:
@@ -100,7 +106,7 @@ class PlayerLookup:
             try:
                 info = None
                 for ids in self._candidate_searches(name, club):
-                    info = self._by_ids(ids())
+                    info = self._by_ids(ids(), name)
                     if info:
                         break
                 if info and info.nationality_qid:
@@ -119,12 +125,10 @@ class PlayerLookup:
         return self._labels[qid]
 
     def _candidate_searches(self, name: str, club: str | None) -> list:
-        """Ordem das pesquisas: só com o apelido o nome é ambíguo, por isso o clube decide primeiro."""
+        """Ordem das pesquisas: com clube conhecido, nome + clube primeiro (evita homónimos de outras épocas)."""
         by_name = lambda: self._wikidata_ids(name)  # noqa: E731
         by_club = lambda: self._wikipedia_ids(f"{name} {club} footballer")  # noqa: E731
-        if not club:
-            return [by_name]
-        return [by_club, by_name] if len(name.split()) == 1 else [by_name, by_club]
+        return [by_club, by_name] if club else [by_name]
 
     def _wikidata_ids(self, name: str) -> list[str]:
         """Candidatos da pesquisa por nome na Wikidata."""
@@ -142,15 +146,19 @@ class PlayerLookup:
         pages = sorted(response.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         return [p["pageprops"]["wikibase_item"] for p in pages if p.get("pageprops", {}).get("wikibase_item")]
 
-    def _by_ids(self, ids: list[str]) -> PlayerInfo | None:
-        """Primeiro futebolista entre os candidatos, pela ordem de relevância."""
+    def _by_ids(self, ids: list[str], name: str) -> PlayerInfo | None:
+        """Primeiro futebolista entre os candidatos, pela ordem de relevância, cujo nome tenha o apelido procurado.
+
+        O apelido protege contra a pesquisa por clube devolver um colega de equipa.
+        """
         if not ids:
             return None
         entities = self._get({"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|labels",
                               "languages": "en"})["entities"]
+        surname = _fold(name.split()[-1]) if name.split() else ""
         for qid in ids:  # mantém a ordem de relevância da pesquisa
             info = self.parse_entity(qid, entities.get(qid, {}))
-            if info:
+            if info and surname in _fold(info.label):
                 return info
         return None
 
