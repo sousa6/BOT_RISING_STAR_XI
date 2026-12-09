@@ -284,3 +284,35 @@ def test_pipeline_priority_lifts_story_above_threshold(tmp_path):
     p, rec = build(tmp_path, [a, b], {a.link: youth, b.link: other})
     p.priority = CompetitionPriority([["Youth League"]], 2)
     assert p.run(NOW) == 1 and "Youth League" in rec.sent[0].details
+
+
+@pytest.mark.parametrize(("raw", "expected"), [
+    ("B. Gruda", "Gruda"), ("J. P. Silva", "Silva"), ("Lamine Yamal", "Lamine Yamal"), ("Ç. Söyüncü", "Söyüncü"),
+])
+def test_strip_initials(raw, expected):
+    from u23scout.players import strip_initials
+    assert strip_initials(raw) == expected
+
+
+def test_verified_age_required_for_match_stats():
+    s = story(age_in_text=None)
+    s.requires_verified_age = True
+    assert AgeVerifier(FakeLookup(None), 23).apply(s, date(2026, 12, 9)) is False
+    assert AgeVerifier(FakeLookup(PlayerInfo("Q", "Kid", date(2007, 1, 1), None, nationality="Spain")), 23).apply(
+        s, date(2026, 12, 9)) is True
+    assert s.nationality == "Spain" and s.full_name == "Kid"
+
+
+class FakeMatchSource:
+    def __init__(self, stories):
+        self.stories = stories
+
+    def collect(self, now):
+        return self.stories
+
+
+def test_pipeline_uses_match_threshold_and_sends_stats_first(tmp_path):
+    weak, strong = story(score=6, name="Weak Stat"), story(score=8, name="Strong Stat")
+    p, rec = build(tmp_path, [], {})
+    p.match_source, p.match_min_score = FakeMatchSource([weak, strong]), 7
+    assert p.run(NOW) == 1 and rec.sent[0].copy == "COPY Strong Stat"

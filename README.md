@@ -22,6 +22,17 @@ transferências, convocatórias, estreias…) e envia para o **Telegram**:
 
 Corre sozinho no **GitHub Actions** de 15 em 15 minutos (ou num VPS: ver `deploy/`).
 
+## Estatísticas logo após os jogos (API-Football)
+
+Para a Champions, Youth League e Big-7 (configurável em `match_stats.competitions`), o bot verifica cada jogo
+~115 minutos depois do início e, quando terminou, procura os jogadores **até 23 anos** com uma exibição de destaque:
+golo/assistência, nota ≥ 7.5 ou ser o melhor do jogo em vários indicadores ("MOST CHANCES CREATED (6)").
+
+- Cabe no **plano grátis** (100 pedidos/dia): 1 pedido por dia para o calendário + 1 por jogo; um contador diário
+  (`daily_request_limit: 90`) nunca deixa passar o limite.
+- Idade e nacionalidade vêm da Wikidata; sem idade confirmada, a exibição **não** é enviada.
+- Liga-se ao definir `API_FOOTBALL_KEY` (no `.env` e nos segredos do GitHub). Sem chave fica desligado.
+
 ## Como funciona
 
 ```
@@ -54,7 +65,8 @@ por palavras (opcional, mas ajuda).
 ### 4. GitHub
 1. Cria um repositório **privado** e envia esta pasta.
 2. *Settings → Secrets and variables → Actions → New repository secret*:
-   `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LLM_API_KEY` (e `LLM_BASE_URL` se aplicável).
+   `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LLM_API_KEY` (e `LLM_BASE_URL` se aplicável);
+   opcional: `API_FOOTBALL_KEY` para as estatísticas de jogos.
 3. *Actions → U23 Scout → Run workflow* para testar já.
 
 ## Testar localmente

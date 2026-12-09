@@ -37,6 +37,7 @@ class SeenStore:
         data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         self.items: dict[str, str] = data.get("items", {})
         self.stories: dict[str, str] = data.get("stories", {})
+        self.meta: dict = data.get("meta", {})  # estado de outros módulos (ex.: calendário de jogos)
 
     def has_item(self, uid: str) -> bool:
         """Indica se a notícia já foi analisada."""
@@ -61,5 +62,5 @@ class SeenStore:
             for key in [k for k, v in table.items() if datetime.fromisoformat(v) < cutoff]:
                 del table[key]
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        payload = {"items": self.items, "stories": self.stories}
+        payload = {"items": self.items, "stories": self.stories, "meta": self.meta}
         self.path.write_text(json.dumps(payload, indent=1, sort_keys=True), encoding="utf-8")

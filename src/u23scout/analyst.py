@@ -81,6 +81,8 @@ class StoryFacts:
         image_url: Imagem do artigo, se existir.
         verified_age: Idade confirmada pela Wikidata (preenchida depois).
         wikimedia_image: Foto livre da Wikimedia (preenchida depois).
+        requires_verified_age: Se True, só segue com idade confirmada na Wikidata (ex.: estatísticas de jogo,
+            onde a maioria dos jogadores não é sub-23 e o texto não indica idades).
     """
 
     item: NewsItem
@@ -103,6 +105,7 @@ class StoryFacts:
     image_url: str | None = None
     verified_age: int | None = None
     wikimedia_image: str | None = None
+    requires_verified_age: bool = False
     notes: list[str] = field(default_factory=list)
 
     @property

@@ -23,6 +23,30 @@ class FeedConfig:
 
 
 @dataclass(frozen=True)
+class MatchStatsConfig:
+    """Configuração das estatísticas de jogos (secção match_stats do config.yaml)."""
+
+    enabled: bool = False
+    daily_request_limit: int = 90
+    check_after_minutes: int = 115
+    max_attempts: int = 4
+    min_minutes: int = 30
+    min_rating: float = 7.5
+    min_leads: int = 2
+    min_score: int = 7
+    competitions: tuple[tuple[str, str | None], ...] = ()
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> MatchStatsConfig:
+        """Cria a configuração a partir do YAML (secção ausente = desligado)."""
+        raw = raw or {}
+        comps = tuple((str(c["name"]), c.get("country")) for c in raw.get("competitions", []))
+        known = {k: raw[k] for k in ("enabled", "daily_request_limit", "check_after_minutes", "max_attempts",
+                                     "min_minutes", "min_rating", "min_leads", "min_score") if k in raw}
+        return cls(competitions=comps, **known)
+
+
+@dataclass(frozen=True)
 class Settings:
     """Configuração completa de uma execução."""
 
@@ -36,6 +60,7 @@ class Settings:
     max_notifications_per_run: int
     priority_competitions: list[list[str]]
     priority_bonus: int
+    match_stats: MatchStatsConfig
     copy_language: str
     max_copy_chars: int
     bold_style: str
@@ -50,6 +75,7 @@ class Settings:
     telegram_chat_id: str | None = None
     llm_api_key: str | None = field(default=None, repr=False)
     llm_base_url: str | None = None
+    api_football_key: str | None = field(default=None, repr=False)
 
 
 def _load_dotenv(path: Path) -> None:
@@ -100,6 +126,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         priority_competitions=[[str(a) for a in (c if isinstance(c, list) else [c])]
                                for c in raw.get("priority_competitions", [])],
         priority_bonus=int(raw.get("priority_bonus", 2)),
+        match_stats=MatchStatsConfig.from_dict(raw.get("match_stats")),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),
@@ -114,4 +141,5 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         telegram_chat_id=_env("TELEGRAM_CHAT_ID"),
         llm_api_key=_env("LLM_API_KEY"),
         llm_base_url=_env("LLM_BASE_URL"),
+        api_football_key=_env("API_FOOTBALL_KEY"),
     )

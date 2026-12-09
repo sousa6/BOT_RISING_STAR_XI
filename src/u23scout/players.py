@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import logging
-from dataclasses import dataclass
+import re
+from dataclasses import dataclass, replace
 from datetime import date
 from urllib.parse import quote
 
@@ -28,12 +29,16 @@ class PlayerInfo:
         label: Nome do jogador na Wikidata.
         birth_date: Data de nascimento, se conhecida.
         image_url: Foto da Wikimedia Commons, se existir.
+        nationality_qid: País que representa no desporto (P1532) ou, na falta, a cidadania (P27).
+        nationality: Nome do país em inglês (preenchido pela pesquisa).
     """
 
     qid: str
     label: str
     birth_date: date | None
     image_url: str | None
+    nationality_qid: str | None = None
+    nationality: str | None = None
 
 
 def age_on(birth: date, today: date) -> int:
@@ -44,6 +49,11 @@ def age_on(birth: date, today: date) -> int:
         today: Data de referência.
     """
     return today.year - birth.year - ((today.month, today.day) < (birth.month, birth.day))
+
+
+def strip_initials(name: str) -> str:
+    """Remove iniciais abreviadas do início do nome ("B. Gruda" → "Gruda", "J. P. Silva" → "Silva")."""
+    return re.sub(r"^(?:\w{1,2}\.\s*)+", "", name.strip()) or name.strip()
 
 
 def parse_wikidata_time(value: str) -> date | None:
@@ -70,6 +80,7 @@ class PlayerLookup:
         self.session = session
         self.max_candidates = max_candidates
         self._cache: dict[str, PlayerInfo | None] = {}
+        self._labels: dict[str, str | None] = {}
 
     def lookup(self, name: str, club: str | None = None) -> PlayerInfo | None:
         """Procura o jogador pelo nome e, se não encontrar, pelo nome + clube na Wikipedia.
@@ -83,6 +94,7 @@ class PlayerLookup:
         Returns:
             O primeiro resultado que seja futebolista, ou None se não houver ou os serviços falharem.
         """
+        name = strip_initials(name)
         key = f"{name.strip().lower()}|{(club or '').strip().lower()}"
         if key not in self._cache:
             try:
@@ -91,11 +103,20 @@ class PlayerLookup:
                     info = self._by_ids(ids())
                     if info:
                         break
+                if info and info.nationality_qid:
+                    info = replace(info, nationality=self._label(info.nationality_qid))
                 self._cache[key] = info
             except (requests.RequestException, ValueError, KeyError) as exc:
                 log.info("Wikidata falhou para %s: %s", name, exc)
                 self._cache[key] = None
         return self._cache[key]
+
+    def _label(self, qid: str) -> str | None:
+        """Nome em inglês de uma entidade (ex.: país), com cache."""
+        if qid not in self._labels:
+            data = self._get({"action": "wbgetentities", "ids": qid, "props": "labels", "languages": "en"})
+            self._labels[qid] = data.get("entities", {}).get(qid, {}).get("labels", {}).get("en", {}).get("value")
+        return self._labels[qid]
 
     def _candidate_searches(self, name: str, club: str | None) -> list:
         """Ordem das pesquisas: só com o apelido o nome é ambíguo, por isso o clube decide primeiro."""
@@ -162,9 +183,14 @@ class PlayerLookup:
             filename = images[0].get("mainsnak", {}).get("datavalue", {}).get("value")
             if filename:
                 image = COMMONS_FILE_URL.format(name=quote(filename.replace(" ", "_")))
+        nationality = None
+        for prop in ("P1532", "P27"):  # país no desporto; senão, cidadania
+            claims_for = claims.get(prop, [])
+            if claims_for:
+                nationality = claims_for[0].get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+                break
         label = entity.get("labels", {}).get("en", {}).get("value", qid)
-        return PlayerInfo(qid=qid, label=label, birth_date=birth, image_url=image)
-
+        return PlayerInfo(qid=qid, label=label, birth_date=birth, image_url=image, nationality_qid=nationality)
 
 
 class ClubLookup:

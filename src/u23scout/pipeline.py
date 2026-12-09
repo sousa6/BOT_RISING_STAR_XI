@@ -8,6 +8,7 @@ from datetime import UTC, date, datetime
 from .analyst import StoryAnalyst, StoryFacts
 from .article import ArticleFetcher
 from .copywriter import Copywriter
+from .matchstats import MatchStatsSource
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
 from .players import PlayerLookup, age_on
@@ -56,6 +57,8 @@ class AgeVerifier:
                 break
         if info:
             story.wikimedia_image = info.image_url
+            story.nationality = story.nationality or info.nationality
+            story.full_name = story.full_name or info.label
         if info and info.birth_date:
             wiki_age = age_on(info.birth_date, today)
             if wiki_age <= self.max_age:
@@ -66,6 +69,9 @@ class AgeVerifier:
                 story.wikimedia_image = None
                 return True
             log.info("Rejeitado %s: %d anos (Wikidata)", story.player_name, wiki_age)
+            return False
+        if story.requires_verified_age:
+            log.info("Rejeitado %s: idade não confirmada na Wikidata", story.player_name)
             return False
         if story.age_in_text is not None:
             if story.age_in_text > self.max_age:
@@ -109,7 +115,8 @@ class ScoutPipeline:
     def __init__(self, collector: NewsCollector, analyst: StoryAnalyst, fetcher: ArticleFetcher,
                  verifier: AgeVerifier, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier,
                  store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int,
-                 priority: CompetitionPriority | None = None) -> None:
+                 priority: CompetitionPriority | None = None, match_source: MatchStatsSource | None = None,
+                 match_min_score: int = 7) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -123,6 +130,8 @@ class ScoutPipeline:
         self.min_score = min_score
         self.max_notifications = max_notifications
         self.priority = priority or CompetitionPriority([], 0)
+        self.match_source = match_source
+        self.match_min_score = match_min_score
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -141,40 +150,52 @@ class ScoutPipeline:
 
     def _run(self, now: datetime) -> int:
         """Corpo de run(), sem a gravação do estado."""
-        fresh = [i for i in self.collector.collect(self.max_item_age_hours, now) if not self.store.has_item(i.uid)]
-        if not fresh:
+        candidates: list[tuple[StoryFacts, int]] = []
+        if self.match_source:  # estatísticas primeiro: chegam logo após o jogo
+            candidates += [(s, self.match_min_score) for s in self.match_source.collect(now)]
+        candidates += [(s, self.min_score) for s in self._news_stories(now)]
+        if not candidates:
             log.info("Nada de novo")
             return 0
-        candidates = self.analyst.prefilter(fresh)
-        selected_uids = {c.uid for c in candidates}
-        for item in fresh:
-            if item.uid not in selected_uids:
-                self.store.add_item(item.uid, now)
-
-        stories = self._analyse(candidates, now)
         sent = 0
-        for story in stories[: self.max_notifications]:
+        for story in self._select(candidates, now)[: self.max_notifications]:
             if self._notify(story):
                 self.store.add_story(story_key(story.player_name, now), now)
                 sent += 1
         log.info("Enviadas %d notificações", sent)
         return sent
 
-    def _analyse(self, candidates: list, now: datetime) -> list[StoryFacts]:
-        """Extrai e verifica as histórias; devolve a melhor por jogador e dia, ordenadas por relevância."""
-        best: dict[str, StoryFacts] = {}
-        for item in candidates:
+    def _news_stories(self, now: datetime) -> list[StoryFacts]:
+        """Notícias novas → triagem → extração (com bónus das competições prioritárias)."""
+        fresh = [i for i in self.collector.collect(self.max_item_age_hours, now) if not self.store.has_item(i.uid)]
+        if not fresh:
+            return []
+        selected = self.analyst.prefilter(fresh)
+        selected_uids = {c.uid for c in selected}
+        for item in fresh:
+            if item.uid not in selected_uids:
+                self.store.add_item(item.uid, now)
+        stories = []
+        for item in selected:
             article = self.fetcher.fetch(item.link)
             story = self.analyst.extract(item, article.text, article.image_url)
             self.store.add_item(item.uid, now)
             if story:
                 self.priority.apply(story)
-            if not story or story.score < self.min_score:
-                continue
+                stories.append(story)
+        return stories
+
+    def _select(self, candidates: list[tuple[StoryFacts, int]], now: datetime) -> list[StoryFacts]:
+        """Aplica o limiar, evita repetições e verifica a idade; a melhor por jogador e dia, por relevância.
+
+        A idade só é verificada para histórias acima do limiar (poupa pedidos à Wikidata).
+        """
+        best: dict[str, StoryFacts] = {}
+        for story, threshold in sorted(candidates, key=lambda c: c[0].score, reverse=True):
             key = story_key(story.player_name, now)
-            if self.store.has_story(key) or not self.verifier.apply(story, now.date()):
+            if story.score < threshold or self.store.has_story(key) or key in best:
                 continue
-            if key not in best or story.score > best[key].score:
+            if self.verifier.apply(story, now.date()):
                 best[key] = story
         return sorted(best.values(), key=lambda s: s.score, reverse=True)
 
@@ -208,5 +229,6 @@ class ScoutPipeline:
         if story.credit:
             lines.append(f"🔎 Fonte dos dados: {story.credit}")
         lines.append(f"📰 {story.item.source}: {story.item.title}")
-        lines.append(story.item.link)
+        if story.item.link:
+            lines.append(story.item.link)
         return "\n".join(lines)

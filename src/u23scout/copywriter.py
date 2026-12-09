@@ -28,6 +28,7 @@ HARD RULES:
 - Bold (**...**) ONLY the player's name and at most one headline figure or phrase. Never bold whole sentences or quotes.
 - Name format: **NAME IN CAPS** (age) or (age, POSITION) when the position is known. If "age" is null, no bracket.
 - Mention the player only once by name.
+- Flag emoji only for the given "nationality"; if it is null, start with the topic emoji alone.
 - Do NOT write any credit/source line (no [..], no 📸, no @handles): it is added automatically.
 - Closer: one word/short phrase in CAPS + one emoji, in the spirit of the examples; skip it for minor news.
 - No links, no hashtags.
@@ -191,7 +192,7 @@ class Copywriter:
         else:
             age = None
         return {
-            "player": story.player_name,
+            "player": story.full_name or story.player_name,
             "age": age,
             "position": story.position,
             "nationality": story.nationality,

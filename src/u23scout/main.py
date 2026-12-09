@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .analyst import StoryAnalyst
@@ -14,6 +15,13 @@ from .copywriter import Copywriter, StyleProfile
 from .graphics import StatCardRenderer
 from .http import build_session
 from .llm import LLMClient, LLMError
+from .matchstats import (
+    ApiFootballClient,
+    MatchStatsSource,
+    PerformanceRules,
+    RequestBudget,
+    TrackedCompetition,
+)
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
@@ -49,6 +57,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     store = SeenStore(settings.state_path, settings.state_retention_days)
     if dry_run:
         store.save = lambda now=None: None  # type: ignore[method-assign]
+    match_source = build_match_source(settings, session, store)
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age),
@@ -64,6 +73,25 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         min_score=settings.min_score,
         max_notifications=settings.max_notifications_per_run,
         priority=CompetitionPriority(settings.priority_competitions, settings.priority_bonus),
+        match_source=match_source,
+        match_min_score=settings.match_stats.min_score,
+    )
+
+
+def build_match_source(settings: Settings, session, store: SeenStore) -> MatchStatsSource | None:
+    """Cria a fonte de estatísticas de jogos, se estiver ligada e houver chave da API-Football."""
+    cfg = settings.match_stats
+    if not cfg.enabled:
+        return None
+    if not settings.api_football_key:
+        log.info("Estatísticas de jogos desligadas: falta API_FOOTBALL_KEY")
+        return None
+    budget = RequestBudget(store.meta, cfg.daily_request_limit, datetime.now(UTC).date())
+    return MatchStatsSource(
+        ApiFootballClient(settings.api_football_key, session, budget), store.meta,
+        [TrackedCompetition(name, country) for name, country in cfg.competitions],
+        PerformanceRules(cfg.min_minutes, cfg.min_rating, cfg.min_leads),
+        check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
     )
 
 

@@ -23,6 +23,29 @@ priority_competitions:
   - [Liga Portugal, Primeira Liga, Liga Betclic, Liga NOS]
   - [Eredivisie]
 
+# Estatísticas de jogos terminados (API-Football; precisa de API_FOOTBALL_KEY). Só para exibições.
+# Plano grátis = 100 pedidos/dia: 1 para o calendário do dia + 1 por jogo terminado.
+match_stats:
+  enabled: true
+  daily_request_limit: 90        # margem de segurança em relação aos 100 do plano grátis
+  check_after_minutes: 115       # verifica o jogo ~115 min depois do início
+  max_attempts: 4                # verificações por jogo antes de desistir
+  min_minutes: 30                # minutos mínimos jogados
+  min_rating: 7.5                # nota mínima para contar como destaque (sem golo/assistência)
+  min_leads: 2                   # ou ser o melhor do jogo em pelo menos N indicadores
+  min_score: 7                   # relevância mínima (1-10) para notificar
+  # Nomes e países tal como a API-Football os escreve.
+  competitions:
+    - {name: UEFA Champions League, country: World}
+    - {name: UEFA Youth League, country: World}
+    - {name: Premier League, country: England}
+    - {name: La Liga, country: Spain}
+    - {name: Serie A, country: Italy}
+    - {name: Bundesliga, country: Germany}
+    - {name: Ligue 1, country: France}
+    - {name: Primeira Liga, country: Portugal}
+    - {name: Eredivisie, country: Netherlands}
+
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8
 
