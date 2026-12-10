@@ -214,7 +214,12 @@ class ScoutPipeline:
             if len(best) >= self.max_notifications:
                 break
             key = story_key(story.player_name, now)
-            if story.score < threshold or self.store.has_story(key) or key in best:
+            if story.score < threshold:
+                log.info("Abaixo da relevância mínima (%d < %d): %s — %s", story.score, threshold,
+                         story.player_name, story.item.title[:80])
+                continue
+            if self.store.has_story(key) or key in best:
+                log.info("Já enviado hoje: %s", story.player_name)
                 continue
             if self.verifier.apply(story, now.date()):
                 best[key] = story

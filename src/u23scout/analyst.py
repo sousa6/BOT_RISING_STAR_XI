@@ -231,6 +231,7 @@ class StoryAnalyst:
         data = self.llm.json(system, user)
         name = _text(data.get("player_name"))
         if not data.get("is_young_player_story") or not name:
+            log.info("Descartado (%s): não é sobre um jogador jovem — %s", item.source, item.title[:90])
             return None
         reason = self.rejection(data, item, today)
         if reason:
