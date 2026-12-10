@@ -36,11 +36,21 @@ Reply with JSON:
  "event_date": str|null,               // YYYY-MM-DD of the match/event/news described, if the text allows it
  "is_current": bool,                   // false if the text is about past events (old matches, anniversaries,
                                        // retrospectives, career summaries with no new event)
- "is_young_player_story": bool,       // true if the story centres on ONE football player aged {max_age} or under,
-                                       // or is a ranking of young players from a data source (see "ranking")
- "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal"); in a ranking, the 1st player
+ "is_young_player_story": bool,       // true if a football player aged {max_age} or under is the main subject or one
+                                       // of the main subjects: match hero, goals/saves/assists, record, stats,
+                                       // transfer interest or bid, contract, future/speculation, call-up, debut,
+                                       // award, injury, disciplinary case, quotes. Also true for a ranking of young
+                                       // players from a data source (see "ranking"). A player in an age-group team or
+                                       // competition (U17, U19, U20, U21, Youth League, academy) counts as young even
+                                       // if the text gives no age
+ "reject_reason": str|null,            // when is_young_player_story is false: short reason in English
+ "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal"). If several young players
+                                       // feature, pick the most prominent (decisive goal/save, transfer target, most
+                                       // detail) and mention the others in "facts". In a ranking, the 1st player
  "full_name": str|null,                // first + last name if the text gives it (e.g. "Andreas Schjelderup")
  "age_in_text": int|null,              // only if the text states it
+ "age_group": int|null,                // age limit of the youth team/competition he plays for in this story
+                                       // (U17 → 17, U19/Youth League → 19, U20 → 20, U21 → 21); null otherwise
  "club": str|null,
  "nationality": str|null,              // country the player represents
  "nationality_code": str|null,         // ISO 3166-1 alpha-2 of that country ("ES", "MA"); England "GB-ENG",
@@ -132,6 +142,7 @@ class StoryFacts:
         card_stats: Números para o cartão gráfico (vêm do tweet montado, ver Copywriter).
         ranking: Entradas de um ranking (histórias de ranking).
         ranking_age_limit: Escalão do ranking (U23 → 23).
+        age_group: Escalão da equipa/competição em que joga na história (Sub-17 → 17), se for de formação.
         image_url: Imagem do artigo, se existir.
         verified_age: Idade confirmada pela Wikidata (preenchida depois).
         wikimedia_image: Foto livre da Wikimedia (preenchida depois).
@@ -146,6 +157,7 @@ class StoryFacts:
     stats: list[tuple[str, str]]
     score: int
     age_in_text: int | None = None
+    age_group: int | None = None
     full_name: str | None = None
     club: str | None = None
     nationality: str | None = None
@@ -231,7 +243,8 @@ class StoryAnalyst:
         data = self.llm.json(system, user)
         name = _text(data.get("player_name"))
         if not data.get("is_young_player_story") or not name:
-            log.info("Descartado (%s): não é sobre um jogador jovem — %s", item.source, item.title[:90])
+            log.info("Descartado (%s): %s — %s", item.source,
+                     _text(data.get("reject_reason")) or "não é sobre um jogador jovem", item.title[:90])
             return None
         reason = self.rejection(data, item, today)
         if reason:
@@ -248,6 +261,7 @@ class StoryAnalyst:
             stats=self._pairs(data.get("stats")),
             score=int(data.get("newsworthiness") or 0),
             age_in_text=age if isinstance(age, int) else None,
+            age_group=data.get("age_group") if isinstance(data.get("age_group"), int) else None,
             full_name=_text(data.get("full_name")) or None,
             club=_text(data.get("club")) or None,
             nationality=_text(data.get("nationality")) or None,

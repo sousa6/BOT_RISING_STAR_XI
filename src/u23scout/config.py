@@ -86,9 +86,10 @@ class Settings:
     """Configuração completa de uma execução."""
 
     feeds: list[FeedConfig]
-    google_news_searches: list[tuple[str, str]]
-    google_news_per_run: int
-    google_news_interval: float
+    news_searches: list[tuple[str, str]]
+    news_engines: list[str]
+    news_searches_per_run: int
+    news_search_interval: float
     max_age: int
     max_item_age_hours: int
     max_event_age_days: int
@@ -141,8 +142,8 @@ def _env(name: str) -> str | None:
     return value or None
 
 
-def google_news_searches(raw: dict) -> list[tuple[str, str]]:
-    """Pares (pesquisa, edição) do Google News.
+def news_searches(raw: dict) -> list[tuple[str, str]]:
+    """Pares (pesquisa, edição) das pesquisas de notícias (Bing News e/ou Google News).
 
     Formato atual: searches: [{query, editions: ["pt-PT", "es-ES"]}]. O formato antigo (queries + language)
     continua a ser aceite: cada pesquisa corre na edição indicada em "language".
@@ -166,12 +167,13 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
     root = config_path.parent
     _load_dotenv(root / ".env")
     raw = yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}
-    gnews = raw.get("google_news") or {}
+    gnews = raw.get("news_search") or raw.get("google_news") or {}
     return Settings(
         feeds=[FeedConfig(name=f["name"], url=f["url"]) for f in raw.get("feeds", [])],
-        google_news_searches=google_news_searches(gnews),
-        google_news_per_run=int(gnews.get("max_searches_per_run", 10)),
-        google_news_interval=float(gnews.get("seconds_between_searches", 2)),
+        news_searches=news_searches(gnews),
+        news_engines=list(gnews.get("engines") or (["bing", "google"] if "news_search" in raw else ["google"])),
+        news_searches_per_run=int(gnews.get("max_searches_per_run", 10)),
+        news_search_interval=float(gnews.get("seconds_between_searches", 2)),
         max_age=int(raw.get("max_age", 23)),
         max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
         max_event_age_days=int(raw.get("max_event_age_days", 3)),

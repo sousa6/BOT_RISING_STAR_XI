@@ -27,7 +27,7 @@ from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
 from .social import BlueskySource, RedditAuth, RedditSource
-from .sources import FeedSource, GoogleNewsSource, NewsCollector, RotatingSources, Source
+from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
 
 log = logging.getLogger("u23scout")
@@ -48,7 +48,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     if dry_run:
         store.save = lambda now=None: None  # type: ignore[method-assign]
     sources: list[Source] = [FeedSource(f.name, f.url) for f in settings.feeds]
-    sources += build_google_news(settings, store.meta)
+    sources += build_news_searches(settings, store.meta)
     sources += build_social_sources(settings)
     llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
                     reasoning_effort=settings.llm_reasoning_effort)
@@ -84,13 +84,17 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     )
 
 
-def build_google_news(settings: Settings, meta: dict) -> list[Source]:
-    """Pesquisas do Google News desta execução: as próximas da rotação, espaçadas entre si."""
-    throttle = Throttle(settings.google_news_interval)
-    searches = [GoogleNewsSource.for_edition(query, edition, throttle)
-                for query, edition in settings.google_news_searches]
-    chosen = RotatingSources(searches, settings.google_news_per_run, meta, "google_news_cursor").pick()
-    log.info("Google News: %d de %d pesquisas nesta execução", len(chosen), len(searches))
+def build_news_searches(settings: Settings, meta: dict) -> list[Source]:
+    """Pesquisas de notícias desta execução: as próximas da rotação, espaçadas entre si.
+
+    Cada (pesquisa, edição) corre em cada motor configurado, o Bing primeiro: quando o mesmo título aparece nos dois,
+    fica a versão do Bing, cujo link leva ao artigo (o do Google não se consegue abrir).
+    """
+    throttle = Throttle(settings.news_search_interval)
+    engines = [SEARCH_ENGINES[e] for e in settings.news_engines if e in SEARCH_ENGINES]
+    searches = [engine(query, edition, throttle) for query, edition in settings.news_searches for engine in engines]
+    chosen = RotatingSources(searches, settings.news_searches_per_run, meta, "news_search_cursor").pick()
+    log.info("Pesquisas de notícias: %d de %d nesta execução", len(chosen), len(searches))
     return chosen
 
 

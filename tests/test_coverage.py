@@ -11,7 +11,7 @@ from urllib.parse import parse_qs, urlparse
 
 import pytest
 
-from u23scout.config import google_news_searches
+from u23scout.config import news_searches
 from u23scout.http import Throttle
 from u23scout.pipeline import AgeVerifier, ScoutPipeline
 from u23scout.sources import GoogleNewsSource, NewsItem, RotatingSources, make_uid
@@ -32,14 +32,14 @@ def test_google_news_edition_url(edition, hl, gl, ceid):
     assert edition in source.name
 
 
-def test_google_news_searches_new_and_legacy_config():
+def test_news_searches_new_and_legacy_config():
     raw = {"searches": [{"query": "Mondiale U17", "editions": ["it-IT"]},
                         {"query": "Mundial Sub-17", "editions": ["pt-PT", "es-ES"]}]}
-    assert google_news_searches(raw) == [("Mondiale U17", "it-IT"), ("Mundial Sub-17", "pt-PT"),
+    assert news_searches(raw) == [("Mondiale U17", "it-IT"), ("Mundial Sub-17", "pt-PT"),
                                          ("Mundial Sub-17", "es-ES")]
     legacy = {"language": "en-GB", "queries": ["wonderkid", "youngest"]}
-    assert google_news_searches(legacy) == [("wonderkid", "en-GB"), ("youngest", "en-GB")]
-    assert google_news_searches({"searches": [{"query": "x"}]}) == [("x", "en-GB")]  # sem edições: a por omissão
+    assert news_searches(legacy) == [("wonderkid", "en-GB"), ("youngest", "en-GB")]
+    assert news_searches({"searches": [{"query": "x"}]}) == [("x", "en-GB")]  # sem edições: a por omissão
 
 
 def test_rotation_covers_every_source_across_runs_and_survives_restarts():
@@ -80,7 +80,7 @@ def test_throttle_spaces_calls():
     assert clock.waits == [1.5, 2.0]
 
 
-def test_google_news_searches_share_the_throttle():
+def test_news_searches_share_the_throttle():
     clock = FakeClock()
     throttle = Throttle(2.0, clock, clock.sleep)
 
@@ -137,3 +137,80 @@ def test_extraction_limit_leaves_the_rest_for_the_next_run(tmp_path):
     assert [store.has_item(i.uid) for i in items] == [True, True, True, False, False]
     p.run(NOW)  # próxima execução: as duas que faltavam
     assert analyst.extracted[3:] == ["https://ex.com/3", "https://ex.com/4"]
+
+
+# ---------- Bing News (link real) e Google News (link que não abre) ----------
+
+BING_RSS = b"""<?xml version="1.0"?><rss version="2.0" xmlns:News="https://www.bing.com/news/search?q=&amp;format=RSS">
+<channel><title>Bing</title>
+<item><title>Espa\xc3\xb1a tumba a Senegal en la tanda de penaltis</title>
+<link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=1&amp;url=https%3a%2f%2fwww.cope.es%2fdeportes%2fa.html&amp;c=1</link>
+<description>Guille Ponce par\xc3\xb3 dos penaltis</description><News:Source>COPE</News:Source>
+<pubDate>Thu, 10 Dec 2026 07:10:00 GMT</pubDate></item>
+<item><title>Direct link</title><link>https://www.marca.com/futbol/b.html</link>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+GOOGLE_RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>G</title>
+<item><title>Espa\xc3\xb1a tiene un \xc3\xa1ngel - Diario AS</title><link>https://news.google.com/rss/articles/CBMi1?oc=5</link>
+<description>Espa\xc3\xb1a tiene un \xc3\xa1ngel Diario AS</description>
+<pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+
+def test_bing_items_point_to_the_real_article():
+    from u23scout.sources import BingNewsSource
+    a, b = BingNewsSource('"Mundial Sub-17"', "es-ES").parse(BING_RSS)
+    assert a.link == "https://www.cope.es/deportes/a.html" and a.page_to_read == a.link and a.uid == make_uid(a.link)
+    assert b.link == "https://www.marca.com/futbol/b.html"
+    assert a.source == "COPE" and b.source.startswith("Bing News")  # jornal original; sem ele, a pesquisa
+    url = BingNewsSource('"Mundial Sub-17"', "es-ES").url
+    assert "mkt=es-ES" in url and "setlang=es" in url and "format=rss" in url and "sortbydate" in url
+
+
+def test_google_items_are_not_opened():
+    item, = GoogleNewsSource.for_edition("q", "es-ES").parse(GOOGLE_RSS)
+    assert item.page_to_read is None and item.link.startswith("https://news.google.com/")
+
+
+class RedirectSession:
+    def __init__(self, final_url):
+        self.final_url = final_url
+
+    def get(self, url, **kwargs):
+        response = type("R", (), {})()
+        response.url, response.text = self.final_url, "<html><p>" + "Before you continue to Google " * 10 + "</p>" \
+            '<meta property="og:image" content="https://www.gstatic.com/logo.png"></html>'
+        response.raise_for_status = lambda: None
+        return response
+
+
+@pytest.mark.parametrize(("final", "readable"), [
+    ("https://consent.google.com/ml?continue=x", False),
+    ("https://news.google.com/articles/CBMi", False),
+    ("https://www.cope.es/deportes/a.html", True),
+])
+def test_article_fetcher_ignores_consent_and_aggregator_pages(final, readable):
+    from u23scout.article import ArticleFetcher
+    article = ArticleFetcher(RedirectSession(final)).fetch("https://news.google.com/rss/articles/x")
+    assert bool(article.text) is readable and bool(article.image_url) is readable
+
+
+def test_search_engines_config():
+    from pathlib import Path
+
+    import yaml
+
+    from u23scout.config import load_settings
+    cfg = yaml.safe_load(Path("config.yaml").read_text())
+    assert cfg["news_search"]["engines"][0] == "bing"
+    settings = load_settings("config.yaml")
+    assert settings.news_engines == ["bing", "google"] and len(settings.news_searches) >= 20
+
+
+def test_bing_comes_first_so_its_readable_copy_wins_duplicates():
+    from u23scout.config import load_settings
+    from u23scout.main import build_news_searches
+    settings = load_settings("config.yaml")
+    picked = build_news_searches(settings, {})
+    assert picked[0].name.startswith("Bing News") and picked[1].name.startswith("Google News")

@@ -99,13 +99,16 @@ feeds:
   - name: Marca
     url: https://e00-marca.uecdn.es/rss/futbol/primera-division.xml
 
-# Pesquisas no Google News, em várias edições (língua-PAÍS): a imprensa de cada país cobre os seus jovens e os
-# torneios de formação. Cada pesquisa corre em todas as edições indicadas e só traz notícias do último dia.
-# O Google recusa rajadas: cada execução faz só as próximas max_searches_per_run (por turnos), espaçadas.
-# Com execuções de 10 em 10 minutos, cada pesquisa repete-se a cada ~30 minutos.
-google_news:
-  max_searches_per_run: 10
-  seconds_between_searches: 2
+# Pesquisas de notícias em várias edições (língua-PAÍS): a imprensa de cada país cobre os seus jovens e os torneios
+# de formação. Cada pesquisa corre em todas as edições indicadas e em cada motor:
+#   bing   → link direto do artigo (o texto e a foto são lidos);
+#   google → mais resultados, mas o link não abre (consentimento da Google): fica só o título e o resumo.
+# Os motores recusam rajadas: cada execução faz só as próximas max_searches_per_run (por turnos), espaçadas.
+# Com 30 pesquisas × 2 motores, 20 por execução e execuções de 10 em 10 minutos, cada uma repete-se a cada ~30 min.
+news_search:
+  engines: [bing, google]
+  max_searches_per_run: 20
+  seconds_between_searches: 1.5
   searches:
     # Torneios de formação (seleções)
     - {query: '"U17 World Cup" OR "U-17 World Cup" OR "U20 World Cup" OR "U-20 World Cup"', editions: [en-GB, en-US]}

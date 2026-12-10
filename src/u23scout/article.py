@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import logging
 from dataclasses import dataclass
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -14,6 +14,8 @@ from .http import DEFAULT_TIMEOUT
 log = logging.getLogger(__name__)
 
 MAX_TEXT_CHARS = 5000
+# Páginas que não são o artigo: avisos de consentimento e o próprio agregador (texto e imagem seriam lixo).
+NOT_ARTICLE_HOSTS = ("consent.google.com", "news.google.com", "consent.yahoo.com", "www.bing.com")
 
 
 @dataclass(frozen=True)
@@ -53,6 +55,9 @@ class ArticleFetcher:
             response.raise_for_status()
         except requests.RequestException as exc:
             log.info("Não foi possível ler o artigo %s: %s", url, exc)
+            return Article(text="", image_url=None)
+        if urlparse(response.url).netloc.lower() in NOT_ARTICLE_HOSTS:
+            log.info("Sem acesso ao artigo (foi parar a %s): %s", urlparse(response.url).netloc, url)
             return Article(text="", image_url=None)
         return self.parse(response.text, response.url)
 

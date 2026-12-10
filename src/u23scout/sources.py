@@ -7,9 +7,9 @@ import hashlib
 import logging
 import re
 from abc import ABC, abstractmethod
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import UTC, datetime, timedelta
-from urllib.parse import quote_plus
+from urllib.parse import parse_qs, quote_plus, urlparse
 
 import feedparser
 import requests
@@ -148,10 +148,12 @@ class FeedSource(Source):
         return items
 
     def _entry_source(self, entry: feedparser.FeedParserDict) -> str:
-        """Nome da fonte da entrada (o Google News indica o jornal original)."""
+        """Nome da fonte da entrada (o Google News e o Bing News indicam o jornal original)."""
         source = entry.get("source")
         if isinstance(source, dict) and source.get("title"):
             return source["title"]
+        if entry.get("news_source"):  # Bing News: <News:Source>
+            return str(entry["news_source"])
         return self.name
 
     @staticmethod
@@ -183,6 +185,14 @@ class GoogleNewsSource(FeedSource):
         super().__init__(name=f"Google News {language} ({query})", url=url)
         self.throttle = throttle
 
+    def parse(self, content: bytes | str) -> list[NewsItem]:
+        """Notícias da pesquisa, sem página a ler.
+
+        Os links do Google News levam à página de consentimento da Google ou a uma página em JavaScript que esconde
+        o endereço real: abri-los dava ao LLM o texto do aviso de cookies. Fica-se com o título e o resumo.
+        """
+        return [replace(item, article_url=None) for item in super().parse(content)]
+
     @classmethod
     def for_edition(cls, query: str, edition: str, throttle: Throttle | None = None) -> GoogleNewsSource:
         """Cria a pesquisa numa edição escrita como "língua-PAÍS" ("pt-PT", "es-ES", "en-US")."""
@@ -194,6 +204,50 @@ class GoogleNewsSource(FeedSource):
         if self.throttle:
             self.throttle.wait()
         return super().fetch(session)
+
+
+class BingNewsSource(FeedSource):
+    """Pesquisa do Bing News (RSS) numa edição: dá o link direto do artigo, que pode ser lido."""
+
+    def __init__(self, query: str, edition: str, throttle: Throttle | None = None) -> None:
+        """Cria a fonte.
+
+        Args:
+            query: Termos de pesquisa (aceita OR e aspas).
+            edition: Mercado "língua-PAÍS" ("es-ES", "pt-BR", "en-GB").
+            throttle: Intervalo mínimo entre pesquisas, partilhado.
+        """
+        url = (f"https://www.bing.com/news/search?q={quote_plus(query)}&format=rss&mkt={edition}"
+               f"&setlang={edition.split('-')[0]}&qft=sortbydate%3d%221%22")
+        super().__init__(name=f"Bing News {edition} ({query})", url=url)
+        self.throttle = throttle
+
+    def fetch(self, session: requests.Session) -> list[NewsItem]:
+        """Respeita o intervalo entre pesquisas e lê o feed."""
+        if self.throttle:
+            self.throttle.wait()
+        return super().fetch(session)
+
+    def parse(self, content: bytes | str) -> list[NewsItem]:
+        """Notícias com o link real do artigo (o Bing embrulha-o num redirecionamento com o parâmetro "url")."""
+        items = []
+        for item in super().parse(content):
+            real = self.real_link(item.link)
+            items.append(replace(item, uid=make_uid(real), link=real))
+        return items
+
+    @staticmethod
+    def real_link(link: str) -> str:
+        """Endereço do artigo a partir do link do Bing; o próprio link se não for um redirecionamento."""
+        parsed = urlparse(link)
+        if parsed.netloc.endswith("bing.com"):
+            target = parse_qs(parsed.query).get("url", [""])[0]
+            if target.startswith(("http://", "https://")):
+                return target
+        return link
+
+
+SEARCH_ENGINES = {"bing": BingNewsSource, "google": GoogleNewsSource.for_edition}
 
 
 class RotatingSources:

@@ -322,3 +322,40 @@ def test_wikidata_country_code_wins_only_for_the_confirmed_player():
 def test_facts_payload_is_json_serialisable_with_ranking():
     s = story(ranking=[RankedPlayer("A", "ES")])
     assert json.loads(json.dumps(Copywriter.facts_payload(s)))["ranking"] == ["A"]
+
+
+# ---------- vários jovens, escalões e motivo da rejeição ----------
+
+def test_extract_logs_the_reject_reason(caplog):
+    caplog.set_level("INFO")
+    item = NewsItem(make_uid("https://d/1"), "Once ideal de las semifinales", "https://d/1", "s", "365Scores", NOW)
+    data = extracted(is_young_player_story=False, player_name=None, reject_reason="team of the round, no main player")
+    assert StoryAnalyst(FakeLLM(data), 23).extract(item, "", None, now=NOW) is None
+    assert "team of the round, no main player" in caplog.text and "Once ideal" in caplog.text
+
+
+def test_extract_keeps_age_group():
+    item = NewsItem(make_uid("https://d/2"), "Guille Ponce vuelve a ser el héroe", "https://d/2", "s", "OkDiario", NOW)
+    s = StoryAnalyst(FakeLLM(extracted(player_name="Guille Ponce", age_group=17)), 23).extract(item, "", None, now=NOW)
+    assert s.age_group == 17 and s.age_in_text is None
+
+
+@pytest.mark.parametrize(("age_group", "wiki_birth", "accepted", "note"), [
+    (17, None, True, "Sub-17"),                    # sem Wikidata: o escalão basta
+    (20, None, True, "Sub-20"),
+    (17, date(1990, 1, 1), True, "homónimo"),      # Wikidata encontra um homónimo mais velho: o escalão protege
+    (None, date(1990, 1, 1), False, None),         # sem escalão nem idade no texto: rejeitado
+    (25, None, True, "não verificada"),            # escalão acima do limite não confirma nada
+])
+def test_age_group_counts_as_young(age_group, wiki_birth, accepted, note):
+    info = PlayerInfo("Q9", "Guille Ponce", wiki_birth, None) if wiki_birth else None
+    s = story(verified_age=None, age_group=age_group)
+    assert AgeVerifier(Lookup(info), 23).apply(s, date(2026, 12, 10)) is accepted
+    if note:
+        assert any(note in n for n in s.notes)
+
+
+def test_extraction_prompt_covers_several_players_and_youth_teams():
+    from u23scout.analyst import EXTRACT_SYSTEM
+    for phrase in ("most prominent", "age-group team", "disciplinary", "transfer interest", "reject_reason"):
+        assert phrase in EXTRACT_SYSTEM

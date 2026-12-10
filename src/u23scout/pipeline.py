@@ -66,7 +66,8 @@ class AgeVerifier:
                 self._adopt(story, info)
                 story.verified_age = wiki_age
                 return True
-            if story.age_in_text is not None and story.age_in_text <= self.max_age:
+            young_in_text = any(a is not None and a <= self.max_age for a in (story.age_in_text, story.age_group))
+            if young_in_text:
                 story.notes.append(f"Wikidata ({info.label}) indica {wiki_age} anos: possível homónimo")
                 return True  # outra pessoa: não se usa a foto nem a nacionalidade dela
             log.info("Rejeitado %s: %d anos (Wikidata)", story.player_name, wiki_age)
@@ -80,6 +81,9 @@ class AgeVerifier:
             if story.age_in_text > self.max_age:
                 return False
             story.notes.append("Idade só confirmada pelo texto da notícia")
+            return True
+        if story.age_group is not None and story.age_group <= self.max_age:
+            story.notes.append(f"Idade não confirmada: joga num escalão Sub-{story.age_group}")
             return True
         story.notes.append("⚠️ Idade não verificada: confirma antes de publicar")
         return True
