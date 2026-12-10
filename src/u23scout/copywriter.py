@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .analyst import StoryFacts
 from .llm import LLMClient
-from .textstyle import render_bold_markers, x_length
+from .textstyle import bold_age_bracket, render_bold_markers, x_length
 
 COPY_SYSTEM = """You write posts for a football X account with {followers} followers about young players.
 Write ONE post in {language}, at most {max_chars} characters, in EXACTLY the style of the example posts:
@@ -26,7 +26,8 @@ HARD RULES:
   SHORTER post: never fill a template with placeholders or generic items (e.g. "vs Team").
 - Everything in {language}: translate quotes and facts that come in other languages.
 - Bold (**...**) ONLY the player's name and at most one headline figure or phrase. Never bold whole sentences or quotes.
-- Name format: **NAME IN CAPS** (age) or (age, POSITION) when the position is known. If "age" is null, no bracket.
+- Name format: **NAME IN CAPS (age)** or **NAME IN CAPS (age, POSITION)** when the position is known: the bracket
+  is bold too. If "age" is null, no bracket.
 - Mention the player only once by name.
 - Flag emoji only for the given "nationality"; if it is null, start with the topic emoji alone.
 - Do NOT write any credit/source line (no [..], no 📸, no @handles): it is added automatically.
@@ -164,11 +165,11 @@ class Copywriter:
         system = self._system_prompt()
         payload = self.facts_payload(story)
         user = json.dumps(payload, ensure_ascii=False)
-        draft = self._ask(system, user)
+        draft = bold_age_bracket(self._ask(system, user), payload.get("age"))
         problems = self.problems(draft, payload)
         if problems:
-            draft = self._ask(system, user + "\n\nFix your previous draft:\n" + draft + "\n\nProblems:\n- "
-                              + "\n- ".join(problems))
+            draft = bold_age_bracket(self._ask(system, user + "\n\nFix your previous draft:\n" + draft
+                                               + "\n\nProblems:\n- " + "\n- ".join(problems)), payload.get("age"))
             problems = self.problems(draft, payload)
         warnings = [f"⚠️ {p}" for p in problems]
         final = apply_credit(render_bold_markers(draft, self.bold_style), story.credit)

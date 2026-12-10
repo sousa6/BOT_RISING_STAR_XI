@@ -47,6 +47,23 @@ def render_bold_markers(text: str, style: str = "sans") -> str:
     return _BOLD_MARK.sub(lambda m: to_unicode_bold(m.group(1), style), text)
 
 
+def bold_age_bracket(text: str, age: int | None) -> str:
+    """Põe dentro do negrito o parêntese da idade que vem logo a seguir a um nome a negrito.
+
+    "**NAME** (19)" → "**NAME (19)**" e "**NAME** (19, CB)" → "**NAME (19, CB)**", como na conta.
+    Só mexe no parêntese que começa pela idade do jogador, para não apanhar contagens de estatísticas
+    ("**MOST CHANCES CREATED** (6)"). Texto já certo ou sem idade fica igual.
+
+    Args:
+        text: Rascunho com marcadores **.
+        age: Idade do jogador enviada ao LLM, ou None.
+    """
+    if age is None:
+        return text
+    pattern = re.compile(r"\*\*([^*\n]+?)\*\*([ \t]*)\((" + re.escape(str(age)) + r"(?:\s*,\s*[^()*\n]{1,20})?)\)")
+    return pattern.sub(lambda m: f"**{m.group(1)}{m.group(2)}({m.group(3)})**", text)
+
+
 def x_length(text: str) -> int:
     """Comprimento aproximado como o X o conta: latim e pontuação valem 1; emoji e negrito Unicode valem 2."""
     total = 0
