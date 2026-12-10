@@ -6,6 +6,7 @@ import calendar
 import hashlib
 import logging
 import re
+from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from urllib.parse import quote_plus
@@ -30,6 +31,10 @@ class NewsItem:
         summary: Resumo em texto simples (sem HTML).
         source: Nome da fonte.
         published: Data de publicação em UTC, se conhecida.
+        body: Texto completo, quando a própria fonte o traz (publicações de redes sociais); vazio nos feeds.
+        article_url: Página a ler para mais texto e imagem. Por omissão é o link; numa publicação de rede social
+            é o link que ela partilha, ou None se não partilha nenhum (o texto já é a notícia).
+        image_url: Imagem que veio com a publicação, se houver.
     """
 
     uid: str
@@ -38,6 +43,14 @@ class NewsItem:
     summary: str
     source: str
     published: datetime | None
+    body: str = ""
+    article_url: str | None = ""
+    image_url: str | None = None
+
+    @property
+    def page_to_read(self) -> str | None:
+        """Página a abrir para ler o artigo (None = não há nenhuma a ler)."""
+        return self.link if self.article_url == "" else self.article_url
 
 
 def make_uid(link: str) -> str:
@@ -59,7 +72,24 @@ def _strip_html(text: str) -> str:
     return BeautifulSoup(text or "", "html.parser").get_text(" ", strip=True)
 
 
-class FeedSource:
+class Source(ABC):
+    """Uma origem de notícias ou publicações que se convertem em NewsItem."""
+
+    name: str
+
+    @abstractmethod
+    def fetch(self, session: requests.Session) -> list[NewsItem]:
+        """Vai buscar os itens recentes.
+
+        Args:
+            session: Sessão HTTP partilhada.
+
+        Returns:
+            Itens encontrados; vazio se a origem falhar (o erro fica no log, nunca lança exceção).
+        """
+
+
+class FeedSource(Source):
     """Um feed RSS/Atom que sabe ir buscar e converter as suas entradas em NewsItem."""
 
     def __init__(self, name: str, url: str) -> None:
@@ -155,7 +185,7 @@ class GoogleNewsSource(FeedSource):
 class NewsCollector:
     """Junta todas as fontes, filtra por data e remove duplicados."""
 
-    def __init__(self, sources: list[FeedSource], session: requests.Session) -> None:
+    def __init__(self, sources: list[Source], session: requests.Session) -> None:
         """Cria o coletor.
 
         Args:

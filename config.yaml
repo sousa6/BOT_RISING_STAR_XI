@@ -104,6 +104,21 @@ google_news:
     - '"Champions League" teenager OR wonderkid OR youngest'
     - 'Eredivisie OR "Liga Portugal" OR "Primeira Liga" teenager OR wonderkid'
 
+# Redes sociais. Cada publicação passa pela mesma triagem do LLM que as notícias, por isso pesquisas
+# genéricas ("youngest", "18-year-old") trazem sobretudo ruído fora do futebol: prefere pesquisas e contas focadas.
+social:
+  reddit:                         # precisa de REDDIT_CLIENT_ID e REDDIT_CLIENT_SECRET (sem elas fica desligado)
+    subreddits: [soccer]          # publicações novas (até 100 por execução)
+    searches: []                  # ex.: [{subreddit: soccer, query: wonderkid}] (publicações do último dia)
+  bluesky:                        # API pública, sem conta
+    language: en
+    queries:
+      - '"Youth League"'
+      - wonderkid
+      - '"first senior goal"'
+    accounts:
+      - footballspotlight.bsky.social   # resumos de jogos de formação (Youth League, U19, U21)
+
 # Ordem de preferência para a foto: foto livre da Wikimedia Commons (limpa, sem marcas) ou imagem do artigo
 # (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.
 photo_preference: [wikimedia, article]

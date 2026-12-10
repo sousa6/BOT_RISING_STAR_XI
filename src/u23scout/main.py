@@ -26,7 +26,8 @@ from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
-from .sources import FeedSource, GoogleNewsSource, NewsCollector
+from .social import BlueskySource, RedditAuth, RedditSource
+from .sources import FeedSource, GoogleNewsSource, NewsCollector, Source
 from .state import SeenStore
 
 log = logging.getLogger("u23scout")
@@ -43,9 +44,10 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     if not settings.llm_api_key:
         raise SystemExit("Falta LLM_API_KEY")
     session = build_session()
-    sources: list[FeedSource] = [FeedSource(f.name, f.url) for f in settings.feeds]
+    sources: list[Source] = [FeedSource(f.name, f.url) for f in settings.feeds]
     sources += [GoogleNewsSource(q, settings.google_news_language, settings.google_news_country)
                 for q in settings.google_news_queries]
+    sources += build_social_sources(settings)
     llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
                     reasoning_effort=settings.llm_reasoning_effort)
     notifier: Notifier
@@ -80,6 +82,27 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         match_source=match_source,
         match_min_score=settings.match_stats.min_score,
     )
+
+
+REDDIT_USER_AGENT = "python:u23-scout:0.2 (personal football news monitor)"
+
+
+def build_social_sources(settings: Settings) -> list[Source]:
+    """Cria as fontes de redes sociais configuradas.
+
+    O Bluesky não precisa de credenciais. O Reddit só é ligado com REDDIT_CLIENT_ID e REDDIT_CLIENT_SECRET.
+    """
+    cfg = settings.social
+    sources: list[Source] = [BlueskySource(query=q, language=cfg.bluesky_language) for q in cfg.bluesky_queries]
+    sources += [BlueskySource(actor=a) for a in cfg.bluesky_accounts]
+    if cfg.reddit_subreddits or cfg.reddit_searches:
+        if settings.reddit_client_id and settings.reddit_client_secret:
+            auth = RedditAuth(settings.reddit_client_id, settings.reddit_client_secret, REDDIT_USER_AGENT)
+            sources += [RedditSource(auth, sub) for sub in cfg.reddit_subreddits]
+            sources += [RedditSource(auth, sub, query) for sub, query in cfg.reddit_searches]
+        else:
+            log.info("Reddit desligado: faltam REDDIT_CLIENT_ID e/ou REDDIT_CLIENT_SECRET")
+    return sources
 
 
 def build_match_source(settings: Settings, session, store: SeenStore) -> MatchStatsSource | None:

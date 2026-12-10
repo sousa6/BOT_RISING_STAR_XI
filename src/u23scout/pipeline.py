@@ -6,7 +6,7 @@ import logging
 from datetime import UTC, date, datetime
 
 from .analyst import StoryAnalyst, StoryFacts
-from .article import ArticleFetcher
+from .article import Article, ArticleFetcher
 from .copywriter import Copywriter
 from .matchstats import MatchStatsSource
 from .media import MediaBuilder
@@ -177,8 +177,9 @@ class ScoutPipeline:
                 self.store.add_item(item.uid, now)
         stories = []
         for item in selected:
-            article = self.fetcher.fetch(item.link)
-            story = self.analyst.extract(item, article.text, article.image_url)
+            article = self.fetcher.fetch(item.page_to_read) if item.page_to_read else Article("", None)
+            text = "\n\n".join(t for t in (item.body, article.text) if t)  # publicação + artigo partilhado
+            story = self.analyst.extract(item, text, article.image_url or item.image_url)
             self.store.add_item(item.uid, now)
             if story:
                 self.priority.apply(story)

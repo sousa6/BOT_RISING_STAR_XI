@@ -34,10 +34,28 @@ golo/assistência, nota ≥ 7.5 ou ser o melhor do jogo em vários indicadores (
 - Idade e nacionalidade vêm da Wikidata; sem idade confirmada, a exibição **não** é enviada.
 - Liga-se ao definir `API_FOOTBALL_KEY` (no `.env` e nos segredos do GitHub). Sem chave fica desligado.
 
+## Redes sociais (Reddit e Bluesky)
+
+As publicações entram como notícias: passam pela mesma triagem, extração, verificação da idade e copy.
+O texto da publicação é a notícia; se partilhar um artigo, o artigo também é lido (links para X, Instagram,
+YouTube e imagens não são abertos: o texto da publicação já diz o que interessa). Nos detalhes do Telegram
+aparece a conta e o link da publicação. Configura-se na secção `social` do `config.yaml`.
+
+- **Bluesky**: API pública, sem conta. Pesquisas (`queries`) e contas a seguir (`accounts`). Há pouco futebol
+  lá; pesquisas genéricas ("youngest", "18-year-old") trazem sobretudo ruído e gastam LLM.
+- **Reddit**: API oficial, gratuita para uso pessoal. Lê as publicações novas de `subreddits` (por omissão
+  r/soccer) e, opcionalmente, pesquisas (`searches`). Precisa de uma app:
+  1. Com a tua conta do Reddit, abre <https://www.reddit.com/prefs/apps> → *create another app…*
+  2. Tipo **script**; nome `u23-scout`; *redirect uri* `http://localhost:8080` (não é usado).
+     Se o Reddit pedir um pedido de acesso à API antes de criar a app, preenche-o (uso pessoal, só leitura).
+  3. O **client id** é o código por baixo do nome da app; o **secret** está em *secret*.
+  4. Guarda-os como `REDDIT_CLIENT_ID` e `REDDIT_CLIENT_SECRET` no `.env` e nos segredos do GitHub.
+  Sem eles, o Reddit fica desligado e o resto funciona igual.
+
 ## Como funciona
 
 ```
-RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Google News
+RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Google News + Reddit + Bluesky
   → filtra por data e remove duplicados
   → LLM faz a triagem pelos títulos (barato)
   → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números)
@@ -67,7 +85,8 @@ por palavras (opcional, mas ajuda).
 1. Cria um repositório **privado** e envia esta pasta.
 2. *Settings → Secrets and variables → Actions → New repository secret*:
    `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `LLM_API_KEY` (e `LLM_BASE_URL` se aplicável);
-   opcional: `API_FOOTBALL_KEY` para as estatísticas de jogos.
+   opcional: `API_FOOTBALL_KEY` para as estatísticas de jogos, `REDDIT_CLIENT_ID` e `REDDIT_CLIENT_SECRET`
+   para o Reddit.
 3. *Actions → U23 Scout → Run workflow* para testar já.
 
 ### 5. Acordar o GitHub de 10 em 10 minutos (cron-job.org)

@@ -49,6 +49,39 @@ class MatchStatsConfig:
 
 
 @dataclass(frozen=True)
+class SocialConfig:
+    """Redes sociais como fontes (secção social do config.yaml).
+
+    Attributes:
+        reddit_subreddits: Subreddits cujas publicações novas são lidas.
+        reddit_searches: Pares (subreddit, pesquisa) com publicações do último dia.
+        bluesky_queries: Pesquisas no Bluesky.
+        bluesky_accounts: Contas do Bluesky a seguir.
+        bluesky_language: Língua das publicações nas pesquisas (ex.: "en"); vazio = todas.
+    """
+
+    reddit_subreddits: tuple[str, ...] = ()
+    reddit_searches: tuple[tuple[str, str], ...] = ()
+    bluesky_queries: tuple[str, ...] = ()
+    bluesky_accounts: tuple[str, ...] = ()
+    bluesky_language: str | None = None
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> SocialConfig:
+        """Cria a configuração a partir do YAML (secção ausente = sem redes sociais)."""
+        raw = raw or {}
+        reddit = raw.get("reddit") or {}
+        bluesky = raw.get("bluesky") or {}
+        return cls(
+            reddit_subreddits=tuple(str(s) for s in reddit.get("subreddits") or []),
+            reddit_searches=tuple((str(x["subreddit"]), str(x["query"])) for x in reddit.get("searches") or []),
+            bluesky_queries=tuple(str(q) for q in bluesky.get("queries") or []),
+            bluesky_accounts=tuple(str(a) for a in bluesky.get("accounts") or []),
+            bluesky_language=bluesky.get("language") or None,
+        )
+
+
+@dataclass(frozen=True)
 class Settings:
     """Configuração completa de uma execução."""
 
@@ -63,6 +96,7 @@ class Settings:
     priority_competitions: list[list[str]]
     priority_bonus: int
     match_stats: MatchStatsConfig
+    social: SocialConfig
     copy_language: str
     max_copy_chars: int
     bold_style: str
@@ -79,6 +113,8 @@ class Settings:
     llm_api_key: str | None = field(default=None, repr=False)
     llm_base_url: str | None = None
     api_football_key: str | None = field(default=None, repr=False)
+    reddit_client_id: str | None = None
+    reddit_client_secret: str | None = field(default=None, repr=False)
 
 
 def _load_dotenv(path: Path) -> None:
@@ -130,6 +166,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
                                for c in raw.get("priority_competitions", [])],
         priority_bonus=int(raw.get("priority_bonus", 2)),
         match_stats=MatchStatsConfig.from_dict(raw.get("match_stats")),
+        social=SocialConfig.from_dict(raw.get("social")),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),
@@ -146,4 +183,6 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         llm_api_key=_env("LLM_API_KEY"),
         llm_base_url=_env("LLM_BASE_URL"),
         api_football_key=_env("API_FOOTBALL_KEY"),
+        reddit_client_id=_env("REDDIT_CLIENT_ID"),
+        reddit_client_secret=_env("REDDIT_CLIENT_SECRET"),
     )
