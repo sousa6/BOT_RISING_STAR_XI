@@ -1,9 +1,12 @@
 name: U23 Scout
 
 on:
+  # O ritmo de 10 em 10 minutos vem de fora (cron-job.org chama o workflow_dispatch: ver README).
+  # O agendamento do GitHub é só uma rede de segurança: com muita carga atrasa ou salta corridas
+  # (em 9-10/12/2026 só correu 1 vez em 14 horas).
   schedule:
-    - cron: "*/10 * * * *"   # de 10 em 10 minutos (o GitHub pode atrasar em horas de muita carga)
-  workflow_dispatch: {}       # botão "Run workflow" para correr à mão
+    - cron: "7 * * * *"      # de hora a hora, caso o serviço externo falhe
+  workflow_dispatch: {}       # chamado pelo cron-job.org e pelo botão "Run workflow"
 
 permissions:
   contents: write             # para gravar state/seen.json (evita notificações repetidas)
@@ -17,9 +20,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip

@@ -20,7 +20,8 @@ transferências, convocatórias, estreias…) e envia para o **Telegram**:
   e remate final (UNREAL. 🥶, MAGICIAN 🪄…). O guia completo está em `style/guide.md`.
 - O tamanho é contado como o X conta (emoji e negrito valem 2); se passar do limite, o texto é encurtado.
 
-Corre sozinho no **GitHub Actions** de 10 em 10 minutos (ou num VPS: ver `deploy/`).
+Corre no **GitHub Actions** de 10 em 10 minutos, acordado por um serviço externo (cron-job.org), porque o
+agendamento do próprio GitHub atrasa ou salta corridas. Também pode correr num VPS: ver `deploy/`.
 
 ## Estatísticas logo após os jogos (API-Football)
 
@@ -69,6 +70,29 @@ por palavras (opcional, mas ajuda).
    opcional: `API_FOOTBALL_KEY` para as estatísticas de jogos.
 3. *Actions → U23 Scout → Run workflow* para testar já.
 
+### 5. Acordar o GitHub de 10 em 10 minutos (cron-job.org)
+O agendamento do GitHub (`schedule`) não é garantido: com muita carga atrasa horas ou salta corridas. Por isso
+um serviço externo carrega no botão "Run workflow" pela API; o `schedule` do workflow fica só de hora a hora,
+como rede de segurança.
+
+1. **Token do GitHub** (só para este repositório): *Settings (do perfil) → Developer settings →
+   Personal access tokens → Fine-grained tokens → Generate new token*.
+   - *Repository access*: **Only select repositories** → este repositório.
+   - *Permissions → Repository permissions → Actions*: **Read and write** (nada mais).
+   - Validade: a mais longa que aceitares; anota a data para o renovar.
+2. Em [cron-job.org](https://cron-job.org) (grátis), *Create cronjob*:
+   - **URL**: `https://api.github.com/repos/<utilizador>/<repositório>/actions/workflows/scout.yml/dispatches`
+   - **Execution schedule**: *Every 10 minutes*
+   - *Advanced* → **Request method**: `POST`
+   - **Headers**: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+     `X-GitHub-Api-Version: 2022-11-28`
+   - **Request body**: `{"ref":"main"}`
+3. *Test run*: a resposta certa é **204** (sem conteúdo) e aparece uma corrida nova em *Actions* com o evento
+   `workflow_dispatch`. 401/403 = token errado ou sem a permissão *Actions*; 404 = URL ou repositório errados.
+4. Ativa a notificação de falhas do cron-job.org, para saberes se o token expirou.
+
+Corridas que se sobrepõem não correm ao mesmo tempo (`concurrency` no workflow): a seguinte espera pela anterior.
+
 ## Testar localmente
 
 ```bash
@@ -85,7 +109,8 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
 |---|---|
 | `max_age` | idade máxima (inclusive) |
 | `min_score` | relevância mínima 1-10 (sobe para receber menos, desce para receber mais) |
-| `max_notifications_per_run` | limite por execução |
+| `max_notifications_per_run` | limite por execução (a idade só é verificada até haver este número de histórias) |
+| `match_stats.min_request_interval_seconds` | segundos entre pedidos à API-Football (o plano grátis limita por minuto) |
 | `copy_language` / `max_copy_chars` | língua e tamanho do copy |
 | `feeds` / `google_news.queries` | fontes |
 | `photo_preference` | `article` (foto do jornal) ou `wikimedia` (foto com licença livre) primeiro |
@@ -103,6 +128,11 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
   paga (ex.: API-Football) — pode ser acrescentada como nova fonte.
 - A mesma história (jogador + tipo + dia) só é notificada uma vez; um segundo feito do mesmo tipo no mesmo dia
   não gera nova notificação.
-- O GitHub Actions pode atrasar execuções agendadas alguns minutos.
+- A Wikimedia trava os IPs partilhados do GitHub Actions (erro 429).
+  Cada execução espera no máximo 60 s no total; depois disso, as pesquisas que faltam falham logo.
+  Uma exibição de jogo sem idade confirmada por causa disso não é enviada (e não volta a ser tentada).
+  As idades confirmadas ficam guardadas 30 dias em `state/seen.json`, o que reduz muito os pedidos.
+- Homónimos (pai e filho, irmãos): com só o apelido ou um clube que não os distinga, a idade fica por
+  confirmar (⚠️) em vez de ser atribuída à pessoa errada.
 - Sem foto na Wikidata nem no artigo, a notificação segue só com texto.
 - Idade sem confirmação aparece com ⚠️: confirma antes de publicar.
