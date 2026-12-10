@@ -65,7 +65,12 @@ stat_cards: true
 card_accent: "#F2C14E"
 
 # Modelo LLM (pode ser sobreposto pela variável LLM_MODEL).
-llm_model: "gpt-4o-mini"
+llm_model: "gpt-6-luna"
+
+# Nível de raciocínio dos modelos que o têm: none, low, medium, high ou xhigh ("extra high").
+# Com ele definido não se envia temperatura (estes modelos recusam-na). Apaga a linha para modelos sem
+# raciocínio (ex.: gpt-4o-mini). Pode ser sobreposto pela variável LLM_REASONING_EFFORT.
+llm_reasoning_effort: "xhigh"
 
 # Feeds RSS diretos. Se algum falhar, é ignorado e fica registado no log.
 feeds:

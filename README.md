@@ -56,8 +56,8 @@ RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Google News
 3. Abre `https://api.telegram.org/bot<TOKEN>/getUpdates` no browser e copia o `"chat":{"id": ...}` → é o **chat id**.
 
 ### 2. Chave do LLM
-Qualquer API compatível com OpenAI. Por omissão usa o modelo `gpt-4o-mini` (muda em `config.yaml` ou na
-variável `LLM_MODEL`). Para OpenRouter/Groq/etc., define também `LLM_BASE_URL`.
+Qualquer API compatível com OpenAI. Por omissão usa o modelo `gpt-6-luna` com raciocínio `xhigh`
+(muda em `config.yaml` ou nas variáveis `LLM_MODEL` e `LLM_REASONING_EFFORT`). Para OpenRouter/Groq/etc., define também `LLM_BASE_URL`.
 
 ### 3. Estilo
 Cola 15-20 tweets reais em `style/tweets.txt`, separados por linhas `---`. O `style/guide.md` descreve o estilo

@@ -349,3 +349,34 @@ def test_rate_limited_fixture_keeps_its_attempts_and_rest_waits_for_next_run():
     assert all(fx["attempts"] == 0 and not fx["done"] for fx in meta["fixtures"].values())
     src.collect(datetime(2026, 12, 9, 22, 40, tzinfo=UTC))             # execução seguinte: retoma os dois
     assert [c.get("id") for c in api.calls][2:] == ["1", "2"]
+
+
+# ---------- parâmetros do LLM conforme o tipo de modelo ----------
+
+class FakeCompletions:
+    def __init__(self):
+        self.kwargs: list[dict] = []
+
+    def create(self, **kwargs):
+        self.kwargs.append(kwargs)
+        message = type("M", (), {"content": '{"ok": true}'})()
+        return type("R", (), {"choices": [type("C", (), {"message": message})()]})()
+
+
+def fake_openai():
+    completions = FakeCompletions()
+    return type("O", (), {"chat": type("Ch", (), {"completions": completions})()})(), completions
+
+
+@pytest.mark.parametrize(("effort", "expected", "absent"), [
+    ("xhigh", {"reasoning_effort": "xhigh"}, "temperature"),   # gpt-6-luna recusa temperature != 1
+    ("low", {"reasoning_effort": "low"}, "temperature"),
+    (None, {"temperature": 0.7}, "reasoning_effort"),           # modelos sem raciocínio (ex.: gpt-4o-mini)
+])
+def test_llm_sends_reasoning_effort_or_temperature(effort, expected, absent):
+    from u23scout.llm import LLMClient
+    openai_client, completions = fake_openai()
+    llm = LLMClient("k", "m", reasoning_effort=effort, client=openai_client)
+    assert llm.json("sys", "user", temperature=0.7) == {"ok": True}
+    sent = completions.kwargs[0]
+    assert all(sent[k] == v for k, v in expected.items()) and absent not in sent

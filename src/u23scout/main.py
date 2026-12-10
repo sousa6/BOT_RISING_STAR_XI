@@ -46,7 +46,8 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     sources: list[FeedSource] = [FeedSource(f.name, f.url) for f in settings.feeds]
     sources += [GoogleNewsSource(q, settings.google_news_language, settings.google_news_country)
                 for q in settings.google_news_queries]
-    llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url)
+    llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
+                    reasoning_effort=settings.llm_reasoning_effort)
     notifier: Notifier
     if dry_run:
         notifier = ConsoleNotifier(preview_dir)

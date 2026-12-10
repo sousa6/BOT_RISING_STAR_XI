@@ -210,8 +210,8 @@ class PlayerLookup:
         O apelido protege contra a pesquisa por clube devolver um colega de equipa. Quando vários futebolistas
         têm o nome procurado e datas de nascimento diferentes (pai e filhos, irmãos, homónimos de outras épocas),
         a ordem da pesquisa não chega: desempata-se primeiro pelo nome completo, se a notícia o der, e depois pelo
-        clube da notícia (o clube atual conta mais do que os anteriores). Se mesmo assim não houver um só candidato, devolve None e a idade fica por confirmar,
-        em vez de ser atribuída à pessoa errada.
+        clube da notícia (o clube atual conta mais do que os anteriores). Se mesmo assim não houver um só
+        candidato, devolve None e a idade fica por confirmar, em vez de ser atribuída à pessoa errada.
 
         Args:
             ids: Candidatos Wikidata, por ordem de relevância.

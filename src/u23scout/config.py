@@ -69,6 +69,7 @@ class Settings:
     stat_cards: bool
     card_accent: str
     llm_model: str
+    llm_reasoning_effort: str | None
     photo_preference: list[str]
     style_dir: Path
     state_path: Path
@@ -135,6 +136,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         stat_cards=bool(raw.get("stat_cards", True)),
         card_accent=raw.get("card_accent", "#F2C14E"),
         llm_model=_env("LLM_MODEL") or raw.get("llm_model", "gpt-4o-mini"),
+        llm_reasoning_effort=_env("LLM_REASONING_EFFORT") or raw.get("llm_reasoning_effort") or None,
         photo_preference=list(raw.get("photo_preference", ["article", "wikimedia"])),
         style_dir=root / raw.get("style_dir", "style"),
         state_path=root / raw.get("state_path", "state/seen.json"),
