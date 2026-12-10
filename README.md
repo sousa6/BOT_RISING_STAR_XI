@@ -56,6 +56,15 @@ golo/assistência, nota ≥ 7.5 ou ser o melhor do jogo em vários indicadores (
 - Idade e nacionalidade vêm da Wikidata; sem idade confirmada, a exibição **não** é enviada.
 - Liga-se ao definir `API_FOOTBALL_KEY` (no `.env` e nos segredos do GitHub). Sem chave fica desligado.
 
+## Google News em várias línguas
+
+As pesquisas estão em `google_news.searches` no `config.yaml`; cada uma corre nas edições indicadas
+(`pt-PT`, `pt-BR`, `es-ES`, `it-IT`, `de-DE`, `fr-FR`, `nl-NL`, `en-GB`, `en-US`). Incluem os torneios de
+formação (Mundial Sub-17 e Sub-20, Euros sub-19/sub-21, Youth League) e termos de "promessa" em cada língua.
+O Google recusa rajadas, por isso cada execução faz só as próximas `max_searches_per_run` (por turnos guardados
+no estado) com `seconds_between_searches` entre elas; com 30 pesquisas e 10 por execução, cada uma repete-se a cada
+~30 minutos. `max_extractions_per_run` limita os artigos analisados por execução; o resto segue na seguinte.
+
 ## Redes sociais (Reddit e Bluesky)
 
 As publicações entram como notícias: passam pela mesma triagem, extração, verificação da idade e copy.
@@ -77,7 +86,7 @@ aparece a conta e o link da publicação. Configura-se na secção `social` do `
 ## Como funciona
 
 ```
-RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Google News + Reddit + Bluesky
+RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Google News (9 edições/línguas) + Reddit + Bluesky
   → filtra por data e remove duplicados
   → LLM faz a triagem pelos títulos (barato)
   → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números)

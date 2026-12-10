@@ -86,14 +86,15 @@ class Settings:
     """Configuração completa de uma execução."""
 
     feeds: list[FeedConfig]
-    google_news_queries: list[str]
-    google_news_language: str
-    google_news_country: str
+    google_news_searches: list[tuple[str, str]]
+    google_news_per_run: int
+    google_news_interval: float
     max_age: int
     max_item_age_hours: int
     max_event_age_days: int
     min_score: int
     max_notifications_per_run: int
+    max_extractions_per_run: int
     priority_competitions: list[list[str]]
     priority_bonus: int
     match_stats: MatchStatsConfig
@@ -140,6 +141,18 @@ def _env(name: str) -> str | None:
     return value or None
 
 
+def google_news_searches(raw: dict) -> list[tuple[str, str]]:
+    """Pares (pesquisa, edição) do Google News.
+
+    Formato atual: searches: [{query, editions: ["pt-PT", "es-ES"]}]. O formato antigo (queries + language)
+    continua a ser aceite: cada pesquisa corre na edição indicada em "language".
+    """
+    pairs = [(str(entry["query"]), str(edition)) for entry in raw.get("searches") or []
+             for edition in entry.get("editions") or [raw.get("language", "en-GB")]]
+    pairs += [(str(q), str(raw.get("language", "en-GB"))) for q in raw.get("queries") or []]
+    return pairs
+
+
 def load_settings(config_path: str | Path = "config.yaml") -> Settings:
     """Lê o config.yaml e as variáveis de ambiente e devolve as definições.
 
@@ -156,14 +169,15 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
     gnews = raw.get("google_news") or {}
     return Settings(
         feeds=[FeedConfig(name=f["name"], url=f["url"]) for f in raw.get("feeds", [])],
-        google_news_queries=list(gnews.get("queries", [])),
-        google_news_language=gnews.get("language", "en-GB"),
-        google_news_country=gnews.get("country", "GB"),
+        google_news_searches=google_news_searches(gnews),
+        google_news_per_run=int(gnews.get("max_searches_per_run", 10)),
+        google_news_interval=float(gnews.get("seconds_between_searches", 2)),
         max_age=int(raw.get("max_age", 23)),
         max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
         max_event_age_days=int(raw.get("max_event_age_days", 3)),
         min_score=int(raw.get("min_score", 6)),
         max_notifications_per_run=int(raw.get("max_notifications_per_run", 8)),
+        max_extractions_per_run=int(raw.get("max_extractions_per_run", 20)),
         priority_competitions=[[str(a) for a in (c if isinstance(c, list) else [c])]
                                for c in raw.get("priority_competitions", [])],
         priority_bonus=int(raw.get("priority_bonus", 2)),

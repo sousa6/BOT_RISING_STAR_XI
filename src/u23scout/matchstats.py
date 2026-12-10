@@ -18,7 +18,7 @@ from datetime import date, datetime, timedelta
 import requests
 
 from .analyst import StoryFacts
-from .http import DEFAULT_TIMEOUT
+from .http import DEFAULT_TIMEOUT, Throttle
 from .players import strip_initials
 from .sources import NewsItem
 
@@ -97,10 +97,7 @@ class ApiFootballClient:
         self.key = key
         self.session = session
         self.budget = budget
-        self.min_interval = min_interval
-        self.clock = clock
-        self.sleep = sleep
-        self._last: float | None = None
+        self.throttle = Throttle(min_interval, clock, sleep)
 
     def get(self, path: str, params: dict) -> list[dict]:
         """Faz um pedido e devolve o campo "response".
@@ -113,7 +110,7 @@ class ApiFootballClient:
         """
         if not self.budget.available():
             raise BudgetExhausted(f"Orçamento diário esgotado ({self.budget.used} pedidos)")
-        self._pace()
+        self.throttle.wait()
         response = self.session.get(f"{BASE_URL}{path}", params=params, timeout=DEFAULT_TIMEOUT,
                                     headers={"x-apisports-key": self.key})
         remaining = response.headers.get("x-ratelimit-requests-remaining", "")
@@ -126,13 +123,6 @@ class ApiFootballClient:
             raise ApiFootballError(str(data["errors"]))
         return data.get("response") or []
 
-    def _pace(self) -> None:
-        """Espera o necessário para que entre dois pedidos passem pelo menos min_interval segundos."""
-        if self._last is not None:
-            wait = self.min_interval - (self.clock() - self._last)
-            if wait > 0:
-                self.sleep(wait)
-        self._last = self.clock()
 
 
 @dataclass(frozen=True)

@@ -13,7 +13,7 @@ from .article import ArticleFetcher
 from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
 from .graphics import StatCardRenderer
-from .http import build_session
+from .http import Throttle, build_session
 from .llm import LLMClient, LLMError
 from .matchstats import (
     ApiFootballClient,
@@ -27,7 +27,7 @@ from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
 from .social import BlueskySource, RedditAuth, RedditSource
-from .sources import FeedSource, GoogleNewsSource, NewsCollector, Source
+from .sources import FeedSource, GoogleNewsSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
 
 log = logging.getLogger("u23scout")
@@ -44,9 +44,11 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     if not settings.llm_api_key:
         raise SystemExit("Falta LLM_API_KEY")
     session = build_session()
+    store = SeenStore(settings.state_path, settings.state_retention_days)
+    if dry_run:
+        store.save = lambda now=None: None  # type: ignore[method-assign]
     sources: list[Source] = [FeedSource(f.name, f.url) for f in settings.feeds]
-    sources += [GoogleNewsSource(q, settings.google_news_language, settings.google_news_country)
-                for q in settings.google_news_queries]
+    sources += build_google_news(settings, store.meta)
     sources += build_social_sources(settings)
     llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
                     reasoning_effort=settings.llm_reasoning_effort)
@@ -57,9 +59,6 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         if not settings.telegram_token or not settings.telegram_chat_id:
             raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
         notifier = TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session)
-    store = SeenStore(settings.state_path, settings.state_retention_days)
-    if dry_run:
-        store.save = lambda now=None: None  # type: ignore[method-assign]
     match_source = build_match_source(settings, session, store)
     today = datetime.now(UTC).date()
     player_cache = PlayerCache(store.meta.setdefault("players", {}))
@@ -78,10 +77,21 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         max_item_age_hours=settings.max_item_age_hours,
         min_score=settings.min_score,
         max_notifications=settings.max_notifications_per_run,
+        max_extractions=settings.max_extractions_per_run,
         priority=CompetitionPriority(settings.priority_competitions, settings.priority_bonus),
         match_source=match_source,
         match_min_score=settings.match_stats.min_score,
     )
+
+
+def build_google_news(settings: Settings, meta: dict) -> list[Source]:
+    """Pesquisas do Google News desta execução: as próximas da rotação, espaçadas entre si."""
+    throttle = Throttle(settings.google_news_interval)
+    searches = [GoogleNewsSource.for_edition(query, edition, throttle)
+                for query, edition in settings.google_news_searches]
+    chosen = RotatingSources(searches, settings.google_news_per_run, meta, "google_news_cursor").pick()
+    log.info("Google News: %d de %d pesquisas nesta execução", len(chosen), len(searches))
+    return chosen
 
 
 REDDIT_USER_AGENT = "python:u23-scout:0.2 (personal football news monitor)"

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import time
+from collections.abc import Callable
 
 import requests
 
@@ -22,6 +23,32 @@ def build_session() -> requests.Session:
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en,pt;q=0.8"})
     return session
+
+
+class Throttle:
+    """Garante um intervalo mínimo entre pedidos ao mesmo serviço (evita recusas por excesso de pedidos)."""
+
+    def __init__(self, min_interval: float, clock: Callable[[], float] = time.monotonic,
+                 sleep: Callable[[float], None] = time.sleep) -> None:
+        """Cria o regulador.
+
+        Args:
+            min_interval: Segundos mínimos entre dois pedidos.
+            clock: Relógio monotónico (substituível nos testes).
+            sleep: Função de espera (substituível nos testes).
+        """
+        self.min_interval = min_interval
+        self.clock = clock
+        self.sleep = sleep
+        self._last: float | None = None
+
+    def wait(self) -> None:
+        """Espera o necessário antes do próximo pedido e regista-o."""
+        if self._last is not None:
+            remaining = self.min_interval - (self.clock() - self._last)
+            if remaining > 0:
+                self.sleep(remaining)
+        self._last = self.clock()
 
 
 WIKIMEDIA_USER_AGENT = "u23-scout/0.1 (personal football news monitor; python-requests)"

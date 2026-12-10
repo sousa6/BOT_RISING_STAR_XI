@@ -132,7 +132,7 @@ class ScoutPipeline:
                  verifier: AgeVerifier, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier,
                  store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int,
                  priority: CompetitionPriority | None = None, match_source: MatchStatsSource | None = None,
-                 match_min_score: int = 7) -> None:
+                 match_min_score: int = 7, max_extractions: int = 20) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -148,6 +148,7 @@ class ScoutPipeline:
         self.priority = priority or CompetitionPriority([], 0)
         self.match_source = match_source
         self.match_min_score = match_min_score
+        self.max_extractions = max_extractions
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -191,6 +192,10 @@ class ScoutPipeline:
         for item in fresh:
             if item.uid not in selected_uids:
                 self.store.add_item(item.uid, now)
+        if len(selected) > self.max_extractions:  # as restantes não ficam vistas: seguem na próxima execução
+            log.info("Extração limitada a %d de %d notícias; as restantes ficam para a próxima execução",
+                     self.max_extractions, len(selected))
+            selected = selected[: self.max_extractions]
         stories = []
         for item in selected:
             article = self.fetcher.fetch(item.page_to_read) if item.page_to_read else Article("", None)

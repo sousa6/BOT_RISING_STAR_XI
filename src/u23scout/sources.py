@@ -15,7 +15,7 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-from .http import DEFAULT_TIMEOUT
+from .http import DEFAULT_TIMEOUT, Throttle
 
 log = logging.getLogger(__name__)
 
@@ -164,22 +164,67 @@ class FeedSource(Source):
 
 
 class GoogleNewsSource(FeedSource):
-    """Fonte baseada numa pesquisa do Google News (RSS)."""
+    """Fonte baseada numa pesquisa do Google News (RSS) numa edição (língua + país)."""
 
-    def __init__(self, query: str, language: str, country: str) -> None:
+    def __init__(self, query: str, language: str, country: str, throttle: Throttle | None = None) -> None:
         """Cria a fonte para uma pesquisa.
 
         Args:
-            query: Termos de pesquisa (sintaxe do Google News).
-            language: Código de língua, ex. "en-GB".
-            country: Código do país, ex. "GB".
+            query: Termos de pesquisa (sintaxe do Google News, aceita OR e aspas).
+            language: Código de língua da edição, ex. "pt-PT".
+            country: Código do país da edição, ex. "PT".
+            throttle: Intervalo mínimo entre pesquisas, partilhado por todas (o Google recusa rajadas).
         """
         lang_short = language.split("-")[0]
         url = (
             f"https://news.google.com/rss/search?q={quote_plus(query + ' when:1d')}"
             f"&hl={language}&gl={country}&ceid={country}:{lang_short}"
         )
-        super().__init__(name=f"Google News ({query})", url=url)
+        super().__init__(name=f"Google News {language} ({query})", url=url)
+        self.throttle = throttle
+
+    @classmethod
+    def for_edition(cls, query: str, edition: str, throttle: Throttle | None = None) -> GoogleNewsSource:
+        """Cria a pesquisa numa edição escrita como "língua-PAÍS" ("pt-PT", "es-ES", "en-US")."""
+        language, _, country = edition.partition("-")
+        return cls(query, edition, (country or language).upper(), throttle)
+
+    def fetch(self, session: requests.Session) -> list[NewsItem]:
+        """Respeita o intervalo entre pesquisas e lê o feed."""
+        if self.throttle:
+            self.throttle.wait()
+        return super().fetch(session)
+
+
+class RotatingSources:
+    """Escolhe, em cada execução, as próximas N fontes de uma lista, por turnos guardados no estado.
+
+    Serve para fontes com limite de pedidos (Google News): todas acabam por correr, várias vezes por hora,
+    sem rajadas numa só execução.
+    """
+
+    def __init__(self, sources: list[Source], per_run: int, state: dict, key: str) -> None:
+        """Cria a rotação.
+
+        Args:
+            sources: Todas as fontes da rotação.
+            per_run: Quantas correm em cada execução.
+            state: Dicionário persistente (secção "meta" do estado).
+            key: Chave onde fica a posição da rotação.
+        """
+        self.sources = sources
+        self.per_run = per_run
+        self.state = state
+        self.key = key
+
+    def pick(self) -> list[Source]:
+        """Fontes desta execução; avança a posição para a próxima."""
+        if not self.sources or self.per_run >= len(self.sources):
+            return list(self.sources)
+        start = int(self.state.get(self.key, 0)) % len(self.sources)
+        chosen = [self.sources[(start + i) % len(self.sources)] for i in range(self.per_run)]
+        self.state[self.key] = (start + self.per_run) % len(self.sources)
+        return chosen
 
 
 class NewsCollector:

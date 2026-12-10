@@ -18,6 +18,10 @@ min_score: 6
 priority_bonus: 2
 priority_competitions:
   - [UEFA Youth League, Youth League, UYL]
+  - [U-17 World Cup, U17 World Cup, Sub-17, U-17]
+  - [U-20 World Cup, U20 World Cup, Sub-20, U-20]
+  - [Under-19, U19 Euro, U19 EURO, Sub-19]
+  - [Under-21, U21 Euro, U21 EURO, Sub-21]
   - [UEFA Champions League, Champions League, UCL]
   - [Premier League, EPL]
   - [La Liga, LaLiga, Primera División]
@@ -53,6 +57,10 @@ match_stats:
 
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8
+
+# Máximo de artigos lidos e analisados pelo LLM por execução (o resto fica para a seguinte, sem se perder).
+# Mantém cada execução abaixo dos 10 minutos quando chegam muitas notícias de uma vez.
+max_extractions_per_run: 20
 
 # Língua do copy gerado (ex.: "en", "pt-PT", "es").
 copy_language: "en"
@@ -91,22 +99,41 @@ feeds:
   - name: Marca
     url: https://e00-marca.uecdn.es/rss/futbol/primera-division.xml
 
-# Pesquisas no Google News (cobrem muitas fontes de uma vez).
-# Os links do Google News nem sempre deixam ir buscar a foto do artigo; nesse caso usa-se a foto da Wikimedia.
+# Pesquisas no Google News, em várias edições (língua-PAÍS): a imprensa de cada país cobre os seus jovens e os
+# torneios de formação. Cada pesquisa corre em todas as edições indicadas e só traz notícias do último dia.
+# O Google recusa rajadas: cada execução faz só as próximas max_searches_per_run (por turnos), espaçadas.
+# Com execuções de 10 em 10 minutos, cada pesquisa repete-se a cada ~30 minutos.
 google_news:
-  language: en-GB
-  country: GB
-  queries:
-    - '"wonderkid" football'
-    - '"teenager" scores OR assist football'
-    - '"youngest" record football'
-    - '"U21" OR "under-21" call-up'
-    - '"academy graduate" debut'
-    - '"19-year-old" OR "20-year-old" OR "21-year-old" football'
-    - '"UEFA Youth League"'
-    - '"Youth League" goal OR hat-trick OR scored'
-    - '"Champions League" teenager OR wonderkid OR youngest'
-    - 'Eredivisie OR "Liga Portugal" OR "Primeira Liga" teenager OR wonderkid'
+  max_searches_per_run: 10
+  seconds_between_searches: 2
+  searches:
+    # Torneios de formação (seleções)
+    - {query: '"U17 World Cup" OR "U-17 World Cup" OR "U20 World Cup" OR "U-20 World Cup"', editions: [en-GB, en-US]}
+    - {query: '"U19 Euro" OR "Under-19 Euro" OR "U21 Euro" OR "Under-21 Euro" OR "U17 Euro"', editions: [en-GB]}
+    - {query: '"Mundial Sub-17" OR "Mundial Sub-20" OR "Europeu Sub-19" OR "Europeu Sub-21"', editions: [pt-PT]}
+    - {query: '"Copa do Mundo Sub-17" OR "Mundial Sub-17" OR "Mundial Sub-20"', editions: [pt-BR]}
+    - {query: '"Mundial Sub-17" OR "Mundial sub-20" OR "Europeo sub-19" OR "Europeo sub-21"', editions: [es-ES]}
+    - {query: '"Mondiale U17" OR "Mondiale U20" OR "Europeo U19" OR "Europeo U21"', editions: [it-IT]}
+    - {query: 'U17-WM OR U20-WM OR U19-EM OR U21-EM', editions: [de-DE]}
+    - {query: '"Coupe du monde U17" OR "Coupe du monde U20" OR "Euro U19" OR "Euro U21"', editions: [fr-FR]}
+    # Clubes: Youth League e Champions
+    - {query: '"UEFA Youth League" OR "Youth League"', editions: [en-GB, es-ES, pt-PT, it-IT]}
+    - {query: '"Champions League" teenager OR wonderkid OR youngest', editions: [en-GB]}
+    # Jovens em destaque, por língua
+    - {query: '"wonderkid" football', editions: [en-GB, en-US]}
+    - {query: 'teenager scores OR assist football', editions: [en-GB]}
+    - {query: '"youngest" record football', editions: [en-GB]}
+    - {query: '"17-year-old" OR "18-year-old" OR "19-year-old" football', editions: [en-GB]}
+    - {query: '"20-year-old" OR "21-year-old" football', editions: [en-GB]}
+    - {query: '"U21" OR "under-21" call-up', editions: [en-GB]}
+    - {query: '"academy graduate" debut', editions: [en-GB]}
+    - {query: 'CIES young players OR U23 OR U21', editions: [en-GB]}
+    - {query: '"jovem promessa" OR "joia" futebol', editions: [pt-PT, pt-BR]}
+    - {query: 'canterano debut OR "joven promesa" fútbol', editions: [es-ES]}
+    - {query: '"giovane talento" calcio OR "classe 2007" OR "classe 2008"', editions: [it-IT]}
+    - {query: 'Talent Debüt Bundesliga OR "Nachwuchs" Fußball', editions: [de-DE]}
+    - {query: '"jeune pépite" football OR "titi" Ligue 1', editions: [fr-FR]}
+    - {query: 'talent debuut Eredivisie OR "Jong Oranje"', editions: [nl-NL]}
 
 # Redes sociais. Cada publicação passa pela mesma triagem do LLM que as notícias, por isso pesquisas
 # genéricas ("youngest", "18-year-old") trazem sobretudo ruído fora do futebol: prefere pesquisas e contas focadas.
