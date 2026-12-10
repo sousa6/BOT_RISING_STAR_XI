@@ -33,6 +33,7 @@ class PlayerInfo:
         image_url: Foto da Wikimedia Commons, se existir.
         nationality_qid: País que representa no desporto (P1532) ou, na falta, a cidadania (P27).
         nationality: Nome do país em inglês (preenchido pela pesquisa).
+        nationality_code: Código ISO do país (P297) ou da nação do Reino Unido (P300, ex.: "GB-ENG"), para a bandeira.
     """
 
     qid: str
@@ -41,6 +42,7 @@ class PlayerInfo:
     image_url: str | None
     nationality_qid: str | None = None
     nationality: str | None = None
+    nationality_code: str | None = None
 
 
 def age_on(birth: date, today: date) -> int:
@@ -166,7 +168,8 @@ class PlayerLookup:
                     if info:
                         break
                 if info and info.nationality_qid:
-                    info = replace(info, nationality=self._label(info.nationality_qid))
+                    label, code = self._country(info.nationality_qid)
+                    info = replace(info, nationality=label, nationality_code=code)
                 self._cache[key] = info
                 if info and self.persistent:
                     self.persistent.put(key, info, self.today)
@@ -175,12 +178,22 @@ class PlayerLookup:
                 self._cache[key] = None
         return self._cache[key]
 
-    def _label(self, qid: str) -> str | None:
-        """Nome em inglês de uma entidade (ex.: país), com cache."""
-        if qid not in self._labels:
-            data = self._get({"action": "wbgetentities", "ids": qid, "props": "labels", "languages": "en"})
-            self._labels[qid] = data.get("entities", {}).get(qid, {}).get("labels", {}).get("en", {}).get("value")
-        return self._labels[qid]
+    def _country(self, qid: str) -> tuple[str | None, str | None]:
+        """Nome em inglês e código ISO de um país: alpha-2 (P297) ou, nas nações do Reino Unido, ISO 3166-2 (P300)."""
+        data = self._get({"action": "wbgetentities", "ids": qid, "props": "labels|claims", "languages": "en"})
+        entity = data.get("entities", {}).get(qid, {})
+        label = entity.get("labels", {}).get("en", {}).get("value")
+        self._labels[qid] = label
+        code = None
+        for prop in ("P297", "P300"):
+            for claim in entity.get("claims", {}).get(prop, []):
+                value = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+                if isinstance(value, str) and value:
+                    code = value
+                    break
+            if code:
+                break
+        return label, code
 
     def _candidate_searches(self, name: str, club: str | None) -> list[Callable[[], list[str]]]:
         """Ordem das pesquisas: com clube conhecido, nome + clube primeiro (evita homónimos de outras épocas)."""

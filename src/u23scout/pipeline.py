@@ -11,7 +11,7 @@ from .copywriter import Copywriter
 from .matchstats import MatchStatsSource
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
-from .players import PlayerLookup, age_on
+from .players import PlayerInfo, PlayerLookup, age_on
 from .sources import NewsCollector
 from .state import SeenStore, story_key
 
@@ -50,26 +50,29 @@ class AgeVerifier:
         Returns:
             True se o jogador tem (ou pode ter) até max_age anos.
         """
+        if story.ranking:  # ranking de uma fonte de dados: o escalão da fonte define a idade
+            if story.ranking_age_limit is not None and story.ranking_age_limit <= self.max_age:
+                return True
+            log.info("Rejeitado ranking %s: escalão %s", story.player_name, story.ranking_age_limit or "desconhecido")
+            return False
         info = None
         for name in dict.fromkeys(n for n in (story.full_name, story.player_name) if n):
             info = self.lookup.lookup(name, story.club)
             if info:
                 break
-        if info:
-            story.wikimedia_image = info.image_url
-            story.nationality = story.nationality or info.nationality
-            story.full_name = story.full_name or info.label
         if info and info.birth_date:
             wiki_age = age_on(info.birth_date, today)
             if wiki_age <= self.max_age:
+                self._adopt(story, info)
                 story.verified_age = wiki_age
                 return True
             if story.age_in_text is not None and story.age_in_text <= self.max_age:
                 story.notes.append(f"Wikidata ({info.label}) indica {wiki_age} anos: possível homónimo")
-                story.wikimedia_image = None
-                return True
+                return True  # outra pessoa: não se usa a foto nem a nacionalidade dela
             log.info("Rejeitado %s: %d anos (Wikidata)", story.player_name, wiki_age)
             return False
+        if info:
+            self._adopt(story, info)
         if story.requires_verified_age:
             log.info("Rejeitado %s: idade não confirmada na Wikidata", story.player_name)
             return False
@@ -80,6 +83,19 @@ class AgeVerifier:
             return True
         story.notes.append("⚠️ Idade não verificada: confirma antes de publicar")
         return True
+
+    @staticmethod
+    def _adopt(story: StoryFacts, info: PlayerInfo) -> None:
+        """Usa os dados da Wikidata do jogador confirmado: foto livre, nome completo e país (com o código da bandeira).
+
+        O país da Wikidata (com código ISO verificado) prevalece sobre o que o LLM leu no texto.
+        """
+        story.wikimedia_image = info.image_url
+        story.full_name = story.full_name or info.label
+        if info.nationality_code:
+            story.nationality, story.nationality_code = info.nationality or story.nationality, info.nationality_code
+        else:
+            story.nationality = story.nationality or info.nationality
 
 
 class CompetitionPriority:
@@ -179,7 +195,7 @@ class ScoutPipeline:
         for item in selected:
             article = self.fetcher.fetch(item.page_to_read) if item.page_to_read else Article("", None)
             text = "\n\n".join(t for t in (item.body, article.text) if t)  # publicação + artigo partilhado
-            story = self.analyst.extract(item, text, article.image_url or item.image_url)
+            story = self.analyst.extract(item, text, article.image_url or item.image_url, now=now)
             self.store.add_item(item.uid, now)
             if story:
                 self.priority.apply(story)
@@ -211,6 +227,7 @@ class ScoutPipeline:
             log.warning("Copy vazio para %s", story.player_name)
             return False
         story.notes.extend(result.warnings)
+        story.card_stats = result.card  # o cartão mostra só números que estão no tweet
         return self.notifier.send(Notification(copy=result.text, details=self.details(story),
                                                photos=self.media.build(story), slug=story.player_name))
 

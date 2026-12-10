@@ -18,7 +18,6 @@ from datetime import date, datetime, timedelta
 import requests
 
 from .analyst import StoryFacts
-from .graphics import CardStat
 from .http import DEFAULT_TIMEOUT
 from .players import strip_initials
 from .sources import NewsItem
@@ -272,7 +271,7 @@ class PerformanceStoryFactory:
         return StoryFacts(
             item=item, player_name=name, category="performance", facts=self._facts(line, result),
             stats=self._stats(line), score=score, club=line.team, position=line.position,
-            competition=league, opponent=line.opponent, card_stats=self._card(line), requires_verified_age=True,
+            competition=league, opponent=line.opponent, requires_verified_age=True,
         )
 
     @staticmethod
@@ -304,17 +303,6 @@ class PerformanceStoryFactory:
             result.append(("Rating", f"{line.rating:.1f}"))
         return result
 
-    @staticmethod
-    def _card(line: PlayerLine) -> list[CardStat]:
-        """Até 4 números para o cartão: golos, assistências, indicadores em que liderou e a nota no fim."""
-        card = [CardStat(str(line.goals), "GOALS" if line.goals > 1 else "GOAL")] if line.goals else []
-        if line.assists:
-            card.append(CardStat(str(line.assists), "ASSISTS" if line.assists > 1 else "ASSIST"))
-        card += [CardStat(str(value), label) for label, value in line.leads]
-        card = card[:3]
-        if line.rating:
-            card.append(CardStat(f"{line.rating:.1f}", "MATCH RATING"))
-        return card
 
 
 class MatchStatsSource:

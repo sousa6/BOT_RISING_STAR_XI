@@ -91,6 +91,7 @@ class Settings:
     google_news_country: str
     max_age: int
     max_item_age_hours: int
+    max_event_age_days: int
     min_score: int
     max_notifications_per_run: int
     priority_competitions: list[list[str]]
@@ -160,6 +161,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         google_news_country=gnews.get("country", "GB"),
         max_age=int(raw.get("max_age", 23)),
         max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
+        max_event_age_days=int(raw.get("max_event_age_days", 3)),
         min_score=int(raw.get("min_score", 6)),
         max_notifications_per_run=int(raw.get("max_notifications_per_run", 8)),
         priority_competitions=[[str(a) for a in (c if isinstance(c, list) else [c])]

@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import logging
+import re
 from dataclasses import dataclass, field
+from datetime import date, datetime, timedelta
 
 from .graphics import CardStat
 from .llm import LLMClient
@@ -19,41 +21,81 @@ tennis, Australian rules, etc.), even if the player is young.
 Select the items whose main subject is a specific individual footballer who is, or very likely is,
 {max_age} years old or younger, and the story is about: a match performance, statistics or a record,
 a transfer or contract, a national-team call-up, an award, a debut, a significant injury, or other notable news.
+Also select rankings of young players published by a data source (CIES, Opta, Transfermarkt, etc.).
 Exclude: generic match reports without an individual young player at the centre, managers, veterans,
-listicles of many players, betting, and items about players clearly older than {max_age}.
+opinion listicles, betting, retrospectives/anniversaries of old events, and items about players clearly older
+than {max_age}.
 Reply with JSON: {{"relevant": [<item numbers>]}}"""
 
-EXTRACT_SYSTEM = """You extract facts about a young footballer from a news article for a social media account.
+EXTRACT_SYSTEM = """You extract facts about a young footballer from a news article or social-media post.
 Use ONLY information present in the text. Never invent numbers, ages, clubs or quotes. Use null when unknown.
+Today is {today}.
 Reply with JSON:
 {{
- "is_young_player_story": bool,       // true only if the story centres on ONE association-football (soccer)
-                                       // player aged {max_age} or under; false for any other sport
- "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal")
+ "sport": str,                         // "football" for association football (soccer); otherwise the sport's name
+ "event_date": str|null,               // YYYY-MM-DD of the match/event/news described, if the text allows it
+ "is_current": bool,                   // false if the text is about past events (old matches, anniversaries,
+                                       // retrospectives, career summaries with no new event)
+ "is_young_player_story": bool,       // true if the story centres on ONE football player aged {max_age} or under,
+                                       // or is a ranking of young players from a data source (see "ranking")
+ "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal"); in a ranking, the 1st player
  "full_name": str|null,                // first + last name if the text gives it (e.g. "Andreas Schjelderup")
  "age_in_text": int|null,              // only if the text states it
  "club": str|null,
  "nationality": str|null,              // country the player represents
+ "nationality_code": str|null,         // ISO 3166-1 alpha-2 of that country ("ES", "MA"); England "GB-ENG",
+                                       // Scotland "GB-SCT", Wales "GB-WLS"; null if unknown
  "position": str|null,                 // short: GK, CB, RB, LB, CM, DM, AM, RW, LW, ST
  "category": one of {categories},
  "competition": str|null,              // competition of the match/story (e.g. "UEFA Youth League", "Serie A")
  "opponent": str|null,                 // for a match performance
  "related_club": str|null,             // transfer: the club buying/interested; otherwise null
- "credit": str|null,                   // original data/news source named in the text (e.g. "CIES", "Opta",
-                                       // "Tuttosport", "@FabrizioRomano"); null if none is named
+ "credit": str|null,                   // organisation, outlet or journalist the text cites as the ORIGIN of the
+                                       // data or news (e.g. "CIES", "Opta", "Fabrizio Romano", "The Athletic").
+                                       // NEVER the account or user who posted/shared it; null if none is cited
  "quotes": [str],                      // player's quotes, translated to English if needed
- "facts": [str],                       // 2-6 short factual points IN ENGLISH, with the numbers from the text
- "stats": [[str, str]],                // ordered [label, value] pairs stated in the text, most notable first
- "card_stats": [{{"value": str, "label": str}}],
-                                       // 2-4 headline NUMBERS for a graphic (e.g. 21 GAMES, 18 GOALS,
-                                       // 83 MINUTES PER GOAL); value = short number only; most impressive LAST;
-                                       // empty if the text has fewer than 2 such numbers
+ "facts": [str],                       // 2-6 short factual points IN ENGLISH, with the numbers from the text;
+                                       // say whether each number is from one match or a season/period
+ "stats": [[str, str]],                // ordered [label, value] pairs stated in the text, most notable first;
+                                       // label says the scope when it is not the match (e.g. "Season goals")
+ "ranking": [{{"name": str, "nationality_code": str|null}}],
+                                       // only for a ranking of players: all entries in the source's order
+ "ranking_age_limit": int|null,        // only for a ranking: its age group (U23 → 23, U21 → 21)
  "newsworthiness": int                 // 1-10: how much followers of a wonderkid account would care
 }}
 Newsworthiness scale: 9-10 historic record, standout big-match performance with stats, major transfer (fee stated);
 7-8 award, notable stats ranking, first senior call-up, debut at a top club, concrete transfer interest;
 4-6 routine appearance, contract talk, generic praise; 1-3 press-conference previews, routine quotes, rumours
 without a named source."""
+
+FOOTBALL_WORDS = ("football", "soccer", "association football", "futebol", "futbol", "fútbol", "calcio")
+_PLATFORMS = re.compile(r"\b(bluesky|bsky|reddit|r/\w+|twitter|x\.com|instagram|tiktok|youtube)\b", re.I)
+
+
+def clean_credit(credit: str, item_source: str, text: str) -> str | None:
+    """Crédito válido: tem de ser citado no texto e não pode ser a conta ou a rede onde a notícia apareceu.
+
+    Args:
+        credit: Crédito proposto pelo LLM.
+        item_source: Fonte do item (ex.: "Bluesky @conta.bsky.social", "Reddit r/soccer", "BBC Sport").
+        text: Título e texto da notícia.
+
+    Returns:
+        O crédito, ou None se não for uma origem verificável dos dados.
+    """
+    name = credit.strip().strip("[]").strip()
+    bare = name.lstrip("@").lower()
+    if not bare or _PLATFORMS.search(name) or bare in item_source.lower():
+        return None
+    return name if bare in text.lower().replace("@", "") else None
+
+
+@dataclass(frozen=True)
+class RankedPlayer:
+    """Uma entrada de um ranking extraído da notícia."""
+
+    name: str
+    nationality_code: str | None = None
 
 
 _NULL_WORDS = {"null", "none", "unknown", "n/a", "na", "-"}
@@ -80,13 +122,16 @@ class StoryFacts:
         age_in_text: Idade indicada no texto, se existir.
         club: Clube.
         nationality: Nacionalidade.
+        nationality_code: Código ISO do país (bandeira); o da Wikidata substitui o do LLM.
         position: Posição.
         competition: Competição da história (ex.: "UEFA Youth League").
         opponent: Adversário (exibições).
         related_club: Clube comprador/interessado (transferências).
         credit: Fonte original dos dados/notícia citada no texto.
         quotes: Citações do jogador.
-        card_stats: Números para o cartão gráfico.
+        card_stats: Números para o cartão gráfico (vêm do tweet montado, ver Copywriter).
+        ranking: Entradas de um ranking (histórias de ranking).
+        ranking_age_limit: Escalão do ranking (U23 → 23).
         image_url: Imagem do artigo, se existir.
         verified_age: Idade confirmada pela Wikidata (preenchida depois).
         wikimedia_image: Foto livre da Wikimedia (preenchida depois).
@@ -104,6 +149,7 @@ class StoryFacts:
     full_name: str | None = None
     club: str | None = None
     nationality: str | None = None
+    nationality_code: str | None = None
     position: str | None = None
     competition: str | None = None
     opponent: str | None = None
@@ -111,6 +157,8 @@ class StoryFacts:
     credit: str | None = None
     quotes: list[str] = field(default_factory=list)
     card_stats: list[CardStat] = field(default_factory=list)
+    ranking: list[RankedPlayer] = field(default_factory=list)
+    ranking_age_limit: int | None = None
     image_url: str | None = None
     verified_age: int | None = None
     wikimedia_image: str | None = None
@@ -126,16 +174,18 @@ class StoryFacts:
 class StoryAnalyst:
     """Usa o LLM para escolher as notícias relevantes e extrair os factos."""
 
-    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40) -> None:
+    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 3) -> None:
         """Cria o analista.
 
         Args:
             llm: Cliente LLM.
             max_age: Idade máxima considerada sub-23.
             batch_size: Número de títulos por pedido de triagem.
+            max_event_age_days: Dias máximos entre o acontecimento e a publicação (notícias atuais).
         """
         self.llm = llm
         self.max_age = max_age
+        self.max_event_age = timedelta(days=max_event_age_days)
         self.batch_size = batch_size
 
     def prefilter(self, items: list[NewsItem]) -> list[NewsItem]:
@@ -161,26 +211,34 @@ class StoryAnalyst:
         log.info("Triagem: %d de %d notícias selecionadas", len(selected), len(items))
         return selected
 
-    def extract(self, item: NewsItem, article_text: str, image_url: str | None) -> StoryFacts | None:
-        """Extrai os factos de uma notícia.
+    def extract(self, item: NewsItem, article_text: str, image_url: str | None,
+                now: datetime | None = None) -> StoryFacts | None:
+        """Extrai os factos de uma notícia e rejeita as que não são de futebol ou não são atuais.
 
         Args:
             item: Notícia.
             article_text: Texto do artigo (pode ser vazio; usa-se então o resumo).
             image_url: Imagem do artigo, se houver.
+            now: Momento de referência (por omissão, agora).
 
         Returns:
-            StoryFacts, ou None se não for uma história sobre um jogador jovem.
+            StoryFacts, ou None se não for uma história atual de futebol sobre um jogador jovem.
         """
-        system = EXTRACT_SYSTEM.format(max_age=self.max_age, categories=list(CATEGORIES))
+        today = (now or datetime.now().astimezone()).date()
+        system = EXTRACT_SYSTEM.format(max_age=self.max_age, categories=list(CATEGORIES), today=today.isoformat())
         body = article_text or item.summary
-        user = f"TITLE: {item.title}\nSOURCE: {item.source}\n\nTEXT:\n{body}"
+        user = f"TITLE: {item.title}\nSOURCE: {item.source}\nPUBLISHED: {item.published or 'unknown'}\n\nTEXT:\n{body}"
         data = self.llm.json(system, user)
         name = _text(data.get("player_name"))
         if not data.get("is_young_player_story") or not name:
             return None
+        reason = self.rejection(data, item, today)
+        if reason:
+            log.info("Rejeitado %s (%s): %s", name, item.source, reason)
+            return None
         category = data.get("category") if data.get("category") in CATEGORIES else "news"
         age = data.get("age_in_text")
+        credit = _text(data.get("credit"))
         return StoryFacts(
             item=item,
             player_name=name,
@@ -192,15 +250,39 @@ class StoryAnalyst:
             full_name=_text(data.get("full_name")) or None,
             club=_text(data.get("club")) or None,
             nationality=_text(data.get("nationality")) or None,
+            nationality_code=_text(data.get("nationality_code")).upper() or None,
             position=_text(data.get("position")) or None,
             competition=_text(data.get("competition")) or None,
             opponent=_text(data.get("opponent")) or None,
             related_club=_text(data.get("related_club")) or None,
-            credit=_text(data.get("credit")) or None,
+            credit=clean_credit(credit, item.source, f"{item.title}\n{body}") if credit else None,
             quotes=[str(q) for q in data.get("quotes") or []][:3],
-            card_stats=self._card_stats(data.get("card_stats")),
+            ranking=self._ranking(data.get("ranking")),
+            ranking_age_limit=data.get("ranking_age_limit") if isinstance(data.get("ranking_age_limit"), int) else None,
             image_url=image_url,
         )
+
+    def rejection(self, data: dict, item: NewsItem, today: date) -> str | None:
+        """Motivo para rejeitar a história (outro desporto, acontecimento antigo), ou None se é atual e de futebol.
+
+        Args:
+            data: Resposta do LLM.
+            item: Notícia (a data de publicação é a referência; sem ela, hoje).
+            today: Data de hoje.
+        """
+        sport = _text(data.get("sport")).lower()
+        if sport not in FOOTBALL_WORDS:
+            return f"não é futebol ({sport or 'desporto desconhecido'})"
+        if data.get("is_current") is False:
+            return "não é atual (fala de acontecimentos passados)"
+        try:
+            event = date.fromisoformat(_text(data.get("event_date"))[:10])
+        except ValueError:
+            return None
+        reference = item.published.date() if item.published else today
+        if event < reference - self.max_event_age:
+            return f"acontecimento de {event.isoformat()}, antigo em relação a {reference.isoformat()}"
+        return None
 
     @staticmethod
     def _pairs(raw: object) -> list[tuple[str, str]]:
@@ -212,13 +294,11 @@ class StoryAnalyst:
         return []
 
     @staticmethod
-    def _card_stats(raw: object) -> list[CardStat]:
-        """Valida os números do cartão: valores curtos que contenham pelo menos um dígito."""
-        result = []
+    def _ranking(raw: object) -> list[RankedPlayer]:
+        """Entradas do ranking com nome, pela ordem da fonte."""
+        entries = []
         for entry in raw if isinstance(raw, list) else []:
-            if not isinstance(entry, dict):
-                continue
-            value, label = str(entry.get("value", "")).strip(), str(entry.get("label", "")).strip()
-            if value and label and len(value) <= 6 and any(ch.isdigit() for ch in value):
-                result.append(CardStat(value=value, label=label))
-        return result[:4]
+            if isinstance(entry, dict) and _text(entry.get("name")):
+                code = _text(entry.get("nationality_code")).upper() or None
+                entries.append(RankedPlayer(_text(entry["name"]), code))
+        return entries

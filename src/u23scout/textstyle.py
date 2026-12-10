@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 
 # Primeiro carácter de cada bloco nos "Mathematical Alphanumeric Symbols" do Unicode.
 _BOLD_BASES = {
@@ -15,7 +16,9 @@ _BOLD_MARK = re.compile(r"\*\*(.+?)\*\*", re.DOTALL)
 def to_unicode_bold(text: str, style: str = "sans") -> str:
     """Converte letras A-Z, a-z e dígitos para negrito Unicode.
 
-    Letras acentuadas (Ò, É, Ñ) e outros símbolos ficam como estão: não existem em negrito no Unicode.
+    Letras acentuadas (Ò, É, Ñ) são decompostas em letra + acento (NFD): a letra fica a negrito e o acento
+    combinante mantém-se por cima ("RAMÓN" → "𝐑𝐀𝐌𝐎́𝐍"), como nos posts da conta. Letras sem decomposição
+    (ø, ł, ß) e outros símbolos ficam como estão.
 
     Args:
         text: Texto a converter.
@@ -23,7 +26,7 @@ def to_unicode_bold(text: str, style: str = "sans") -> str:
     """
     upper, lower, digit = _BOLD_BASES[style]
     out = []
-    for ch in text:
+    for ch in unicodedata.normalize("NFD", text):
         if "A" <= ch <= "Z":
             out.append(chr(upper + ord(ch) - ord("A")))
         elif "a" <= ch <= "z":
@@ -45,23 +48,6 @@ def render_bold_markers(text: str, style: str = "sans") -> str:
     if style == "none":
         return _BOLD_MARK.sub(r"\1", text)
     return _BOLD_MARK.sub(lambda m: to_unicode_bold(m.group(1), style), text)
-
-
-def bold_age_bracket(text: str, age: int | None) -> str:
-    """Põe dentro do negrito o parêntese da idade que vem logo a seguir a um nome a negrito.
-
-    "**NAME** (19)" → "**NAME (19)**" e "**NAME** (19, CB)" → "**NAME (19, CB)**", como na conta.
-    Só mexe no parêntese que começa pela idade do jogador, para não apanhar contagens de estatísticas
-    ("**MOST CHANCES CREATED** (6)"). Texto já certo ou sem idade fica igual.
-
-    Args:
-        text: Rascunho com marcadores **.
-        age: Idade do jogador enviada ao LLM, ou None.
-    """
-    if age is None:
-        return text
-    pattern = re.compile(r"\*\*([^*\n]+?)\*\*([ \t]*)\((" + re.escape(str(age)) + r"(?:\s*,\s*[^()*\n]{1,20})?)\)")
-    return pattern.sub(lambda m: f"**{m.group(1)}{m.group(2)}({m.group(3)})**", text)
 
 
 def x_length(text: str) -> int:

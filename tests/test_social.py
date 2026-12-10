@@ -248,7 +248,7 @@ class RecordingAnalyst:
     def prefilter(self, items):
         return items
 
-    def extract(self, item, text, image_url):
+    def extract(self, item, text, image_url, now=None):
         self.calls.append((item.source, text, image_url))
         return None
 

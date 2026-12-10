@@ -10,12 +10,11 @@ import pytest
 from PIL import Image
 
 from u23scout.analyst import StoryAnalyst, StoryFacts
-from u23scout.copywriter import Copywriter, StyleProfile
 from u23scout.graphics import CardStat, StatCardRenderer, crest_tile, to_jpeg
 from u23scout.media import MediaBuilder
 from u23scout.notifier import ConsoleNotifier, Notification, TelegramNotifier
 from u23scout.sources import NewsItem
-from u23scout.textstyle import bold_age_bracket, render_bold_markers, to_unicode_bold, x_length
+from u23scout.textstyle import render_bold_markers, to_unicode_bold, x_length
 
 
 def jpeg(size=(800, 600), colour=(200, 30, 30), mode="RGB", fmt="JPEG") -> bytes:
@@ -33,9 +32,11 @@ def make_story(category="performance", card=2, related=None, image="https://a/1.
 
 # ---------- negrito / tamanho ----------
 
-def test_unicode_bold_keeps_accents_and_symbols():
+def test_unicode_bold_keeps_accents_on_bold_letters_and_symbols():
     assert to_unicode_bold("GRUDA 22") == "𝗚𝗥𝗨𝗗𝗔 𝟮𝟮"
-    assert to_unicode_bold("NICOLÒ", "serif") == "𝐍𝐈𝐂𝐎𝐋Ò"
+    assert to_unicode_bold("NICOLÒ", "serif") == "𝐍𝐈𝐂𝐎𝐋𝐎\u0300"   # como nos posts: 𝐍𝐈𝐂𝐎𝐋𝐎̀
+    assert to_unicode_bold("RAMÓN (21, CB)", "serif") == "𝐑𝐀𝐌𝐎\u0301𝐍 (𝟐𝟏, 𝐂𝐁)"
+    assert to_unicode_bold("ØDEGAARD ß") == "Ø𝗗𝗘𝗚𝗔𝗔𝗥𝗗 ß"  # sem decomposição: ficam como estão
 
 
 @pytest.mark.parametrize(("style", "expected"), [("sans", "𝗠𝗕𝗔𝗬𝗘 (18)"), ("none", "MBAYE (18)")])
@@ -154,111 +155,6 @@ def test_console_writes_previews(tmp_path, capsys):
 
 # ---------- analista e redator ----------
 
-def test_analyst_normalises_stats_and_card_numbers():
+def test_analyst_normalises_stats():
     assert StoryAnalyst._pairs({"Goals": 2}) == [("Goals", "2")]
     assert StoryAnalyst._pairs([["Goals", "2"], ["bad"]]) == [("Goals", "2")]
-    cards = StoryAnalyst._card_stats([{"value": "18", "label": "GOALS"}, {"value": "many", "label": "X"},
-                                      {"value": "1234567", "label": "Y"}, "junk"])
-    assert cards == [CardStat("18", "GOALS")]
-
-
-class ScriptedLLM:
-    def __init__(self, answers):
-        self.answers = list(answers)
-        self.prompts = []
-
-    def json(self, system, user, temperature=0.2):
-        self.prompts.append((system, user))
-        return {"copy": self.answers.pop(0)}
-
-
-def test_copywriter_applies_bold_and_retries_when_too_long():
-    llm = ScriptedLLM(["x" * 50, "🇩🇪💥 **GRUDA** (22)"])
-    story = make_story()
-    story.verified_age = 22
-    result = Copywriter(llm, StyleProfile(["ex"], "guide"), "en", max_chars=40).write(story)
-    assert result.text == "🇩🇪💥 𝗚𝗥𝗨𝗗𝗔 (𝟮𝟮)" and result.warnings == []  # a idade também a negrito
-    assert len(llm.prompts) == 2 and "Too long" in llm.prompts[1][1]
-
-
-def test_copywriter_flags_invented_numbers():
-    story = make_story()
-    story.stats = [("Votes", "24,24%")]
-    llm = ScriptedLLM(["**KID** 24.24% ✅ 1-0 vs Team", "**KID** 24.24% ✅ 1-0 vs Team"])
-    result = Copywriter(llm, StyleProfile([], ""), "en", max_chars=600).write(story)
-    assert "Numbers not in the facts: 0, 1" in llm.prompts[1][1]
-    assert result.warnings and "0, 1" in result.warnings[0]
-
-
-def test_copywriter_accepts_numbers_from_facts():
-    story = make_story()
-    story.facts = ["2 assists vs Farense"]
-    llm = ScriptedLLM(["**KID** • 2 ASSISTS"])
-    assert Copywriter(llm, StyleProfile([], ""), "en", max_chars=600).write(story).warnings == []
-    assert len(llm.prompts) == 1
-
-
-def test_copywriter_payload_hides_unknown_age():
-    story = make_story()
-    assert Copywriter.facts_payload(story)["age"] is None
-    story.verified_age = 19
-    assert Copywriter.facts_payload(story)["age"] == 19
-
-
-@pytest.mark.parametrize(("text", "credit", "expected"), [
-    ("🇳🇬😳 **X** (19) record!\n\n📸 @VanguardNews\n\nUNREAL. 🥶", "Vanguard News",
-     "🇳🇬😳 **X** (19) record!\n\n[Vanguard News]\n\nUNREAL. 🥶"),
-    ("Line one\n• 2 GOALS", "CIES", "Line one\n• 2 GOALS\n\n[CIES]"),
-    ("Line\n\n[@fake]\n\nMAGICIAN 🪄", None, "Line\n\nMAGICIAN 🪄"),
-    ("A.\u200b\n\u00a0\n\n\nB", None, "A.\n\nB"),
-])
-def test_apply_credit(text, credit, expected):
-    from u23scout.copywriter import apply_credit
-    assert apply_credit(text, credit) == expected
-
-
-
-@pytest.mark.parametrize(("draft", "facts", "expected"), [
-    ("• MOST SHOTS (3)", '{"facts": ["MOST CHANCES CREATED in the match (5)"]}', ["MOST SHOTS"]),
-    ("• **MOST CHANCES CREATED** (5)", '{"facts": ["MOST CHANCES CREATED in the match (5)"]}', []),
-    ("The YOUNGEST scorer ever", '{"headline": "Kid becomes youngest scorer"}', []),
-    ("FIRST player to do it", '{"facts": ["2 goals"]}', ["FIRST"]),
-    ("UNREAL PERFORMANCE 🥶", '{"facts": []}', []),
-])
-def test_unsupported_claims(draft, facts, expected):
-    from u23scout.copywriter import unsupported_claims
-    assert unsupported_claims(draft, facts) == expected
-
-
-def test_copywriter_retries_on_invented_superlative():
-    story = make_story()
-    story.facts = ["3 shots", "MOST CHANCES CREATED in the match (5)"]
-    llm = ScriptedLLM(["**KID** • MOST SHOTS (3)", "**KID** • 3 SHOTS • MOST CHANCES CREATED (5)"])
-    result = Copywriter(llm, StyleProfile([], ""), "en", max_chars=600).write(story)
-    assert "MOST SHOTS" in llm.prompts[1][1] and result.warnings == []
-
-
-@pytest.mark.parametrize(("draft", "age", "expected"), [
-    ("🇩🇪💥 **BRAJAN GRUDA** (22) vs Man United:", 22, "🇩🇪💥 **BRAJAN GRUDA (22)** vs Man United:"),
-    ("🏴📊 **TREY NYONI** (19, CM) vs Premier League", 19, "🏴📊 **TREY NYONI (19, CM)** vs Premier League"),
-    ("🇪🇸🚨 **IÑIGO PÉREZ**(38)'s Villarreal", 38, "🇪🇸🚨 **IÑIGO PÉREZ(38)**'s Villarreal"),
-    ("for **GUSTAVO VARELA** (21).", 21, "for **GUSTAVO VARELA (21)**."),
-    ("**KID (19)** already right", 19, "**KID (19)** already right"),
-    # contagens de estatísticas e outros números não são a idade: ficam iguais
-    ("**KID** (19) • **MOST CHANCES CREATED** (6)", 19, "**KID (19)** • **MOST CHANCES CREATED** (6)"),
-    ("**MOST TOUCHES** (19)", None, "**MOST TOUCHES** (19)"),
-    ("**KID** (190 mins)", 19, "**KID** (190 mins)"),
-    ("**KID**\n(19)", 19, "**KID**\n(19)"),
-])
-def test_bold_age_bracket(draft, age, expected):
-    assert bold_age_bracket(draft, age) == expected
-
-
-def test_copywriter_bolds_age_even_when_llm_leaves_it_out():
-    """Regressão: o LLM seguia o guia antigo ("**NAME** (age)") e a idade saía sem negrito."""
-    story = make_story()
-    story.verified_age = 19
-    story.facts = ["2 goals"]
-    llm = ScriptedLLM(["🇪🇸💥 **KID** (19, ST) vs Team:\n• 2 GOALS"])
-    text = Copywriter(llm, StyleProfile([], ""), "en", max_chars=600).write(story).text
-    assert text.startswith("🇪🇸💥 𝗞𝗜𝗗 (𝟭𝟵, 𝗦𝗧) vs")

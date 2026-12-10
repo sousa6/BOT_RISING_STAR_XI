@@ -155,7 +155,7 @@ class FakeAnalyst:
         self.prefiltered = items
         return [i for i in items if i.link in self.stories]
 
-    def extract(self, it, text, image):
+    def extract(self, it, text, image, now=None):
         found = self.stories[it.link]
         found.image_url = image
         return found

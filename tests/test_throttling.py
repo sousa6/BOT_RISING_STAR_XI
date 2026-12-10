@@ -244,7 +244,8 @@ class Recorder(Notifier):
 
 class Copy:
     def write(self, story):
-        return type("R", (), {"text": f"COPY {story.player_name}", "warnings": []})()
+        from u23scout.copywriter import CopyResult
+        return CopyResult(f"COPY {story.player_name}")
 
 
 class Media:

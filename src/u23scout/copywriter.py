@@ -3,37 +3,43 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
 from .analyst import StoryFacts
+from .flags import flag_emoji
+from .graphics import CardStat
 from .llm import LLMClient
-from .textstyle import bold_age_bracket, render_bold_markers, x_length
+from .posts import FormatError, Post, PostContext, PostFormat, RankEntry, allowed_formats, mentions_name
+from .textstyle import render_bold_markers, x_length
 
-COPY_SYSTEM = """You write posts for a football X account with {followers} followers about young players.
-Write ONE post in {language}, at most {max_chars} characters, in EXACTLY the style of the example posts:
-same structure, line breaks, emoji usage, capitalisation, bullets, credit line and closer.
+log = logging.getLogger(__name__)
 
-STYLE GUIDE:
+COPY_SYSTEM = """You prepare posts for a football X account ({followers} followers) about young players, in {language}.
+You do NOT write the whole post. Choose ONE format below and fill ITS fields; the code builds the post and adds
+the flag, the player's name, age and position, the opponent and the numbered ranking list.
+
+FORMATS YOU MAY USE FOR THIS STORY:
+{formats}
+
+RULES:
+- Every number, result and claim must come from the facts. Few facts → fewer lines; never pad or generalise.
+- Superlatives (FIRST, YOUNGEST, FASTEST, RECORD, MOST …) only when the facts say exactly that.
+- Never write the player's name, age, nationality flag or the opponent yourself; put {{player}} where the format
+  asks for the name.
+- CAPS on 1-3 key words for emphasis; **bold** only the headline figure or phrase.
+- Everything in {language}: translate quotes and facts that come in other languages.
+- No credit/source lines, no links, no hashtags.
+
+ACCOUNT TONE (word choice and closers; the structure comes from the formats):
 {guide}
 
-EXAMPLE POSTS (style reference only, never reuse their facts). **text** marks bold:
+REAL POSTS FROM THE ACCOUNT (tone reference only, never reuse their facts):
 {examples}
 
-HARD RULES:
-- Every number, score line, bullet, ranking line and result line must come from the facts. With few facts, write a
-  SHORTER post: never fill a template with placeholders or generic items (e.g. "vs Team").
-- Everything in {language}: translate quotes and facts that come in other languages.
-- Bold (**...**) ONLY the player's name and at most one headline figure or phrase. Never bold whole sentences or quotes.
-- Name format: **NAME IN CAPS (age)** or **NAME IN CAPS (age, POSITION)** when the position is known: the bracket
-  is bold too. If "age" is null, no bracket.
-- Mention the player only once by name.
-- Flag emoji only for the given "nationality"; if it is null, start with the topic emoji alone.
-- Do NOT write any credit/source line (no [..], no 📸, no @handles): it is added automatically.
-- Closer: one word/short phrase in CAPS + one emoji, in the spirit of the examples; skip it for minor news.
-- No links, no hashtags.
-Reply with JSON: {{"copy": "<post>"}}"""
+Reply with JSON: {{"format": "<format key>", "fields": {{...}}}}"""
 
 TWEET_SEPARATOR = "---"
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
@@ -92,12 +98,16 @@ class CopyResult:
     """Copy gerado e avisos para quem vai publicar.
 
     Attributes:
-        text: Texto final (com negrito Unicode).
+        text: Texto final (com negrito Unicode); vazio se não foi possível montar um tweet válido.
         warnings: Problemas que não foi possível corrigir (ex.: números que não estão na notícia).
+        format: Tipo de tweet escolhido.
+        card: Números do cartão gráfico, tirados do próprio tweet.
     """
 
     text: str
     warnings: list[str] = field(default_factory=list)
+    format: str = ""
+    card: list[CardStat] = field(default_factory=list)
 
 
 class StyleProfile:
@@ -151,61 +161,91 @@ class Copywriter:
         self.followers = followers
 
     def write(self, story: StoryFacts) -> CopyResult:
-        """Gera o copy para uma história.
+        """Gera o tweet de uma história.
 
-        Valida o rascunho e, se houver problemas, pede uma correção (no máximo uma vez):
-        tamanho acima do limite (contado como no X) ou números que não estão nos factos.
+        O LLM escolhe o tipo e preenche os campos; o código monta o tweet e valida-o (campos do tipo, números e
+        superlativos que não estão nos factos, nome repetido, tamanho como no X). Com problemas, pede uma
+        correção (uma vez). Se mesmo assim não houver um tweet montável, devolve texto vazio e a história
+        não é enviada; problemas só de factos seguem como avisos.
 
         Args:
             story: Factos verificados.
+        """
+        facts = self.facts_payload(story)
+        formats = allowed_formats(facts)
+        context = self.context(story)
+        system = self._system_prompt(formats)
+        user = json.dumps(facts, ensure_ascii=False)
+        answer = self.llm.json(system, user, temperature=0.7)
+        post, problems = self._build(answer, formats, context, facts, story.credit)
+        if problems:
+            retry = (f"{user}\n\nYour previous answer:\n{json.dumps(answer, ensure_ascii=False)}\n\n"
+                     "Problems to fix:\n- " + "\n- ".join(problems))
+            answer = self.llm.json(system, retry, temperature=0.7)
+            post, problems = self._build(answer, formats, context, facts, story.credit)
+        if post is None:
+            log.warning("Sem tweet válido para %s: %s", story.player_name, "; ".join(problems))
+            return CopyResult(text="", warnings=[f"⚠️ {p}" for p in problems])
+        final = render_bold_markers(apply_credit(post.text, story.credit), self.bold_style)
+        return CopyResult(text=final, warnings=[f"⚠️ {p}" for p in problems], format=post.format, card=post.card)
+
+    def _build(self, answer: dict, formats: list[PostFormat], context: PostContext, facts: dict,
+               credit: str | None) -> tuple[Post | None, list[str]]:
+        """Monta e valida o tweet a partir da resposta do LLM.
 
         Returns:
-            Copy final e avisos que tenham ficado por resolver.
+            (tweet ou None se não foi possível montá-lo, problemas encontrados).
         """
-        system = self._system_prompt()
-        payload = self.facts_payload(story)
-        user = json.dumps(payload, ensure_ascii=False)
-        draft = bold_age_bracket(self._ask(system, user), payload.get("age"))
-        problems = self.problems(draft, payload)
-        if problems:
-            draft = bold_age_bracket(self._ask(system, user + "\n\nFix your previous draft:\n" + draft
-                                               + "\n\nProblems:\n- " + "\n- ".join(problems)), payload.get("age"))
-            problems = self.problems(draft, payload)
-        warnings = [f"⚠️ {p}" for p in problems]
-        final = apply_credit(render_bold_markers(draft, self.bold_style), story.credit)
-        return CopyResult(text=final, warnings=warnings)
+        by_key = {f.key: f for f in formats}
+        chosen = by_key.get(str(answer.get("format", "")))
+        if not chosen:
+            return None, [f'Unknown or unavailable format "{answer.get("format")}": choose one of {list(by_key)}.']
+        fields = answer.get("fields") if isinstance(answer.get("fields"), dict) else {}
+        try:
+            post = chosen.render(fields, context)
+        except FormatError as exc:
+            return None, [str(exc)]
+        problems = self.problems(post.written, facts)
+        if mentions_name(post.written, context.name):
+            problems.append("Do not write the player's name: use {player} once and only where the format asks.")
+        length = x_length(render_bold_markers(apply_credit(post.text, credit), self.bold_style))
+        if length > self.max_chars:
+            problems.append(f"Too long ({length} > {self.max_chars}): drop the least important lines.")
+        return post, problems
 
-    def problems(self, draft: str, payload: dict) -> list[str]:
-        """Lista os problemas verificáveis de um rascunho.
+    def problems(self, written: str, facts: dict) -> list[str]:
+        """Problemas de factos no texto escrito pelo LLM: superlativos e números que não estão nos factos.
 
         Args:
-            draft: Rascunho com marcadores **.
-            payload: Factos enviados ao LLM.
+            written: Texto escrito pelo LLM (sem o nome, a idade e o resto que o código põe).
+            facts: Factos enviados ao LLM.
         """
         found = []
-        length = x_length(render_bold_markers(draft, self.bold_style))
-        if length > self.max_chars:
-            found.append(f"Too long ({length} > {self.max_chars}): drop the least important lines.")
-        facts_text = json.dumps(payload, ensure_ascii=False)
-        claims = unsupported_claims(draft, facts_text)
+        facts_text = json.dumps(facts, ensure_ascii=False)
+        claims = unsupported_claims(written, facts_text)
         if claims:
             found.append(f"Claims not supported by the facts: {', '.join(claims)}. Remove them; use only "
                          "superlatives that appear in the facts.")
-        unsupported = sorted(numbers_in(draft) - numbers_in(facts_text))
+        unsupported = sorted(numbers_in(written) - numbers_in(facts_text))
         if unsupported:
             found.append(f"Numbers not in the facts: {', '.join(unsupported)}. Remove them or the lines using them.")
         return found
 
-    def _ask(self, system: str, user: str) -> str:
-        """Pede o copy ao LLM."""
-        return str(self.llm.json(system, user, temperature=0.7).get("copy", "")).strip()
-
-    def _system_prompt(self) -> str:
-        """Monta as instruções com o guia e os exemplos."""
+    def _system_prompt(self, formats: list[PostFormat]) -> str:
+        """Monta as instruções com os tipos possíveis, o guia e os exemplos."""
         examples = "\n\n".join(f"[{n}]\n{ex}" for n, ex in enumerate(self.style.examples, 1)) or "(none yet)"
         return COPY_SYSTEM.format(
-            followers=self.followers, language=self.language, max_chars=self.max_chars,
-            guide=self.style.guide or "(none)", examples=examples,
+            followers=self.followers, language=self.language, guide=self.style.guide or "(none)",
+            examples=examples, formats="\n\n".join(f.describe() for f in formats),
+        )
+
+    @staticmethod
+    def context(story: StoryFacts) -> PostContext:
+        """O que o código põe no tweet: bandeira, nome, idade, posição, adversário, citações e ranking."""
+        return PostContext(
+            name=story.full_name or story.player_name, age=story.best_age, position=story.position,
+            flag=flag_emoji(story.nationality_code), opponent=story.opponent, quotes=tuple(story.quotes),
+            ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code)) for e in story.ranking),
         )
 
     @staticmethod
@@ -220,6 +260,7 @@ class Copywriter:
         return {
             "player": story.full_name or story.player_name,
             "age": age,
+            "ranking": [e.name for e in story.ranking],
             "position": story.position,
             "nationality": story.nationality,
             "club": story.club,

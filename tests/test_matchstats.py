@@ -119,8 +119,7 @@ def test_story_from_performance():
     assert story.competition == "UEFA Youth League" and story.opponent == "Ajax U19"
     assert "Final score: Benfica U19 2-1 Ajax U19" in story.facts
     assert "MOST CHANCES CREATED in the match (4)" in story.facts
-    assert [c.label for c in story.card_stats] == ["GOAL", "ASSIST", "CHANCES CREATED", "MATCH RATING"]
-    assert story.card_stats[-1].value == "8.4"
+    assert story.card_stats == []  # o cartão vem do tweet montado (Copywriter), não da fábrica
 
 
 # ---------- calendário, verificações e orçamento ----------

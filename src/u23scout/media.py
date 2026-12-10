@@ -1,6 +1,6 @@
 """Escolha e preparação das imagens de cada história, seguindo os formatos usados pela conta:
 
-- exibição/estatística com números → cartão de estatísticas + foto do jogador
+- tweet com 2+ números (exibição, época, recorde) → cartão com esses números + foto do jogador
 - transferência com clube comprador → foto do jogador + emblema do clube
 - restantes → foto do jogador (e uma segunda foto alternativa, se houver)
 """
@@ -19,7 +19,6 @@ from .players import ClubLookup
 log = logging.getLogger(__name__)
 
 MAX_IMAGE_BYTES = 12 * 1024 * 1024
-CARD_CATEGORIES = {"performance", "stats", "record", "award"}
 
 
 class MediaBuilder:
@@ -54,7 +53,7 @@ class MediaBuilder:
             crest = self._crest(story.related_club)
             if crest:
                 return [main, crest]
-        if self.stat_cards and main and story.category in CARD_CATEGORIES and len(story.card_stats) >= 2:
+        if self.stat_cards and main and len(story.card_stats) >= 2:
             try:
                 return [self.renderer.render(main, story.card_stats), main]
             except ValueError as exc:

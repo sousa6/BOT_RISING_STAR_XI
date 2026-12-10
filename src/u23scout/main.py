@@ -66,7 +66,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     player_cache.prune(today)
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
-        analyst=StoryAnalyst(llm, settings.max_age),
+        analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days),
         fetcher=ArticleFetcher(session),
         verifier=AgeVerifier(PlayerLookup(session, cache=player_cache, today=today), settings.max_age),
         copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,

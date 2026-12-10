@@ -14,11 +14,33 @@ transferências, convocatórias, estreias…) e envia para o **Telegram**:
 | Transferência com clube interessado | Foto do jogador + **emblema do clube** num quadrado branco |
 | Restantes | Foto da Wikimedia (limpa, licença livre) + foto do artigo como alternativa, quando há as duas |
 
-### Copy
-- `**negrito**` é convertido em letras Unicode a negrito (𝗚𝗥𝗨𝗗𝗔), como na conta (`bold_style` no config).
-- Bandeira + emoji de tema, **NOME** (idade), palavras-chave em CAPS, listas `•`/`◉`/`✅`, crédito `[Fonte]`
-  e remate final (UNREAL. 🥶, MAGICIAN 🪄…). O guia completo está em `style/guide.md`.
-- O tamanho é contado como o X conta (emoji e negrito valem 2); se passar do limite, o texto é encurtado.
+### Copy: tipos de tweet
+O LLM **escolhe o tipo** e **preenche só os campos** desse tipo; o **código monta o tweet** (`src/u23scout/posts.py`)
+e põe sempre a bandeira, o **NOME (idade, posição)** a negrito, o adversário e a numeração dos rankings.
+
+| Tipo | Quando | Forma |
+|---|---|---|
+| `match` | exibição num jogo, com 3+ números desse jogo | `🇪🇸💥 NOME (21, CB) vs Adversário:` + conquistas em CAPS + estatísticas + remate |
+| `season` | totais de um período | `2 STARTS.` / `4 GOALS.` … + `NOME (20) 🇲🇦🔥` |
+| `quote` | declarações do jogador | citações (só as que estão na notícia) + `🇩🇪🗣️ NOME (22)` |
+| `highlight` | um número/recorde que impressiona (CIES, rácios) | frase com o número a negrito + linhas que começam por números + remate opcional |
+| `transfer` | interesse, proposta, contrato | uma frase factual (valor a negrito) |
+| `news` | estreia, convocatória, prémio, lesão | uma frase curta |
+| `ranking` | ranking de jovens de uma fonte de dados | frase de abertura + `1️⃣ Nome 🇭🇷` … até 🔟 |
+
+- Cada tipo valida os campos (ex.: num `match` cada estatística tem um número e um rótulo curto, não uma frase).
+  Números e superlativos têm de estar nos factos. Se o LLM falhar, recebe os problemas e corrige uma vez;
+  se mesmo assim não houver um tweet válido, a notícia não é enviada.
+- **Bandeiras**: do código ISO do país na Wikidata (Inglaterra/Escócia/País de Gales incluídos) ou, sem Wikidata,
+  do código que o LLM leu. Sem código válido, não há bandeira (nunca uma inventada).
+- **Crédito** `[Fonte]`: só a origem dos dados citada no texto (CIES, Opta, um jornalista), nunca a conta ou a
+  rede social onde apareceu.
+- **Atualidade**: rejeita outros desportos e notícias sobre acontecimentos com mais de `max_event_age_days`
+  dias (por omissão 3) em relação à publicação, ou que o LLM considere retrospetivas.
+- **Cartão gráfico**: só com números que estão no próprio tweet.
+- `**negrito**` → letras Unicode a negrito (𝗚𝗥𝗨𝗗𝗔); letras acentuadas ficam a negrito com o acento (𝐑𝐀𝐌𝐎́𝐍).
+- O tamanho é contado como o X conta (emoji e negrito valem 2). O tom e os remates estão em `style/guide.md`;
+  `style/tweets.txt` tem posts reais como referência de tom.
 
 Corre no **GitHub Actions** de 10 em 10 minutos, acordado por um serviço externo (cron-job.org), porque o
 agendamento do próprio GitHub atrasa ou salta corridas. Também pode correr num VPS: ver `deploy/`.
@@ -139,7 +161,9 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
 ## Limites conhecidos
 - Não são gerados: cartões de nota estilo app de resultados (ex.: "8,5 ★") nem tabelas de ranking (CIES, etc.).
   São imagens de terceiros: o link da notícia segue nos detalhes para as ires buscar.
-- Letras acentuadas (Ò, É, Ñ) não existem em negrito Unicode: ficam normais dentro do nome a negrito.
+- Letras sem decomposição Unicode (ø, ł, ß) ficam sem negrito dentro do nome.
+- O código não distingue sozinho números de um jogo de números da época: depende do LLM respeitar a
+  regra de cada tipo (e dos rótulos que a extração dá a cada estatística).
 - Os emblemas vêm da Wikipedia e são marcas registadas dos clubes.
 - **Fotos do artigo têm direitos de autor** (agências como Getty/Reuters). Para publicar sem risco, põe
   `photo_preference: [wikimedia, article]` ou usa a foto só como referência.
