@@ -10,6 +10,8 @@ A idade e a nacionalidade dos jogadores vêm depois da Wikidata (sem gastar pedi
 from __future__ import annotations
 
 import logging
+import time
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 
@@ -34,6 +36,10 @@ class ApiFootballError(RuntimeError):
 
 class BudgetExhausted(RuntimeError):
     """O orçamento diário de pedidos acabou."""
+
+
+class RateLimited(RuntimeError):
+    """A API pediu para abrandar (429: o plano grátis também limita os pedidos por minuto)."""
 
 
 class RequestBudget:
@@ -77,37 +83,57 @@ class RequestBudget:
 class ApiFootballClient:
     """Cliente mínimo da API-Football v3 com controlo de orçamento."""
 
-    def __init__(self, key: str, session: requests.Session, budget: RequestBudget) -> None:
+    def __init__(self, key: str, session: requests.Session, budget: RequestBudget, min_interval: float = 0.0,
+                 clock: Callable[[], float] = time.monotonic, sleep: Callable[[float], None] = time.sleep) -> None:
         """Cria o cliente.
 
         Args:
             key: Chave da API (dashboard.api-football.com).
             session: Sessão HTTP partilhada.
             budget: Contador diário de pedidos.
+            min_interval: Segundos mínimos entre pedidos (o plano grátis aceita ~10 por minuto).
+            clock: Relógio monotónico (substituível nos testes).
+            sleep: Função de espera (substituível nos testes).
         """
         self.key = key
         self.session = session
         self.budget = budget
+        self.min_interval = min_interval
+        self.clock = clock
+        self.sleep = sleep
+        self._last: float | None = None
 
     def get(self, path: str, params: dict) -> list[dict]:
         """Faz um pedido e devolve o campo "response".
 
         Raises:
             BudgetExhausted: se o orçamento do dia acabou (nenhum pedido é feito).
+            RateLimited: se a API recusou por excesso de pedidos por minuto.
             ApiFootballError: se a API devolver erros.
             requests.RequestException: em falhas de rede.
         """
         if not self.budget.available():
             raise BudgetExhausted(f"Orçamento diário esgotado ({self.budget.used} pedidos)")
+        self._pace()
         response = self.session.get(f"{BASE_URL}{path}", params=params, timeout=DEFAULT_TIMEOUT,
                                     headers={"x-apisports-key": self.key})
         remaining = response.headers.get("x-ratelimit-requests-remaining", "")
         self.budget.consume(int(remaining) if remaining.isdigit() else None)
+        if response.status_code == 429:
+            raise RateLimited("API-Football: demasiados pedidos por minuto")
         response.raise_for_status()
         data = response.json()
         if data.get("errors"):
             raise ApiFootballError(str(data["errors"]))
         return data.get("response") or []
+
+    def _pace(self) -> None:
+        """Espera o necessário para que entre dois pedidos passem pelo menos min_interval segundos."""
+        if self._last is not None:
+            wait = self.min_interval - (self.clock() - self._last)
+            if wait > 0:
+                self.sleep(wait)
+        self._last = self.clock()
 
 
 @dataclass(frozen=True)
@@ -326,6 +352,8 @@ class MatchStatsSource:
                 stories += self._process(fixture_id, now)
         except BudgetExhausted as exc:
             log.warning("%s: o resto fica para amanhã", exc)
+        except RateLimited as exc:  # o jogo não perde uma tentativa: é retomado na execução seguinte
+            log.warning("%s: os jogos que faltam ficam para a próxima execução", exc)
         self._prune(now)
         log.info("Estatísticas: %d exibições de destaque (%d pedidos hoje)", len(stories), self.client.budget.used)
         return stories

@@ -34,6 +34,7 @@ match_stats:
   min_rating: 7.5                # nota mínima para contar como destaque (sem golo/assistência)
   min_leads: 2                   # ou ser o melhor do jogo em pelo menos N indicadores
   min_score: 7                   # relevância mínima (1-10) para notificar
+  min_request_interval_seconds: 6.5  # o plano grátis também limita os pedidos por minuto (~10)
   # Nomes e países tal como a API-Football os escreve.
   competitions:
     - {name: UEFA Champions League, country: World}

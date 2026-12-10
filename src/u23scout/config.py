@@ -34,6 +34,7 @@ class MatchStatsConfig:
     min_rating: float = 7.5
     min_leads: int = 2
     min_score: int = 7
+    min_request_interval_seconds: float = 6.5
     competitions: tuple[tuple[str, str | None], ...] = ()
 
     @classmethod
@@ -42,7 +43,8 @@ class MatchStatsConfig:
         raw = raw or {}
         comps = tuple((str(c["name"]), c.get("country")) for c in raw.get("competitions", []))
         known = {k: raw[k] for k in ("enabled", "daily_request_limit", "check_after_minutes", "max_attempts",
-                                     "min_minutes", "min_rating", "min_leads", "min_score") if k in raw}
+                                     "min_minutes", "min_rating", "min_leads", "min_score",
+                                     "min_request_interval_seconds") if k in raw}
         return cls(competitions=comps, **known)
 
 

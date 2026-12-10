@@ -158,7 +158,7 @@ class ScoutPipeline:
             log.info("Nada de novo")
             return 0
         sent = 0
-        for story in self._select(candidates, now)[: self.max_notifications]:
+        for story in self._select(candidates, now):
             if self._notify(story):
                 self.store.add_story(story_key(story.player_name, now), now)
                 sent += 1
@@ -188,10 +188,14 @@ class ScoutPipeline:
     def _select(self, candidates: list[tuple[StoryFacts, int]], now: datetime) -> list[StoryFacts]:
         """Aplica o limiar, evita repetições e verifica a idade; a melhor por jogador e dia, por relevância.
 
-        A idade só é verificada para histórias acima do limiar (poupa pedidos à Wikidata).
+        As histórias são vistas da mais relevante para a menos relevante, e a verificação da idade pára quando
+        já há max_notifications aprovadas: as restantes nunca seriam enviadas nesta execução, e cada verificação
+        custa vários pedidos à Wikidata (que trava os IPs partilhados do GitHub Actions).
         """
         best: dict[str, StoryFacts] = {}
         for story, threshold in sorted(candidates, key=lambda c: c[0].score, reverse=True):
+            if len(best) >= self.max_notifications:
+                break
             key = story_key(story.player_name, now)
             if story.score < threshold or self.store.has_story(key) or key in best:
                 continue

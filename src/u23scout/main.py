@@ -25,7 +25,7 @@ from .matchstats import (
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
-from .players import ClubLookup, PlayerLookup
+from .players import ClubLookup, PlayerCache, PlayerLookup
 from .sources import FeedSource, GoogleNewsSource, NewsCollector
 from .state import SeenStore
 
@@ -58,11 +58,14 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     if dry_run:
         store.save = lambda now=None: None  # type: ignore[method-assign]
     match_source = build_match_source(settings, session, store)
+    today = datetime.now(UTC).date()
+    player_cache = PlayerCache(store.meta.setdefault("players", {}))
+    player_cache.prune(today)
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age),
         fetcher=ArticleFetcher(session),
-        verifier=AgeVerifier(PlayerLookup(session), settings.max_age),
+        verifier=AgeVerifier(PlayerLookup(session, cache=player_cache, today=today), settings.max_age),
         copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,
                               settings.max_copy_chars, settings.bold_style),
         media=MediaBuilder(session, StatCardRenderer(accent=settings.card_accent), ClubLookup(session),
@@ -88,7 +91,8 @@ def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSt
         return None
     budget = RequestBudget(store.meta, cfg.daily_request_limit, datetime.now(UTC).date())
     return MatchStatsSource(
-        ApiFootballClient(settings.api_football_key, session, budget), store.meta,
+        ApiFootballClient(settings.api_football_key, session, budget, cfg.min_request_interval_seconds),
+        store.meta,
         [TrackedCompetition(name, country) for name, country in cfg.competitions],
         PerformanceRules(cfg.min_minutes, cfg.min_rating, cfg.min_leads),
         check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
