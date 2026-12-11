@@ -2711,7 +2711,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "andre harriman-annous|arsenal": {
     "at": "2026-12-10",
