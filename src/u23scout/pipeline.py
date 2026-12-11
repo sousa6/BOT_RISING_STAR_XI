@@ -242,6 +242,8 @@ class ScoutPipeline:
             return False
         story.notes.extend(result.warnings)
         story.card_stats = result.card  # o cartão mostra só números que estão no tweet
+        log.info("A enviar %s (%s, acontecimento %s, %s): %s", story.player_name, result.format,
+                 story.event_date or "?", story.item.source, story.item.title[:90])
         return self.notifier.send(Notification(copy=result.text, details=self.details(story),
                                                photos=self.media.build(story), slug=story.player_name))
 
@@ -255,7 +257,8 @@ class ScoutPipeline:
             age_txt = f"{age} anos" + (" ✅" if story.verified_age is not None else "")
         lines = [
             f"🏆 {story.competition}" if story.competition else "🏆 competição ?",
-            f"🏷 {CATEGORY_LABELS.get(story.category, story.category)} · relevância {story.score}/10",
+            f"🏷 {CATEGORY_LABELS.get(story.category, story.category)} · relevância {story.score}/10"
+            + (f" · 📅 {story.event_date:%d/%m}" if story.event_date else ""),
             f"👤 {story.full_name or story.player_name} ({age_txt})" + (f" · {story.club}" if story.club else ""),
         ]
         if story.stats:

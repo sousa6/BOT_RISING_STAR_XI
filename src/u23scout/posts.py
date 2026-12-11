@@ -22,6 +22,8 @@ _FLAG_CHARS = re.compile("[\U0001F1E6-\U0001F1FF\U000E0020-\U000E007F\U0001F3F4]
 _HAS_DIGIT = re.compile(r"\d")
 _LEADING_NUMBER = re.compile(r"^\**\s*([€£$]?\d[\d.,/%]*\s*(?:[%KkMm]|KM/H|MPH)?)\**\s+(.+?)\.?$")
 _TRAILING_COUNT = re.compile(r"^(.+?)\s*\((\d[\d.,/%]*)\)$")
+_TOP_RANK = re.compile(r"^(?:1st|top\s+1%)$", re.I)  # 1.º lugar → ◉ (o resto → ◎)
+_RANK = re.compile(r"^(?:top\s+)?\d+(?:st|nd|rd|th|%)(?:\s+percentile)?$", re.I)
 
 
 class FormatError(ValueError):
@@ -30,10 +32,11 @@ class FormatError(ValueError):
 
 @dataclass(frozen=True)
 class RankEntry:
-    """Uma linha de um ranking: nome do jogador e bandeira."""
+    """Uma linha de um ranking: nome do jogador, bandeira e o valor medido pela fonte (se houver)."""
 
     name: str
     flag: str = ""
+    value: str | None = None
 
 
 @dataclass(frozen=True)
@@ -175,6 +178,10 @@ class PostFormat(ABC):
     use_when: str
     fields: str
     example: str
+    #: Se True, o tweet tem de usar todas as estatísticas dos factos (o código confirma e pede as que faltam).
+    lists_all_stats = False
+    #: Explicação dada ao LLM quando faltam estatísticas.
+    completeness_hint = ""
 
     def fits(self, facts: dict) -> bool:
         """Indica se os factos têm o necessário para este tipo (por omissão, sempre)."""
@@ -203,10 +210,15 @@ class MatchFormat(PostFormat):
 
     key = "match"
     use_when = ("the story is ONE specific recent match and the facts have at least 3 numbers FROM THAT MATCH. "
+                "List EVERY stat of that match from the facts (the account's match posts have 6-10 bullets). "
                 "Never put season/career totals in this format.")
-    fields = ('{"emoji": "💥", "achievements": [0-4 CAPS lines from this match, e.g. "CLEAN SHEET", "2 GOALS", '
-              '"MOST DEF. CONTRIBUTIONS (9)"], "stats": [2-8 {"value": "93%", "label": "Pass Accuracy"} from this '
-              'match, label in Title Case], "closer": "WHAT A PLAYER", "closer_emoji": "⭐️"}')
+    fields = ('{"emoji": "💥", "achievements": [0-5 CAPS lines from this match, e.g. "MOTM", "CLEAN SHEET", '
+              '"2 GOALS", "MOST DEF. CONTRIBUTIONS (9)"], "stats": [2-12 {"value": "93%", "label": "Pass Accuracy"}: '
+              'every other stat of this match in the facts, label in Title Case], "closer": "WHAT A PLAYER", '
+              '"closer_emoji": "⭐️"}')
+    lists_all_stats = True
+    completeness_hint = ("Put every stat of this match from the facts in the post, as an achievement or a stat "
+                         "bullet; leave out only season/career totals.")
     example = ("🇪🇸💥 **JACOBO RAMÓN (21, CB)** vs Real Betis:\n\n• CLEAN SHEET\n• MOST DEF. CONTRIBUTIONS (9)\n"
                "• 93% Pass Accuracy\n• 65 Passes Completed\n• 17 Line-Breaking Passes\n• 5 Clearances\n• 4 Tackles\n"
                "• 100% Aerial Duels Won, 3/3\n• 5/7 Ground Duels Won\n\nWHAT A PLAYER ⭐️")
@@ -219,10 +231,10 @@ class MatchFormat(PostFormat):
         """Monta o tweet de exibição."""
         if not ctx.opponent:
             raise FormatError("This format needs the opponent.")
-        achievements = [a.upper() for a in text_list(data, "achievements", 0, 4, max_len=40)]
+        achievements = [a.upper() for a in text_list(data, "achievements", 0, 5, max_len=40)]
         if any(len(a.split()) > 6 for a in achievements):
             raise FormatError("Each achievement must be a short CAPS line (max 6 words), not a sentence.")
-        stats = stat_list(data, "stats", 2, 8)
+        stats = stat_list(data, "stats", 2, 12)
         if len(achievements) + len(stats) < 3:
             raise FormatError("A match post needs at least 3 bullets.")
         bullets = [f"• {a}" for a in achievements] + [f"• {s.value} {s.label}" for s in stats]
@@ -238,9 +250,12 @@ class SeasonFormat(PostFormat):
     """Números de um período (época, últimos jogos, carreira) em linhas curtas, com o nome no fim."""
 
     key = "season"
-    use_when = ("impressive totals over ONE period (season, last N games, career) with 2-4 numbers. Every line is a "
+    use_when = ("impressive totals over ONE period (season, last N games, career) with 2-6 numbers. Every line is a "
                 "total for that same period: never mix in numbers from a single match.")
-    fields = '{"lines": [2-4 {"value": "4", "label": "GOALS"}], "emoji": "🔥"}'
+    fields = '{"lines": [2-6 {"value": "4", "label": "GOALS"}: every total of that period in the facts], "emoji": "🔥"}'
+    lists_all_stats = True
+    completeness_hint = ("Put every total of this period from the facts in the post; leave out only numbers from a "
+                         "single match or another period.")
     example = "2 STARTS.\n4 GOALS.\n1 ASSIST.\n\n**RAYANE BOUNIDA (20)** 🇲🇦🔥"
 
     def fits(self, facts: dict) -> bool:
@@ -249,7 +264,7 @@ class SeasonFormat(PostFormat):
 
     def render(self, data: dict, ctx: PostContext) -> Post:
         """Monta o tweet de números da época."""
-        lines = stat_list(data, "lines", 2, 4)
+        lines = stat_list(data, "lines", 2, 6)
         body = "\n".join(f"{s.value} {s.label.upper()}." for s in lines)
         text = f"{body}\n\n{ctx.player()} {ctx.flag}{emoji(data, default='🔥')}".rstrip()
         return Post(self.key, text, body, card=[CardStat(s.value, s.label.upper()) for s in lines])
@@ -284,11 +299,12 @@ class SentenceFormat(PostFormat):
 
     closer_required = False
     numeric_lines = False
+    max_lines = 4
 
     def render(self, data: dict, ctx: PostContext) -> Post:
         """Monta o tweet de frase."""
         headline = clean(data.get("headline"), max_len=220)
-        lines = text_list(data, "lines", 0, 4, max_len=100)
+        lines = text_list(data, "lines", 0, self.max_lines, max_len=100)
         if self.numeric_lines:
             for line in lines:
                 if not _LEADING_NUMBER.match(line.replace("**", "").strip()):
@@ -309,15 +325,20 @@ class HighlightFormat(SentenceFormat):
 
     key = "highlight"
     numeric_lines = True
+    max_lines = 6
     use_when = ("one impressive stat, ratio or record (e.g. CIES data, 'a goal every 60 minutes', fastest, "
-                "youngest). Headline with the key figure in **bold**, optional supporting number lines.")
+                "youngest). Headline with the key figure in **bold**, then one line for EACH other figure of the "
+                "same data set in the facts (the peer group and period go in the headline).")
     fields = ('{"emoji": "😳", "headline": "{player} scores a Premier League Goal **EVERY 60 MINUTES** on the pitch.", '
-              '"lines": [0-4 lines that START with a number, e.g. "238 MINUTES PLAYED.", "4 GOALS."], '
+              '"lines": [0-6 lines that START with a number, e.g. "238 MINUTES PLAYED.", "4 GOALS."], '
               '"closer": "**PHENOMENAL**" or null, "closer_emoji": "👏"}')
     example = ("🇳🇱😳 **EMANUEL EMEGHA (23)** scores a Premier League Goal **EVERY 60 MINUTES** on the pitch.\n\n"
                "238 MINUTES PLAYED.\n4 GOALS.\n\n**PHENOMENAL** 👏\n\n—— another one ——\n\n"
                "🇫🇷🏎️ **JOANE GADOU (19)** is the **FASTEST U22 CENTER-BACK** in the WORLD.\n\n"
                "**35.8 KM/H** of Maximum Speed Reach.\n\n[CIES]")
+    lists_all_stats = True
+    completeness_hint = ("Give every figure of this data set from the facts, in the headline or as a line; leave "
+                         "out only numbers from another period or competition.")
 
     def fits(self, facts: dict) -> bool:
         """Precisa de pelo menos um número nos factos."""
@@ -351,13 +372,65 @@ class NewsFormat(SentenceFormat):
     default_emoji = "📸"
 
 
+def _rank_stats(facts: dict) -> int:
+    """Quantas estatísticas dos factos são uma posição entre pares ("1st", "top 5%", "95th percentile")."""
+    return sum(1 for _, value in facts.get("stats") or [] if _RANK.match(str(value).strip()))
+
+
+class ComparisonFormat(PostFormat):
+    """Posição do jogador entre os seus pares em vários indicadores (dados da CIES, Opta…), uma linha por indicador.
+
+    O 1.º lugar leva ◉ e os restantes ◎, como nos posts da conta.
+    """
+
+    key = "comparison"
+    use_when = ("the player's RANK among a peer group in several metrics (e.g. 1st among Premier League midfielders "
+                "in forward passes per 90). One line for EVERY ranked metric in the facts, best first.")
+    fields = ('{"emoji": "📊", "group": "Premier League Midfielders, per 90", "lines": [3-12 {"label": "Forward '
+              'passes", "rank": "1st"}], "closer": "STARBOY", "closer_emoji": "⭐"}')
+    example = ("🏴󠁧󠁢󠁥󠁮󠁧󠁿📊 **TREY NYONI (19, CM)** vs Premier League Midfielders, per 90\n\n◉ Forward passes – 1st\n"
+               "◉ Short pass completion % – 1st\n◎ Passes to final third – 2nd\n◎ Progressive passes completed – 3rd"
+               "\n\n**STARBOY** ⭐")
+    lists_all_stats = True
+    completeness_hint = "Give a line for every ranked metric in the facts."
+
+    def fits(self, facts: dict) -> bool:
+        """Precisa de pelo menos 3 posições entre pares nos factos."""
+        return _rank_stats(facts) >= 3
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta o tweet de comparação com os pares."""
+        group = clean(data.get("group"), max_len=60)
+        if not group:
+            raise FormatError('"group" is required: the peer group the player is compared with.')
+        raw = data.get("lines") or []
+        lines = []
+        for entry in raw if isinstance(raw, list) else []:
+            if not isinstance(entry, dict):
+                raise FormatError('Each item of "lines" must be {"label", "rank"}.')
+            label, rank = clean(entry.get("label"), max_len=50), clean(entry.get("rank"), max_len=20)
+            if not label or not _RANK.match(rank):
+                raise FormatError(f'Line "{label}" needs a rank like "1st", "top 5%" or "95th percentile", '
+                                  f'got "{rank}".')
+            lines.append((label, rank))
+        if not 3 <= len(lines) <= 12:
+            raise FormatError(f'"lines" needs 3-12 items, got {len(lines)}.')
+        rows = [f"{'◉' if _TOP_RANK.match(r) else '◎'} {label} – {r}" for label, r in lines]
+        end = closer(data)
+        head = f"{ctx.flag}{emoji(data, default='📊')} {ctx.player(with_position=True)} vs {group}"
+        text = "\n\n".join(b for b in (head, "\n".join(rows), end) if b)
+        return Post(self.key, text, "\n".join([group, *(f"{lb} {r}" for lb, r in lines), end]))
+
+
 class RankingFormat(PostFormat):
     """Ranking de jogadores jovens de uma fonte de dados: frase de abertura e a lista numerada (montada pelo código)."""
 
     key = "ranking"
-    use_when = "the story is a ranked list of young players from a data source (CIES, Opta, Transfermarkt…)."
+    use_when = ("the story is a ranked list of young players from a data source (CIES, Opta, Transfermarkt…). The "
+                "headline says what is ranked, the peer group and the period, as the source does.")
     fields = ('{"emoji": "🌍🔝", "headline": "The **10 U23s** most likely to join one of the **10 richest clubs in the '
-              'world** in the near future according to CIES:"}  (the numbered list is added by the code)')
+              'world** in the near future according to CIES:"}  (the numbered list, with each player\'s value when '
+              'the source gives one, is added by the code)')
     example = ("🌍🔝 The **10 U23s** most likely to join one of the **10 richest clubs in the world** in the near "
                "future according to CIES:\n\n1️⃣ Luka Vuskovic 🇭🇷\n2️⃣ Lewis Hall 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n3️⃣ Antonio Nusa 🇳🇴")
 
@@ -372,19 +445,41 @@ class RankingFormat(PostFormat):
         headline = clean(data.get("headline"), max_len=220)
         if not headline:
             raise FormatError('"headline" is required.')
-        rows = [f"{KEYCAPS[i]} {entry.name} {entry.flag}".rstrip() for i, entry in enumerate(ctx.ranking[:10])]
+        rows = [f"{KEYCAPS[i]} {entry.name} {entry.flag}".rstrip() + (f" – {entry.value}" if entry.value else "")
+                for i, entry in enumerate(ctx.ranking[:10])]
         text = f"{emoji(data, default='📊')} {headline}\n\n" + "\n".join(rows)
         return Post(self.key, text, headline)
 
 
-FORMATS: tuple[PostFormat, ...] = (MatchFormat(), SeasonFormat(), QuoteFormat(), HighlightFormat(), TransferFormat(),
-                                   NewsFormat(), RankingFormat())
+FORMATS: tuple[PostFormat, ...] = (MatchFormat(), SeasonFormat(), ComparisonFormat(), QuoteFormat(), HighlightFormat(),
+                                   TransferFormat(), NewsFormat(), RankingFormat())
 
 
 def allowed_formats(facts: dict) -> list[PostFormat]:
     """Tipos possíveis para estes factos. Um ranking só pode ser publicado como ranking."""
     ranking = [f for f in FORMATS if isinstance(f, RankingFormat) and f.fits(facts)]
     return ranking or [f for f in FORMATS if not isinstance(f, RankingFormat) and f.fits(facts)]
+
+
+def missing_stats(written: str, facts: dict) -> list[str]:
+    """Estatísticas dos factos cujos números não aparecem no texto escrito (pela ordem dos factos).
+
+    Args:
+        written: Texto escrito pelo LLM.
+        facts: Factos enviados ao LLM (com "stats" em pares [rótulo, valor]).
+    """
+    used = _numbers(written)
+    missing = []
+    for label, value in facts.get("stats") or []:
+        numbers = _numbers(str(value))
+        if numbers and not numbers <= used:
+            missing.append(f"{label} {value}")
+    return missing
+
+
+def _numbers(text: str) -> set[str]:
+    """Números de um texto, normalizados (vírgula decimal → ponto)."""
+    return {n.replace(",", ".") for n in re.findall(r"\d+(?:[.,]\d+)?", text)}
 
 
 def mentions_name(written: str, name: str) -> bool:

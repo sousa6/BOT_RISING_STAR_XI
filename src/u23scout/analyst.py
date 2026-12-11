@@ -23,19 +23,25 @@ Select the items whose main subject is a specific individual footballer who is, 
 a transfer or contract, a national-team call-up, an award, a debut, a significant injury, or other notable news.
 Also select rankings of young players published by a data source (CIES, Opta, Transfermarkt, etc.).
 Exclude: generic match reports without an individual young player at the centre, managers, veterans,
-opinion listicles, betting, retrospectives/anniversaries of old events, and items about players clearly older
-than {max_age}.
+opinion listicles, betting, retrospectives/anniversaries of old events, round-ups of past weeks, and items about
+players clearly older than {max_age}. The account posts news of the day: skip items clearly about older events.
 Reply with JSON: {{"relevant": [<item numbers>]}}"""
 
 EXTRACT_SYSTEM = """You extract facts about a young footballer from a news article or social-media post.
 Use ONLY information present in the text. Never invent numbers, ages, clubs or quotes. Use null when unknown.
-Today is {today}.
+Today is {today}. The account only posts news of the day: an article published today about a match or event from
+several days ago is NOT current.
 Reply with JSON:
 {{
  "sport": str,                         // "football" for association football (soccer); otherwise the sport's name
- "event_date": str|null,               // YYYY-MM-DD of the match/event/news described, if the text allows it
- "is_current": bool,                   // false if the text is about past events (old matches, anniversaries,
-                                       // retrospectives, career summaries with no new event)
+ "event_date": str,                    // YYYY-MM-DD of the match/event the story is about. Relative words
+                                       // ("last night", "on Saturday", "this week") count from PUBLISHED. When the
+                                       // story is the news itself (a transfer report, a ranking, an interview), the
+                                       // day it was first reported; if the text says it was reported earlier,
+                                       // that earlier day. Your best estimate, never null
+ "is_current": bool,                   // false if the main event is not from today or yesterday: old matches,
+                                       // weekly round-ups, anniversaries, retrospectives, career summaries,
+                                       // re-reports of news already known
  "is_young_player_story": bool,       // true if a football player aged {max_age} or under is the main subject or one
                                        // of the main subjects: match hero, goals/saves/assists, record, stats,
                                        // transfer interest or bid, contract, future/speculation, call-up, debut,
@@ -64,12 +70,21 @@ Reply with JSON:
                                        // data or news (e.g. "CIES", "Opta", "Fabrizio Romano", "The Athletic").
                                        // NEVER the account or user who posted/shared it; null if none is cited
  "quotes": [str],                      // player's quotes, translated to English if needed
- "facts": [str],                       // 2-6 short factual points IN ENGLISH, with the numbers from the text;
-                                       // say whether each number is from one match or a season/period
- "stats": [[str, str]],                // ordered [label, value] pairs stated in the text, most notable first;
-                                       // label says the scope when it is not the match (e.g. "Season goals")
- "ranking": [{{"name": str, "nationality_code": str|null}}],
-                                       // only for a ranking of players: all entries in the source's order
+ "facts": [str],                       // 2-10 short factual points IN ENGLISH, with the numbers from the text;
+                                       // say whether each number is from one match or a season/period. For data
+                                       // studies (CIES, Opta…): what is measured, the peer group (e.g. "U22
+                                       // centre-backs in 50 leagues"), the period and the player's rank
+ "stats": [[str, str]],                // EVERY numeric stat the text gives for the main player, in [label, value]
+                                       // pairs, most notable first: all match stats (minutes, goals, assists,
+                                       // shots, passes, pass accuracy, key passes, dribbles, duels, tackles,
+                                       // interceptions, clearances, recoveries, saves, rating, speed, distance…),
+                                       // never only the top 2-3. Label says the scope when it is not the match
+                                       // ("Season goals"). A rank among peers is a stat too: ["Forward passes per
+                                       // 90", "1st"]
+ "ranking": [{{"name": str, "nationality_code": str|null, "value": str|null}}],
+                                       // only for a ranking of players: all entries in the source's order;
+                                       // value = the measured figure for that player if given ("€80M", "2,345'")
+ "ranking_metric": str|null,           // only for a ranking: what the value measures ("Transfer value")
  "ranking_age_limit": int|null,        // only for a ranking: its age group (U23 → 23, U21 → 21)
  "newsworthiness": int                 // 1-10: how much followers of a wonderkid account would care
 }}
@@ -102,10 +117,17 @@ def clean_credit(credit: str, item_source: str, text: str) -> str | None:
 
 @dataclass(frozen=True)
 class RankedPlayer:
-    """Uma entrada de um ranking extraído da notícia."""
+    """Uma entrada de um ranking extraído da notícia.
+
+    Attributes:
+        name: Nome do jogador.
+        nationality_code: Código ISO do país (bandeira).
+        value: Valor medido pela fonte para este jogador ("€80M"), se a notícia o der.
+    """
 
     name: str
     nationality_code: str | None = None
+    value: str | None = None
 
 
 _NULL_WORDS = {"null", "none", "unknown", "n/a", "na", "-"}
@@ -142,6 +164,8 @@ class StoryFacts:
         card_stats: Números para o cartão gráfico (vêm do tweet montado, ver Copywriter).
         ranking: Entradas de um ranking (histórias de ranking).
         ranking_age_limit: Escalão do ranking (U23 → 23).
+        ranking_metric: O que o valor de cada entrada do ranking mede ("Transfer value"), se houver.
+        event_date: Data do acontecimento (jogo, notícia), segundo a extração; None se desconhecida.
         age_group: Escalão da equipa/competição em que joga na história (Sub-17 → 17), se for de formação.
         image_url: Imagem do artigo, se existir.
         verified_age: Idade confirmada pela Wikidata (preenchida depois).
@@ -171,6 +195,8 @@ class StoryFacts:
     card_stats: list[CardStat] = field(default_factory=list)
     ranking: list[RankedPlayer] = field(default_factory=list)
     ranking_age_limit: int | None = None
+    ranking_metric: str | None = None
+    event_date: date | None = None
     image_url: str | None = None
     verified_age: int | None = None
     wikimedia_image: str | None = None
@@ -186,14 +212,15 @@ class StoryFacts:
 class StoryAnalyst:
     """Usa o LLM para escolher as notícias relevantes e extrair os factos."""
 
-    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 3) -> None:
+    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 1) -> None:
         """Cria o analista.
 
         Args:
             llm: Cliente LLM.
             max_age: Idade máxima considerada sub-23.
             batch_size: Número de títulos por pedido de triagem.
-            max_event_age_days: Dias máximos entre o acontecimento e a publicação (notícias atuais).
+            max_event_age_days: Dias máximos entre o acontecimento e hoje (1 = hoje ou ontem: o jogo da noite
+                anterior ainda conta).
         """
         self.llm = llm
         self.max_age = max_age
@@ -251,13 +278,15 @@ class StoryAnalyst:
             log.info("Rejeitado %s (%s): %s", name, item.source, reason)
             return None
         category = data.get("category") if data.get("category") in CATEGORIES else "news"
+        log.info("Extraído %s (%s, acontecimento %s): %s", name, item.source, _text(data.get("event_date")) or "?",
+                 item.title[:90])
         age = data.get("age_in_text")
         credit = _text(data.get("credit"))
         return StoryFacts(
             item=item,
             player_name=name,
             category=category,
-            facts=[str(f) for f in data.get("facts") or []][:6],
+            facts=[str(f) for f in data.get("facts") or []][:10],
             stats=self._pairs(data.get("stats")),
             score=int(data.get("newsworthiness") or 0),
             age_in_text=age if isinstance(age, int) else None,
@@ -274,15 +303,20 @@ class StoryAnalyst:
             quotes=[str(q) for q in data.get("quotes") or []][:3],
             ranking=self._ranking(data.get("ranking")),
             ranking_age_limit=data.get("ranking_age_limit") if isinstance(data.get("ranking_age_limit"), int) else None,
+            ranking_metric=_text(data.get("ranking_metric")) or None,
+            event_date=self.event_date(data),
             image_url=image_url,
         )
 
     def rejection(self, data: dict, item: NewsItem, today: date) -> str | None:
-        """Motivo para rejeitar a história (outro desporto, acontecimento antigo), ou None se é atual e de futebol.
+        """Motivo para rejeitar a história (outro desporto, acontecimento que não é do dia), ou None se é atual.
+
+        A referência é hoje, não a data de publicação: uma notícia publicada hoje sobre um jogo de há três dias
+        já não é do dia. Sem data do acontecimento não há como garantir que é atual, e a notícia é rejeitada.
 
         Args:
             data: Resposta do LLM.
-            item: Notícia (a data de publicação é a referência; sem ela, hoje).
+            item: Notícia (só para o log).
             today: Data de hoje.
         """
         sport = _text(data.get("sport")).lower()
@@ -290,14 +324,20 @@ class StoryAnalyst:
             return f"não é futebol ({sport or 'desporto desconhecido'})"
         if data.get("is_current") is False:
             return "não é atual (fala de acontecimentos passados)"
+        event = self.event_date(data)
+        if event is None:
+            return "sem data do acontecimento"
+        if event < today - self.max_event_age:
+            return f"acontecimento de {event.isoformat()}, não é do dia ({today.isoformat()})"
+        return None
+
+    @staticmethod
+    def event_date(data: dict) -> date | None:
+        """Data do acontecimento indicada pelo LLM (YYYY-MM-DD), ou None se não vier ou não for válida."""
         try:
-            event = date.fromisoformat(_text(data.get("event_date"))[:10])
+            return date.fromisoformat(_text(data.get("event_date"))[:10])
         except ValueError:
             return None
-        reference = item.published.date() if item.published else today
-        if event < reference - self.max_event_age:
-            return f"acontecimento de {event.isoformat()}, antigo em relação a {reference.isoformat()}"
-        return None
 
     @staticmethod
     def _pairs(raw: object) -> list[tuple[str, str]]:
@@ -315,5 +355,5 @@ class StoryAnalyst:
         for entry in raw if isinstance(raw, list) else []:
             if isinstance(entry, dict) and _text(entry.get("name")):
                 code = _text(entry.get("nationality_code")).upper() or None
-                entries.append(RankedPlayer(_text(entry["name"]), code))
+                entries.append(RankedPlayer(_text(entry["name"]), code, _text(entry.get("value")) or None))
         return entries

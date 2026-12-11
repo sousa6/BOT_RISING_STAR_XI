@@ -12,7 +12,16 @@ from .analyst import StoryFacts
 from .flags import flag_emoji
 from .graphics import CardStat
 from .llm import LLMClient
-from .posts import FormatError, Post, PostContext, PostFormat, RankEntry, allowed_formats, mentions_name
+from .posts import (
+    FormatError,
+    Post,
+    PostContext,
+    PostFormat,
+    RankEntry,
+    allowed_formats,
+    mentions_name,
+    missing_stats,
+)
 from .textstyle import render_bold_markers, x_length
 
 log = logging.getLogger(__name__)
@@ -26,6 +35,9 @@ FORMATS YOU MAY USE FOR THIS STORY:
 
 RULES:
 - Every number, result and claim must come from the facts. Few facts → fewer lines; never pad or generalise.
+- Complete: a stats post uses EVERY figure in the facts that belongs to the same match, period or data set (the
+  account's match posts list 6-10 stats). Leave out only figures from another scope (e.g. season totals in a match
+  post). Prefer the format that fits the most of the facts' figures.
 - Superlatives (FIRST, YOUNGEST, FASTEST, RECORD, MOST …) only when the facts say exactly that.
 - Never write the player's name, age, nationality flag or the opponent yourself; put {{player}} where the format
   asks for the name.
@@ -182,7 +194,9 @@ class Copywriter:
             retry = (f"{user}\n\nYour previous answer:\n{json.dumps(answer, ensure_ascii=False)}\n\n"
                      "Problems to fix:\n- " + "\n- ".join(problems))
             answer = self.llm.json(system, retry, temperature=0.7)
-            post, problems = self._build(answer, formats, context, facts, story.credit)
+            fixed, fixed_problems = self._build(answer, formats, context, facts, story.credit)
+            if fixed is not None or post is None:  # uma correção que nem se monta não substitui um tweet válido
+                post, problems = fixed, fixed_problems
         if post is None:
             log.warning("Sem tweet válido para %s: %s", story.player_name, "; ".join(problems))
             return CopyResult(text="", warnings=[f"⚠️ {p}" for p in problems])
@@ -206,11 +220,14 @@ class Copywriter:
         except FormatError as exc:
             return None, [str(exc)]
         problems = self.problems(post.written, facts)
+        if chosen.lists_all_stats and (missing := missing_stats(post.written, facts)):
+            problems.append(f"Stats from the facts left out: {'; '.join(missing)}. {chosen.completeness_hint}")
         if mentions_name(post.written, context.name):
             problems.append("Do not write the player's name: use {player} once and only where the format asks.")
         length = x_length(render_bold_markers(apply_credit(post.text, credit), self.bold_style))
         if length > self.max_chars:
-            problems.append(f"Too long ({length} > {self.max_chars}): drop the least important lines.")
+            problems.append(f"Too long ({length} > {self.max_chars}): shorten labels or drop the least important "
+                            "lines.")
         return post, problems
 
     def problems(self, written: str, facts: dict) -> list[str]:
@@ -245,7 +262,7 @@ class Copywriter:
         return PostContext(
             name=story.full_name or story.player_name, age=story.best_age, position=story.position,
             flag=flag_emoji(story.nationality_code), opponent=story.opponent, quotes=tuple(story.quotes),
-            ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code)) for e in story.ranking),
+            ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code), e.value) for e in story.ranking),
         )
 
     @staticmethod
@@ -260,7 +277,10 @@ class Copywriter:
         return {
             "player": story.full_name or story.player_name,
             "age": age,
-            "ranking": [e.name for e in story.ranking],
+            "ranking": [f"{e.name} ({e.value})" if e.value else e.name for e in story.ranking],
+            "ranking_metric": story.ranking_metric,
+            "ranking_age_group": f"U{story.ranking_age_limit}" if story.ranking_age_limit else None,
+            "ranking_size": len(story.ranking) or None,
             "position": story.position,
             "nationality": story.nationality,
             "club": story.club,

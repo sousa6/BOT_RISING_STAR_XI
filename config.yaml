@@ -6,9 +6,10 @@ max_age: 23
 # Só considera notícias publicadas nas últimas N horas.
 max_item_age_hours: 12
 
-# E só se o acontecimento descrito (jogo, transferência…) for de até N dias antes da publicação: notícias novas
-# sobre factos antigos (aniversários, retrospetivas, jogos de outras épocas) são rejeitadas.
-max_event_age_days: 3
+# E só se o acontecimento descrito (jogo, transferência…) for de hoje ou de até N dias antes de hoje (1 = hoje ou
+# ontem, para os jogos da noite anterior). Notícias novas sobre factos antigos (jogos de há dias, aniversários,
+# retrospetivas) e notícias sem data do acontecimento são rejeitadas.
+max_event_age_days: 1
 
 # Relevância mínima (1-10, atribuída pelo LLM) para enviar notificação.
 min_score: 6

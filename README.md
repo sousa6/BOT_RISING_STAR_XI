@@ -20,23 +20,28 @@ e põe sempre a bandeira, o **NOME (idade, posição)** a negrito, o adversário
 
 | Tipo | Quando | Forma |
 |---|---|---|
-| `match` | exibição num jogo, com 3+ números desse jogo | `🇪🇸💥 NOME (21, CB) vs Adversário:` + conquistas em CAPS + estatísticas + remate |
-| `season` | totais de um período | `2 STARTS.` / `4 GOALS.` … + `NOME (20) 🇲🇦🔥` |
+| `match` | exibição num jogo, com 3+ números desse jogo | `🇪🇸💥 NOME (21, CB) vs Adversário:` + conquistas em CAPS + **todas** as estatísticas do jogo (até 17 marcadores) + remate |
+| `season` | totais de um período | `2 STARTS.` / `4 GOALS.` … (até 6) + `NOME (20) 🇲🇦🔥` |
+| `comparison` | posição entre os pares em vários indicadores (CIES, Opta) | `🏴📊 NOME (19, CM) vs Premier League Midfielders, per 90` + `◉ Indicador – 1st` / `◎ … – 3rd` |
 | `quote` | declarações do jogador | citações (só as que estão na notícia) + `🇩🇪🗣️ NOME (22)` |
-| `highlight` | um número/recorde que impressiona (CIES, rácios) | frase com o número a negrito + linhas que começam por números + remate opcional |
+| `highlight` | um número/recorde que impressiona (CIES, rácios) | frase com o número a negrito + uma linha por cada outro número do mesmo estudo (até 6) + remate opcional |
 | `transfer` | interesse, proposta, contrato | uma frase factual (valor a negrito) |
 | `news` | estreia, convocatória, prémio, lesão | uma frase curta |
-| `ranking` | ranking de jovens de uma fonte de dados | frase de abertura + `1️⃣ Nome 🇭🇷` … até 🔟 |
+| `ranking` | ranking de jovens de uma fonte de dados | frase de abertura + `1️⃣ Nome 🇭🇷 – €80M` (o valor, quando a fonte o dá) … até 🔟 |
 
 - Cada tipo valida os campos (ex.: num `match` cada estatística tem um número e um rótulo curto, não uma frase).
+- **Copy completo**: nos tipos de estatísticas (`match`, `season`, `comparison`, `highlight`) o código confirma que
+  todos os números dos factos estão no tweet; os que faltam são devolvidos ao LLM para os pôr. Os que ficarem de fora
+  (ex.: um total da época num tweet de jogo) aparecem como aviso nos detalhes.
   Números e superlativos têm de estar nos factos. Se o LLM falhar, recebe os problemas e corrige uma vez;
   se mesmo assim não houver um tweet válido, a notícia não é enviada.
 - **Bandeiras**: do código ISO do país na Wikidata (Inglaterra/Escócia/País de Gales incluídos) ou, sem Wikidata,
   do código que o LLM leu. Sem código válido, não há bandeira (nunca uma inventada).
 - **Crédito** `[Fonte]`: só a origem dos dados citada no texto (CIES, Opta, um jornalista), nunca a conta ou a
   rede social onde apareceu.
-- **Atualidade**: rejeita outros desportos e notícias sobre acontecimentos com mais de `max_event_age_days`
-  dias (por omissão 3) em relação à publicação, ou que o LLM considere retrospetivas.
+- **Atualidade (só notícias do dia)**: rejeita outros desportos, notícias sem data do acontecimento e
+  acontecimentos de antes de ontem (`max_event_age_days: 1`, contado a partir de hoje e não da publicação: um artigo
+  de hoje sobre um jogo de há três dias é rejeitado). A data do acontecimento aparece nos detalhes (📅).
 - **Cartão gráfico**: só com números que estão no próprio tweet.
 - `**negrito**` → letras Unicode a negrito (𝗚𝗥𝗨𝗗𝗔); letras acentuadas ficam a negrito com o acento (𝐑𝐀𝐌𝐎́𝐍).
 - O tamanho é contado como o X conta (emoji e negrito valem 2). O tom e os remates estão em `style/guide.md`;
@@ -50,6 +55,9 @@ agendamento do próprio GitHub atrasa ou salta corridas. Também pode correr num
 Para a Champions, Youth League e Big-7 (configurável em `match_stats.competitions`), o bot verifica cada jogo
 ~115 minutos depois do início e, quando terminou, procura os jogadores **até 23 anos** com uma exibição de destaque:
 golo/assistência, nota ≥ 7.5 ou ser o melhor do jogo em vários indicadores ("MOST CHANCES CREATED (6)").
+Seguem para o copy todas as estatísticas do jogo que não são zero (passes certos e precisão, remates, dribles,
+duelos, desarmes, interceções, bloqueios, defesas, faltas sofridas, penáltis, nota), a baliza a zero
+(guarda-redes/defesas com 60+ minutos) e a nota mais alta do jogo.
 
 - Cabe no **plano grátis** (100 pedidos/dia): 1 pedido por dia para o calendário + 1 por jogo; um contador diário
   (`daily_request_limit: 90`) nunca deixa passar o limite.

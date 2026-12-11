@@ -174,6 +174,7 @@ class PlayerLine:
     position: str | None
     raw: dict
     leads: list[tuple[str, int]] = field(default_factory=list)
+    top_rated: bool = False
 
     def metric(self, section: str, key: str) -> int:
         """Valor de um indicador (0 se não existir)."""
@@ -213,6 +214,13 @@ def mark_leaders(lines: list[PlayerLine], minimum: int = 2) -> None:
         if not values or values[0][0] < minimum or (len(values) > 1 and values[1][0] == values[0][0]):
             continue
         values[0][1].leads.append((label, values[0][0]))
+
+
+def mark_top_rated(lines: list[PlayerLine]) -> None:
+    """Marca o jogador com a nota mais alta do jogo, se for o único com essa nota."""
+    rated = sorted((line for line in lines if line.rating), key=lambda line: line.rating or 0, reverse=True)
+    if rated and (len(rated) == 1 or rated[0].rating != rated[1].rating):
+        rated[0].top_rated = True
 
 
 @dataclass(frozen=True)
@@ -259,34 +267,67 @@ class PerformanceStoryFactory:
         item = NewsItem(uid=f"fx{fixture_id}-p{line.player_id}", title=f"{line.name} vs {line.opponent} ({league})",
                         link="", summary="", source="API-Football", published=now)
         return StoryFacts(
-            item=item, player_name=name, category="performance", facts=self._facts(line, result),
+            item=item, player_name=name, category="performance", facts=self._facts(line, result, fixture),
             stats=self._stats(line), score=score, club=line.team, position=line.position,
-            competition=league, opponent=line.opponent, requires_verified_age=True,
+            competition=league, opponent=line.opponent, requires_verified_age=True, event_date=now.date(),
         )
 
     @staticmethod
-    def _facts(line: PlayerLine, result: str) -> list[str]:
-        """Factos em texto, com os números do jogo."""
+    def _facts(line: PlayerLine, result: str, fixture: dict) -> list[str]:
+        """Factos em texto, com os números do jogo (resultado, minutos, nota, baliza a zero, destaques)."""
         facts = [f"Final score: {result}", f"{line.minutes} minutes played"]
         if line.rating:
             facts.append(f"Match rating {line.rating:.1f}")
+        if line.top_rated:
+            facts.append(f"Highest rating in the match ({line.rating:.1f})")
+        if PerformanceStoryFactory._clean_sheet(line, fixture):
+            facts.append("Clean sheet for his team")
         facts += [f"MOST {label} in the match ({value})" for label, value in line.leads]
         return facts
 
     @staticmethod
-    def _stats(line: PlayerLine) -> list[tuple[str, str]]:
-        """Estatísticas por ordem de importância (só as que não são zero)."""
-        pairs = [
-            ("Goals", line.goals), ("Assists", line.assists),
+    def _clean_sheet(line: PlayerLine, fixture: dict) -> bool:
+        """Guarda-redes ou defesa com 60+ minutos numa equipa que não sofreu golos."""
+        teams, goals = fixture.get("teams") or {}, fixture.get("goals") or {}
+        side = next((s for s in ("home", "away") if (teams.get(s) or {}).get("name") == line.team), None)
+        if side is None or line.minutes < 60 or (line.raw.get("games") or {}).get("position") not in ("G", "D"):
+            return False
+        conceded = goals.get("away" if side == "home" else "home")
+        return conceded is not None and _int(conceded) == 0
+
+    @staticmethod
+    def _passes(line: PlayerLine) -> list[tuple[str, str | int]]:
+        """Passes certos e precisão.
+
+        No jogo, a API-Football dá em "accuracy" o número de passes certos (na época dá uma percentagem); um valor
+        acima do total de passes só pode ser uma percentagem e é tratado como tal.
+        """
+        total, accurate = line.metric("passes", "total"), line.metric("passes", "accuracy")
+        if not total or not accurate:
+            return []
+        if accurate > total:
+            return [("Pass accuracy", f"{accurate}%")]
+        return [("Accurate passes", f"{accurate}/{total}"), ("Pass accuracy", f"{round(100 * accurate / total)}%")]
+
+    @classmethod
+    def _stats(cls, line: PlayerLine) -> list[tuple[str, str]]:
+        """Todas as estatísticas do jogo que não são zero, por ordem de importância."""
+        def ratio(section: str, done: str, tried: str) -> str | int:
+            value = line.metric(section, done)
+            return f"{value}/{line.metric(section, tried)}" if value else 0
+
+        pairs: list[tuple[str, str | int]] = [
+            ("Goals", line.goals), ("Assists", line.assists), ("Penalties won", line.metric("penalty", "won")),
             ("Chances created", line.metric("passes", "key")),
             ("Shots (on target)", f"{line.metric('shots', 'total')} ({line.metric('shots', 'on')})"
              if line.metric("shots", "total") else 0),
-            ("Successful dribbles", f"{line.metric('dribbles', 'success')}/{line.metric('dribbles', 'attempts')}"
-             if line.metric("dribbles", "success") else 0),
-            ("Duels won", f"{line.metric('duels', 'won')}/{line.metric('duels', 'total')}"
-             if line.metric("duels", "won") else 0),
+            *cls._passes(line),
+            ("Successful dribbles", ratio("dribbles", "success", "attempts")),
+            ("Duels won", ratio("duels", "won", "total")),
             ("Tackles", line.metric("tackles", "total")), ("Interceptions", line.metric("tackles", "interceptions")),
-            ("Saves", line.metric("goals", "saves")), ("Fouls won", line.metric("fouls", "drawn")),
+            ("Blocks", line.metric("tackles", "blocks")),
+            ("Saves", line.metric("goals", "saves")), ("Penalties saved", line.metric("penalty", "saved")),
+            ("Fouls won", line.metric("fouls", "drawn")),
         ]
         result = [(label, str(value)) for label, value in pairs if value]
         if line.rating:
@@ -388,6 +429,7 @@ class MatchStatsSource:
         fx["done"] = True
         lines = player_lines(fixture)
         mark_leaders(lines)
+        mark_top_rated(lines)
         stories = [self.factory.build(line, fixture, self.rules.score(line), now)
                    for line in lines if self.rules.is_standout(line)]
         log.info("%s terminado: %d destaques (antes do filtro de idade)", fx.get("match"), len(stories))

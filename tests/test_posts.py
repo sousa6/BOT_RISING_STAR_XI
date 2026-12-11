@@ -269,9 +269,11 @@ def extracted(**over):
     ({"sport": "Soccer"}, True),
     ({"is_current": False}, False),
     ({"event_date": "2026-11-20"}, False),       # acontecimento antigo publicado agora
-    ({"event_date": "2026-12-07"}, True),        # dentro de 3 dias
-    ({"event_date": None}, True),
-    ({"event_date": "não sei"}, True),
+    ({"event_date": "2026-12-10"}, True),        # hoje
+    ({"event_date": "2026-12-09"}, True),        # ontem (jogo da noite anterior)
+    ({"event_date": "2026-12-08"}, False),       # há dois dias: já não é do dia
+    ({"event_date": None}, False),               # sem data não se garante que é do dia
+    ({"event_date": "não sei"}, False),
 ])
 def test_extract_rejects_other_sports_and_old_events(over, accepted):
     item = NewsItem(make_uid("https://b/1"), "Will Wright hits ten", "https://b/1", "s", "Bluesky @x", NOW)

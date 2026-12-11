@@ -11,8 +11,11 @@ TOPIC EMOJI (one, after the flag)
 EMPHASIS
 - Key words in CAPS inside normal sentences: FIRST, FOUR, FASTEST, WORLD, DESTROYED, LEADER, ALWAYS, EVERY.
 - The headline number/achievement in **bold**: **35.8 KM/H**, **€25M**, **EVERY 60 MINUTES**, **10 U23s**.
-- Match bullets: achievements of THAT match first in CAPS ("CLEAN SHEET", "2 GOALS", "MOST DEF. CONTRIBUTIONS (9)"),
-  then numbers in Title Case ("93% Pass Accuracy", "5/7 Ground Duels Won"). Never season totals in a match post.
+- Match bullets: achievements of THAT match first in CAPS ("MOTM", "CLEAN SHEET", "2 GOALS", "MOST DEF. CONTRIBUTIONS (9)"),
+  then numbers in Title Case ("93% Pass Accuracy", "5/7 Ground Duels Won"). List EVERY stat of that match the facts
+  give: the account's match posts have 6-10 bullets, never just 2 or 3. Never season totals in a match post.
+- Data studies (CIES, Opta): give every figure of the study, the peer group and the period. Ranks among peers go in
+  the comparison format: "◉ Forward passes – 1st", "◎ Passes completed – 3rd".
 - Season lines: "4 GOALS." — number + CAPS label + full stop, one per line, all from the same period.
 
 CLOSER
