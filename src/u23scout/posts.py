@@ -40,17 +40,35 @@ class RankEntry:
 
 
 @dataclass(frozen=True)
+class TalentRow:
+    """Uma linha de uma lista de talentos: nome, idade, posição e bandeira."""
+
+    name: str
+    age: int
+    position: str | None = None
+    flag: str = ""
+
+    def render(self) -> str:
+        """Linha no formato da conta: "★ Rio Ngumoha (18, LW) 🏴"."""
+        extra = f"{self.age}, {self.position}" if self.position else str(self.age)
+        return f"★ {self.name} ({extra}) {self.flag}".rstrip()
+
+
+@dataclass(frozen=True)
 class PostContext:
     """Dados que o código põe no tweet (o LLM não os escreve).
 
     Attributes:
-        name: Nome do jogador como aparece no tweet (fica em maiúsculas).
+        name: Nome do jogador como aparece no tweet (fica em maiúsculas); numa lista de talentos, a equipa.
         age: Idade confirmada ou indicada no texto (None = sem parêntese).
-        position: Posição curta (CB, ST…), usada nas exibições.
+        position: Posição curta (CB, ST…), usada nas comparações.
         flag: Bandeira da nacionalidade ("" se desconhecida).
         opponent: Adversário (exibições).
         quotes: Citações extraídas da notícia (as do tweet têm de ser estas).
         ranking: Linhas do ranking, pela ordem da fonte.
+        bullets: Linhas de uma exibição já escolhidas pelo código (ver highlights.StatSelector).
+        exceptional: Exibição excecional: aceita a frase de abertura e o verbo no lugar de "vs".
+        talents: Linhas de uma lista de talentos, pela ordem do post.
     """
 
     name: str
@@ -60,6 +78,9 @@ class PostContext:
     opponent: str | None = None
     quotes: tuple[str, ...] = ()
     ranking: tuple[RankEntry, ...] = ()
+    bullets: tuple[str, ...] = ()
+    exceptional: bool = False
+    talents: tuple[TalentRow, ...] = ()
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -132,15 +153,15 @@ def emoji(data: dict, key: str = "emoji", default: str = "") -> str:
     return value
 
 
-def closer(data: dict, required: bool = False) -> str:
-    """Remate final: 1-4 palavras em maiúsculas + 1 emoji ("WHAT A PLAYER ⭐️"); vazio se não houver."""
-    words = clean(data.get("closer"), max_len=40)
+def closer(data: dict, required: bool = False, max_words: int = 6) -> str:
+    """Remate final: 1-6 palavras em maiúsculas + emoji ("WHAT A PLAYER ⭐️", "THIS GUY IS NOT NORMAL 😱")."""
+    words = clean(data.get("closer"), max_len=80)
     if not words:
         if required:
             raise FormatError('"closer" is required for this format.')
         return ""
-    if len(words.replace("*", "").split()) > 4:
-        raise FormatError(f'"closer" must be 1-4 words, got "{words}".')
+    if len(words.replace("*", "").split()) > max_words:
+        raise FormatError(f'"closer" must be 1-{max_words} words, got "{words}".')
     return f"{words.upper()} {emoji(data, 'closer_emoji')}".strip()
 
 
@@ -182,6 +203,8 @@ class PostFormat(ABC):
     lists_all_stats = False
     #: Explicação dada ao LLM quando faltam estatísticas.
     completeness_hint = ""
+    #: Se True, o texto do LLM não pode repetir o nome (é o código que o põe); False nas listas de uma equipa.
+    names_player = True
 
     def fits(self, facts: dict) -> bool:
         """Indica se os factos têm o necessário para este tipo (por omissão, sempre)."""
@@ -219,7 +242,7 @@ class MatchFormat(PostFormat):
     lists_all_stats = True
     completeness_hint = ("Put every stat of this match from the facts in the post, as an achievement or a stat "
                          "bullet; leave out only season/career totals.")
-    example = ("🇪🇸💥 **JACOBO RAMÓN (21, CB)** vs Real Betis:\n\n• CLEAN SHEET\n• MOST DEF. CONTRIBUTIONS (9)\n"
+    example = ("🇪🇸💥 **JACOBO RAMÓN (21)** vs Real Betis:\n\n• CLEAN SHEET\n• MOST DEF. CONTRIBUTIONS (9)\n"
                "• 93% Pass Accuracy\n• 65 Passes Completed\n• 17 Line-Breaking Passes\n• 5 Clearances\n• 4 Tackles\n"
                "• 100% Aerial Duels Won, 3/3\n• 5/7 Ground Duels Won\n\nWHAT A PLAYER ⭐️")
 
@@ -239,7 +262,7 @@ class MatchFormat(PostFormat):
             raise FormatError("A match post needs at least 3 bullets.")
         bullets = [f"• {a}" for a in achievements] + [f"• {s.value} {s.label}" for s in stats]
         end = closer(data)
-        head = f"{ctx.flag}{emoji(data, default='💥')} {ctx.player(with_position=True)} vs {ctx.opponent}:"
+        head = f"{ctx.flag}{emoji(data, default='💥')} {ctx.player()} vs {ctx.opponent}:"
         text = "\n\n".join(b for b in (head, "\n".join(bullets), end) if b)
         card = card_from_lines(achievements) + stats
         return Post(self.key, text, "\n".join(achievements + [f"{s.value} {s.label}" for s in stats] + [end]),
@@ -451,12 +474,100 @@ class RankingFormat(PostFormat):
         return Post(self.key, text, headline)
 
 
+_WORD_CAP_INTRO, _WORD_CAP_VERB = 12, 4
+
+
+class PresetMatchFormat(PostFormat):
+    """Exibição com as linhas já escolhidas pelo código (dados do FotMob): o LLM escreve só o tom.
+
+    O código põe a bandeira, o nome com a idade, o adversário e as linhas (conquistas em maiúsculas e as
+    estatísticas mais fortes para a posição). O LLM escolhe o emoji e o remate e, só nas exibições excecionais,
+    uma frase de abertura e um verbo no lugar de "vs" ("completely DESTROYED AS Monaco...").
+    """
+
+    key = "match"
+    use_when = "a match performance whose stat lines were already chosen by the code (facts.bullets)."
+    fields = ('{"emoji": "💥", "intro": null, "verb": null, "closer": "STARBOY", "closer_emoji": "⭐"}  '
+              '(the code adds the name, the opponent and the facts.bullets lines. "intro" (max 12 words, e.g. '
+              '"Probably the MASTERCLASS of the week...") and "verb" (1-4 words replacing "vs", e.g. "completely '
+              'DESTROYED") ONLY when facts.exceptional is true, otherwise null. The closer is 1-6 words in CAPS that '
+              'fit the bullets and the position, e.g. "WORLD CLASS MIDFIELDER.", "THIS GUY IS NOT NORMAL")')
+    example = ("🇺🇸💥 **JULIAN HALL (18)** vs Jamaica:\n\n• 1 GOAL\n• 1 ASSIST\n• 100% Shots On Target\n"
+               "• 100% Successful Dribbles\n• 80% Pass Accuracy\n• 6 Touches In Opposition Box\n\nSTARBOY ⭐"
+               "\n\n—— an exceptional one ——\n\n🇨🇲💥 Probably the MASTERCLASS of the week...\n\n"
+               "**MAHAMADOU NAGIDA (21)** completely DESTROYED AS Monaco...\n\n• MOTM\n• 3 ASSISTS\n"
+               "• MOST CHANCES CREATED (6)\n• 93% Pass Accuracy\n• 10 Ball Recoveries\n\nTOP TOP TOP. 🔥")
+
+    def fits(self, facts: dict) -> bool:
+        """Precisa das linhas escolhidas e do adversário."""
+        return bool(facts.get("bullets")) and bool(facts.get("opponent"))
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta o tweet com as linhas do código e o tom escrito pelo LLM."""
+        if not ctx.opponent or not ctx.bullets:
+            raise FormatError("This format needs the opponent and the bullets chosen by the code.")
+        intro, verb = clean(data.get("intro"), max_len=100), clean(data.get("verb"), max_len=40)
+        if (intro or verb) and not ctx.exceptional:
+            raise FormatError('"intro" and "verb" are only for exceptional performances: set both to null.')
+        if len(intro.split()) > _WORD_CAP_INTRO:
+            raise FormatError(f'"intro" must be at most {_WORD_CAP_INTRO} words.')
+        if verb and (len(verb.split()) > _WORD_CAP_VERB or _HAS_DIGIT.search(verb)):
+            raise FormatError(f'"verb" must be 1-{_WORD_CAP_VERB} words without numbers, like "completely DESTROYED".')
+        mark = emoji(data, default="💥")
+        line = f"{ctx.player()} {verb} {ctx.opponent}..." if verb else f"{ctx.player()} vs {ctx.opponent}:"
+        head = f"{ctx.flag}{mark} {intro}\n\n{line}" if intro else f"{ctx.flag}{mark} {line}"
+        end = closer(data)
+        text = "\n\n".join(b for b in (head, "\n".join(f"• {b}" for b in ctx.bullets), end) if b)
+        card = card_from_lines([b.split(",")[0] for b in ctx.bullets])
+        return Post(self.key, text, "\n".join(p for p in (intro, verb, end) if p), card=list(reversed(card[:4])))
+
+
+class TalentListFormat(PostFormat):
+    """Lista de talentos sub-23 de uma equipa ou seleção: frase opcional, a lista (do código) e o remate."""
+
+    key = "talents"
+    names_player = False
+    use_when = "a list of the U23 talents of one club or national team (facts.talents)."
+    fields = ('{"headline": null, "headline_emoji": "🍿", "closer": "LIVERPOOL\'S FUTURE LOOKS SCARY. FOR EVERYONE '
+              'ELSE.", "closer_emoji": "🔴🥶"}  (the code adds the list, one line per player with age, position and '
+              'flag. "headline" is optional: one short CAPS line above the list. The closer, in CAPS (max 10 words), '
+              'says what this generation means for the club or country; wrap it in ** for bold if it is the punchline)')
+    example = ("I'M READY FOR THE POST MESSI ERA. 🍿\n\n★ Franco Mastantuono (19, RW) 🇦🇷\n★ Tomás Aranda (19, AM) 🇦🇷"
+               "\n★ Nico Paz (22, AM) 🇦🇷\n\nA GENERATION FULL OF TALENT 🌟\n\n—— another one ——\n\n"
+               "★ Rio Ngumoha (18, LW) 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n★ Trey Nyoni (19, CM) 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n★ Giovanni Leoni (19, CB) 🇮🇹\n"
+               "★ Jérémy Jacquet (21, CB) 🇫🇷\n\n**LIVERPOOL'S FUTURE LOOKS SCARY. FOR EVERYONE ELSE.** 🔴🥶")
+
+    def fits(self, facts: dict) -> bool:
+        """Só para listas de talentos."""
+        return len(facts.get("talents") or []) >= 3
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta a lista: as linhas vêm da fonte, pela ordem dada pelo código."""
+        if len(ctx.talents) < 3:
+            raise FormatError("A talent list needs at least 3 players.")
+        headline = clean(data.get("headline"), max_len=100)
+        if len(headline.replace("*", "").split()) > _WORD_CAP_INTRO:
+            raise FormatError(f'"headline" must be at most {_WORD_CAP_INTRO} words.')
+        head = f"{headline.upper()} {emoji(data, 'headline_emoji')}".strip() if headline else ""
+        end = closer(data, required=True, max_words=10)
+        rows = "\n".join(row.render() for row in ctx.talents)
+        text = "\n\n".join(b for b in (head, rows, end) if b)
+        return Post(self.key, text, "\n".join(p for p in (headline, end) if p))
+
+
 FORMATS: tuple[PostFormat, ...] = (MatchFormat(), SeasonFormat(), ComparisonFormat(), QuoteFormat(), HighlightFormat(),
                                    TransferFormat(), NewsFormat(), RankingFormat())
 
 
 def allowed_formats(facts: dict) -> list[PostFormat]:
-    """Tipos possíveis para estes factos. Um ranking só pode ser publicado como ranking."""
+    """Tipos possíveis para estes factos.
+
+    Uma lista de talentos só pode ser publicada como lista; uma exibição com as linhas escolhidas pelo código, só
+    nesse formato; um ranking, só como ranking.
+    """
+    for special in (TalentListFormat(), PresetMatchFormat()):
+        if special.fits(facts):
+            return [special]
     ranking = [f for f in FORMATS if isinstance(f, RankingFormat) and f.fits(facts)]
     return ranking or [f for f in FORMATS if not isinstance(f, RankingFormat) and f.fits(facts)]
 

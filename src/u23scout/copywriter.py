@@ -18,6 +18,7 @@ from .posts import (
     PostContext,
     PostFormat,
     RankEntry,
+    TalentRow,
     allowed_formats,
     mentions_name,
     missing_stats,
@@ -222,7 +223,7 @@ class Copywriter:
         problems = self.problems(post.written, facts)
         if chosen.lists_all_stats and (missing := missing_stats(post.written, facts)):
             problems.append(f"Stats from the facts left out: {'; '.join(missing)}. {chosen.completeness_hint}")
-        if mentions_name(post.written, context.name):
+        if chosen.names_player and mentions_name(post.written, context.name):
             problems.append("Do not write the player's name: use {player} once and only where the format asks.")
         length = x_length(render_bold_markers(apply_credit(post.text, credit), self.bold_style))
         if length > self.max_chars:
@@ -258,11 +259,14 @@ class Copywriter:
 
     @staticmethod
     def context(story: StoryFacts) -> PostContext:
-        """O que o código põe no tweet: bandeira, nome, idade, posição, adversário, citações e ranking."""
+        """O que o código põe no tweet: bandeira, nome, idade, posição, adversário, citações, ranking, as linhas de
+        uma exibição e as de uma lista de talentos."""
         return PostContext(
             name=story.full_name or story.player_name, age=story.best_age, position=story.position,
             flag=flag_emoji(story.nationality_code), opponent=story.opponent, quotes=tuple(story.quotes),
             ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code), e.value) for e in story.ranking),
+            bullets=tuple(story.bullets), exceptional=story.exceptional,
+            talents=tuple(TalentRow(t.name, t.age, t.position, flag_emoji(t.nationality_code)) for t in story.talents),
         )
 
     @staticmethod
@@ -291,4 +295,8 @@ class Copywriter:
             "facts": story.facts,
             "stats": [list(p) for p in story.stats],
             "headline": story.item.title,
+            "bullets": story.bullets,
+            "exceptional": story.exceptional,
+            "rating": story.rating,
+            "talents": [f"{t.name} ({t.age}, {t.position or '?'}, {t.club or '?'})" for t in story.talents],
         }

@@ -24,28 +24,70 @@ class FeedConfig:
 
 @dataclass(frozen=True)
 class MatchStatsConfig:
-    """Configuração das estatísticas de jogos (secção match_stats do config.yaml)."""
+    """Configuração das estatísticas de jogos (secção match_stats do config.yaml).
+
+    Attributes:
+        provider: "fotmob" (nota, idade e estatísticas do FotMob; sem chave) ou "api-football".
+        fotmob_leagues: Ligas do FotMob acompanhadas (id, nome).
+        exceptional_rating: Nota FotMob a partir da qual a exibição é excecional (frase de abertura no post).
+        max_matches_per_run: Páginas de jogos do FotMob lidas por execução.
+        fotmob_interval_seconds: Segundos entre pedidos ao FotMob.
+        rating_print: Tirar o print da nota FotMob (precisa do Playwright).
+    """
 
     enabled: bool = False
+    provider: str = "fotmob"
     daily_request_limit: int = 90
     check_after_minutes: int = 115
     max_attempts: int = 4
     min_minutes: int = 30
     min_rating: float = 7.5
+    exceptional_rating: float = 9.0
     min_leads: int = 2
     min_score: int = 7
     min_request_interval_seconds: float = 6.5
+    max_matches_per_run: int = 15
+    fotmob_interval_seconds: float = 2.0
+    rating_print: bool = True
     competitions: tuple[tuple[str, str | None], ...] = ()
+    fotmob_leagues: tuple[tuple[int, str], ...] = ()
 
     @classmethod
     def from_dict(cls, raw: dict | None) -> MatchStatsConfig:
         """Cria a configuração a partir do YAML (secção ausente = desligado)."""
         raw = raw or {}
         comps = tuple((str(c["name"]), c.get("country")) for c in raw.get("competitions", []))
-        known = {k: raw[k] for k in ("enabled", "daily_request_limit", "check_after_minutes", "max_attempts",
-                                     "min_minutes", "min_rating", "min_leads", "min_score",
-                                     "min_request_interval_seconds") if k in raw}
-        return cls(competitions=comps, **known)
+        leagues = tuple((int(c["id"]), str(c.get("name", ""))) for c in raw.get("fotmob_leagues", []))
+        known = {k: raw[k] for k in ("enabled", "provider", "daily_request_limit", "check_after_minutes",
+                                     "max_attempts", "min_minutes", "min_rating", "exceptional_rating", "min_leads",
+                                     "min_score", "min_request_interval_seconds", "max_matches_per_run",
+                                     "fotmob_interval_seconds", "rating_print") if k in raw}
+        return cls(competitions=comps, fotmob_leagues=leagues, **known)
+
+
+@dataclass(frozen=True)
+class TalentsConfig:
+    """Listas de talentos sub-23 (secção talents do config.yaml); ver talents.TalentSettings."""
+
+    enabled: bool = False
+    leagues: tuple[int, ...] = ()
+    post_hour_utc: int = 11
+    min_players: int = 5
+    max_players: int = 10
+    min_market_value: int = 2_000_000
+    repeat_after_days: int = 45
+    squads_per_run: int = 3
+    refresh_days: int = 7
+    subjects: tuple[str, ...] = ()
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> TalentsConfig:
+        """Cria a configuração a partir do YAML (secção ausente = desligado)."""
+        raw = raw or {}
+        known = {k: raw[k] for k in ("enabled", "post_hour_utc", "min_players", "max_players", "min_market_value",
+                                     "repeat_after_days", "squads_per_run", "refresh_days") if k in raw}
+        return cls(leagues=tuple(int(x) for x in raw.get("leagues") or []),
+                   subjects=tuple(str(x) for x in raw.get("subjects") or []), **known)
 
 
 @dataclass(frozen=True)
@@ -100,6 +142,7 @@ class Settings:
     priority_bonus: int
     match_stats: MatchStatsConfig
     social: SocialConfig
+    talents: TalentsConfig
     copy_language: str
     max_copy_chars: int
     bold_style: str
@@ -185,6 +228,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         priority_bonus=int(raw.get("priority_bonus", 2)),
         match_stats=MatchStatsConfig.from_dict(raw.get("match_stats")),
         social=SocialConfig.from_dict(raw.get("social")),
+        talents=TalentsConfig.from_dict(raw.get("talents")),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),

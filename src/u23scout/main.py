@@ -12,11 +12,13 @@ from .analyst import StoryAnalyst
 from .article import ArticleFetcher
 from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
+from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
 from .http import Throttle, build_session
 from .llm import LLMClient, LLMError
 from .matchstats import (
     ApiFootballClient,
+    MatchSource,
     MatchStatsSource,
     PerformanceRules,
     RequestBudget,
@@ -24,11 +26,14 @@ from .matchstats import (
 )
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
+from .performances import FotmobMatchSource, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
+from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
+from .talents import TalentIndex, TalentListSource, TalentSettings
 
 log = logging.getLogger("u23scout")
 
@@ -63,15 +68,17 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     today = datetime.now(UTC).date()
     player_cache = PlayerCache(store.meta.setdefault("players", {}))
     player_cache.prune(today)
+    player_lookup = PlayerLookup(session, cache=player_cache, today=today)
+    snapshot = RatingSnapshot() if settings.match_stats.rating_print else None
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days),
         fetcher=ArticleFetcher(session),
-        verifier=AgeVerifier(PlayerLookup(session, cache=player_cache, today=today), settings.max_age),
+        verifier=AgeVerifier(player_lookup, settings.max_age),
         copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,
                               settings.max_copy_chars, settings.bold_style),
         media=MediaBuilder(session, StatCardRenderer(accent=settings.card_accent), ClubLookup(session),
-                           settings.photo_preference, settings.stat_cards),
+                           settings.photo_preference, settings.stat_cards, snapshot=snapshot),
         notifier=notifier,
         store=store,
         max_item_age_hours=settings.max_item_age_hours,
@@ -81,6 +88,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         priority=CompetitionPriority(settings.priority_competitions, settings.priority_bonus),
         match_source=match_source,
         match_min_score=settings.match_stats.min_score,
+        talent_source=build_talent_source(settings, session, store, player_lookup),
     )
 
 
@@ -119,11 +127,19 @@ def build_social_sources(settings: Settings) -> list[Source]:
     return sources
 
 
-def build_match_source(settings: Settings, session, store: SeenStore) -> MatchStatsSource | None:
-    """Cria a fonte de estatísticas de jogos, se estiver ligada e houver chave da API-Football."""
+def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSource | None:
+    """Cria a fonte de exibições de jogos: FotMob (por omissão, sem chave) ou API-Football (precisa de chave)."""
     cfg = settings.match_stats
     if not cfg.enabled:
         return None
+    if cfg.provider == "fotmob":
+        return FotmobMatchSource(
+            FotmobClient(session, cfg.fotmob_interval_seconds), store.meta,
+            [TrackedLeague(league_id, name) for league_id, name in cfg.fotmob_leagues],
+            StandoutRules(settings.max_age, cfg.min_minutes, cfg.min_rating, cfg.exceptional_rating),
+            check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
+            max_matches_per_run=cfg.max_matches_per_run,
+        )
     if not settings.api_football_key:
         log.info("Estatísticas de jogos desligadas: falta API_FOOTBALL_KEY")
         return None
@@ -135,6 +151,22 @@ def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSt
         PerformanceRules(cfg.min_minutes, cfg.min_rating, cfg.min_leads),
         check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
     )
+
+
+def build_talent_source(settings: Settings, session, store: SeenStore,
+                        lookup: PlayerLookup) -> TalentListSource | None:
+    """Cria a fonte das listas de talentos sub-23 (um post por dia), se estiver ligada."""
+    cfg = settings.talents
+    if not cfg.enabled or not cfg.leagues:
+        return None
+    talent_settings = TalentSettings(
+        leagues=cfg.leagues, post_hour_utc=cfg.post_hour_utc, max_age=settings.max_age,
+        min_players=cfg.min_players, max_players=cfg.max_players, min_market_value=cfg.min_market_value,
+        repeat_after_days=cfg.repeat_after_days, squads_per_run=cfg.squads_per_run, refresh_days=cfg.refresh_days,
+        subjects=cfg.subjects,
+    )
+    client = FotmobClient(session, settings.match_stats.fotmob_interval_seconds)
+    return TalentListSource(TalentIndex(client, store.meta, talent_settings), store.meta, talent_settings, lookup)
 
 
 def main(argv: list[str] | None = None) -> int:

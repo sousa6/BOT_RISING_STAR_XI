@@ -8,12 +8,13 @@ from datetime import UTC, date, datetime
 from .analyst import StoryAnalyst, StoryFacts
 from .article import Article, ArticleFetcher
 from .copywriter import Copywriter
-from .matchstats import MatchStatsSource
+from .matchstats import MatchSource
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
 from .players import PlayerInfo, PlayerLookup, age_on
 from .sources import NewsCollector
-from .state import SeenStore, story_key
+from .state import SeenStore, same_story, story_key
+from .talents import TalentListSource
 
 log = logging.getLogger(__name__)
 
@@ -55,6 +56,10 @@ class AgeVerifier:
                 return True
             log.info("Rejeitado ranking %s: escalão %s", story.player_name, story.ranking_age_limit or "desconhecido")
             return False
+        if story.talents:  # lista de talentos: as idades vêm da fonte, jogador a jogador
+            return True
+        if story.age_source and story.verified_age is not None:
+            return self._structured_age(story, today)
         info = None
         for name in dict.fromkeys(n for n in (story.full_name, story.player_name) if n):
             info = self.lookup.lookup(name, story.club)
@@ -86,6 +91,23 @@ class AgeVerifier:
             story.notes.append(f"Idade não confirmada: joga num escalão Sub-{story.age_group}")
             return True
         story.notes.append("⚠️ Idade não verificada: confirma antes de publicar")
+        return True
+
+    def _structured_age(self, story: StoryFacts, today: date) -> bool:
+        """Idade de uma fonte estruturada (FotMob): decide sozinha; a Wikidata só dá a foto livre, se houver.
+
+        A foto só é usada se a data de nascimento da Wikidata der a mesma idade (evita a foto de um homónimo). Uma
+        falha da Wikidata (429 nos IPs do GitHub Actions) não impede a história de seguir.
+        """
+        if story.verified_age is None or story.verified_age > self.max_age:
+            log.info("Rejeitado %s: %s anos (%s)", story.player_name, story.verified_age, story.age_source)
+            return False
+        story.notes.append(f"Idade confirmada pelo {story.age_source}")
+        info = self.lookup.lookup(story.full_name or story.player_name, story.club)
+        same_person = info is not None and (info.birth_date is None
+                                            or age_on(info.birth_date, today) == story.verified_age)
+        if info and info.image_url and same_person:
+            story.wikimedia_image = info.image_url
         return True
 
     @staticmethod
@@ -135,8 +157,9 @@ class ScoutPipeline:
     def __init__(self, collector: NewsCollector, analyst: StoryAnalyst, fetcher: ArticleFetcher,
                  verifier: AgeVerifier, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier,
                  store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int,
-                 priority: CompetitionPriority | None = None, match_source: MatchStatsSource | None = None,
-                 match_min_score: int = 7, max_extractions: int = 20) -> None:
+                 priority: CompetitionPriority | None = None, match_source: MatchSource | None = None,
+                 match_min_score: int = 7, max_extractions: int = 20,
+                 talent_source: TalentListSource | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -153,6 +176,7 @@ class ScoutPipeline:
         self.match_source = match_source
         self.match_min_score = match_min_score
         self.max_extractions = max_extractions
+        self.talent_source = talent_source
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -172,6 +196,8 @@ class ScoutPipeline:
     def _run(self, now: datetime) -> int:
         """Corpo de run(), sem a gravação do estado."""
         candidates: list[tuple[StoryFacts, int]] = []
+        if self.talent_source:  # lista de talentos do dia (relevância 10: sai primeiro)
+            candidates += [(s, 0) for s in self.talent_source.collect(now)]
         if self.match_source:  # estatísticas primeiro: chegam logo após o jogo
             candidates += [(s, self.match_min_score) for s in self.match_source.collect(now)]
         candidates += [(s, self.min_score) for s in self._news_stories(now)]
@@ -179,9 +205,14 @@ class ScoutPipeline:
             log.info("Nada de novo")
             return 0
         sent = 0
-        for story in self._select(candidates, now):
+        chosen, overflow = self._select(candidates, now)
+        if self.match_source:  # exibições que não couberam nesta execução seguem na próxima
+            self.match_source.defer([s for s in overflow if s.category == "performance"])
+        for story in chosen:
             if self._notify(story):
                 self.store.add_story(story_key(story.player_name, now), now)
+                if story.talents and self.talent_source:
+                    self.talent_source.mark_posted(story, now)
                 sent += 1
         log.info("Enviadas %d notificações", sent)
         return sent
@@ -211,28 +242,34 @@ class ScoutPipeline:
                 stories.append(story)
         return stories
 
-    def _select(self, candidates: list[tuple[StoryFacts, int]], now: datetime) -> list[StoryFacts]:
+    def _select(self, candidates: list[tuple[StoryFacts, int]],
+                now: datetime) -> tuple[list[StoryFacts], list[StoryFacts]]:
         """Aplica o limiar, evita repetições e verifica a idade; a melhor por jogador e dia, por relevância.
 
         As histórias são vistas da mais relevante para a menos relevante, e a verificação da idade pára quando
-        já há max_notifications aprovadas: as restantes nunca seriam enviadas nesta execução, e cada verificação
+        já há max_notifications aprovadas: as restantes não seriam enviadas nesta execução, e cada verificação
         custa vários pedidos à Wikidata (que trava os IPs partilhados do GitHub Actions).
+
+        Returns:
+            (histórias a enviar, por relevância; histórias acima do limiar que não couberam nesta execução).
         """
         best: dict[str, StoryFacts] = {}
+        overflow: list[StoryFacts] = []
         for story, threshold in sorted(candidates, key=lambda c: c[0].score, reverse=True):
-            if len(best) >= self.max_notifications:
-                break
             key = story_key(story.player_name, now)
             if story.score < threshold:
                 log.info("Abaixo da relevância mínima (%d < %d): %s — %s", story.score, threshold,
                          story.player_name, story.item.title[:80])
                 continue
-            if self.store.has_story(key) or key in best:
+            if self.store.has_story(key) or any(same_story(key, known) for known in best):
                 log.info("Já enviado hoje: %s", story.player_name)
+                continue
+            if len(best) >= self.max_notifications:
+                overflow.append(story)
                 continue
             if self.verifier.apply(story, now.date()):
                 best[key] = story
-        return sorted(best.values(), key=lambda s: s.score, reverse=True)
+        return sorted(best.values(), key=lambda s: s.score, reverse=True), overflow
 
     def _notify(self, story: StoryFacts) -> bool:
         """Escreve o copy, prepara as imagens e envia a notificação de uma história."""
@@ -261,6 +298,8 @@ class ScoutPipeline:
             + (f" · 📅 {story.event_date:%d/%m}" if story.event_date else ""),
             f"👤 {story.full_name or story.player_name} ({age_txt})" + (f" · {story.club}" if story.club else ""),
         ]
+        if story.rating:
+            lines.append(f"⭐ Nota FotMob {story.rating:.1f}")
         if story.stats:
             lines.append("📊 " + " · ".join(f"{label}: {value}" for label, value in story.stats))
         lines += [f"• {fact}" for fact in story.facts]

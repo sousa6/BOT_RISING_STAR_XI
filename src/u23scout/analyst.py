@@ -130,6 +130,27 @@ class RankedPlayer:
     value: str | None = None
 
 
+@dataclass(frozen=True)
+class TalentEntry:
+    """Um jogador de uma lista de talentos sub-23.
+
+    Attributes:
+        name: Nome do jogador.
+        age: Idade.
+        position: Posição curta (CB, RW…).
+        nationality_code: Código ISO do país (bandeira).
+        club: Clube atual.
+        image_url: Foto livre (Wikimedia), se existir.
+    """
+
+    name: str
+    age: int
+    position: str | None = None
+    nationality_code: str | None = None
+    club: str | None = None
+    image_url: str | None = None
+
+
 _NULL_WORDS = {"null", "none", "unknown", "n/a", "na", "-"}
 
 
@@ -172,6 +193,12 @@ class StoryFacts:
         wikimedia_image: Foto livre da Wikimedia (preenchida depois).
         requires_verified_age: Se True, só segue com idade confirmada na Wikidata (ex.: estatísticas de jogo,
             onde a maioria dos jogadores não é sub-23 e o texto não indica idades).
+        age_source: Fonte estruturada da idade já confirmada (ex.: "FotMob"); sem ela, confirma-se na Wikidata.
+        bullets: Linhas de um post de exibição já escolhidas pelo código (ver highlights.StatSelector).
+        rating: Nota do jogador no jogo (FotMob).
+        exceptional: Exibição excecional (nota 9+ ou 3+ golos/assistências): permite a frase de abertura.
+        match_url: Página do jogo no FotMob (para o print da nota).
+        talents: Lista de talentos sub-23 de uma equipa ou seleção (posts de lista).
     """
 
     item: NewsItem
@@ -202,6 +229,12 @@ class StoryFacts:
     wikimedia_image: str | None = None
     requires_verified_age: bool = False
     notes: list[str] = field(default_factory=list)
+    age_source: str | None = None
+    bullets: list[str] = field(default_factory=list)
+    rating: float | None = None
+    exceptional: bool = False
+    match_url: str | None = None
+    talents: list[TalentEntry] = field(default_factory=list)
 
     @property
     def best_age(self) -> int | None:

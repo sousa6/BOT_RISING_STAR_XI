@@ -28,6 +28,8 @@ jobs:
           cache: pip
 
       - run: pip install -r requirements.txt
+      # O print da nota FotMob usa o Google Chrome que já vem nas máquinas ubuntu-latest (snapshot.launch):
+      # não há "playwright install" em cada execução.
 
       - name: Run scout
         env:

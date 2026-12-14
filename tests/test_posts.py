@@ -60,7 +60,7 @@ def test_match_post_like_jacobo_ramon():
                         {"value": "5/7", "label": "Ground Duels Won"}],
               "closer": "What a player", "closer_emoji": "⭐️"}
     post = MatchFormat().render(fields, ctx)
-    assert post.text == ("🇪🇸💥 **JACOBO RAMÓN (21, CB)** vs Real Betis:\n\n• CLEAN SHEET\n"
+    assert post.text == ("🇪🇸💥 **JACOBO RAMÓN (21)** vs Real Betis:\n\n• CLEAN SHEET\n"
                          "• MOST DEF. CONTRIBUTIONS (9)\n• 93% Pass Accuracy\n• 65 Passes Completed\n"
                          "• 17 Line-Breaking Passes\n• 5/7 Ground Duels Won\n\nWHAT A PLAYER ⭐️")
     assert [c.value for c in post.card] == ["17", "65", "93%", "9"]  # o mais forte (liderança) fica por último

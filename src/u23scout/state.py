@@ -8,18 +8,40 @@ import unicodedata
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
+_SUFFIXES = {"jr", "junior", "sr", "ii", "iii"}
+
 
 def story_key(player_name: str, when: datetime) -> str:
     """Chave de uma história: o mesmo jogador no mesmo dia conta como uma só.
 
-    Usa só o apelido (última palavra do nome), porque o LLM varia o nome entre notícias
-    ("Suleiman" / "Mubarak Suleiman") e também a categoria da mesma proeza (recorde / exibição).
-    Evita receber várias notificações do mesmo feito vindas de jornais diferentes.
+    Formato "apelido:dia" ou "apelido:dia:nome-próprio". O apelido e o dia decidem; o nome próprio, quando se
+    sabe, só serve para separar jogadores diferentes com o mesmo apelido (Diego Gómez / Eloi Gómez). Assim
+    "Suleiman" e "Mubarak Suleiman" continuam a ser a mesma história (o LLM varia o nome entre notícias), mas dois
+    Gómez no mesmo dia já não se bloqueiam (ver same_story).
     """
     words = re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", player_name.lower())
                    .encode("ascii", "ignore").decode()).split()
+    while len(words) > 1 and words[-1] in _SUFFIXES:
+        words.pop()
     surname = words[-1] if words else "unknown"
-    return f"{surname}:{when.date().isoformat()}"
+    key = f"{surname}:{when.date().isoformat()}"
+    return f"{key}:{words[0]}" if len(words) > 1 else key
+
+
+def same_story(a: str, b: str) -> bool:
+    """Indica se duas chaves são do mesmo jogador no mesmo dia.
+
+    Mesmo apelido e dia, e nomes próprios compatíveis: iguais, um deles desconhecido, ou um é a inicial do outro
+    ("j" e "jude").
+    """
+    surname_a, day_a, first_a = (a.split(":") + [""])[:3]
+    surname_b, day_b, first_b = (b.split(":") + [""])[:3]
+    if (surname_a, day_a) != (surname_b, day_b):
+        return False
+    if not first_a or not first_b or first_a == first_b:
+        return True
+    shorter, longer = sorted((first_a, first_b), key=len)
+    return len(shorter) == 1 and longer.startswith(shorter)
 
 
 class SeenStore:
@@ -44,8 +66,8 @@ class SeenStore:
         return uid in self.items
 
     def has_story(self, key: str) -> bool:
-        """Indica se a história já foi notificada."""
-        return key in self.stories
+        """Indica se a história (o mesmo jogador no mesmo dia) já foi notificada."""
+        return key in self.stories or any(same_story(key, known) for known in self.stories)
 
     def add_item(self, uid: str, now: datetime | None = None) -> None:
         """Marca a notícia como analisada."""

@@ -14,6 +14,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
+from typing import Protocol
 
 import requests
 
@@ -27,6 +28,16 @@ log = logging.getLogger(__name__)
 BASE_URL = "https://v3.football.api-sports.io"
 FINISHED = {"FT", "AET", "PEN"}
 CANCELLED = {"PST", "CANC", "ABD", "AWD", "WO"}
+
+
+class MatchSource(Protocol):
+    """Fonte de exibições de jogos terminados (API-Football ou FotMob)."""
+
+    def collect(self, now: datetime) -> list[StoryFacts]:
+        """Histórias das exibições de destaque desde a última execução."""
+
+    def defer(self, stories: list[StoryFacts]) -> None:
+        """Exibições que não couberam no limite de notificações desta execução."""
 
 
 class ApiFootballError(RuntimeError):
@@ -376,6 +387,12 @@ class MatchStatsSource:
         self._prune(now)
         log.info("Estatísticas: %d exibições de destaque (%d pedidos hoje)", len(stories), self.client.budget.used)
         return stories
+
+    def defer(self, stories: list[StoryFacts]) -> None:
+        """Exibições que não couberam no limite da execução: com a API-Football perdem-se (voltar a pedir o jogo
+        gasta o orçamento diário), por isso só ficam registadas no log."""
+        if stories:
+            log.warning("API-Football: %d exibições ficaram de fora pelo limite de notificações", len(stories))
 
     def _ensure_schedule(self, day: date) -> None:
         """Lê o calendário do dia uma única vez (1 pedido)."""

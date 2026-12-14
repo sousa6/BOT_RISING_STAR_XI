@@ -13,7 +13,7 @@ from u23scout.notifier import Notification, Notifier
 from u23scout.pipeline import AgeVerifier, ScoutPipeline
 from u23scout.players import PlayerInfo, PlayerLookup, age_on, parse_wikidata_time
 from u23scout.sources import FeedSource, NewsCollector, NewsItem, make_uid, normalize_title
-from u23scout.state import SeenStore, story_key
+from u23scout.state import SeenStore, same_story, story_key
 
 NOW = datetime(2026, 12, 9, 12, 0, tzinfo=UTC)
 
@@ -242,7 +242,19 @@ def test_player_lookup_search_order(name, club, expected):
     ("Iñigo Pérez", "PEREZ"),
 ])
 def test_story_key_ignores_name_variants(a, b):
-    assert story_key(a, NOW) == story_key(b, NOW)
+    assert same_story(story_key(a, NOW), story_key(b, NOW))
+
+
+@pytest.mark.parametrize(("a", "b"), [
+    ("Diego Gómez", "Eloi Gómez"),          # dois jogadores com o mesmo apelido no mesmo dia
+    ("Jobe Bellingham", "Jude Bellingham"),
+])
+def test_story_key_separates_players_with_same_surname(a, b):
+    assert not same_story(story_key(a, NOW), story_key(b, NOW))
+
+
+def test_story_key_initial_matches_full_first_name():
+    assert same_story(story_key("J. Bellingham", NOW), story_key("Jude Bellingham", NOW))
 
 
 def test_story_key_differs_by_player_and_day():
@@ -306,9 +318,13 @@ def test_verified_age_required_for_match_stats():
 class FakeMatchSource:
     def __init__(self, stories):
         self.stories = stories
+        self.deferred = []
 
     def collect(self, now):
         return self.stories
+
+    def defer(self, stories):
+        self.deferred += stories
 
 
 def test_pipeline_uses_match_threshold_and_sends_stats_first(tmp_path):

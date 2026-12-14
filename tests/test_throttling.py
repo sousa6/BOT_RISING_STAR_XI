@@ -256,9 +256,13 @@ class Media:
 class StaticMatches:
     def __init__(self, stories):
         self.stories = stories
+        self.deferred = []
 
     def collect(self, now):
         return self.stories
+
+    def defer(self, stories):
+        self.deferred += stories
 
 
 @pytest.mark.parametrize(("ages", "limit", "expected_lookups"), [
