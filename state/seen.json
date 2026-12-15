@@ -1199,6 +1199,7 @@
   "18b0308a6b07119b": "2026-12-10T19:01:05.049318+00:00",
   "18b35648e5f0a1f1": "2026-12-12T15:10:30.950399+00:00",
   "18bcd582f4bccc52": "2026-12-14T20:00:54.959195+00:00",
+  "18bedfd17730dbc9": "2026-12-15T12:30:39.164010+00:00",
   "18c06eac99cf5f4d": "2026-12-11T18:10:36.886187+00:00",
   "18c0b0fdd62d8c72": "2026-12-11T11:20:36.604944+00:00",
   "18c23ba8c8d835f3": "2026-12-10T20:30:53.787287+00:00",
@@ -2515,6 +2516,7 @@
   "33bd4b8682b6eaae": "2026-12-10T22:30:47.194487+00:00",
   "33bdff2a6333dbd2": "2026-12-13T03:10:31.124586+00:00",
   "33be0f132695d0d4": "2026-12-15T00:40:41.341792+00:00",
+  "33c0c50ada7d2860": "2026-12-15T12:30:39.164010+00:00",
   "33c3941bbd27eba9": "2026-12-10T16:40:38.438150+00:00",
   "33c3a7a3609e4c62": "2026-12-13T17:40:35.539655+00:00",
   "33cbe5e139747bad": "2026-12-13T05:00:56.987615+00:00",
@@ -3173,6 +3175,7 @@
   "416a018370600e92": "2026-12-10T19:50:36.429765+00:00",
   "416b596764a0bc04": "2026-12-10T22:00:56.258552+00:00",
   "416cd971fc79b743": "2026-12-13T22:20:33.710642+00:00",
+  "41800f1024fbee4a": "2026-12-15T12:30:39.164010+00:00",
   "4187f86699168bb4": "2026-12-11T09:50:31.007967+00:00",
   "41885390c6ee4b6e": "2026-12-15T11:30:33.113878+00:00",
   "418af81462cda07d": "2026-12-12T21:40:37.681704+00:00",
@@ -3394,6 +3397,7 @@
   "45b7583580392b0a": "2026-12-12T08:20:34.506657+00:00",
   "45b9f2b0df6737ac": "2026-12-12T18:10:35.864265+00:00",
   "45c1c8bb582fb0b9": "2026-12-11T16:20:33.557975+00:00",
+  "45c234d603783814": "2026-12-15T12:30:39.164010+00:00",
   "45c4dda1758ef595": "2026-12-15T11:00:47.651868+00:00",
   "45cc546e1240e7bf": "2026-12-11T09:00:59.790297+00:00",
   "45d0033e2c9d7d94": "2026-12-15T10:30:31.863705+00:00",
@@ -10165,6 +10169,7 @@
   "cb50f850642ff4f3": "2026-12-12T16:01:00.665000+00:00",
   "cb57c360c7b6eaff": "2026-12-13T01:40:31.913748+00:00",
   "cb6147f39f8c8294": "2026-12-13T12:10:44.881617+00:00",
+  "cb66aeb3906323d8": "2026-12-15T12:30:39.164010+00:00",
   "cb687e85871a2235": "2026-12-15T00:40:41.341792+00:00",
   "cb764e161f18d1d2": "2026-12-12T03:30:43.377518+00:00",
   "cb77147e4faaf534": "2026-12-14T16:30:49.587646+00:00",
@@ -10885,6 +10890,7 @@
   "d95e2afe697596d0": "2026-12-11T19:10:33.910743+00:00",
   "d969ffdbbbec8e25": "2026-12-14T09:00:58.014058+00:00",
   "d96b01f93e5b37e7": "2026-12-12T02:40:37.295715+00:00",
+  "d96cf82d7ff3c9d9": "2026-12-15T12:30:39.164010+00:00",
   "d9811c83b7ec54d0": "2026-12-13T19:30:49.086058+00:00",
   "d9845e0fa8570e7a": "2026-12-12T10:30:47.219573+00:00",
   "d986cbd69b4af601": "2026-12-11T10:50:32.843297+00:00",
@@ -11852,6 +11858,7 @@
   "ec4d6677f3782b37": "2026-12-10T17:40:36.064435+00:00",
   "ec4e67ac89af1e12": "2026-12-13T22:10:33.442710+00:00",
   "ec4f9b6229aaf6c9": "2026-12-13T23:30:41.926326+00:00",
+  "ec54b15f3a470cdb": "2026-12-15T12:30:39.164010+00:00",
   "ec586395a5542bc5": "2026-12-15T09:00:42.850381+00:00",
   "ec58ddc7a88481a9": "2026-12-13T18:40:38.280038+00:00",
   "ec592f500994a147": "2026-12-14T04:20:34.077842+00:00",
@@ -13229,7 +13236,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -17134,6 +17141,16 @@
      "team_id": 10172,
      "value": 1508360
     },
+    "1068482": {
+     "age": 22,
+     "cc": "IRL",
+     "country": "Ireland",
+     "name": "Evan Ferguson",
+     "pos": "ST",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 21219657
+    },
     "1089687": {
      "age": 23,
      "cc": "ENG",
@@ -17184,6 +17201,16 @@
      "team_id": 10203,
      "value": 11609154
     },
+    "1168311": {
+     "age": 23,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Yasin Ayari",
+     "pos": "DM",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 36299274
+    },
     "1171013": {
      "age": 23,
      "cc": "USA",
@@ -17204,6 +17231,16 @@
      "team_id": 10170,
      "value": 2344766
     },
+    "1178324": {
+     "age": 23,
+     "cc": "ALG",
+     "country": "Algeria",
+     "name": "Jaouen Hadjam",
+     "pos": "LB",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 14027749
+    },
     "1178444": {
      "age": 22,
      "cc": "BEL",
@@ -17223,6 +17260,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 4219481
+    },
+    "1184694": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Alberto Moleiro",
+     "pos": "LW",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 57011892
     },
     "1190371": {
      "age": 23,
@@ -17354,6 +17401,16 @@
      "team_id": 10171,
      "value": 57502415
     },
+    "1215410": {
+     "age": 22,
+     "cc": "GHA",
+     "country": "Ghana",
+     "name": "Ibrahim Osman",
+     "pos": "LW",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 11318513
+    },
     "1215608": {
      "age": 22,
      "cc": "BEL",
@@ -17373,6 +17430,16 @@
      "team": "Gimnasia LP",
      "team_id": 10103,
      "value": 305917
+    },
+    "1216798": {
+     "age": 22,
+     "cc": "CAN",
+     "country": "Canada",
+     "name": "Nathan Saliba",
+     "pos": "DM",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 18108401
     },
     "1218336": {
      "age": 22,
@@ -17453,6 +17520,16 @@
      "team": "Millwall",
      "team_id": 10004,
      "value": 1724951
+    },
+    "1251334": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jack Hinshelwood",
+     "pos": "AM",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 49258948
     },
     "1252072": {
      "age": 23,
@@ -17544,6 +17621,16 @@
      "team_id": 10170,
      "value": 10671101
     },
+    "1303454": {
+     "age": 22,
+     "cc": "MOZ",
+     "country": "Mozambique",
+     "name": "Kimiss Zavala",
+     "pos": null,
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 0
+    },
     "1308624": {
      "age": 23,
      "cc": "JPN",
@@ -17553,6 +17640,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 5110245
+    },
+    "1311915": {
+     "age": 22,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Ilias Akhomach",
+     "pos": "RW",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 14899824
     },
     "1314218": {
      "age": 22,
@@ -17654,6 +17751,16 @@
      "team_id": 10084,
      "value": 3169251
     },
+    "1338696": {
+     "age": 22,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Alex Freeman",
+     "pos": "RB",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 18407957
+    },
     "1340223": {
      "age": 22,
      "cc": "ARG",
@@ -17663,6 +17770,16 @@
      "team": "Gimnasia LP",
      "team_id": 10103,
      "value": 797677
+    },
+    "1343750": {
+     "age": 23,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Renato Veiga",
+     "pos": "CB",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 35205951
     },
     "1344550": {
      "age": 22,
@@ -17743,6 +17860,36 @@
      "team": "Parma",
      "team_id": 10167,
      "value": 5267560
+    },
+    "1354561": {
+     "age": 23,
+     "cc": "PAR",
+     "country": "Paraguay",
+     "name": "Diego G\u00f3mez",
+     "pos": "RW",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 40840973
+    },
+    "1355853": {
+     "age": 22,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Jose Melro",
+     "pos": "ST",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 0
+    },
+    "1358337": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Yellu Santiago",
+     "pos": "CM",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 1015198
     },
     "1362433": {
      "age": 23,
@@ -17894,6 +18041,16 @@
      "team_id": 10078,
      "value": 6557561
     },
+    "1400227": {
+     "age": 22,
+     "cc": "GAM",
+     "country": "The Gambia",
+     "name": "Yankuba Minteh",
+     "pos": "LW",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 68658670
+    },
     "1402051": {
      "age": 23,
      "cc": "ARG",
@@ -17933,6 +18090,16 @@
      "team": "Como",
      "team_id": 10171,
      "value": 48108563
+    },
+    "1413996": {
+     "age": 19,
+     "cc": "CRO",
+     "country": "Croatia",
+     "name": "Luka Vu\u0161kovi\u0107",
+     "pos": "CB",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 85805363
     },
     "1414866": {
      "age": 20,
@@ -18003,6 +18170,26 @@
      "team": "Millwall",
      "team_id": 10004,
      "value": 3984964
+    },
+    "1422964": {
+     "age": 22,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Samuel Bamba",
+     "pos": "LW",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 654863
+    },
+    "1423616": {
+     "age": 20,
+     "cc": "GRE",
+     "country": "Greece",
+     "name": "Stefanos Tzimas",
+     "pos": "ST",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 24639252
     },
     "1425182": {
      "age": 23,
@@ -18093,6 +18280,16 @@
      "team": "Talleres",
      "team_id": 10101,
      "value": 5602242
+    },
+    "1437469": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Mart\u00edn Tej\u00f3n",
+     "pos": "LW",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 1753702
     },
     "1439356": {
      "age": 21,
@@ -18394,6 +18591,26 @@
      "team_id": 10103,
      "value": 7527069
     },
+    "1521007": {
+     "age": 22,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Maurice Boakye",
+     "pos": "ST",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 620869
+    },
+    "1525110": {
+     "age": 22,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Francisco Gomes",
+     "pos": "LW",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 0
+    },
     "1526543": {
      "age": 21,
      "cc": "ALG",
@@ -18433,6 +18650,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 859874
+    },
+    "1531887": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Pau Navarro",
+     "pos": "CB",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 21200393
     },
     "1531913": {
      "age": 23,
@@ -18483,6 +18710,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 311229
+    },
+    "1561249": {
+     "age": 19,
+     "cc": "GRE",
+     "country": "Greece",
+     "name": "Charalampos Kostoulas",
+     "pos": "ST",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 56475873
     },
     "1574110": {
      "age": 22,
@@ -18564,6 +18801,16 @@
      "team_id": 10004,
      "value": 0
     },
+    "1586552": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Chema Andr\u00e9s",
+     "pos": "DM",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 26617048
+    },
     "1593861": {
      "age": 19,
      "cc": "ITA",
@@ -18593,6 +18840,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 10073059
+    },
+    "1602352": {
+     "age": 21,
+     "cc": "CIV",
+     "country": "Ivory Coast",
+     "name": "Malick Junior Yalcouy\u00e9",
+     "pos": "AM",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 19565660
     },
     "1603284": {
      "age": 23,
@@ -19154,6 +19411,16 @@
      "team_id": 10089,
      "value": 622796
     },
+    "1665606": {
+     "age": 21,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Tyler Keating",
+     "pos": "CB",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 232015
+    },
     "1666057": {
      "age": 20,
      "cc": "ARG",
@@ -19203,6 +19470,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 445396
+    },
+    "1670286": {
+     "age": 21,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Israel Isaac Ayuma",
+     "pos": "DM",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 714685
     },
     "1670372": {
      "age": 22,
@@ -19443,6 +19720,16 @@
      "team": "Talleres",
      "team_id": 10101,
      "value": 2123669
+    },
+    "1695966": {
+     "age": 21,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Alassane Diatta",
+     "pos": "LW",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 1280212
     },
     "1696260": {
      "age": 22,
@@ -19784,6 +20071,16 @@
      "team_id": 10189,
      "value": 10829857
     },
+    "1757280": {
+     "age": 20,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Ibrahim Alani",
+     "pos": "CM",
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 987086
+    },
     "1761527": {
      "age": 19,
      "cc": "ARG",
@@ -19903,6 +20200,16 @@
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
      "value": 805072
+    },
+    "1782648": {
+     "age": 19,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Zadok Yohanna",
+     "pos": "RW",
+     "team": "Brighton & Hove Albion",
+     "team_id": 10204,
+     "value": 31656464
     },
     "1783365": {
      "age": 18,
@@ -20284,6 +20591,16 @@
      "team_id": 10001,
      "value": 1013405
     },
+    "1841906": {
+     "age": 18,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Carlos Maci\u00e1",
+     "pos": "CM",
+     "team": "Villarreal",
+     "team_id": 10205,
+     "value": 5819523
+    },
     "1842492": {
      "age": 21,
      "cc": "ARG",
@@ -20463,6 +20780,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 577775
+    },
+    "1872929": {
+     "age": 17,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Nelio Batista",
+     "pos": null,
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
+     "value": 0
     },
     "1875914": {
      "age": 21,
@@ -20652,6 +20979,16 @@
      "pos": "CB",
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
+     "value": 0
+    },
+    "1902399": {
+     "age": 19,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Francisco Silva",
+     "pos": null,
+     "team": "Mar\u00edtimo",
+     "team_id": 10212,
      "value": 0
     },
     "1904360": {
@@ -22240,17 +22577,17 @@
     "10204": {
      "league": 47,
      "name": "Brighton & Hove Albion",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10205": {
      "league": 87,
      "name": "Villarreal",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10212": {
      "league": 61,
      "name": "Mar\u00edtimo",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10214": {
      "league": 61,
