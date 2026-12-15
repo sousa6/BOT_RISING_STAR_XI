@@ -2183,6 +2183,7 @@
   "2c7e64036b09bbc7": "2026-12-10T18:10:40.425030+00:00",
   "2c7f9aca7f88ca71": "2026-12-14T18:30:55.654711+00:00",
   "2c94a39ca01541c3": "2026-12-10T17:30:55.716870+00:00",
+  "2c9b175bc2a98d8b": "2026-12-15T12:00:42.338054+00:00",
   "2c9da60ced411f25": "2026-12-10T07:07:01.170204+00:00",
   "2ca0d1f954e70947": "2026-12-10T17:30:55.716870+00:00",
   "2caafb0045020247": "2026-12-15T10:20:26.270570+00:00",
@@ -8756,6 +8757,7 @@
   "b058420fe56f1caf": "2026-12-09T16:38:53.781578+00:00",
   "b05ec96efe29dd32": "2026-12-12T23:40:30.540859+00:00",
   "b05fbb52cbc71535": "2026-12-14T05:30:47.597775+00:00",
+  "b0616179818c78c5": "2026-12-15T12:00:42.338054+00:00",
   "b064b480f4ed278a": "2026-12-13T15:30:51.202522+00:00",
   "b06500a0bfd4883c": "2026-12-15T01:00:55.836627+00:00",
   "b0670dfac4f2ec82": "2026-12-15T06:00:58.656288+00:00",
@@ -13170,7 +13172,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -17061,6 +17063,16 @@
      "team_id": 10001,
      "value": 1582376
     },
+    "1174648": {
+     "age": 22,
+     "cc": "SCO",
+     "country": "Scotland",
+     "name": "Max Johnston",
+     "pos": "RB",
+     "team": "Derby County",
+     "team_id": 10170,
+     "value": 2344766
+    },
     "1178444": {
      "age": 22,
      "cc": "BEL",
@@ -17070,6 +17082,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 2013391
+    },
+    "1190371": {
+     "age": 23,
+     "cc": "CRO",
+     "country": "Croatia",
+     "name": "Matija Frigan",
+     "pos": "LW",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 9075572
     },
     "1194286": {
      "age": 23,
@@ -17090,6 +17112,16 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 401892
+    },
+    "1199360": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Franco Carboni",
+     "pos": "CB",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 1513956
     },
     "1200022": {
      "age": 23,
@@ -17131,6 +17163,26 @@
      "team_id": 10003,
      "value": 5598045
     },
+    "1206551": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Manuel Panaro",
+     "pos": "LW",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 1474805
+    },
+    "1206830": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Ignacio Miram\u00f3n",
+     "pos": "DM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 2101769
+    },
     "1215608": {
      "age": 22,
      "cc": "BEL",
@@ -17140,6 +17192,16 @@
      "team": "Millwall",
      "team_id": 10004,
      "value": 4867011
+    },
+    "1215721": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Ivo Mammini",
+     "pos": "ST",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 305917
     },
     "1218336": {
      "age": 22,
@@ -17151,6 +17213,16 @@
      "team_id": 10089,
      "value": 1412235
     },
+    "1231927": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Leandro Mamut",
+     "pos": "CM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 384889
+    },
     "1232259": {
      "age": 23,
      "cc": "ARG",
@@ -17160,6 +17232,16 @@
      "team": "Argentinos Juniors",
      "team_id": 10086,
      "value": 1535208
+    },
+    "1233748": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "David Romero",
+     "pos": "ST",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 9134924
     },
     "1234653": {
      "age": 23,
@@ -17191,6 +17273,26 @@
      "team_id": 10004,
      "value": 1724951
     },
+    "1273294": {
+     "age": 23,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Oscar Fraulo",
+     "pos": "CM",
+     "team": "Derby County",
+     "team_id": 10170,
+     "value": 2188299
+    },
+    "1276505": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Giovanni Fabbian",
+     "pos": "CM",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 12771505
+    },
     "1282622": {
      "age": 23,
      "cc": "AUT",
@@ -17220,6 +17322,26 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 4068369
+    },
+    "1296413": {
+     "age": 23,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Henrik Meister",
+     "pos": "ST",
+     "team": "Derby County",
+     "team_id": 10170,
+     "value": 4565961
+    },
+    "1296625": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Bobby Clark",
+     "pos": "AM",
+     "team": "Derby County",
+     "team_id": 10170,
+     "value": 10671101
     },
     "1308624": {
      "age": 23,
@@ -17261,6 +17383,16 @@
      "team_id": 10004,
      "value": 852941
     },
+    "1330872": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "David Ozoh",
+     "pos": "DM",
+     "team": "Derby County",
+     "team_id": 10170,
+     "value": 5090689
+    },
     "1336637": {
      "age": 23,
      "cc": "ARG",
@@ -17290,6 +17422,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 3169251
+    },
+    "1340223": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mateo Seoane",
+     "pos": "DM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 797677
     },
     "1344726": {
      "age": 23,
@@ -17330,6 +17472,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 2179993
+    },
+    "1354177": {
+     "age": 21,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Benjam\u00edn Cremaschi",
+     "pos": "RW",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 5267560
     },
     "1362433": {
      "age": 23,
@@ -17410,6 +17562,16 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 1898292
+    },
+    "1393542": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Christian Ord\u00f3\u00f1ez",
+     "pos": "CM",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 9378715
     },
     "1394109": {
      "age": 22,
@@ -17601,6 +17763,16 @@
      "team_id": 10078,
      "value": 0
     },
+    "1458519": {
+     "age": 22,
+     "cc": "COL",
+     "country": "Colombia",
+     "name": "Juan P\u00e9rez",
+     "pos": "RW",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 283189
+    },
     "1458521": {
      "age": 23,
      "cc": "PAR",
@@ -17751,6 +17923,16 @@
      "team_id": 10080,
      "value": 6771042
     },
+    "1519035": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Giovanni Daffara",
+     "pos": "GK",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 5336522
+    },
     "1520065": {
      "age": 21,
      "cc": "ARG",
@@ -17760,6 +17942,26 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 5283354
+    },
+    "1520184": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mariano Troilo",
+     "pos": "CB",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 12946795
+    },
+    "1521000": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Nicol\u00e1s Barros Schelotto",
+     "pos": "DM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 7527069
     },
     "1528896": {
      "age": 19,
@@ -17971,6 +18173,16 @@
      "team_id": 10076,
      "value": 5187313
     },
+    "1608138": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Cortazzo",
+     "pos": "CB",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 642695
+    },
     "1608141": {
      "age": 22,
      "cc": "ARG",
@@ -18110,6 +18322,16 @@
      "team": "Estudiantes",
      "team_id": 10094,
      "value": 0
+    },
+    "1641229": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juli\u00e1n Kadijevic",
+     "pos": "GK",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 456627
     },
     "1644112": {
      "age": 22,
@@ -18310,6 +18532,26 @@
      "team": "Boca Juniors",
      "team_id": 10077,
      "value": 3504394
+    },
+    "1661689": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jerem\u00edas Merlo",
+     "pos": "RW",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 1047538
+    },
+    "1661690": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Fabricio Corbal\u00e1n",
+     "pos": "RB",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 319134
     },
     "1661694": {
      "age": 21,
@@ -18521,6 +18763,16 @@
      "team_id": 10084,
      "value": 404233
     },
+    "1684415": {
+     "age": 19,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Ousmane Diallo",
+     "pos": "RW",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 1689180
+    },
     "1685377": {
      "age": 19,
      "cc": "ARG",
@@ -18529,6 +18781,16 @@
      "pos": null,
      "team": "San Lorenzo",
      "team_id": 10083,
+     "value": 0
+    },
+    "1685799": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jerem\u00edas Langa",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
      "value": 0
     },
     "1685811": {
@@ -18580,6 +18842,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 946583
+    },
+    "1693531": {
+     "age": 20,
+     "cc": "SUI",
+     "country": "Switzerland",
+     "name": "Sascha Britschgi",
+     "pos": "RW",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 15230770
     },
     "1695058": {
      "age": 21,
@@ -18661,6 +18933,16 @@
      "team_id": 10096,
      "value": 477967
     },
+    "1700566": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Facundo Di Biasi",
+     "pos": "CM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 727380
+    },
     "1709096": {
      "age": 22,
      "cc": "ARG",
@@ -18700,6 +18982,16 @@
      "team": "Boca Juniors",
      "team_id": 10077,
      "value": 1537780
+    },
+    "1712442": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Villarreal",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 0
     },
     "1714933": {
      "age": 18,
@@ -19101,6 +19393,16 @@
      "team_id": 10101,
      "value": 531775
     },
+    "1797278": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Thom\u00e1s de Martis",
+     "pos": "ST",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 694834
+    },
     "1797854": {
      "age": 21,
      "cc": "BEL",
@@ -19281,6 +19583,16 @@
      "team_id": 10094,
      "value": 0
     },
+    "1826057": {
+     "age": 20,
+     "cc": "PAR",
+     "country": "Paraguay",
+     "name": "Pablo Aguiar",
+     "pos": "DM",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 321808
+    },
     "1826546": {
      "age": 20,
      "cc": "ARG",
@@ -19381,6 +19693,16 @@
      "team_id": 10089,
      "value": 0
     },
+    "1843609": {
+     "age": 18,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Simone Lontani",
+     "pos": "ST",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 9037015
+    },
     "1843967": {
      "age": 19,
      "cc": "ARG",
@@ -19390,6 +19712,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 566664
+    },
+    "1844134": {
+     "age": 20,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Abdou-Salam Konat\u00e9",
+     "pos": "CM",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 1933401
     },
     "1844286": {
      "age": 18,
@@ -19431,6 +19763,16 @@
      "team_id": 10087,
      "value": 0
     },
+    "1844775": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Alejo Gelsomino",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 0
+    },
     "1847388": {
      "age": 20,
      "cc": "ARG",
@@ -19470,6 +19812,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 0
+    },
+    "1891769": {
+     "age": 19,
+     "cc": "SVN",
+     "country": "Slovenia",
+     "name": "Dominik Drobni\u010d",
+     "pos": "CB",
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 2158105
     },
     "1896972": {
      "age": 21,
@@ -19711,6 +20063,16 @@
      "team_id": 10084,
      "value": 0
     },
+    "1928887": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "M\u00e1ximo Cabrera",
+     "pos": "GK",
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 0
+    },
     "1929752": {
      "age": 20,
      "cc": "ARG",
@@ -19729,6 +20091,16 @@
      "pos": null,
      "team": "Instituto",
      "team_id": 10090,
+     "value": 0
+    },
+    "1932786": {
+     "age": 19,
+     "cc": "IRL",
+     "country": "Republic of Ireland",
+     "name": "Patricio Schroeder",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
      "value": 0
     },
     "1933826": {
@@ -20361,6 +20733,16 @@
      "team_id": 10079,
      "value": 0
     },
+    "1997571": {
+     "age": 18,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Alessandro Mazzocchi",
+     "pos": null,
+     "team": "Parma",
+     "team_id": 10167,
+     "value": 0
+    },
     "2023847": {
      "age": 18,
      "cc": "CRO",
@@ -20419,6 +20801,16 @@
      "pos": null,
      "team": "Instituto",
      "team_id": 10090,
+     "value": 0
+    },
+    "2099192": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mariano Ojeda",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
      "value": 0
     },
     "2099285": {
@@ -20609,6 +21001,16 @@
      "pos": null,
      "team": "Belgrano",
      "team_id": 10092,
+     "value": 0
+    },
+    "2120277": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucas Lamella",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
      "value": 0
     },
     "2121615": {
@@ -20811,6 +21213,26 @@
      "team_id": 10083,
      "value": 0
     },
+    "2379300": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Leonel Troncoso",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 0
+    },
+    "2379301": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Agustin Martinez",
+     "pos": null,
+     "team": "Gimnasia LP",
+     "team_id": 10103,
+     "value": 0
+    },
     "2439352": {
      "age": 19,
      "cc": "ARG",
@@ -20982,17 +21404,17 @@
     "10103": {
      "league": 112,
      "name": "Gimnasia LP",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10167": {
      "league": 55,
      "name": "Parma",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10170": {
      "league": 48,
      "name": "Derby County",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10171": {
      "league": 55,
@@ -22313,6 +22735,7 @@
   "galliera:2026-12-13": "2026-12-13T19:30:49.086058+00:00",
   "galliera:2026-12-14": "2026-12-14T00:50:34.792990+00:00",
   "ghanem:2026-12-10": "2026-12-10T17:10:38.429214+00:00",
+  "giammattei:2026-12-15": "2026-12-15T12:00:42.338054+00:00",
   "gineitis:2026-12-13": "2026-12-13T16:01:00.165577+00:00",
   "gittens:2026-12-12": "2026-12-12T18:20:35.088269+00:00",
   "gloukh:2026-12-13": "2026-12-13T21:01:02.516828+00:00",
