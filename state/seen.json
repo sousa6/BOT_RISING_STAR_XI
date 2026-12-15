@@ -1547,6 +1547,7 @@
   "1ff9c3dedcf3b378": "2026-12-13T00:40:34.066265+00:00",
   "2000464dd90d6136": "2026-12-11T22:50:40.225701+00:00",
   "200467eb8fbfb931": "2026-12-12T02:30:45.135262+00:00",
+  "2008a514b965abd2": "2026-12-15T10:40:26.830674+00:00",
   "2016ca8c6cc4a248": "2026-12-11T17:01:03.538139+00:00",
   "20274fd8121dad21": "2026-12-10T18:20:34.952854+00:00",
   "202980735508cbcc": "2026-12-10T18:50:40.903595+00:00",
@@ -4827,6 +4828,7 @@
   "641f58e593459f4c": "2026-12-11T07:20:35.989640+00:00",
   "642b8093753e2307": "2026-12-10T22:40:37.242711+00:00",
   "642e2833745d4588": "2026-12-11T13:20:35.715941+00:00",
+  "6433797e93064aa5": "2026-12-15T10:40:26.830674+00:00",
   "643432d1e224193c": "2026-12-10T17:50:39.748844+00:00",
   "643d4e4fc58df198": "2026-12-11T00:10:36.016513+00:00",
   "643ea69cf90ce929": "2026-12-12T12:20:45.525831+00:00",
@@ -6112,6 +6114,7 @@
   "7e87c51f0d1ec891": "2026-12-13T20:30:48.332157+00:00",
   "7e8aa062e1a3b42a": "2026-12-11T19:20:34.620086+00:00",
   "7e973a2cbcd6a994": "2026-12-11T17:40:35.651365+00:00",
+  "7e9d9653ff81e181": "2026-12-15T10:40:26.830674+00:00",
   "7e9fc2053a91cf14": "2026-12-12T17:30:46.032700+00:00",
   "7ea40ddf5994928a": "2026-12-12T03:40:39.225724+00:00",
   "7ea563f4bf233037": "2026-12-10T19:20:36.346409+00:00",
@@ -9356,6 +9359,7 @@
   "bfc103f1c663fc10": "2026-12-12T10:00:54.314813+00:00",
   "bfc116870c85d05e": "2026-12-10T22:00:56.258552+00:00",
   "bfc5fe388da33bec": "2026-12-13T18:30:57.150913+00:00",
+  "bfcf6b10bcee4b76": "2026-12-15T10:40:26.830674+00:00",
   "bfd4704c021b57d3": "2026-12-11T18:31:04.418290+00:00",
   "bfd4b1dd3b706ac0": "2026-12-10T20:20:35.422451+00:00",
   "bfd58ec352c3797c": "2026-12-15T00:20:33.111344+00:00",
@@ -9615,6 +9619,7 @@
   "c4a68ca899971c24": "2026-12-11T20:50:44.152609+00:00",
   "c4a88b2baa97be1a": "2026-12-11T17:30:51.327620+00:00",
   "c4b154d3257cceec": "2026-12-10T07:07:01.170204+00:00",
+  "c4b4e719a61bcea9": "2026-12-15T10:40:26.830674+00:00",
   "c4b58604301257b9": "2026-12-11T01:50:34.553470+00:00",
   "c4b6377332c43a27": "2026-12-13T03:00:58.932368+00:00",
   "c4bb971ea0dcdaca": "2026-12-14T18:30:55.654711+00:00",
@@ -9801,6 +9806,7 @@
   "c8443066baa75f25": "2026-12-14T18:50:42.293899+00:00",
   "c850a333d308c566": "2026-12-11T09:20:44.035713+00:00",
   "c8518c105feff591": "2026-12-12T10:20:36.438652+00:00",
+  "c8544eb03f9454e6": "2026-12-15T10:40:26.830674+00:00",
   "c8598c066550ae5a": "2026-12-12T19:30:47.973103+00:00",
   "c86880adef79b057": "2026-12-13T08:01:02.041850+00:00",
   "c87085f8ad218ea4": "2026-12-15T04:00:55.730119+00:00",
@@ -10316,6 +10322,7 @@
   "d1c66a4e97a6c013": "2026-12-10T18:20:34.952854+00:00",
   "d1c9eedf1bf9b56b": "2026-12-14T19:31:00.057956+00:00",
   "d1cc6b1c7c23ee6f": "2026-12-13T07:10:29.854072+00:00",
+  "d1cccfcdf3084ee3": "2026-12-15T10:40:26.830674+00:00",
   "d1cd29bb6b4ce209": "2026-12-11T18:20:35.795898+00:00",
   "d1dddab85f61c099": "2026-12-13T17:01:03.874574+00:00",
   "d1debfede01338db": "2026-12-11T14:30:48.946328+00:00",
@@ -12950,8 +12957,27 @@
     "match": "Vit\u00f3ria SC v Alverca"
    }
   },
+  "fotmob": {
+   "deferred": {},
+   "fixtures": {},
+   "schedule": {
+    "10216": "2026-12-15",
+    "114": "2026-12-15",
+    "40": "2026-12-15",
+    "42": "2026-12-15",
+    "47": "2026-12-15",
+    "48": "2026-12-15",
+    "53": "2026-12-15",
+    "54": "2026-12-15",
+    "55": "2026-12-15",
+    "57": "2026-12-15",
+    "61": "2026-12-15",
+    "73": "2026-12-15",
+    "87": "2026-12-15"
+   }
+  },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16765,7 +16791,1749 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15"
-  ]
+  ],
+  "talents": {
+   "attempts": {},
+   "leagues": {
+    "112": "2026-12-15",
+    "130": "2026-12-15",
+    "268": "2026-12-15",
+    "40": "2026-12-15",
+    "47": "2026-12-15",
+    "48": "2026-12-15",
+    "53": "2026-12-15",
+    "54": "2026-12-15",
+    "55": "2026-12-15",
+    "57": "2026-12-15",
+    "61": "2026-12-15",
+    "87": "2026-12-15"
+   },
+   "players": {
+    "1113700": {
+     "age": 22,
+     "cc": "WAL",
+     "country": "Wales",
+     "name": "Cameron Congreve",
+     "pos": "RW",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1582376
+    },
+    "1178444": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Cisse Sandra",
+     "pos": "DM",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 2013391
+    },
+    "1203192": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jenson Seelt",
+     "pos": "CB",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 5598045
+    },
+    "1282622": {
+     "age": 23,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "Tobias Hedl",
+     "pos": "AM",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 461263
+    },
+    "1292100": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Norman Bassette",
+     "pos": "ST",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 4068369
+    },
+    "1308624": {
+     "age": 23,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Isa Sakamoto",
+     "pos": "AM",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 5110245
+    },
+    "1319969": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Dirk Asare",
+     "pos": "DM",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 1240544
+    },
+    "1387200": {
+     "age": 23,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Ibrahim Fofana",
+     "pos": "DM",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 2257199
+    },
+    "1394109": {
+     "age": 22,
+     "cc": "MLI",
+     "country": "Mali",
+     "name": "Moussa Kounfolo Yeo",
+     "pos": "RW",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 6206569
+    },
+    "1415484": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Amando Lapage",
+     "pos": "CB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1678115
+    },
+    "1417102": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Thomas Claes",
+     "pos": "CM",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 1572523
+    },
+    "1439356": {
+     "age": 21,
+     "cc": "HUN",
+     "country": "Hungary",
+     "name": "Istv\u00e1n \u00c1trok",
+     "pos": "LW",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 1849385
+    },
+    "1473606": {
+     "age": 22,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Malick Mbaye",
+     "pos": "RW",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 554982
+    },
+    "1485380": {
+     "age": 21,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Lasse Fl\u00f8",
+     "pos": "RB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1595484
+    },
+    "1529147": {
+     "age": 21,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Reno M\u00fcnz",
+     "pos": "CB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 2004385
+    },
+    "1531880": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Akpa Chukwu Hemsley",
+     "pos": "ST",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 859874
+    },
+    "1536401": {
+     "age": 22,
+     "cc": "CZE",
+     "country": "Czechia",
+     "name": "Filip Lissah",
+     "pos": "RB",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 1196096
+    },
+    "1536974": {
+     "age": 20,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Pape Diong",
+     "pos": "DM",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 2226592
+    },
+    "1575429": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Tom Iorpenda",
+     "pos": "AM",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 668464
+    },
+    "1595635": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Yannick Cappelle",
+     "pos": "LB",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 1051347
+    },
+    "1604809": {
+     "age": 20,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Tiago Parente",
+     "pos": "CB",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 1039229
+    },
+    "1609329": {
+     "age": 20,
+     "cc": "KOR",
+     "country": "Korea Republic",
+     "name": "Yang Min-Hyeok",
+     "pos": "ST",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 3958481
+    },
+    "1610139": {
+     "age": 21,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Reda Laalaoui",
+     "pos": "DM",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 911990
+    },
+    "1611437": {
+     "age": 21,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Shunsuke Saito",
+     "pos": "RW",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 4574423
+    },
+    "1666306": {
+     "age": 21,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "David Amegnaglo",
+     "pos": null,
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 541221
+    },
+    "1669504": {
+     "age": 23,
+     "cc": "SRB",
+     "country": "Serbia",
+     "name": "Nikola Mituljiki\u0107",
+     "pos": "RW",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 445396
+    },
+    "1677188": {
+     "age": 17,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jeremy Monga",
+     "pos": "RW",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 20938279
+    },
+    "1680585": {
+     "age": 20,
+     "cc": "SUI",
+     "country": "Switzerland",
+     "name": "Felix Emmanuel Tsimba",
+     "pos": "RW",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1871623
+    },
+    "1683874": {
+     "age": 21,
+     "cc": "GHA",
+     "country": "Ghana",
+     "name": "Joseph Opoku",
+     "pos": "RW",
+     "team": "Swansea City",
+     "team_id": 10003,
+     "value": 9959742
+    },
+    "1688523": {
+     "age": 22,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Dylan Ourega",
+     "pos": "LB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1784003
+    },
+    "1700405": {
+     "age": 18,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "Dino Deli\u0107",
+     "pos": "ST",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 845725
+    },
+    "1785676": {
+     "age": 22,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Youssoupha Mbodji",
+     "pos": "RB",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 1078266
+    },
+    "1791395": {
+     "age": 20,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Lucas Mbamba",
+     "pos": "LB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1595267
+    },
+    "1797854": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Kewan Vemba",
+     "pos": null,
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 0
+    },
+    "1803402": {
+     "age": 19,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Mich\u00e9e Ndembi",
+     "pos": "CB",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 683934
+    },
+    "1805952": {
+     "age": 21,
+     "cc": "SUR",
+     "country": "Suriname",
+     "name": "Jahnilo Wiegel-Triebel",
+     "pos": "GK",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 0
+    },
+    "1807886": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Benoit de Jaegere",
+     "pos": "CB",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 673137
+    },
+    "1830734": {
+     "age": 18,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Tristan Panduro",
+     "pos": null,
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 655834
+    },
+    "1839169": {
+     "age": 19,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Naoufal Bohamdi-Kamoni",
+     "pos": "RW",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 1013405
+    },
+    "1875914": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Franz Tangala",
+     "pos": "RB",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 0
+    },
+    "1875915": {
+     "age": 19,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Tuur Dierickx",
+     "pos": null,
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 0
+    },
+    "1898389": {
+     "age": 19,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Mouhamadou Sall",
+     "pos": null,
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 0
+    },
+    "1948932": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Abdoulaye Kon\u00e9",
+     "pos": "ST",
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 0
+    },
+    "2023847": {
+     "age": 18,
+     "cc": "CRO",
+     "country": "Croatia",
+     "name": "Niko Horvat",
+     "pos": "AM",
+     "team": "Zulte Waregem",
+     "team_id": 10000,
+     "value": 813551
+    },
+    "2124033": {
+     "age": 18,
+     "cc": "CMR",
+     "country": "Cameroon",
+     "name": "Philippe Bibout",
+     "pos": null,
+     "team": "Westerlo",
+     "team_id": 10001,
+     "value": 0
+    }
+   },
+   "posted": {},
+   "teams": {
+    "10000": {
+     "league": 40,
+     "name": "Zulte Waregem",
+     "refreshed": "2026-12-15"
+    },
+    "10001": {
+     "league": 40,
+     "name": "Westerlo",
+     "refreshed": "2026-12-15"
+    },
+    "10003": {
+     "league": 48,
+     "name": "Swansea City",
+     "refreshed": "2026-12-15"
+    },
+    "10004": {
+     "league": 48,
+     "name": "Millwall",
+     "refreshed": ""
+    },
+    "10076": {
+     "league": 112,
+     "name": "River Plate",
+     "refreshed": ""
+    },
+    "10077": {
+     "league": 112,
+     "name": "Boca Juniors",
+     "refreshed": ""
+    },
+    "10078": {
+     "league": 112,
+     "name": "Independiente",
+     "refreshed": ""
+    },
+    "10079": {
+     "league": 112,
+     "name": "V\u00e9lez Sarsfield",
+     "refreshed": ""
+    },
+    "10080": {
+     "league": 112,
+     "name": "Racing Club",
+     "refreshed": ""
+    },
+    "10081": {
+     "league": 112,
+     "name": "Hurac\u00e1n",
+     "refreshed": ""
+    },
+    "10082": {
+     "league": 112,
+     "name": "Lan\u00fas",
+     "refreshed": ""
+    },
+    "10083": {
+     "league": 112,
+     "name": "San Lorenzo",
+     "refreshed": ""
+    },
+    "10084": {
+     "league": 112,
+     "name": "Rosario Central",
+     "refreshed": ""
+    },
+    "10086": {
+     "league": 112,
+     "name": "Argentinos Juniors",
+     "refreshed": ""
+    },
+    "10087": {
+     "league": 112,
+     "name": "Banfield",
+     "refreshed": ""
+    },
+    "10089": {
+     "league": 112,
+     "name": "Club Atl\u00e9tico Platense",
+     "refreshed": ""
+    },
+    "10090": {
+     "league": 112,
+     "name": "Instituto",
+     "refreshed": ""
+    },
+    "10092": {
+     "league": 112,
+     "name": "Belgrano",
+     "refreshed": ""
+    },
+    "10094": {
+     "league": 112,
+     "name": "Estudiantes",
+     "refreshed": ""
+    },
+    "10096": {
+     "league": 112,
+     "name": "Uni\u00f3n",
+     "refreshed": ""
+    },
+    "10101": {
+     "league": 112,
+     "name": "Talleres",
+     "refreshed": ""
+    },
+    "10103": {
+     "league": 112,
+     "name": "Gimnasia LP",
+     "refreshed": ""
+    },
+    "10167": {
+     "league": 55,
+     "name": "Parma",
+     "refreshed": ""
+    },
+    "10170": {
+     "league": 48,
+     "name": "Derby County",
+     "refreshed": ""
+    },
+    "10171": {
+     "league": 55,
+     "name": "Como",
+     "refreshed": ""
+    },
+    "10172": {
+     "league": 48,
+     "name": "Queens Park Rangers",
+     "refreshed": ""
+    },
+    "10189": {
+     "league": 54,
+     "name": "Schalke 04",
+     "refreshed": ""
+    },
+    "10194": {
+     "league": 48,
+     "name": "Stoke City",
+     "refreshed": ""
+    },
+    "10201": {
+     "league": 112,
+     "name": "Newell's Old Boys",
+     "refreshed": ""
+    },
+    "10203": {
+     "league": 47,
+     "name": "Nottingham Forest",
+     "refreshed": ""
+    },
+    "10204": {
+     "league": 47,
+     "name": "Brighton & Hove Albion",
+     "refreshed": ""
+    },
+    "10205": {
+     "league": 87,
+     "name": "Villarreal",
+     "refreshed": ""
+    },
+    "10212": {
+     "league": 61,
+     "name": "Mar\u00edtimo",
+     "refreshed": ""
+    },
+    "10214": {
+     "league": 61,
+     "name": "Nacional",
+     "refreshed": ""
+    },
+    "10217": {
+     "league": 57,
+     "name": "ADO Den Haag",
+     "refreshed": ""
+    },
+    "10218": {
+     "league": 57,
+     "name": "Excelsior",
+     "refreshed": ""
+    },
+    "10228": {
+     "league": 57,
+     "name": "SC Heerenveen",
+     "refreshed": ""
+    },
+    "10229": {
+     "league": 57,
+     "name": "AZ Alkmaar",
+     "refreshed": ""
+    },
+    "10233": {
+     "league": 55,
+     "name": "Genoa",
+     "refreshed": ""
+    },
+    "10235": {
+     "league": 57,
+     "name": "Feyenoord",
+     "refreshed": ""
+    },
+    "10242": {
+     "league": 53,
+     "name": "Troyes",
+     "refreshed": ""
+    },
+    "10252": {
+     "league": 47,
+     "name": "Aston Villa",
+     "refreshed": ""
+    },
+    "10260": {
+     "league": 47,
+     "name": "Manchester United",
+     "refreshed": ""
+    },
+    "10261": {
+     "league": 47,
+     "name": "Newcastle United",
+     "refreshed": ""
+    },
+    "10264": {
+     "league": 61,
+     "name": "Braga",
+     "refreshed": ""
+    },
+    "10267": {
+     "league": 87,
+     "name": "Valencia",
+     "refreshed": ""
+    },
+    "10268": {
+     "league": 87,
+     "name": "Elche",
+     "refreshed": ""
+    },
+    "10269": {
+     "league": 54,
+     "name": "VfB Stuttgart",
+     "refreshed": ""
+    },
+    "10272": {
+     "league": 268,
+     "name": "Atl\u00e9tico-MG",
+     "refreshed": ""
+    },
+    "10273": {
+     "league": 268,
+     "name": "Athletico Paranaense",
+     "refreshed": ""
+    },
+    "10276": {
+     "league": 268,
+     "name": "Vasco da Gama",
+     "refreshed": ""
+    },
+    "10277": {
+     "league": 268,
+     "name": "S\u00e3o Paulo",
+     "refreshed": ""
+    },
+    "10283": {
+     "league": 268,
+     "name": "Palmeiras",
+     "refreshed": ""
+    },
+    "1074320": {
+     "league": 61,
+     "name": "Estrela da Amadora",
+     "refreshed": ""
+    },
+    "109705": {
+     "league": 268,
+     "name": "RB Bragantino",
+     "refreshed": ""
+    },
+    "1218886": {
+     "league": 130,
+     "name": "Austin FC",
+     "refreshed": ""
+    },
+    "1218969": {
+     "league": 40,
+     "name": "RAAL La Louvi\u00e8re",
+     "refreshed": ""
+    },
+    "130394": {
+     "league": 130,
+     "name": "Seattle Sounders FC",
+     "refreshed": ""
+    },
+    "1323940": {
+     "league": 130,
+     "name": "Charlotte FC",
+     "refreshed": ""
+    },
+    "1427963": {
+     "league": 130,
+     "name": "St. Louis City",
+     "refreshed": ""
+    },
+    "1567": {
+     "league": 61,
+     "name": "Santa Clara",
+     "refreshed": ""
+    },
+    "158085": {
+     "league": 61,
+     "name": "Arouca",
+     "refreshed": ""
+    },
+    "161195": {
+     "league": 130,
+     "name": "CF Montr\u00e9al",
+     "refreshed": ""
+    },
+    "161727": {
+     "league": 112,
+     "name": "Atl\u00e9tico Tucum\u00e1n",
+     "refreshed": ""
+    },
+    "161728": {
+     "league": 112,
+     "name": "Aldosivi",
+     "refreshed": ""
+    },
+    "161729": {
+     "league": 112,
+     "name": "Independiente Rivadavia",
+     "refreshed": ""
+    },
+    "161730": {
+     "league": 112,
+     "name": "Defensa y Justicia",
+     "refreshed": ""
+    },
+    "1626": {
+     "league": 268,
+     "name": "Remo",
+     "refreshed": ""
+    },
+    "1634": {
+     "league": 61,
+     "name": "Famalic\u00e3o",
+     "refreshed": ""
+    },
+    "163782": {
+     "league": 268,
+     "name": "Mirassol",
+     "refreshed": ""
+    },
+    "1701119": {
+     "league": 130,
+     "name": "San Diego FC",
+     "refreshed": ""
+    },
+    "1773": {
+     "league": 40,
+     "name": "OH Leuven",
+     "refreshed": ""
+    },
+    "178475": {
+     "league": 54,
+     "name": "RB Leipzig",
+     "refreshed": ""
+    },
+    "1786": {
+     "league": 61,
+     "name": "Acad\u00e9mico Viseu",
+     "refreshed": ""
+    },
+    "191716": {
+     "league": 130,
+     "name": "Philadelphia Union",
+     "refreshed": ""
+    },
+    "197693": {
+     "league": 268,
+     "name": "Chapecoense",
+     "refreshed": ""
+    },
+    "202757": {
+     "league": 112,
+     "name": "Sarmiento",
+     "refreshed": ""
+    },
+    "207242": {
+     "league": 130,
+     "name": "Minnesota United",
+     "refreshed": ""
+    },
+    "212821": {
+     "league": 61,
+     "name": "Casa Pia AC",
+     "refreshed": ""
+    },
+    "213534": {
+     "league": 112,
+     "name": "Barracas Central",
+     "refreshed": ""
+    },
+    "213591": {
+     "league": 112,
+     "name": "Estudiantes de R\u00edo Cuarto",
+     "refreshed": ""
+    },
+    "213596": {
+     "league": 112,
+     "name": "Central C\u00f3rdoba de Santiago",
+     "refreshed": ""
+    },
+    "267810": {
+     "league": 130,
+     "name": "Orlando City",
+     "refreshed": ""
+    },
+    "298629": {
+     "league": 112,
+     "name": "Deportivo Riestra",
+     "refreshed": ""
+    },
+    "307690": {
+     "league": 130,
+     "name": "Portland Timbers",
+     "refreshed": ""
+    },
+    "307691": {
+     "league": 130,
+     "name": "Vancouver Whitecaps",
+     "refreshed": ""
+    },
+    "546238": {
+     "league": 130,
+     "name": "New York City FC",
+     "refreshed": ""
+    },
+    "56453": {
+     "league": 130,
+     "name": "Toronto FC",
+     "refreshed": ""
+    },
+    "568727": {
+     "league": 112,
+     "name": "Gimnasia Mendoza",
+     "refreshed": ""
+    },
+    "6001": {
+     "league": 130,
+     "name": "Columbus Crew",
+     "refreshed": ""
+    },
+    "6379": {
+     "league": 53,
+     "name": "Paris FC",
+     "refreshed": ""
+    },
+    "6397": {
+     "league": 130,
+     "name": "Chicago Fire FC",
+     "refreshed": ""
+    },
+    "6399": {
+     "league": 130,
+     "name": "FC Dallas",
+     "refreshed": ""
+    },
+    "6413": {
+     "league": 57,
+     "name": "PEC Zwolle",
+     "refreshed": ""
+    },
+    "6414": {
+     "league": 57,
+     "name": "Telstar",
+     "refreshed": ""
+    },
+    "6422": {
+     "league": 57,
+     "name": "Fortuna Sittard",
+     "refreshed": ""
+    },
+    "6433": {
+     "league": 57,
+     "name": "Go Ahead Eagles",
+     "refreshed": ""
+    },
+    "6504": {
+     "league": 55,
+     "name": "Monza",
+     "refreshed": ""
+    },
+    "6514": {
+     "league": 130,
+     "name": "Red Bull New York",
+     "refreshed": ""
+    },
+    "6580": {
+     "league": 130,
+     "name": "New England Revolution",
+     "refreshed": ""
+    },
+    "6602": {
+     "league": 130,
+     "name": "DC United",
+     "refreshed": ""
+    },
+    "6603": {
+     "league": 130,
+     "name": "San Jose Earthquakes",
+     "refreshed": ""
+    },
+    "6604": {
+     "league": 130,
+     "name": "Sporting Kansas City",
+     "refreshed": ""
+    },
+    "6606": {
+     "league": 130,
+     "name": "Real Salt Lake",
+     "refreshed": ""
+    },
+    "6637": {
+     "league": 130,
+     "name": "LA Galaxy",
+     "refreshed": ""
+    },
+    "6702": {
+     "league": 40,
+     "name": "Lommel",
+     "refreshed": ""
+    },
+    "722265": {
+     "league": 130,
+     "name": "FC Cincinnati",
+     "refreshed": ""
+    },
+    "7733": {
+     "league": 268,
+     "name": "Vit\u00f3ria",
+     "refreshed": ""
+    },
+    "773958": {
+     "league": 130,
+     "name": "Atlanta United",
+     "refreshed": ""
+    },
+    "7788": {
+     "league": 57,
+     "name": "Cambuur",
+     "refreshed": ""
+    },
+    "7841": {
+     "league": 61,
+     "name": "Rio Ave",
+     "refreshed": ""
+    },
+    "7842": {
+     "league": 61,
+     "name": "Estoril",
+     "refreshed": ""
+    },
+    "7844": {
+     "league": 61,
+     "name": "Vit\u00f3ria de Guimar\u00e3es",
+     "refreshed": ""
+    },
+    "7877": {
+     "league": 268,
+     "name": "Bahia",
+     "refreshed": ""
+    },
+    "7881": {
+     "league": 55,
+     "name": "Venezia",
+     "refreshed": ""
+    },
+    "7943": {
+     "league": 55,
+     "name": "Sassuolo",
+     "refreshed": ""
+    },
+    "7978": {
+     "league": 40,
+     "name": "Union St.Gilloise",
+     "refreshed": ""
+    },
+    "8121": {
+     "league": 53,
+     "name": "Angers",
+     "refreshed": ""
+    },
+    "8149": {
+     "league": 54,
+     "name": "Union Berlin",
+     "refreshed": ""
+    },
+    "8178": {
+     "league": 54,
+     "name": "Bayer Leverkusen",
+     "refreshed": ""
+    },
+    "8191": {
+     "league": 48,
+     "name": "Burnley",
+     "refreshed": ""
+    },
+    "8203": {
+     "league": 40,
+     "name": "KV Mechelen",
+     "refreshed": ""
+    },
+    "8226": {
+     "league": 54,
+     "name": "Hoffenheim",
+     "refreshed": ""
+    },
+    "8232": {
+     "league": 54,
+     "name": "Elversberg",
+     "refreshed": ""
+    },
+    "8259": {
+     "league": 130,
+     "name": "Houston Dynamo FC",
+     "refreshed": ""
+    },
+    "8302": {
+     "league": 87,
+     "name": "Sevilla",
+     "refreshed": ""
+    },
+    "8305": {
+     "league": 87,
+     "name": "Getafe",
+     "refreshed": ""
+    },
+    "8314": {
+     "league": 130,
+     "name": "Colorado Rapids",
+     "refreshed": ""
+    },
+    "8315": {
+     "league": 87,
+     "name": "Athletic Club",
+     "refreshed": ""
+    },
+    "8342": {
+     "league": 40,
+     "name": "Club Brugge",
+     "refreshed": ""
+    },
+    "8344": {
+     "league": 48,
+     "name": "Cardiff City",
+     "refreshed": ""
+    },
+    "8348": {
+     "league": 61,
+     "name": "Moreirense",
+     "refreshed": ""
+    },
+    "8358": {
+     "league": 54,
+     "name": "Freiburg",
+     "refreshed": ""
+    },
+    "8370": {
+     "league": 87,
+     "name": "Rayo Vallecano",
+     "refreshed": ""
+    },
+    "8371": {
+     "league": 87,
+     "name": "Osasuna",
+     "refreshed": ""
+    },
+    "8406": {
+     "league": 54,
+     "name": "Augsburg",
+     "refreshed": ""
+    },
+    "8411": {
+     "league": 48,
+     "name": "Preston North End",
+     "refreshed": ""
+    },
+    "8427": {
+     "league": 48,
+     "name": "Bristol City",
+     "refreshed": ""
+    },
+    "8430": {
+     "league": 48,
+     "name": "Lincoln City",
+     "refreshed": ""
+    },
+    "8451": {
+     "league": 48,
+     "name": "Charlton Athletic",
+     "refreshed": ""
+    },
+    "8455": {
+     "league": 47,
+     "name": "Chelsea",
+     "refreshed": ""
+    },
+    "8456": {
+     "league": 47,
+     "name": "Manchester City",
+     "refreshed": ""
+    },
+    "8460": {
+     "league": 54,
+     "name": "Paderborn",
+     "refreshed": ""
+    },
+    "8462": {
+     "league": 48,
+     "name": "Portsmouth",
+     "refreshed": ""
+    },
+    "8463": {
+     "league": 47,
+     "name": "Leeds United",
+     "refreshed": ""
+    },
+    "8464": {
+     "league": 57,
+     "name": "NEC Nijmegen",
+     "refreshed": ""
+    },
+    "8466": {
+     "league": 48,
+     "name": "Southampton",
+     "refreshed": ""
+    },
+    "8472": {
+     "league": 47,
+     "name": "Sunderland",
+     "refreshed": ""
+    },
+    "8475": {
+     "league": 40,
+     "name": "SK Beveren",
+     "refreshed": ""
+    },
+    "8514": {
+     "league": 268,
+     "name": "Santos",
+     "refreshed": ""
+    },
+    "8517": {
+     "league": 268,
+     "name": "Botafogo",
+     "refreshed": ""
+    },
+    "8521": {
+     "league": 53,
+     "name": "Brest",
+     "refreshed": ""
+    },
+    "8524": {
+     "league": 55,
+     "name": "Atalanta",
+     "refreshed": ""
+    },
+    "8525": {
+     "league": 57,
+     "name": "Willem II",
+     "refreshed": ""
+    },
+    "8529": {
+     "league": 55,
+     "name": "Cagliari",
+     "refreshed": ""
+    },
+    "8535": {
+     "league": 55,
+     "name": "Fiorentina",
+     "refreshed": ""
+    },
+    "8543": {
+     "league": 55,
+     "name": "Lazio",
+     "refreshed": ""
+    },
+    "8549": {
+     "league": 48,
+     "name": "Middlesbrough",
+     "refreshed": ""
+    },
+    "8558": {
+     "league": 87,
+     "name": "Espanyol",
+     "refreshed": ""
+    },
+    "8559": {
+     "league": 48,
+     "name": "Bolton Wanderers",
+     "refreshed": ""
+    },
+    "8560": {
+     "league": 87,
+     "name": "Real Sociedad",
+     "refreshed": ""
+    },
+    "8564": {
+     "league": 55,
+     "name": "Milan",
+     "refreshed": ""
+    },
+    "8571": {
+     "league": 40,
+     "name": "Kortrijk",
+     "refreshed": ""
+    },
+    "8581": {
+     "league": 87,
+     "name": "Levante",
+     "refreshed": ""
+    },
+    "8583": {
+     "league": 53,
+     "name": "Auxerre",
+     "refreshed": ""
+    },
+    "8586": {
+     "league": 47,
+     "name": "Tottenham Hotspur",
+     "refreshed": ""
+    },
+    "8588": {
+     "league": 53,
+     "name": "Lens",
+     "refreshed": ""
+    },
+    "8592": {
+     "league": 53,
+     "name": "Marseille",
+     "refreshed": ""
+    },
+    "8593": {
+     "league": 57,
+     "name": "Ajax",
+     "refreshed": ""
+    },
+    "8600": {
+     "league": 55,
+     "name": "Udinese",
+     "refreshed": ""
+    },
+    "8602": {
+     "league": 48,
+     "name": "Wolverhampton Wanderers",
+     "refreshed": ""
+    },
+    "8603": {
+     "league": 87,
+     "name": "Real Betis",
+     "refreshed": ""
+    },
+    "8611": {
+     "league": 57,
+     "name": "FC Twente",
+     "refreshed": ""
+    },
+    "8614": {
+     "league": 57,
+     "name": "Sparta Rotterdam",
+     "refreshed": ""
+    },
+    "8633": {
+     "league": 87,
+     "name": "Real Madrid",
+     "refreshed": ""
+    },
+    "8634": {
+     "league": 87,
+     "name": "Barcelona",
+     "refreshed": ""
+    },
+    "8635": {
+     "league": 40,
+     "name": "Anderlecht",
+     "refreshed": ""
+    },
+    "8636": {
+     "league": 55,
+     "name": "Inter",
+     "refreshed": ""
+    },
+    "8639": {
+     "league": 53,
+     "name": "Lille",
+     "refreshed": ""
+    },
+    "8640": {
+     "league": 57,
+     "name": "PSV Eindhoven",
+     "refreshed": ""
+    },
+    "8650": {
+     "league": 47,
+     "name": "Liverpool",
+     "refreshed": ""
+    },
+    "8654": {
+     "league": 48,
+     "name": "West Ham United",
+     "refreshed": ""
+    },
+    "8655": {
+     "league": 48,
+     "name": "Blackburn Rovers",
+     "refreshed": ""
+    },
+    "8657": {
+     "league": 48,
+     "name": "Sheffield United",
+     "refreshed": ""
+    },
+    "8658": {
+     "league": 48,
+     "name": "Birmingham City",
+     "refreshed": ""
+    },
+    "8659": {
+     "league": 48,
+     "name": "West Bromwich Albion",
+     "refreshed": ""
+    },
+    "8667": {
+     "league": 47,
+     "name": "Hull City",
+     "refreshed": ""
+    },
+    "8668": {
+     "league": 47,
+     "name": "Everton",
+     "refreshed": ""
+    },
+    "8669": {
+     "league": 47,
+     "name": "Coventry City",
+     "refreshed": ""
+    },
+    "867280": {
+     "league": 130,
+     "name": "Los Angeles FC",
+     "refreshed": ""
+    },
+    "8674": {
+     "league": 57,
+     "name": "FC Groningen",
+     "refreshed": ""
+    },
+    "8678": {
+     "league": 47,
+     "name": "AFC Bournemouth",
+     "refreshed": ""
+    },
+    "8682": {
+     "league": 53,
+     "name": "Le Mans",
+     "refreshed": ""
+    },
+    "8686": {
+     "league": 55,
+     "name": "Roma",
+     "refreshed": ""
+    },
+    "8689": {
+     "league": 53,
+     "name": "Lorient",
+     "refreshed": ""
+    },
+    "8696": {
+     "league": 87,
+     "name": "Racing Santander",
+     "refreshed": ""
+    },
+    "8697": {
+     "league": 54,
+     "name": "Werder Bremen",
+     "refreshed": ""
+    },
+    "8702": {
+     "league": 268,
+     "name": "Internacional",
+     "refreshed": ""
+    },
+    "8722": {
+     "league": 54,
+     "name": "1. FC K\u00f6ln",
+     "refreshed": ""
+    },
+    "89396": {
+     "league": 112,
+     "name": "Tigre",
+     "refreshed": ""
+    },
+    "915807": {
+     "league": 130,
+     "name": "Nashville SC",
+     "refreshed": ""
+    },
+    "960720": {
+     "league": 130,
+     "name": "Inter Miami CF",
+     "refreshed": ""
+    },
+    "9746": {
+     "league": 53,
+     "name": "Le Havre",
+     "refreshed": ""
+    },
+    "9748": {
+     "league": 53,
+     "name": "Lyon",
+     "refreshed": ""
+    },
+    "9764": {
+     "league": 61,
+     "name": "Gil Vicente",
+     "refreshed": ""
+    },
+    "9767": {
+     "league": 268,
+     "name": "Coritiba",
+     "refreshed": ""
+    },
+    "9768": {
+     "league": 61,
+     "name": "Sporting CP",
+     "refreshed": ""
+    },
+    "9769": {
+     "league": 268,
+     "name": "Gr\u00eamio",
+     "refreshed": ""
+    },
+    "9770": {
+     "league": 268,
+     "name": "Flamengo",
+     "refreshed": ""
+    },
+    "9772": {
+     "league": 61,
+     "name": "Benfica",
+     "refreshed": ""
+    },
+    "9773": {
+     "league": 61,
+     "name": "FC Porto",
+     "refreshed": ""
+    },
+    "9780": {
+     "league": 61,
+     "name": "Alverca",
+     "refreshed": ""
+    },
+    "9781": {
+     "league": 268,
+     "name": "Cruzeiro",
+     "refreshed": ""
+    },
+    "9783": {
+     "league": 87,
+     "name": "Deportivo A Coru\u00f1a",
+     "refreshed": ""
+    },
+    "9788": {
+     "league": 54,
+     "name": "Borussia M\u00f6nchengladbach",
+     "refreshed": ""
+    },
+    "9789": {
+     "league": 54,
+     "name": "Borussia Dortmund",
+     "refreshed": ""
+    },
+    "9790": {
+     "league": 54,
+     "name": "Hamburger SV",
+     "refreshed": ""
+    },
+    "9804": {
+     "league": 55,
+     "name": "Torino",
+     "refreshed": ""
+    },
+    "9808": {
+     "league": 268,
+     "name": "Corinthians",
+     "refreshed": ""
+    },
+    "9810": {
+     "league": 54,
+     "name": "Eintracht Frankfurt",
+     "refreshed": ""
+    },
+    "9817": {
+     "league": 48,
+     "name": "Watford",
+     "refreshed": ""
+    },
+    "9823": {
+     "league": 54,
+     "name": "Bayern M\u00fcnchen",
+     "refreshed": ""
+    },
+    "9825": {
+     "league": 47,
+     "name": "Arsenal",
+     "refreshed": ""
+    },
+    "9826": {
+     "league": 47,
+     "name": "Crystal Palace",
+     "refreshed": ""
+    },
+    "9829": {
+     "league": 53,
+     "name": "Monaco",
+     "refreshed": ""
+    },
+    "9831": {
+     "league": 53,
+     "name": "Nice",
+     "refreshed": ""
+    },
+    "9841": {
+     "league": 48,
+     "name": "Wrexham",
+     "refreshed": ""
+    },
+    "9847": {
+     "league": 53,
+     "name": "Paris Saint-Germain",
+     "refreshed": ""
+    },
+    "9848": {
+     "league": 53,
+     "name": "Strasbourg",
+     "refreshed": ""
+    },
+    "9850": {
+     "league": 48,
+     "name": "Norwich City",
+     "refreshed": ""
+    },
+    "9851": {
+     "league": 53,
+     "name": "Rennes",
+     "refreshed": ""
+    },
+    "9857": {
+     "league": 55,
+     "name": "Bologna",
+     "refreshed": ""
+    },
+    "9863": {
+     "league": 268,
+     "name": "Fluminense",
+     "refreshed": ""
+    },
+    "9864": {
+     "league": 87,
+     "name": "M\u00e1laga",
+     "refreshed": ""
+    },
+    "9866": {
+     "league": 87,
+     "name": "Deportivo Alav\u00e9s",
+     "refreshed": ""
+    },
+    "9875": {
+     "league": 55,
+     "name": "Napoli",
+     "refreshed": ""
+    },
+    "9879": {
+     "league": 47,
+     "name": "Fulham",
+     "refreshed": ""
+    },
+    "9885": {
+     "league": 55,
+     "name": "Juventus",
+     "refreshed": ""
+    },
+    "9888": {
+     "league": 55,
+     "name": "Lecce",
+     "refreshed": ""
+    },
+    "9891": {
+     "league": 55,
+     "name": "Frosinone",
+     "refreshed": ""
+    },
+    "9902": {
+     "league": 47,
+     "name": "Ipswich Town",
+     "refreshed": ""
+    },
+    "9905": {
+     "league": 54,
+     "name": "Mainz 05",
+     "refreshed": ""
+    },
+    "9906": {
+     "league": 87,
+     "name": "Atl\u00e9tico Madrid",
+     "refreshed": ""
+    },
+    "9908": {
+     "league": 57,
+     "name": "FC Utrecht",
+     "refreshed": ""
+    },
+    "9910": {
+     "league": 87,
+     "name": "Celta Vigo",
+     "refreshed": ""
+    },
+    "9937": {
+     "league": 47,
+     "name": "Brentford",
+     "refreshed": ""
+    },
+    "9941": {
+     "league": 53,
+     "name": "Toulouse",
+     "refreshed": ""
+    },
+    "9984": {
+     "league": 40,
+     "name": "Cercle Brugge",
+     "refreshed": ""
+    },
+    "9985": {
+     "league": 40,
+     "name": "Standard Li\u00e8ge",
+     "refreshed": ""
+    },
+    "9986": {
+     "league": 40,
+     "name": "Sporting Charleroi",
+     "refreshed": ""
+    },
+    "9987": {
+     "league": 40,
+     "name": "Genk",
+     "refreshed": ""
+    },
+    "9988": {
+     "league": 40,
+     "name": "Royal Antwerp",
+     "refreshed": ""
+    },
+    "9991": {
+     "league": 40,
+     "name": "Gent",
+     "refreshed": ""
+    },
+    "9997": {
+     "league": 40,
+     "name": "St.Truiden",
+     "refreshed": ""
+    }
+   }
+  }
  },
  "stories": {
   "abdelkarim:2026-12-14": "2026-12-14T17:10:36.217764+00:00",
