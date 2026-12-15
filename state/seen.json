@@ -1073,6 +1073,7 @@
   "13d0617bbe0a29f5": "2026-12-13T22:50:35.036109+00:00",
   "13dcbc3a88e4bb00": "2026-12-10T20:30:53.787287+00:00",
   "13dd17443922727e": "2026-12-13T18:00:59.357669+00:00",
+  "13e90cb9a0626a27": "2026-12-15T22:00:46.161339+00:00",
   "13efa12b3ce73920": "2026-12-10T07:07:01.170204+00:00",
   "13fa7c81b2634b8d": "2026-12-12T06:30:45.311072+00:00",
   "13fa908ee3dc27b3": "2026-12-09T16:38:53.781578+00:00",
@@ -2214,6 +2215,7 @@
   "28ed6abbfe2fba1e": "2026-12-15T19:40:32.101754+00:00",
   "28f93af98bd57666": "2026-12-13T19:10:34.777029+00:00",
   "28fad2da5ca85f54": "2026-12-12T17:01:06.076181+00:00",
+  "2900fb2b9c7ff202": "2026-12-15T22:00:46.161339+00:00",
   "29093524e0006a79": "2026-12-14T18:01:01.516278+00:00",
   "290a566bded45ba7": "2026-12-10T17:40:36.064435+00:00",
   "291124fa7f54112a": "2026-12-12T23:30:50.469248+00:00",
@@ -3029,6 +3031,7 @@
   "38e7e75d5ce2a034": "2026-12-13T16:20:35.985517+00:00",
   "38e8b0d13ddd769d": "2026-12-12T13:30:46.351472+00:00",
   "38f2deb37e2a8fe3": "2026-12-14T17:01:03.242058+00:00",
+  "38fc7cd922ae42a8": "2026-12-15T22:00:46.161339+00:00",
   "39014f7f6d704841": "2026-12-12T16:40:36.591421+00:00",
   "390ad2508f5db494": "2026-12-10T22:40:37.242711+00:00",
   "391100786f230bd5": "2026-12-14T22:50:35.240107+00:00",
@@ -4302,6 +4305,7 @@
   "50a9a04fcb4f60bb": "2026-12-14T15:30:54.108847+00:00",
   "50b21da47404b52b": "2026-12-10T18:30:57.394613+00:00",
   "50b59357a1173cdd": "2026-12-12T12:20:45.525831+00:00",
+  "50b7b51ea951dc76": "2026-12-15T22:00:46.161339+00:00",
   "50b95b414969bbdd": "2026-12-11T22:10:35.825239+00:00",
   "50bad655b37d5875": "2026-12-12T08:20:34.506657+00:00",
   "50bbeba0b933ec9b": "2026-12-10T18:50:40.903595+00:00",
@@ -4537,6 +4541,7 @@
   "54cf26811134fb77": "2026-12-13T07:20:34.859052+00:00",
   "54eff10613b988f0": "2026-12-13T19:30:49.086058+00:00",
   "54f03788658df932": "2026-12-12T18:30:47.780548+00:00",
+  "54f305dcbb7a11dd": "2026-12-15T22:00:46.161339+00:00",
   "54f490c04a4ade63": "2026-12-15T13:10:32.244757+00:00",
   "54f4ed3a31778d17": "2026-12-11T11:40:35.077856+00:00",
   "54f66623f29aa26d": "2026-12-14T18:01:01.516278+00:00",
@@ -5720,6 +5725,7 @@
   "695ae3242fda0036": "2026-12-13T14:30:44.577157+00:00",
   "695d25f480f43497": "2026-12-15T15:30:37.335779+00:00",
   "695d620c279452af": "2026-12-11T17:20:32.946251+00:00",
+  "69610bd31082a9fd": "2026-12-15T22:00:46.161339+00:00",
   "696ccbc5645eafe9": "2026-12-10T21:30:51.037632+00:00",
   "696cd4eddc761cb9": "2026-12-12T17:40:36.411777+00:00",
   "6978fc8849295dd2": "2026-12-13T09:40:38.053460+00:00",
@@ -5972,6 +5978,7 @@
   "6da200d16494fe67": "2026-12-10T16:20:49.945244+00:00",
   "6da64be26d3c0005": "2026-12-15T15:00:45.416348+00:00",
   "6dae3c94b263e2a1": "2026-12-15T07:40:35.205319+00:00",
+  "6dae67641978dadc": "2026-12-15T22:00:46.161339+00:00",
   "6db2ce8450383a86": "2026-12-10T17:50:39.748844+00:00",
   "6db3497370ad2e62": "2026-12-13T01:00:52.857772+00:00",
   "6db4fdb57cb7c26c": "2026-12-13T10:40:37.818385+00:00",
@@ -7007,6 +7014,7 @@
   "812f87ab85b08027": "2026-12-11T01:50:34.553470+00:00",
   "813473286a4fad93": "2026-12-14T14:01:00.195715+00:00",
   "8143c89f0406e967": "2026-12-14T14:20:38.891871+00:00",
+  "8148b72fb32d9dc4": "2026-12-15T22:00:46.161339+00:00",
   "814d3e82c5a18d28": "2026-12-14T20:40:35.030101+00:00",
   "814d6d1a6c8ba772": "2026-12-11T19:30:56.863202+00:00",
   "814d8d65765ffb54": "2026-12-15T13:40:30.761875+00:00",
@@ -7408,6 +7416,7 @@
   "887027901154c11d": "2026-12-11T15:20:34.577639+00:00",
   "887c9960d6929576": "2026-12-15T06:10:40.175994+00:00",
   "887caee6a41a3320": "2026-12-14T20:30:48.419994+00:00",
+  "8880ec53c9a755e0": "2026-12-15T22:00:46.161339+00:00",
   "889b9728c8d5f2ac": "2026-12-11T13:20:35.715941+00:00",
   "889bfc6237bcb3d0": "2026-12-11T22:20:35.076384+00:00",
   "889e920f86e705a0": "2026-12-13T13:10:32.285021+00:00",
@@ -9131,6 +9140,7 @@
   "a64f969f16a2cfbd": "2026-12-10T16:50:40.617662+00:00",
   "a6511111b334979a": "2026-12-10T19:01:05.049318+00:00",
   "a65662466fa37247": "2026-12-15T17:20:34.527961+00:00",
+  "a65d700a88c1b047": "2026-12-15T22:00:46.161339+00:00",
   "a6604a484fd55376": "2026-12-13T20:00:55.987441+00:00",
   "a66b5a1c05c568a6": "2026-12-15T08:00:56.943953+00:00",
   "a66f0b4e872df2e4": "2026-12-11T00:20:42.455577+00:00",
@@ -10111,6 +10121,7 @@
   "b83facf066cfdb49": "2026-12-13T00:10:34.488205+00:00",
   "b84dd25b2fb83ec9": "2026-12-15T13:10:32.244757+00:00",
   "b85016717425f1e3": "2026-12-13T19:30:49.086058+00:00",
+  "b8517528135032d6": "2026-12-15T22:00:46.161339+00:00",
   "b8543323929a2c7c": "2026-12-12T14:40:35.962634+00:00",
   "b855455ec0d1a19c": "2026-12-14T17:10:36.217764+00:00",
   "b85620b44cf88dc7": "2026-12-10T21:50:38.624601+00:00",
@@ -10169,6 +10180,7 @@
   "b97b34aeffc2c293": "2026-12-13T01:00:52.857772+00:00",
   "b97e22f125dbcd77": "2026-12-09T16:38:53.781578+00:00",
   "b98307fe34f975e8": "2026-12-13T13:30:51.411069+00:00",
+  "b991d71c0170da54": "2026-12-15T22:00:46.161339+00:00",
   "b997561bfac75ebf": "2026-12-10T07:07:01.170204+00:00",
   "b99c2ca52b69f496": "2026-12-11T20:50:44.152609+00:00",
   "b99d808b311d04e7": "2026-12-10T18:10:40.425030+00:00",
@@ -10636,6 +10648,7 @@
   "c258c0a774345efd": "2026-12-14T09:10:34.829290+00:00",
   "c25ba3b83285b4bf": "2026-12-10T15:40:35.467707+00:00",
   "c2611f608c3883fc": "2026-12-15T21:20:31.428156+00:00",
+  "c26238eb6fa5c8e3": "2026-12-15T22:00:46.161339+00:00",
   "c26b8cd6d10c803f": "2026-12-12T13:30:46.351472+00:00",
   "c26c765d210af3d1": "2026-12-14T09:20:33.233735+00:00",
   "c2738c3187398bcd": "2026-12-14T18:01:01.516278+00:00",
@@ -11866,7 +11879,9 @@
   "d7dc3c4193aadd95": "2026-12-09T16:38:53.781578+00:00",
   "d7df553fde8c0c15": "2026-12-14T22:00:55.819620+00:00",
   "d7e7bbc4033e15f8": "2026-12-15T00:30:51.591790+00:00",
+  "d7e8274bd8f75686": "2026-12-15T22:00:46.161339+00:00",
   "d7e8645570d61ed2": "2026-12-12T11:40:35.159807+00:00",
+  "d7e872c47d4539ee": "2026-12-15T22:00:46.161339+00:00",
   "d7f2ea2a1b8c3190": "2026-12-15T06:00:58.656288+00:00",
   "d7fbd0bdd7b5c7bf": "2026-12-12T00:20:34.542633+00:00",
   "d7fee6f01572b5b7": "2026-12-14T23:30:47.542513+00:00",
@@ -13473,6 +13488,7 @@
   "f57f6c6aebbb382d": "2026-12-12T20:00:55.618363+00:00",
   "f5813c9fcb031a72": "2026-12-10T19:01:05.049318+00:00",
   "f58476cf832d10b6": "2026-12-14T16:30:49.587646+00:00",
+  "f585a1a0ff642a9e": "2026-12-15T22:00:46.161339+00:00",
   "f589d7d4f8d4f584": "2026-12-14T20:00:54.959195+00:00",
   "f58be027055dac3b": "2026-12-14T23:30:47.542513+00:00",
   "f590c2d48044f97a": "2026-12-15T02:30:47.325207+00:00",
@@ -14472,7 +14488,7 @@
    "deferred": {},
    "fixtures": {
     "1000025097": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "Copa del Rey",
@@ -14480,7 +14496,7 @@
      "page_url": "/matches/villarreal-vs-antequera/6ssgbau#1000025097"
     },
     "1000025099": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "Copa del Rey",
@@ -14489,7 +14505,7 @@
     },
     "1000025101": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "Copa del Rey",
      "match": "Real Zaragoza v Barcelona",
@@ -14512,7 +14528,7 @@
      "page_url": "/matches/zamora-vs-real-betis/1biwii#1000025108"
     },
     "6003676": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "Coppa Italia",
@@ -14521,7 +14537,7 @@
     },
     "6532338": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "EFL Cup",
      "match": "Manchester City v Bradford City",
@@ -14557,7 +14573,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -17972,6 +17988,18 @@
      "qid": "Q131466230"
     }
    },
+   "nico o'reilly|manchester city": {
+    "at": "2026-12-15",
+    "info": {
+     "birth_date": "2005-03-21",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nico_O%27Reilly_England_v_Ghana_23_June_2026-043_%28cropped%29.jpg?width=1080",
+     "label": "Nico O'Reilly",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q118645253"
+    }
+   },
    "nico paz|como": {
     "at": "2026-12-12",
     "info": {
@@ -18344,6 +18372,18 @@
      "qid": "Q110157458"
     }
    },
+   "rayan cherki|manchester city": {
+    "at": "2026-12-15",
+    "info": {
+     "birth_date": "2003-08-17",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rayan_Cherki_France_v_Norway_26_June_26-114.jpg?width=1080",
+     "label": "Rayan Cherki",
+     "nationality": "France",
+     "nationality_code": "FR",
+     "nationality_qid": "Q142",
+     "qid": "Q64736321"
+    }
+   },
    "rayane bounida|ajax": {
     "at": "2026-12-10",
     "info": {
@@ -18413,6 +18453,18 @@
      "nationality_code": null,
      "nationality_qid": null,
      "qid": "Q141677758"
+    }
+   },
+   "rico lewis|manchester city": {
+    "at": "2026-12-15",
+    "info": {
+     "birth_date": "2004-11-21",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ManCity20240722-027.jpg?width=1080",
+     "label": "Rico Lewis",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q113509374"
     }
    },
    "rio ngumoha|liverpool": {
@@ -19072,6 +19124,18 @@
      "nationality_code": "DK",
      "nationality_qid": "Q35",
      "qid": "Q123349034"
+    }
+   },
+   "vitor reis|manchester city": {
+    "at": "2026-12-15",
+    "info": {
+     "birth_date": "2006-01-12",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vitor-Reis-Palmeiras-Sao-Paulo-ago24-2_%28cropped%29.jpg?width=1080",
+     "label": "Vitor Reis",
+     "nationality": "Brazil",
+     "nationality_code": "BR",
+     "nationality_qid": "Q155",
+     "qid": "Q120277811"
     }
    },
    "vitor roque|palmeiras": {
@@ -47815,6 +47879,16 @@
      "team_id": 161195,
      "value": 1283418
     },
+    "1031220": {
+     "age": 22,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Gabriel S\u0142onina",
+     "pos": "GK",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 4453002
+    },
     "1052689": {
      "age": 23,
      "cc": "ENG",
@@ -47915,6 +47989,16 @@
      "team_id": 7842,
      "value": 1139640
     },
+    "1096400": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Levi Colwill",
+     "pos": "CB",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 61424175
+    },
     "1098785": {
      "age": 23,
      "cc": "ENG",
@@ -47924,6 +48008,16 @@
      "team": "Cardiff City",
      "team_id": 8344,
      "value": 1073111
+    },
+    "1098817": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Daniel Oyegoke",
+     "pos": "RB",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 1063354
     },
     "1104714": {
      "age": 23,
@@ -47985,6 +48079,16 @@
      "team_id": 8191,
      "value": 6048789
     },
+    "1113692": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jamie Gittens",
+     "pos": "LW",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 34812814
+    },
     "1113700": {
      "age": 22,
      "cc": "WAL",
@@ -48034,6 +48138,16 @@
      "team": "Vit\u00f3ria de Guimar\u00e3es",
      "team_id": 7844,
      "value": 1646327
+    },
+    "1117871": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Teddy Sharman-Lowe",
+     "pos": "GK",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 1229396
     },
     "1118906": {
      "age": 23,
@@ -48505,6 +48619,16 @@
      "team_id": 8203,
      "value": 1396468
     },
+    "1183148": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Emanuel Emegha",
+     "pos": "ST",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 25664036
+    },
     "1184458": {
      "age": 23,
      "cc": "ALB",
@@ -48625,6 +48749,16 @@
      "team_id": 8314,
      "value": 2102909
     },
+    "1190867": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Rom\u00e9o Lavia",
+     "pos": "DM",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 27679301
+    },
     "1192954": {
      "age": 23,
      "cc": "NED",
@@ -48664,6 +48798,16 @@
      "team": "Preston North End",
      "team_id": 8411,
      "value": 6363596
+    },
+    "1197250": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Malo Gusto",
+     "pos": "RB",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 45300694
     },
     "1197655": {
      "age": 22,
@@ -48864,6 +49008,16 @@
      "team": "Club Brugge",
      "team_id": 8342,
      "value": 12571901
+    },
+    "1206308": {
+     "age": 23,
+     "cc": "SCO",
+     "country": "Scotland",
+     "name": "Rob Apter",
+     "pos": "RW",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 1779094
     },
     "1206551": {
      "age": 23,
@@ -49075,6 +49229,16 @@
      "team_id": 8203,
      "value": 1431067
     },
+    "1223119": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Freddie Draper",
+     "pos": "ST",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 1100789
+    },
     "1226189": {
      "age": 23,
      "cc": "POR",
@@ -49164,6 +49328,16 @@
      "team": "Charlotte FC",
      "team_id": 1323940,
      "value": 1020282
+    },
+    "1232216": {
+     "age": 22,
+     "cc": "UKR",
+     "country": "Ukraine",
+     "name": "Ivan Varfolomeev",
+     "pos": "DM",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 1689779
     },
     "1232229": {
      "age": 22,
@@ -49675,6 +49849,16 @@
      "team_id": 1773,
      "value": 5345917
     },
+    "1272440": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Valent\u00edn Barco",
+     "pos": "DM",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 50862276
+    },
     "1273294": {
      "age": 23,
      "cc": "DEN",
@@ -49914,6 +50098,16 @@
      "team": "Fortuna Sittard",
      "team_id": 6422,
      "value": 2104484
+    },
+    "1285477": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Deji Elerewe",
+     "pos": "CB",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 962437
     },
     "1285497": {
      "age": 22,
@@ -50235,6 +50429,16 @@
      "team_id": 10205,
      "value": 14899824
     },
+    "1312934": {
+     "age": 22,
+     "cc": "KEN",
+     "country": "Kenya",
+     "name": "Timothy Noor Ouma",
+     "pos": "DM",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 1304279
+    },
     "1313190": {
      "age": 23,
      "cc": "BFA",
@@ -50324,6 +50528,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 1240544
+    },
+    "1319972": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Mike Penders",
+     "pos": "GK",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 30699222
     },
     "1320866": {
      "age": 23,
@@ -50754,6 +50968,16 @@
      "team": "Hoffenheim",
      "team_id": 8226,
      "value": 5551913
+    },
+    "1338978": {
+     "age": 23,
+     "cc": "JAM",
+     "country": "Jamaica",
+     "name": "Tyreece Campbell",
+     "pos": "LW",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 6337693
     },
     "1339347": {
      "age": 21,
@@ -51495,6 +51719,16 @@
      "team_id": 10260,
      "value": 54149988
     },
+    "1373211": {
+     "age": 23,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Mikkel Ladefoged",
+     "pos": "ST",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 2306393
+    },
     "1373618": {
      "age": 23,
      "cc": "ARG",
@@ -51554,6 +51788,26 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 392215
+    },
+    "1377221": {
+     "age": 23,
+     "cc": "ROU",
+     "country": "Romania",
+     "name": "Andrei Coubi\u0219",
+     "pos": "CB",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 2776677
+    },
+    "1378819": {
+     "age": 23,
+     "cc": "KEN",
+     "country": "Kenya",
+     "name": "Collins Sichenje",
+     "pos": "CB",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 847881
     },
     "1381262": {
      "age": 23,
@@ -51875,6 +52129,16 @@
      "team_id": 6422,
      "value": 596490
     },
+    "1389994": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Miles Leaburn",
+     "pos": "ST",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 1455915
+    },
     "1390408": {
      "age": 19,
      "cc": "USA",
@@ -52055,6 +52319,16 @@
      "team_id": 10078,
      "value": 6557561
     },
+    "1398915": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Ethan Wheatley",
+     "pos": "ST",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 596348
+    },
     "1399218": {
      "age": 22,
      "cc": "SCO",
@@ -52094,6 +52368,16 @@
      "team": "Athletico Paranaense",
      "team_id": 10273,
      "value": 4823219
+    },
+    "1400216": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Josh Acheampong",
+     "pos": "RB",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 24865746
     },
     "1400227": {
      "age": 22,
@@ -52394,6 +52678,16 @@
      "team": "Estrela da Amadora",
      "team_id": 1074320,
      "value": 496087
+    },
+    "1413846": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jorrel Hato",
+     "pos": "LB",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 59393863
     },
     "1413851": {
      "age": 21,
@@ -53645,6 +53939,16 @@
      "team_id": 7877,
      "value": 947696
     },
+    "1463084": {
+     "age": 19,
+     "cc": "IRL",
+     "country": "Republic of Ireland",
+     "name": "Mason Melia",
+     "pos": "ST",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 1761287
+    },
     "1463260": {
      "age": 21,
      "cc": "FIN",
@@ -53834,6 +54138,16 @@
      "team": "New England Revolution",
      "team_id": 6580,
      "value": 10159134
+    },
+    "1473806": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Marco Palestra",
+     "pos": "RW",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 52120296
     },
     "1474122": {
      "age": 21,
@@ -54254,6 +54568,16 @@
      "team": "Estudiantes de R\u00edo Cuarto",
      "team_id": 213591,
      "value": 706615
+    },
+    "1494947": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Aaron Anselmino",
+     "pos": "CB",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 15048365
     },
     "1499651": {
      "age": 21,
@@ -54775,6 +55099,16 @@
      "team_id": 10235,
      "value": 24060886
     },
+    "1524063": {
+     "age": 20,
+     "cc": "TUR",
+     "country": "T\u00fcrkiye",
+     "name": "Yunus Emre Konak",
+     "pos": "DM",
+     "team": "Lincoln City",
+     "team_id": 8430,
+     "value": 5327590
+    },
     "1524139": {
      "age": 23,
      "cc": "ITA",
@@ -54814,6 +55148,16 @@
      "team": "Estoril",
      "team_id": 7842,
      "value": 0
+    },
+    "1524716": {
+     "age": 21,
+     "cc": "NZL",
+     "country": "New Zealand",
+     "name": "Tyler Bindon",
+     "pos": "CB",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 5423903
     },
     "1525110": {
      "age": 22,
@@ -55094,6 +55438,16 @@
      "team": "Santa Clara",
      "team_id": 1567,
      "value": 462451
+    },
+    "1530314": {
+     "age": 19,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Geovany Quenda",
+     "pos": "LW",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 55359630
     },
     "1531392": {
      "age": 21,
@@ -55765,6 +56119,16 @@
      "team_id": 546238,
      "value": 8059361
     },
+    "1580774": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Est\u00eav\u00e3o",
+     "pos": "RW",
+     "team": "Chelsea",
+     "team_id": 8455,
+     "value": 106553244
+    },
     "1580951": {
      "age": 20,
      "cc": "ARG",
@@ -55774,6 +56138,16 @@
      "team": "Newell's Old Boys",
      "team_id": 10201,
      "value": 1749917
+    },
+    "1581073": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Micah Mbick",
+     "pos": "AM",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 1009363
     },
     "1582668": {
      "age": 20,
@@ -55793,6 +56167,16 @@
      "pos": "RB",
      "team": "Elche",
      "team_id": 10268,
+     "value": 0
+    },
+    "1584079": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Charlie Parks",
+     "pos": null,
+     "team": "Lincoln City",
+     "team_id": 8430,
      "value": 0
     },
     "1585676": {
@@ -60875,6 +61259,16 @@
      "team_id": 1427963,
      "value": 291240
     },
+    "1787141": {
+     "age": 19,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Junior Nkeng",
+     "pos": "LW",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 830866
+    },
     "1787794": {
      "age": 21,
      "cc": "BRA",
@@ -61334,6 +61728,16 @@
      "team": "Bahia",
      "team_id": 7877,
      "value": 0
+    },
+    "1798693": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Alan Mwamba",
+     "pos": "CM",
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 666209
     },
     "1799316": {
      "age": 20,
@@ -66075,6 +66479,16 @@
      "team_id": 10076,
      "value": 0
     },
+    "2298210": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Finley Woodham",
+     "pos": null,
+     "team": "Charlton Athletic",
+     "team_id": 8451,
+     "value": 0
+    },
     "2337126": {
      "age": 21,
      "cc": "ARG",
@@ -67251,17 +67665,17 @@
     "8430": {
      "league": 48,
      "name": "Lincoln City",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8451": {
      "league": 48,
      "name": "Charlton Athletic",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8455": {
      "league": 47,
      "name": "Chelsea",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8456": {
      "league": 47,
@@ -68230,10 +68644,15 @@
   "pereira:2026-12-12": "2026-12-12T16:40:36.591421+00:00",
   "pereyra:2026-12-12": "2026-12-12T18:10:35.864265+00:00",
   "perez:2026-12-12": "2026-12-12T12:20:45.525831+00:00",
+  "performance/cherki:2026-12-15:rayan": "2026-12-15T22:00:46.161339+00:00",
+  "performance/farinas:2026-12-15:brian": "2026-12-15T22:00:46.161339+00:00",
   "performance/gonzalez:2026-12-15:manu": "2026-12-15T20:00:43.666146+00:00",
+  "performance/lewis:2026-12-15:rico": "2026-12-15T22:00:46.161339+00:00",
   "performance/mascaro:2026-12-15:joan": "2026-12-15T20:00:43.666146+00:00",
   "performance/mbodji:2026-12-15:sega": "2026-12-15T15:30:37.335779+00:00",
   "performance/piero:2026-12-15:tobias": "2026-12-15T16:20:32.556878+00:00",
+  "performance/reilly:2026-12-15:nico": "2026-12-15T22:00:46.161339+00:00",
+  "performance/reis:2026-12-15:vitor": "2026-12-15T22:00:46.161339+00:00",
   "performance/yamal:2026-12-15:lamine": "2026-12-15T14:40:30.294205+00:00",
   "perillo:2026-12-13": "2026-12-13T18:00:59.357669+00:00",
   "perillo:2026-12-14": "2026-12-14T07:50:44.822294+00:00",
