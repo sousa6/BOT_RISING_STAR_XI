@@ -78,22 +78,29 @@ match_stats:
     - {name: Eredivisie, country: Netherlands}
 
 # Lista de talentos sub-23 de um clube ou de uma seleção: um post por dia, a partir de post_hour_utc.
-# Os plantéis das ligas abaixo (FotMob) formam um índice dos sub-23 (idade, posição, seleção, valor de mercado),
-# construído aos poucos (squads_per_run por execução) e renovado a cada refresh_days. Cada dia alterna entre
-# clube e seleção e escolhe o grupo de sub-23 mais valioso que não saiu nos últimos repeat_after_days dias.
-# A lista leva os max_players mais valiosos (valor >= min_market_value), do mais novo para o mais velho.
-# Listas de seleções só depois de todos os plantéis do índice terem sido lidos (até lá, sai uma de clube).
+# Cada dia alterna entre clube e seleção e escolhe o grupo de sub-23 mais valioso que não saiu nos últimos
+# repeat_after_days dias (se nenhuma seleção servir, sai um clube). A lista leva os max_players mais valiosos
+# (valor >= min_market_value), do mais novo para o mais velho.
+# source: transfermarkt (por omissão) escolhe o assunto pelo ranking mundial de sub-23 (ranking_pages páginas de
+#   25, renovado a cada refresh_days) e lê o plantel do clube ou o ranking da nacionalidade do assunto escolhido.
+#   A licença do Transfermarkt proíbe o uso com IA: os jogadores não seguem para o LLM, só o nome do assunto.
+# source: fotmob usa um índice dos plantéis das ligas em leagues, construído aos poucos (squads_per_run por
+#   execução); listas de seleções só depois de todos os plantéis terem sido lidos.
 talents:
   enabled: true
+  source: transfermarkt
   post_hour_utc: 11
   min_players: 5
   max_players: 10
   min_market_value: 2000000
   repeat_after_days: 45
-  squads_per_run: 3
   refresh_days: 7
+  ranking_pages: 8               # transfermarkt: os 200 sub-23 mais valiosos decidem os clubes e seleções possíveis
+  max_subject_checks: 3          # assuntos verificados por dia (cada um lê 1 a 3 páginas da fonte)
+  subjects: []                   # opcional, lista fixa por ordem: ["club:Liverpool", "nation:Argentina"]
+  # Só com source: fotmob
+  squads_per_run: 3
   leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40, 268, 112, 130]   # + Brasil, Argentina e MLS (seleções sul-americanas)
-  subjects: []                   # opcional, lista fixa por ordem: ["club:Liverpool", "nation:ARG", "nation:ENG"]
 
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8

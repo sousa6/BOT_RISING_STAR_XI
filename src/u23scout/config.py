@@ -70,6 +70,7 @@ class TalentsConfig:
     """Listas de talentos sub-23 (secção talents do config.yaml); ver talents.TalentSettings."""
 
     enabled: bool = False
+    source: str = "transfermarkt"
     leagues: tuple[int, ...] = ()
     post_hour_utc: int = 11
     min_players: int = 5
@@ -78,14 +79,19 @@ class TalentsConfig:
     repeat_after_days: int = 45
     squads_per_run: int = 3
     refresh_days: int = 7
+    ranking_pages: int = 8
+    max_subject_checks: int = 3
     subjects: tuple[str, ...] = ()
 
     @classmethod
     def from_dict(cls, raw: dict | None) -> TalentsConfig:
         """Cria a configuração a partir do YAML (secção ausente = desligado)."""
         raw = raw or {}
-        known = {k: raw[k] for k in ("enabled", "post_hour_utc", "min_players", "max_players", "min_market_value",
-                                     "repeat_after_days", "squads_per_run", "refresh_days") if k in raw}
+        known = {k: raw[k] for k in ("enabled", "source", "post_hour_utc", "min_players", "max_players",
+                                     "min_market_value", "repeat_after_days", "squads_per_run", "refresh_days",
+                                     "ranking_pages", "max_subject_checks") if k in raw}
+        if known.get("source", "transfermarkt") not in ("transfermarkt", "fotmob"):
+            raise ValueError(f'talents.source deve ser "transfermarkt" ou "fotmob", não {known["source"]!r}')
         return cls(leagues=tuple(int(x) for x in raw.get("leagues") or []),
                    subjects=tuple(str(x) for x in raw.get("subjects") or []), **known)
 

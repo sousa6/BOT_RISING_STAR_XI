@@ -1,12 +1,13 @@
 """Listas de talentos sub-23 de uma equipa ou de uma seleção (um post por dia).
 
-Os dados vêm dos plantéis do FotMob das ligas configuradas: idade, posição, seleção e valor de mercado de cada
-jogador. O índice é construído aos poucos (alguns plantéis por execução) e renovado semanalmente.
+Os dados vêm de uma fonte (``TalentProvider``): o Transfermarkt, por omissão, ou o índice de plantéis do FotMob
+(ver ``talent_providers``). A fonte diz que clubes e seleções há, quão forte é o grupo de sub-23 de cada um e quais
+são os seus jogadores (idade, posição, nacionalidade, clube e valor de mercado).
 
 Cada dia, à hora configurada, escolhe-se o assunto (alternadamente um clube e uma seleção): o que tem o grupo de
 sub-23 mais valioso entre os que não foram publicados nos últimos dias, ou o próximo da lista fixa, se houver uma.
-Uma seleção junta jogadores de muitos clubes, por isso só há listas de seleções quando todos os plantéis do índice
-já foram lidos; até lá, nos dias de seleção sai uma lista de clube (o plantel de um clube é sempre lido inteiro).
+Um assunto só é escolhido se a fonte tiver todos os seus jogadores (``TalentProvider.covers``); se não houver
+nenhuma seleção nessas condições, sai uma lista de clube.
 A lista leva os jogadores mais valiosos desse grupo (o valor de mercado é a medida de talento, igual para todos),
 ordenados por idade, do mais novo para o mais velho, como nos posts da conta.
 """
@@ -14,12 +15,11 @@ ordenados por idade, do mais novo para o mais velho, como nos posts da conta.
 from __future__ import annotations
 
 import logging
-from dataclasses import dataclass
+from abc import ABC, abstractmethod
+from dataclasses import dataclass, replace
 from datetime import date, datetime, timedelta
 
 from .analyst import StoryFacts, TalentEntry
-from .countries import iso_code
-from .fotmob import FotmobClient, FotmobError
 from .players import PlayerLookup, age_on
 from .sources import NewsItem
 
@@ -33,19 +33,25 @@ class TalentSettings:
     """Configuração das listas de talentos (secção talents do config.yaml).
 
     Attributes:
-        leagues: Ligas do FotMob cujos plantéis entram no índice.
+        source: Fonte dos dados: "transfermarkt" (por omissão) ou "fotmob".
+        leagues: Ligas do FotMob cujos plantéis entram no índice (só fotmob).
         post_hour_utc: Hora (UTC) a partir da qual sai a lista do dia.
         max_age: Idade máxima (inclusive).
         min_players: Mínimo de jogadores para haver lista.
         max_players: Máximo de jogadores na lista.
         min_market_value: Valor de mercado mínimo (€) para entrar.
         repeat_after_days: Dias antes de repetir o mesmo assunto.
-        squads_per_run: Plantéis lidos por execução (constrói e renova o índice aos poucos).
-        refresh_days: Idade máxima de um plantel no índice.
-        subjects: Lista fixa de assuntos, por ordem ("club:Liverpool", "nation:ARG"); vazia = escolha automática.
+        squads_per_run: Plantéis lidos por execução (só fotmob: constrói e renova o índice aos poucos).
+        refresh_days: Dias até renovar os dados que servem para escolher o assunto (índice ou ranking).
+        ranking_pages: Páginas (25 jogadores cada) do ranking de sub-23 do Transfermarkt (só transfermarkt).
+        max_subject_checks: Assuntos verificados por dia, dos mais fortes para os mais fracos, até um ter
+            jogadores suficientes (cada verificação pode ler páginas da fonte).
+        subjects: Lista fixa de assuntos, por ordem ("club:Liverpool", "nation:Argentina"); vazia = escolha
+            automática.
         max_attempts_per_day: Tentativas por dia (se o copy falhar), para não gastar o LLM sem fim.
     """
 
+    source: str = "transfermarkt"
     leagues: tuple[int, ...] = ()
     post_hour_utc: int = 11
     max_age: int = 23
@@ -55,13 +61,15 @@ class TalentSettings:
     repeat_after_days: int = 45
     squads_per_run: int = 3
     refresh_days: int = 7
+    ranking_pages: int = 8
+    max_subject_checks: int = 3
     subjects: tuple[str, ...] = ()
     max_attempts_per_day: int = 3
 
 
 @dataclass(frozen=True)
 class Subject:
-    """Assunto de uma lista: um clube (pelo id do FotMob) ou uma seleção (pelo trigrama)."""
+    """Assunto de uma lista: um clube ou uma seleção, pelo identificador da fonte."""
 
     kind: str
     key: str
@@ -69,117 +77,88 @@ class Subject:
 
     @property
     def ident(self) -> str:
-        """Identificador estável ("club:8650", "nation:ARG")."""
+        """Identificador estável ("club:8650", "nation:9")."""
         return f"{self.kind}:{self.key}"
 
 
-class TalentIndex:
-    """Índice de jogadores sub-23 dos plantéis das ligas configuradas, guardado no estado."""
+@dataclass(frozen=True)
+class Talent:
+    """Um jogador sub-23 de um grupo, já com os códigos prontos para o post.
 
-    def __init__(self, client: FotmobClient, meta: dict, settings: TalentSettings) -> None:
-        """Cria o índice.
+    Attributes:
+        name: Nome.
+        age: Idade.
+        position: Posição curta (CB, RW…).
+        flag_code: Código ISO da bandeira da nacionalidade desportiva ("AR", "GB-ENG").
+        club: Clube atual.
+        value: Valor de mercado em euros.
+    """
 
-        Args:
-            client: Cliente do FotMob.
-            meta: Secção "meta" do estado (o índice fica em meta["talents"]).
-            settings: Configuração.
-        """
-        self.client = client
+    name: str
+    age: int
+    position: str | None
+    flag_code: str | None
+    club: str | None
+    value: int
+
+
+class TalentProvider(ABC):
+    """Fonte dos dados das listas: assuntos possíveis, força de cada grupo e os seus jogadores."""
+
+    #: Nome da fonte (aparece como fonte da história).
+    source_name: str = ""
+    #: Se os dados podem seguir para o LLM (o Transfermarkt proíbe o uso do seu conteúdo com IA).
+    shares_with_llm: bool = True
+
+    def __init__(self, settings: TalentSettings) -> None:
+        """Guarda a configuração."""
         self.settings = settings
-        state = meta.setdefault("talents", {})
-        self.leagues: dict[str, str] = state.setdefault("leagues", {})   # liga → dia em que leu as equipas
-        self.teams: dict[str, dict] = state.setdefault("teams", {})      # equipa → {name, league, refreshed}
-        self.players: dict[str, dict] = state.setdefault("players", {})  # jogador → dados (só sub-23)
 
+    @abstractmethod
     def refresh(self, today: date) -> None:
-        """Atualiza as equipas das ligas (semanal) e alguns plantéis (os mais antigos primeiro). Nunca lança."""
-        stale = (today - timedelta(days=self.settings.refresh_days)).isoformat()
-        for league_id in self.settings.leagues:
-            key = str(league_id)
-            if self.leagues.get(key, "") > stale:
-                continue
-            try:
-                teams = self.client.league_teams(league_id)
-            except FotmobError as exc:
-                log.warning("Equipas da liga %s indisponíveis: %s", league_id, exc)
-                continue
-            for team_id, name in teams:
-                entry = self.teams.setdefault(str(team_id), {"refreshed": ""})
-                entry.update({"name": name, "league": league_id})
-            self.leagues[key] = today.isoformat()
-        due = sorted((v.get("refreshed", ""), k) for k, v in self.teams.items() if v.get("refreshed", "") <= stale)
-        for _, team_id in due[: self.settings.squads_per_run]:
-            self._refresh_squad(team_id, today)
+        """Atualiza os dados que servem para escolher o assunto. Nunca lança."""
 
-    def _refresh_squad(self, team_id: str, today: date) -> None:
-        """Relê um plantel e substitui os seus jogadores sub-23 no índice."""
-        try:
-            squad = self.client.squad(int(team_id))
-        except FotmobError as exc:
-            log.warning("Plantel %s indisponível: %s", team_id, exc)
-            self.teams[team_id]["refreshed"] = today.isoformat()  # tenta outra vez no próximo ciclo
-            return
-        for pid in [k for k, v in self.players.items() if v.get("team_id") == int(team_id)]:
-            del self.players[pid]
-        for player in squad:
-            if player.age is not None and player.age <= self.settings.max_age:
-                self.players[str(player.player_id)] = {
-                    "name": player.name, "age": player.age, "pos": player.position, "cc": player.country_code,
-                    "country": player.country, "team": player.team or self.teams[team_id].get("name"),
-                    "team_id": int(team_id), "value": player.market_value or 0,
-                }
-        self.teams[team_id]["refreshed"] = today.isoformat()
-
-    @property
-    def complete(self) -> bool:
-        """Se todas as equipas do índice já tiveram o plantel lido pelo menos uma vez.
-
-        Só com o índice completo um grupo que junta jogadores de vários clubes (uma seleção) tem todos os seus
-        jogadores; com um índice parcial ficariam de fora os dos clubes ainda por ler.
-        """
-        return bool(self.teams) and all(t.get("refreshed") for t in self.teams.values())
-
-    def covers(self, subject: Subject) -> bool:
-        """Se o índice tem todos os jogadores do assunto (o plantel do clube lido, ou o índice completo)."""
-        if subject.kind == CLUB:
-            return bool(self.teams.get(subject.key, {}).get("refreshed"))
-        return self.complete
-
-    def group(self, subject: Subject) -> list[dict]:
-        """Jogadores sub-23 de um assunto, do mais valioso para o menos valioso."""
-        if subject.kind == CLUB:
-            members = [p for p in self.players.values() if str(p.get("team_id")) == subject.key]
-        else:
-            members = [p for p in self.players.values() if p.get("cc") == subject.key]
-        eligible = [p for p in members if (p.get("value") or 0) >= self.settings.min_market_value]
-        return sorted(eligible, key=lambda p: p.get("value") or 0, reverse=True)
-
+    @abstractmethod
     def subjects(self, kind: str) -> list[Subject]:
-        """Todos os clubes ou todas as seleções presentes no índice."""
-        if kind == CLUB:
-            return [Subject(CLUB, team_id, t.get("name", "")) for team_id, t in self.teams.items() if t.get("name")]
-        names = {p["cc"]: p.get("country") or p["cc"] for p in self.players.values() if p.get("cc")}
-        return [Subject(NATION, cc, name) for cc, name in names.items()]
+        """Todos os clubes (CLUB) ou todas as seleções (NATION) conhecidos."""
 
+    @abstractmethod
+    def covers(self, subject: Subject) -> bool:
+        """Se a fonte consegue dar todos os jogadores sub-23 do assunto (sem deixar ninguém de fora)."""
+
+    @abstractmethod
     def strength(self, subject: Subject) -> int:
-        """Valor somado dos melhores sub-23 do assunto (para escolher o grupo mais forte)."""
-        return sum(p.get("value") or 0 for p in self.group(subject)[: self.settings.max_players])
+        """Estimativa barata da força do grupo de sub-23 (para ordenar os assuntos, sem pedidos à fonte)."""
+
+    @abstractmethod
+    def members(self, subject: Subject) -> list[Talent]:
+        """Jogadores do assunto até à idade máxima (pode ler páginas da fonte). Nunca lança."""
+
+    @abstractmethod
+    def flag(self, subject: Subject) -> str | None:
+        """Código ISO da bandeira de uma seleção."""
+
+    def group(self, subject: Subject) -> list[Talent]:
+        """Jogadores elegíveis do assunto (idade e valor mínimo), do mais valioso para o menos valioso."""
+        eligible = [t for t in self.members(subject)
+                    if t.age <= self.settings.max_age and t.value >= self.settings.min_market_value]
+        return sorted(eligible, key=lambda t: t.value, reverse=True)
 
 
 class TalentListSource:
     """Gera, uma vez por dia, a história da lista de talentos de um clube ou de uma seleção."""
 
-    def __init__(self, index: TalentIndex, meta: dict, settings: TalentSettings,
+    def __init__(self, provider: TalentProvider, meta: dict, settings: TalentSettings,
                  lookup: PlayerLookup | None = None) -> None:
         """Cria a fonte.
 
         Args:
-            index: Índice de jogadores sub-23.
+            provider: Fonte dos dados (Transfermarkt ou FotMob).
             meta: Secção "meta" do estado (publicações anteriores).
             settings: Configuração.
             lookup: Pesquisa de fotos livres (Wikidata) para alguns jogadores da lista.
         """
-        self.index = index
+        self.provider = provider
         self.settings = settings
         self.lookup = lookup
         state = meta.setdefault("talents", {})
@@ -188,21 +167,21 @@ class TalentListSource:
         self.state = state
 
     def collect(self, now: datetime) -> list[StoryFacts]:
-        """Atualiza o índice e devolve a lista do dia, se for altura e ainda não tiver saído. Nunca lança."""
+        """Atualiza os dados e devolve a lista do dia, se for altura e ainda não tiver saído. Nunca lança."""
         today = now.date()
-        self.index.refresh(today)
+        self.provider.refresh(today)
         day = today.isoformat()
         if now.hour < self.settings.post_hour_utc or self.state.get("last_post") == day:
             return []
         if self.attempts.get(day, 0) >= self.settings.max_attempts_per_day:
             return []
-        subject = self.choose(today)
-        if subject is None:
-            log.info("Listas de talentos: ainda não há nenhum grupo com %d+ jogadores", self.settings.min_players)
-            return []
         count = self.attempts.get(day, 0) + 1
         self.attempts.clear()  # só interessa o contador de hoje
         self.attempts[day] = count
+        subject = self.choose(today)
+        if subject is None:
+            log.info("Listas de talentos: nenhum grupo com %d+ jogadores", self.settings.min_players)
+            return []
         return [self.build(subject, now)]
 
     def mark_posted(self, story: StoryFacts, now: datetime) -> None:
@@ -212,43 +191,50 @@ class TalentListSource:
         self.state["last_post"] = now.date().isoformat()
 
     def choose(self, today: date) -> Subject | None:
-        """Assunto do dia: o próximo da lista fixa, ou (alternando clube/seleção) o grupo mais forte por publicar."""
-        recent = (today - timedelta(days=self.settings.repeat_after_days)).isoformat()
-        fresh = [s for s in self._candidates(today)
-                 if self.posted.get(s.ident, "") < recent and self.index.covers(s)]
-        valid = [s for s in fresh if len(self.index.group(s)) >= self.settings.min_players]
-        if not valid:
-            return None
-        if self.settings.subjects:
-            return valid[0]
-        return max(valid, key=self.index.strength)
+        """Assunto do dia: o primeiro, por ordem, com jogadores suficientes.
 
-    def _candidates(self, today: date) -> list[Subject]:
-        """Assuntos possíveis hoje: os da lista fixa, por ordem, ou os do tipo do dia (clube ou seleção).
-
-        Num dia de seleção com o índice ainda incompleto, os assuntos são os clubes (ver TalentIndex.complete).
+        A ordem é a da lista fixa ou, sem ela, do grupo mais forte para o mais fraco (do tipo do dia). Só se
+        verificam os max_subject_checks primeiros, porque cada verificação pode ler páginas da fonte. Num dia de
+        seleção sem nenhuma seleção possível, tenta-se um clube.
         """
-        if self.settings.subjects:
+        kinds = [NATION, CLUB] if today.toordinal() % 2 else [CLUB]
+        for kind in ([None] if self.settings.subjects else kinds):
+            subject = self._first_valid(self._ordered(today, kind))
+            if subject is not None:
+                return subject
+        return None
+
+    def _ordered(self, today: date, kind: str | None) -> list[Subject]:
+        """Assuntos possíveis, pela ordem em que são tentados (os publicados há pouco ficam de fora)."""
+        recent = (today - timedelta(days=self.settings.repeat_after_days)).isoformat()
+        if kind is None:
             found = []
             for entry in self.settings.subjects:
-                kind, _, value = entry.partition(":")
-                found += [s for s in self.index.subjects(kind.strip())
+                entry_kind, _, value = entry.partition(":")
+                found += [s for s in self.provider.subjects(entry_kind.strip())
                           if value.strip().lower() in (s.key.lower(), s.name.lower())]
-            return found
-        kind = NATION if today.toordinal() % 2 and self.index.complete else CLUB
-        return self.index.subjects(kind)
+        else:
+            found = sorted(self.provider.subjects(kind), key=self.provider.strength, reverse=True)
+        return [s for s in found if self.posted.get(s.ident, "") < recent and self.provider.covers(s)]
+
+    def _first_valid(self, ordered: list[Subject]) -> Subject | None:
+        """Primeiro assunto com min_players jogadores elegíveis, entre os max_subject_checks primeiros."""
+        for subject in ordered[: self.settings.max_subject_checks]:
+            if len(self.provider.group(subject)) >= self.settings.min_players:
+                return subject
+        return None
 
     def build(self, subject: Subject, now: datetime) -> StoryFacts:
         """História da lista: os mais valiosos do grupo, ordenados por idade (do mais novo ao mais velho)."""
-        chosen = self.index.group(subject)[: self.settings.max_players]
-        ordered = sorted(chosen, key=lambda p: (p["age"], -(p.get("value") or 0)))
-        entries = [TalentEntry(name=p["name"], age=p["age"], position=p.get("pos"),
-                               nationality_code=iso_code(p.get("cc")), club=p.get("team")) for p in ordered]
+        chosen = self.provider.group(subject)[: self.settings.max_players]
+        ordered = sorted(chosen, key=lambda t: (t.age, -t.value))
+        entries = [TalentEntry(name=t.name, age=t.age, position=t.position, nationality_code=t.flag_code,
+                               club=t.club) for t in ordered]
         entries = self._with_photos(entries, chosen, now.date())
         kind = "club" if subject.kind == CLUB else "national team"
         item = NewsItem(uid=f"talents-{now.date().isoformat()}|{subject.ident}",
-                        title=f"U23 talents of {subject.name} ({kind})", link="", summary="", source="FotMob",
-                        published=now)
+                        title=f"U23 talents of {subject.name} ({kind})", link="",
+                        summary="", source=self.provider.source_name, published=now)
         facts = [f"The best U{self.settings.max_age} players of {subject.name} ({kind}) by market value, "
                  "listed from the youngest to the oldest"]
         if subject.kind == NATION:
@@ -256,17 +242,17 @@ class TalentListSource:
         return StoryFacts(item=item, player_name=subject.name, category="talents", facts=facts, stats=[], score=10,
                           club=subject.name if subject.kind == CLUB else None,
                           nationality=subject.name if subject.kind == NATION else None,
-                          nationality_code=iso_code(subject.key) if subject.kind == NATION else None,
-                          event_date=now.date(), talents=entries)
+                          nationality_code=self.provider.flag(subject) if subject.kind == NATION else None,
+                          event_date=now.date(), talents=entries, talents_for_llm=self.provider.shares_with_llm)
 
-    def _with_photos(self, entries: list[TalentEntry], by_value: list[dict], today: date) -> list[TalentEntry]:
+    def _with_photos(self, entries: list[TalentEntry], by_value: list[Talent], today: date) -> list[TalentEntry]:
         """Junta fotos livres (Wikidata) aos jogadores mais valiosos da lista; uma falha não impede a lista.
 
-        A foto só é usada se a data de nascimento da Wikidata der a idade do FotMob (evita homónimos).
+        A foto só é usada se a data de nascimento da Wikidata der a idade da fonte (evita homónimos).
         """
         if not self.lookup:
             return entries
-        wanted = {p["name"] for p in by_value[:4]}
+        wanted = {t.name for t in by_value[:4]}
         result = []
         for entry in entries:
             image = None
@@ -275,6 +261,5 @@ class TalentListSource:
                 if info and info.image_url and (info.birth_date is None
                                                 or abs(age_on(info.birth_date, today) - entry.age) <= 1):
                     image = info.image_url
-            result.append(TalentEntry(entry.name, entry.age, entry.position, entry.nationality_code, entry.club,
-                                      image))
+            result.append(replace(entry, image_url=image))
         return result

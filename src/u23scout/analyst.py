@@ -199,6 +199,8 @@ class StoryFacts:
         exceptional: Exibição excecional (nota 9+ ou 3+ golos/assistências): permite a frase de abertura.
         match_url: Página do jogo no FotMob (para o print da nota).
         talents: Lista de talentos sub-23 de uma equipa ou seleção (posts de lista).
+        talents_for_llm: Se os jogadores da lista podem seguir para o LLM; False quando a fonte o proíbe
+            (Transfermarkt): o LLM recebe só o número de jogadores e escreve a frase e o remate sem os nomes.
     """
 
     item: NewsItem
@@ -235,6 +237,7 @@ class StoryFacts:
     exceptional: bool = False
     match_url: str | None = None
     talents: list[TalentEntry] = field(default_factory=list)
+    talents_for_llm: bool = True
 
     @property
     def best_age(self) -> int | None:

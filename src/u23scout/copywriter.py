@@ -271,7 +271,11 @@ class Copywriter:
 
     @staticmethod
     def facts_payload(story: StoryFacts) -> dict:
-        """Factos enviados ao LLM; a idade só segue como certa se foi verificada ou indicada no texto."""
+        """Factos enviados ao LLM; a idade só segue como certa se foi verificada ou indicada no texto.
+
+        Os jogadores de uma lista de talentos só seguem se a fonte o permitir (``StoryFacts.talents_for_llm``);
+        o número de jogadores segue sempre (é o que escolhe o formato de lista).
+        """
         if story.verified_age is not None:
             age: int | str | None = story.verified_age
         elif story.age_in_text is not None:
@@ -298,5 +302,7 @@ class Copywriter:
             "bullets": story.bullets,
             "exceptional": story.exceptional,
             "rating": story.rating,
-            "talents": [f"{t.name} ({t.age}, {t.position or '?'}, {t.club or '?'})" for t in story.talents],
+            "talents": [f"{t.name} ({t.age}, {t.position or '?'}, {t.club or '?'})" for t in story.talents]
+            if story.talents_for_llm else [],
+            "talent_count": len(story.talents) or None,
         }

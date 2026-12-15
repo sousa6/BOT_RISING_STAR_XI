@@ -33,7 +33,9 @@ from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
-from .talents import TalentIndex, TalentListSource, TalentSettings
+from .talent_providers import FotmobTalentIndex, TransfermarktTalents
+from .talents import TalentListSource, TalentProvider, TalentSettings
+from .transfermarkt import TransfermarktClient
 
 log = logging.getLogger("u23scout")
 
@@ -155,18 +157,26 @@ def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSo
 
 def build_talent_source(settings: Settings, session, store: SeenStore,
                         lookup: PlayerLookup) -> TalentListSource | None:
-    """Cria a fonte das listas de talentos sub-23 (um post por dia), se estiver ligada."""
+    """Cria a fonte das listas de talentos sub-23 (um post por dia), se estiver ligada.
+
+    Os dados vêm do Transfermarkt (por omissão) ou do índice de plantéis do FotMob (source: fotmob).
+    """
     cfg = settings.talents
-    if not cfg.enabled or not cfg.leagues:
+    if not cfg.enabled or (cfg.source == "fotmob" and not cfg.leagues):
         return None
     talent_settings = TalentSettings(
-        leagues=cfg.leagues, post_hour_utc=cfg.post_hour_utc, max_age=settings.max_age,
+        source=cfg.source, leagues=cfg.leagues, post_hour_utc=cfg.post_hour_utc, max_age=settings.max_age,
         min_players=cfg.min_players, max_players=cfg.max_players, min_market_value=cfg.min_market_value,
         repeat_after_days=cfg.repeat_after_days, squads_per_run=cfg.squads_per_run, refresh_days=cfg.refresh_days,
-        subjects=cfg.subjects,
+        ranking_pages=cfg.ranking_pages, max_subject_checks=cfg.max_subject_checks, subjects=cfg.subjects,
     )
-    client = FotmobClient(session, settings.match_stats.fotmob_interval_seconds)
-    return TalentListSource(TalentIndex(client, store.meta, talent_settings), store.meta, talent_settings, lookup)
+    provider: TalentProvider
+    if cfg.source == "fotmob":
+        provider = FotmobTalentIndex(FotmobClient(session, settings.match_stats.fotmob_interval_seconds),
+                                     store.meta, talent_settings)
+    else:
+        provider = TransfermarktTalents(TransfermarktClient(session), store.meta, talent_settings)
+    return TalentListSource(provider, store.meta, talent_settings, lookup)
 
 
 def main(argv: list[str] | None = None) -> int:

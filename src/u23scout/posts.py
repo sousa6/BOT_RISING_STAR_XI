@@ -527,7 +527,7 @@ class TalentListFormat(PostFormat):
 
     key = "talents"
     names_player = False
-    use_when = "a list of the U23 talents of one club or national team (facts.talents)."
+    use_when = "a list of the U23 talents of one club or national team (facts.talent_count)."
     fields = ('{"headline": null, "headline_emoji": "🍿", "closer": "LIVERPOOL\'S FUTURE LOOKS SCARY. FOR EVERYONE '
               'ELSE.", "closer_emoji": "🔴🥶"}  (the code adds the list, one line per player with age, position and '
               'flag. "headline" is optional: one short CAPS line above the list. The closer, in CAPS (max 10 words), '
@@ -538,8 +538,8 @@ class TalentListFormat(PostFormat):
                "★ Jérémy Jacquet (21, CB) 🇫🇷\n\n**LIVERPOOL'S FUTURE LOOKS SCARY. FOR EVERYONE ELSE.** 🔴🥶")
 
     def fits(self, facts: dict) -> bool:
-        """Só para listas de talentos."""
-        return len(facts.get("talents") or []) >= 3
+        """Só para listas de talentos (o número de jogadores segue mesmo quando os nomes não seguem para o LLM)."""
+        return max(len(facts.get("talents") or []), facts.get("talent_count") or 0) >= 3
 
     def render(self, data: dict, ctx: PostContext) -> Post:
         """Monta a lista: as linhas vêm da fonte, pela ordem dada pelo código."""

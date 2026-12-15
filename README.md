@@ -64,6 +64,21 @@ duelos, desarmes, interceções, bloqueios, defesas, faltas sofridas, penáltis,
 - Idade e nacionalidade vêm da Wikidata; sem idade confirmada, a exibição **não** é enviada.
 - Liga-se ao definir `API_FOOTBALL_KEY` (no `.env` e nos segredos do GitHub). Sem chave fica desligado.
 
+## Listas de talentos sub-23 de um clube ou de uma seleção (Transfermarkt)
+
+Um post por dia, a partir de `talents.post_hour_utc` (11h UTC): alterna entre um clube e uma seleção e escolhe o
+grupo de sub-23 mais valioso que não saiu nos últimos 45 dias. A lista leva os 10 mais valiosos (≥ €2M), do mais
+novo para o mais velho, com idade, posição e bandeira.
+
+- **Escolha do assunto**: pelo ranking mundial dos 200 sub-23 mais valiosos do Transfermarkt (renovado
+  semanalmente). Os jogadores de cada lista vêm do plantel detalhado do clube ou do ranking da nacionalidade
+  (só a nacionalidade desportiva: um espanhol com passaporte argentino não entra na lista da Argentina).
+- No Transfermarkt, «Under 23» vai só até aos 22 anos; os de 23 vêm do filtro por ano de nascimento.
+- **Licença**: o Transfermarkt proíbe usar o seu conteúdo com IA. Os jogadores não seguem para o LLM: o código
+  monta a lista e o LLM escreve só a frase e o remate a partir do nome do clube ou da seleção.
+- Pedidos com 3 s de intervalo (o `Crawl-delay` do site): ~8 por semana para o ranking e 1 a 3 por lista.
+- `talents.source: fotmob` volta ao índice de plantéis do FotMob (seleções só com o índice completo).
+
 ## Pesquisas de notícias em várias línguas (Bing News + Google News)
 
 As pesquisas estão em `news_search.searches` no `config.yaml`; cada uma corre nas edições indicadas
