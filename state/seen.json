@@ -145,6 +145,7 @@
   "0339bfd7385c0bc3": "2026-12-11T16:30:52.771892+00:00",
   "033cc963bcad9104": "2026-12-13T16:40:36.605678+00:00",
   "0340cff944318c7c": "2026-12-13T13:50:35.663360+00:00",
+  "03599507ad5964de": "2026-12-15T10:50:26.086588+00:00",
   "0359bfc6123683eb": "2026-12-14T21:50:32.535556+00:00",
   "0364c9d76779102e": "2026-12-12T21:20:32.442580+00:00",
   "036e1d1ca248cb55": "2026-12-11T21:50:33.218090+00:00",
@@ -2029,6 +2030,7 @@
   "2a23eca0ae4483db": "2026-12-11T12:20:38.645204+00:00",
   "2a278ebd5132d1e5": "2026-12-15T08:20:40.135119+00:00",
   "2a2dbce180a7d01b": "2026-12-12T13:50:35.611360+00:00",
+  "2a2e55e12a01d440": "2026-12-15T10:50:26.086588+00:00",
   "2a3011bbf6a0512a": "2026-12-13T18:20:34.368466+00:00",
   "2a3c890b508839a5": "2026-12-12T09:10:33.963630+00:00",
   "2a4716665c40835a": "2026-12-13T19:20:32.007568+00:00",
@@ -4266,6 +4268,7 @@
   "58e673b8eff885a1": "2026-12-14T20:20:45.712213+00:00",
   "58ea46fbfe09ce55": "2026-12-12T22:30:54.524761+00:00",
   "58ef3a9a394f8dcf": "2026-12-10T23:50:34.227803+00:00",
+  "58ef9cecdcae4ddc": "2026-12-15T10:50:26.086588+00:00",
   "58fcb526954342fa": "2026-12-14T18:40:38.007906+00:00",
   "590a487d31269b2f": "2026-12-13T19:10:34.777029+00:00",
   "5919d73a37b3e84b": "2026-12-14T00:50:34.792990+00:00",
@@ -4617,6 +4620,7 @@
   "60359067fe788a3e": "2026-12-10T21:50:38.624601+00:00",
   "60371f12dfb11a94": "2026-12-13T22:10:33.442710+00:00",
   "603a036928096077": "2026-12-14T14:20:38.891871+00:00",
+  "603ada58781d05ab": "2026-12-15T10:50:26.086588+00:00",
   "60414284c1165c60": "2026-12-15T03:01:00.213581+00:00",
   "604394902dc42ef8": "2026-12-13T15:20:36.837384+00:00",
   "6044484d5c04edfb": "2026-12-12T16:10:34.051475+00:00",
@@ -6095,6 +6099,7 @@
   "7e4543da8deb3bc7": "2026-12-15T02:50:35.360541+00:00",
   "7e4a05f15c8ccc22": "2026-12-13T03:40:34.683431+00:00",
   "7e4c32f5ff1c1de8": "2026-12-14T00:50:34.792990+00:00",
+  "7e526f7e64c59fd3": "2026-12-15T10:50:26.086588+00:00",
   "7e52a898de482409": "2026-12-10T15:40:35.467707+00:00",
   "7e5cd9f0a69278ea": "2026-12-09T16:38:53.781578+00:00",
   "7e5cf94caf9b3e86": "2026-12-12T09:00:58.046144+00:00",
@@ -8308,6 +8313,7 @@
   "aa52c45553aeefb3": "2026-12-10T20:30:53.787287+00:00",
   "aa58a3a1e5811804": "2026-12-14T01:50:31.737395+00:00",
   "aa5a6399a4ca9c3f": "2026-12-13T12:40:39.360046+00:00",
+  "aa6050df80b1af38": "2026-12-15T10:50:26.086588+00:00",
   "aa615a87c41793eb": "2026-12-15T00:40:41.341792+00:00",
   "aa66111ee4175320": "2026-12-11T18:50:34.345329+00:00",
   "aa66237d7bd07641": "2026-12-13T08:20:33.894096+00:00",
@@ -9654,6 +9660,7 @@
   "c51abcd7f5e291c1": "2026-12-12T07:30:45.827600+00:00",
   "c5242449b58b819c": "2026-12-11T21:40:31.745617+00:00",
   "c527df3f6fbd9db2": "2026-12-11T12:30:50.934773+00:00",
+  "c52b060ba381a8ed": "2026-12-15T10:50:26.086588+00:00",
   "c5344f16996e30a5": "2026-12-14T15:40:35.677626+00:00",
   "c53769067db41ba0": "2026-12-12T07:40:39.138202+00:00",
   "c53d47053e4b362b": "2026-12-12T15:50:35.452057+00:00",
@@ -10925,6 +10932,7 @@
   "de9c67dd5d6bc03f": "2026-12-13T12:10:44.881617+00:00",
   "dea96ff50d5e34e2": "2026-12-13T18:30:57.150913+00:00",
   "deaea3ca73c533c4": "2026-12-13T22:30:41.878701+00:00",
+  "deb29d4f1a396698": "2026-12-15T10:50:26.086588+00:00",
   "deb798c2f872c0b2": "2026-12-14T22:20:39.578426+00:00",
   "deb8ce8e85fb0521": "2026-12-11T17:20:32.946251+00:00",
   "debf6c39397efe97": "2026-12-12T01:25:19.151892+00:00",
@@ -12468,6 +12476,7 @@
   "fe84f00e72027bbe": "2026-12-14T09:50:35.555155+00:00",
   "fe8886145d1185f9": "2026-12-15T01:00:55.836627+00:00",
   "fe9ddd71f0b95096": "2026-12-13T16:10:34.409922+00:00",
+  "fea0468fef9e45c5": "2026-12-15T10:50:26.086588+00:00",
   "fea04d993e126f57": "2026-12-15T07:30:45.453862+00:00",
   "fea447263a6f58bd": "2026-12-14T17:10:36.217764+00:00",
   "fea9c92ed084327b": "2026-12-15T02:00:55.878562+00:00",
@@ -12977,7 +12986,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16809,6 +16818,16 @@
     "87": "2026-12-15"
    },
    "players": {
+    "1089687": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Filip Marschall",
+     "pos": "GK",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 855054
+    },
     "1113700": {
      "age": 22,
      "cc": "WAL",
@@ -16829,6 +16848,16 @@
      "team_id": 10001,
      "value": 2013391
     },
+    "1194286": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Caleb Taylor",
+     "pos": "CB",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 3793658
+    },
     "1203192": {
      "age": 23,
      "cc": "NED",
@@ -16839,6 +16868,36 @@
      "team_id": 10003,
      "value": 5598045
     },
+    "1215608": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Mathis Servais",
+     "pos": "LW",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 4867011
+    },
+    "1234653": {
+     "age": 23,
+     "cc": "GLP",
+     "country": "Guadeloupe",
+     "name": "Ta\u00efryk Arconte",
+     "pos": "ST",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 2295760
+    },
+    "1249605": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jenson Metcalfe",
+     "pos": "DM",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 1724951
+    },
     "1282622": {
      "age": 23,
      "cc": "AUT",
@@ -16848,6 +16907,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 461263
+    },
+    "1285497": {
+     "age": 22,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Derek Mazou-Sacko",
+     "pos": "DM",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 1069936
     },
     "1292100": {
      "age": 22,
@@ -16878,6 +16947,26 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 1240544
+    },
+    "1325368": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Zak Lovelace",
+     "pos": "ST",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 852941
+    },
+    "1385954": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Di Lollo",
+     "pos": "CB",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 7896872
     },
     "1387200": {
      "age": 23,
@@ -16919,6 +17008,26 @@
      "team_id": 10000,
      "value": 1572523
     },
+    "1421813": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Zak Sturge",
+     "pos": "LB",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 3984964
+    },
+    "1428401": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Romain Esse",
+     "pos": "RW",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 12463695
+    },
     "1439356": {
      "age": 21,
      "cc": "HUN",
@@ -16929,6 +17038,26 @@
      "team_id": 10000,
      "value": 1849385
     },
+    "1439831": {
+     "age": 22,
+     "cc": "SRB",
+     "country": "Serbia",
+     "name": "Mihailo Ivanovi\u0107",
+     "pos": "ST",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 10279409
+    },
+    "1469332": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Kyrell Lisbie",
+     "pos": "LW",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 503164
+    },
     "1473606": {
      "age": 22,
      "cc": "SEN",
@@ -16938,6 +17067,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 554982
+    },
+    "1479744": {
+     "age": 20,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Yanis Issoufou",
+     "pos": "LW",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 0
     },
     "1485380": {
      "age": 21,
@@ -16999,6 +17138,26 @@
      "team_id": 10003,
      "value": 668464
     },
+    "1580546": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Agust\u00edn Ruberto",
+     "pos": "ST",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 1758078
+    },
+    "1586395": {
+     "age": 21,
+     "cc": "SCO",
+     "country": "Scotland",
+     "name": "Daniel Kelly",
+     "pos": "DM",
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 0
+    },
     "1595635": {
      "age": 23,
      "cc": "BEL",
@@ -17018,6 +17177,16 @@
      "team": "Swansea City",
      "team_id": 10003,
      "value": 1039229
+    },
+    "1607568": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tob\u00edas Ram\u00edrez",
+     "pos": "CB",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 5187313
     },
     "1609329": {
      "age": 20,
@@ -17039,6 +17208,16 @@
      "team_id": 10001,
      "value": 911990
     },
+    "1610373": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Facundo Gonz\u00e1lez",
+     "pos": "LB",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 503200
+    },
     "1611437": {
      "age": 21,
      "cc": "JPN",
@@ -17048,6 +17227,46 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 4574423
+    },
+    "1634839": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Milton Delgado",
+     "pos": "CM",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 11935705
+    },
+    "1649321": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Rivero",
+     "pos": "CB",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 6503795
+    },
+    "1652014": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Beltr\u00e1n",
+     "pos": "GK",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 11048304
+    },
+    "1661230": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Dylan Gorosito",
+     "pos": "RB",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 3504394
     },
     "1666306": {
      "age": 21,
@@ -17079,6 +17298,16 @@
      "team_id": 10003,
      "value": 20938279
     },
+    "1679356": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Alexis Gonz\u00e1lez",
+     "pos": "RW",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
     "1680585": {
      "age": 20,
      "cc": "SUI",
@@ -17088,6 +17317,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 1871623
+    },
+    "1683416": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Joaqu\u00edn Ru\u00edz",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
     },
     "1683874": {
      "age": 21,
@@ -17118,6 +17357,36 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 845725
+    },
+    "1710297": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Camilo Rey Domenech",
+     "pos": "CM",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 1537780
+    },
+    "1761527": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tob\u00edas Andrada",
+     "pos": "DM",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 13360662
+    },
+    "1783664": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Meza",
+     "pos": "RW",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 3081682
     },
     "1785676": {
      "age": 22,
@@ -17179,6 +17448,46 @@
      "team_id": 10000,
      "value": 673137
     },
+    "1816464": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Thiago Acosta",
+     "pos": "DM",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 592900
+    },
+    "1816465": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Agust\u00edn Obreg\u00f3n",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "1817631": {
+     "age": 21,
+     "cc": "PAR",
+     "country": "Paraguay",
+     "name": "Gadiel Paoli",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1826546": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Franco Jaroszewicz",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
     "1830734": {
      "age": 18,
      "cc": "DEN",
@@ -17198,6 +17507,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 1013405
+    },
+    "1843095": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Felipe Esquivel",
+     "pos": "RW",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
     },
     "1875914": {
      "age": 21,
@@ -17229,6 +17548,36 @@
      "team_id": 10000,
      "value": 0
     },
+    "1899030": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Leonel Flores",
+     "pos": "RW",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1899032": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tom\u00e1s Aranda",
+     "pos": "LW",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 14211324
+    },
+    "1946519": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Pereyra",
+     "pos": "AM",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
     "1948932": {
      "age": 20,
      "cc": "CIV",
@@ -17238,6 +17587,126 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 0
+    },
+    "1950640": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Facundo Herrera",
+     "pos": "CB",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950641": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Rodrigo Bacidalupe",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950642": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mat\u00edas Satas",
+     "pos": "LB",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950643": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Joaqu\u00edn Pi\u00f1eyro",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950644": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Kevin Ferreira",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950742": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Pussetto",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1950753": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Miguel Ventos",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "1958014": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Valent\u00edn Lucero",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "1958031": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Thiago Salvatierra",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "1958441": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Esp\u00edndola",
+     "pos": "DM",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "1958445": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Maximiliano Soria",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "1958447": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucas Silva",
+     "pos": "DM",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 550189
     },
     "2023847": {
      "age": 18,
@@ -17257,6 +17726,66 @@
      "pos": null,
      "team": "Westerlo",
      "team_id": 10001,
+     "value": 0
+    },
+    "2189201": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Bianco",
+     "pos": "LB",
+     "team": "Boca Juniors",
+     "team_id": 10077,
+     "value": 0
+    },
+    "2197182": {
+     "age": 16,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Regan Anderson",
+     "pos": null,
+     "team": "Millwall",
+     "team_id": 10004,
+     "value": 0
+    },
+    "2291941": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tobias Goytia",
+     "pos": "RW",
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "2439352": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Elias N\u00fa\u00f1ez",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "2474302": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Benjam\u00edn Rodr\u00edguez",
+     "pos": null,
+     "team": "River Plate",
+     "team_id": 10076,
+     "value": 0
+    },
+    "2493115": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Franco P\u00e9rez",
+     "pos": null,
+     "team": "Boca Juniors",
+     "team_id": 10077,
      "value": 0
     }
    },
@@ -17280,17 +17809,17 @@
     "10004": {
      "league": 48,
      "name": "Millwall",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10076": {
      "league": 112,
      "name": "River Plate",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10077": {
      "league": 112,
      "name": "Boca Juniors",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10078": {
      "league": 112,
