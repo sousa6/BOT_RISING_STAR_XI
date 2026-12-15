@@ -11,8 +11,12 @@ from pathlib import Path
 _SUFFIXES = {"jr", "junior", "sr", "ii", "iii"}
 
 
-def story_key(player_name: str, when: datetime) -> str:
-    """Chave de uma história: o mesmo jogador no mesmo dia conta como uma só.
+def story_key(player_name: str, when: datetime, kind: str = "") -> str:
+    """Chave de uma história: o mesmo jogador, no mesmo dia e com o mesmo tipo de história, conta como uma só.
+
+    O tipo (``kind``: "performance", "stats", "news"…) separa histórias diferentes do mesmo jogador no mesmo dia:
+    uma notícia de transferência não impede a exibição desse dia. Fica à frente do apelido ("performance/silva"),
+    por isso entra na comparação do apelido em same_story.
 
     Formato "apelido:dia" ou "apelido:dia:nome-próprio". O apelido e o dia decidem; o nome próprio, quando se
     sabe, só serve para separar jogadores diferentes com o mesmo apelido (Diego Gómez / Eloi Gómez). Assim
@@ -24,7 +28,7 @@ def story_key(player_name: str, when: datetime) -> str:
     while len(words) > 1 and words[-1] in _SUFFIXES:
         words.pop()
     surname = words[-1] if words else "unknown"
-    key = f"{surname}:{when.date().isoformat()}"
+    key = f"{kind}/{surname}:{when.date().isoformat()}" if kind else f"{surname}:{when.date().isoformat()}"
     return f"{key}:{words[0]}" if len(words) > 1 else key
 
 

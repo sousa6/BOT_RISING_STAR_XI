@@ -47,7 +47,9 @@ match_stats:
   min_rating: 7.5                # nota FotMob mínima sem golo/assistência nem MOTM
   exceptional_rating: 9.0        # a partir daqui o post pode ter frase de abertura ("Probably the MASTERCLASS…")
   min_score: 7                   # relevância mínima (1-10) para notificar (ver performances.StandoutRules.score)
-  max_matches_per_run: 15        # páginas de jogos lidas por execução (o resto fica para a seguinte)
+  always_post_rating: 8.0        # nota FotMob a partir da qual a exibição sai sempre, seja qual for a relevância
+  max_notifications_per_run: 25  # exibições por execução, à parte do limite geral (saem antes de tudo o resto)
+  max_matches_per_run: 40        # páginas de jogos lidas por execução: cobre uma jornada inteira a acabar à mesma hora
   fotmob_interval_seconds: 2     # intervalo entre pedidos ao FotMob
   rating_print: true             # print da nota FotMob do jogador (precisa do Playwright + Chromium)
   # Ligas do FotMob (id da página fotmob.com/leagues/<id>/...). Os torneios de formação também servem, desde que

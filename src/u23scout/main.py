@@ -92,6 +92,8 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         priority=CompetitionPriority(settings.priority_competitions, settings.priority_bonus),
         match_source=match_source,
         match_min_score=settings.match_stats.min_score,
+        match_always_rating=settings.match_stats.always_post_rating,
+        max_match_notifications=settings.match_stats.max_notifications_per_run,
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
     )

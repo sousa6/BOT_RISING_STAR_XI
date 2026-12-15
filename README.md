@@ -94,6 +94,17 @@ novo para o mais velho, com idade, posição e bandeira.
 - Pedidos com 3 s de intervalo (o `Crawl-delay` do site): ~8 por semana para o ranking e 1 a 3 por lista.
 - `talents.source: fotmob` volta ao índice de plantéis do FotMob (seleções só com o índice completo).
 
+### Exibições logo após o jogo: o que sai e quando
+
+- O jogo é verificado ~115 minutos depois do início e, se ainda não acabou, em cada execução seguinte: a exibição sai
+  na primeira execução depois do apito final (até 40 jogos por execução).
+- **Nota FotMob 8.0 ou mais** (`always_post_rating`): sai sempre (com 30+ minutos jogados). Abaixo disso, só com
+  relevância 7+ (golo, assistência, MOTM, idade…).
+- As exibições têm limite próprio (`match_stats.max_notifications_per_run: 25`) e saem antes de tudo o resto; as
+  notícias vêm a seguir e os líderes de estatísticas e as listas de talentos, que podem esperar, no fim.
+- Repetições: uma história por jogador, dia e tipo (exibição/recorde, estatísticas, outras notícias). Uma notícia de
+  transferência já não impede a exibição do mesmo dia.
+
 ## Pesquisas de notícias em várias línguas (Bing News + Google News)
 
 As pesquisas estão em `news_search.searches` no `config.yaml`; cada uma corre nas edições indicadas

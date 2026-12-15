@@ -33,6 +33,8 @@ class MatchStatsConfig:
         max_matches_per_run: Páginas de jogos do FotMob lidas por execução.
         fotmob_interval_seconds: Segundos entre pedidos ao FotMob.
         rating_print: Tirar o print da nota FotMob (precisa do Playwright).
+        always_post_rating: Nota a partir da qual a exibição sai sempre, seja qual for a relevância.
+        max_notifications_per_run: Exibições enviadas por execução (à parte do limite geral).
     """
 
     enabled: bool = False
@@ -49,6 +51,8 @@ class MatchStatsConfig:
     max_matches_per_run: int = 15
     fotmob_interval_seconds: float = 2.0
     rating_print: bool = True
+    always_post_rating: float | None = 8.0
+    max_notifications_per_run: int = 25
     competitions: tuple[tuple[str, str | None], ...] = ()
     fotmob_leagues: tuple[tuple[int, str], ...] = ()
 
@@ -61,7 +65,8 @@ class MatchStatsConfig:
         known = {k: raw[k] for k in ("enabled", "provider", "daily_request_limit", "check_after_minutes",
                                      "max_attempts", "min_minutes", "min_rating", "exceptional_rating", "min_leads",
                                      "min_score", "min_request_interval_seconds", "max_matches_per_run",
-                                     "fotmob_interval_seconds", "rating_print") if k in raw}
+                                     "fotmob_interval_seconds", "rating_print", "always_post_rating",
+                                     "max_notifications_per_run") if k in raw}
         return cls(competitions=comps, fotmob_leagues=leagues, **known)
 
 
