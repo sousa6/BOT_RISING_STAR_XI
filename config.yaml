@@ -82,6 +82,7 @@ match_stats:
 # construído aos poucos (squads_per_run por execução) e renovado a cada refresh_days. Cada dia alterna entre
 # clube e seleção e escolhe o grupo de sub-23 mais valioso que não saiu nos últimos repeat_after_days dias.
 # A lista leva os max_players mais valiosos (valor >= min_market_value), do mais novo para o mais velho.
+# Listas de seleções só depois de todos os plantéis do índice terem sido lidos (até lá, sai uma de clube).
 talents:
   enabled: true
   post_hour_utc: 11

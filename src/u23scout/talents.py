@@ -5,6 +5,8 @@ jogador. O índice é construído aos poucos (alguns plantéis por execução) e
 
 Cada dia, à hora configurada, escolhe-se o assunto (alternadamente um clube e uma seleção): o que tem o grupo de
 sub-23 mais valioso entre os que não foram publicados nos últimos dias, ou o próximo da lista fixa, se houver uma.
+Uma seleção junta jogadores de muitos clubes, por isso só há listas de seleções quando todos os plantéis do índice
+já foram lidos; até lá, nos dias de seleção sai uma lista de clube (o plantel de um clube é sempre lido inteiro).
 A lista leva os jogadores mais valiosos desse grupo (o valor de mercado é a medida de talento, igual para todos),
 ordenados por idade, do mais novo para o mais velho, como nos posts da conta.
 """
@@ -128,6 +130,21 @@ class TalentIndex:
                 }
         self.teams[team_id]["refreshed"] = today.isoformat()
 
+    @property
+    def complete(self) -> bool:
+        """Se todas as equipas do índice já tiveram o plantel lido pelo menos uma vez.
+
+        Só com o índice completo um grupo que junta jogadores de vários clubes (uma seleção) tem todos os seus
+        jogadores; com um índice parcial ficariam de fora os dos clubes ainda por ler.
+        """
+        return bool(self.teams) and all(t.get("refreshed") for t in self.teams.values())
+
+    def covers(self, subject: Subject) -> bool:
+        """Se o índice tem todos os jogadores do assunto (o plantel do clube lido, ou o índice completo)."""
+        if subject.kind == CLUB:
+            return bool(self.teams.get(subject.key, {}).get("refreshed"))
+        return self.complete
+
     def group(self, subject: Subject) -> list[dict]:
         """Jogadores sub-23 de um assunto, do mais valioso para o menos valioso."""
         if subject.kind == CLUB:
@@ -197,7 +214,8 @@ class TalentListSource:
     def choose(self, today: date) -> Subject | None:
         """Assunto do dia: o próximo da lista fixa, ou (alternando clube/seleção) o grupo mais forte por publicar."""
         recent = (today - timedelta(days=self.settings.repeat_after_days)).isoformat()
-        fresh = [s for s in self._candidates(today) if self.posted.get(s.ident, "") < recent]
+        fresh = [s for s in self._candidates(today)
+                 if self.posted.get(s.ident, "") < recent and self.index.covers(s)]
         valid = [s for s in fresh if len(self.index.group(s)) >= self.settings.min_players]
         if not valid:
             return None
@@ -206,7 +224,10 @@ class TalentListSource:
         return max(valid, key=self.index.strength)
 
     def _candidates(self, today: date) -> list[Subject]:
-        """Assuntos possíveis hoje: os da lista fixa, por ordem, ou os do tipo do dia (clube ou seleção)."""
+        """Assuntos possíveis hoje: os da lista fixa, por ordem, ou os do tipo do dia (clube ou seleção).
+
+        Num dia de seleção com o índice ainda incompleto, os assuntos são os clubes (ver TalentIndex.complete).
+        """
         if self.settings.subjects:
             found = []
             for entry in self.settings.subjects:
@@ -214,7 +235,7 @@ class TalentListSource:
                 found += [s for s in self.index.subjects(kind.strip())
                           if value.strip().lower() in (s.key.lower(), s.name.lower())]
             return found
-        kind = NATION if today.toordinal() % 2 else CLUB
+        kind = NATION if today.toordinal() % 2 and self.index.complete else CLUB
         return self.index.subjects(kind)
 
     def build(self, subject: Subject, now: datetime) -> StoryFacts:
