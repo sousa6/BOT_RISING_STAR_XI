@@ -111,7 +111,9 @@ talents:
 # recuperada) e as que o mesmo jogador tem na mesma liga saem juntas. Sem limite próprio: só o de cada execução.
 stat_leaders:
   enabled: true
-  leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40, 268, 112, 130]   # os ids das ligas do FotMob, como em talents
+  # Ids das ligas do FotMob. O nome nos posts vem daqui ou, sem ele, de match_stats.fotmob_leagues.
+  leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40,
+            {id: 268, name: Brasileirão}, {id: 112, name: Liga Profesional Argentina}, {id: 130, name: MLS}]
   # Estatísticas que nunca dão post: negativas ou que não medem talento (nomes internos do FotMob).
   excluded_stats: [mins_played, big_chance_missed, penalty_conceded, error_lead_to_shot, fouls, yellow_card,
                    red_card]

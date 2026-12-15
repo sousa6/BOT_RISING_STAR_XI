@@ -212,3 +212,17 @@ def test_news_leading_a_statistic_gets_the_sub24_limit():
     led = StoryAnalyst(FakeLLM(True), 23, lead_age=24).extract(item, "text", None, now=NOW)
     other = StoryAnalyst(FakeLLM(False), 23, lead_age=24).extract(item, "text", None, now=NOW)
     assert led.age_limit == 24 and other.age_limit is None
+
+
+def test_configured_league_name_replaces_fotmob_name():
+    client = FakeFotmob({40: _props("First Division A", [
+        _entry("Assists", "goal_assist", "number", 9, YAMAL, (999, 5), 0)])}, {101: 19}, {})
+    settings = StatLeaderSettings(leagues=(40,), league_names=((40, "Belgian Pro League"),))
+    [story] = StatLeaderSource(client, {}, settings).collect(NOW)
+    assert story.competition == "Belgian Pro League"
+
+
+def test_config_accepts_league_ids_with_and_without_names():
+    from u23scout.config import StatLeadersConfig
+    cfg = StatLeadersConfig.from_dict({"enabled": True, "leagues": [47, {"id": 268, "name": "Brasileirão"}]})
+    assert cfg.leagues == (47, 268) and cfg.league_names == ((268, "Brasileirão"),)

@@ -52,6 +52,8 @@ class StatLeaderSettings:
         leagues_per_run: Páginas de estatísticas lidas por execução.
         squads_per_run: Plantéis lidos por execução para saber a idade e a posição dos líderes.
         age_cache_days: Dias em que a idade lida num plantel continua válida.
+        league_names: Nome de cada liga nos posts (id → nome, ex.: 40 → "Belgian Pro League"); sem nome, fica o
+            do FotMob ("First Division A").
         min_minutes_rate_stats: Minutos mínimos na liga para liderar uma estatística de taxa.
         players_per_run: Páginas de jogadores lidas por execução (minutos na liga).
         minutes_cache_days: Dias em que os minutos lidos continuam válidos.
@@ -65,6 +67,7 @@ class StatLeaderSettings:
     leagues_per_run: int = 3
     squads_per_run: int = 6
     age_cache_days: int = 7
+    league_names: tuple[tuple[int, str], ...] = ()
     min_minutes_rate_stats: int = 450
     players_per_run: int = 10
     minutes_cache_days: int = 2
@@ -292,7 +295,7 @@ class StatLeaderSource:
         entries = sorted(entries, key=lambda e: (e[1]["stat"] not in headline, e[1]["label"]))
         lead = entries[0][1]
         info = self.ages[str(lead["player_id"])]
-        competition = self.leagues.get(league) or league
+        competition = dict(self.settings.league_names).get(int(league)) or self.leagues.get(league) or league
         leads = [(e["label"], e["value"]) for _, e in entries]
         uid = f"statleaders-{league}-{lead['player_id']}-{now.date().isoformat()}"
         self._keys[uid] = [f"{key}|{e['player_id']}" for key, e in entries]

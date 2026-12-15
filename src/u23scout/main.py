@@ -192,6 +192,7 @@ def build_stat_leader_source(settings: Settings, session, store: SeenStore) -> S
         headline_stats=cfg.headline_stats, refresh_hours=cfg.refresh_hours, leagues_per_run=cfg.leagues_per_run,
         squads_per_run=cfg.squads_per_run, age_cache_days=cfg.age_cache_days,
         min_minutes_rate_stats=cfg.min_minutes_rate_stats, players_per_run=cfg.players_per_run,
+        league_names=tuple(dict(settings.match_stats.fotmob_leagues + cfg.league_names).items()),
     )
     client = FotmobClient(session, settings.match_stats.fotmob_interval_seconds)
     return StatLeaderSource(client, store.meta, leader_settings)

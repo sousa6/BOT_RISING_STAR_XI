@@ -102,6 +102,7 @@ class StatLeadersConfig:
 
     enabled: bool = False
     leagues: tuple[int, ...] = ()
+    league_names: tuple[tuple[int, str], ...] = ()
     excluded_stats: tuple[str, ...] = ()
     headline_stats: tuple[str, ...] = ()
     refresh_hours: int = 12
@@ -117,7 +118,9 @@ class StatLeadersConfig:
         raw = raw or {}
         known = {k: raw[k] for k in ("enabled", "refresh_hours", "leagues_per_run", "squads_per_run",
                                      "age_cache_days", "min_minutes_rate_stats", "players_per_run") if k in raw}
-        return cls(leagues=tuple(int(x) for x in raw.get("leagues") or []),
+        entries = [x if isinstance(x, dict) else {"id": x} for x in raw.get("leagues") or []]
+        return cls(leagues=tuple(int(e["id"]) for e in entries),
+                   league_names=tuple((int(e["id"]), str(e["name"])) for e in entries if e.get("name")),
                    excluded_stats=tuple(str(x) for x in raw.get("excluded_stats") or []),
                    headline_stats=tuple(str(x) for x in raw.get("headline_stats") or []), **known)
 
