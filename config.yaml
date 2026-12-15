@@ -91,7 +91,7 @@ match_stats:
 #   execução); listas de seleções só depois de todos os plantéis terem sido lidos.
 talents:
   enabled: true
-  source: transfermarkt
+  source: fotmob                 # transfermarkt bloqueia as máquinas do GitHub Actions (15/12/2026)
   post_hour_utc: 11
   min_players: 5
   max_players: 10
