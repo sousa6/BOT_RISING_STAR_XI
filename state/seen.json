@@ -675,6 +675,7 @@
   "0e3d41f69f13d56c": "2026-12-12T19:10:33.381812+00:00",
   "0e4027f130192077": "2026-12-10T21:50:38.624601+00:00",
   "0e402b9536ba1764": "2026-12-14T20:10:47.503513+00:00",
+  "0e406479bd57b135": "2026-12-15T11:20:31.199999+00:00",
   "0e413bc4ef0e0204": "2026-12-11T11:40:35.077856+00:00",
   "0e43ae82e8912178": "2026-12-15T10:00:39.810611+00:00",
   "0e44b2880765aca7": "2026-12-14T20:30:48.419994+00:00",
@@ -1395,6 +1396,7 @@
   "1cf4397193411d91": "2026-12-13T12:20:35.493599+00:00",
   "1cf6607407d986aa": "2026-12-10T19:50:36.429765+00:00",
   "1cf7d2f58babebff": "2026-12-11T05:01:01.977052+00:00",
+  "1cfbc03032f69b40": "2026-12-15T11:20:31.199999+00:00",
   "1cffef7253240edb": "2026-12-13T11:20:35.019543+00:00",
   "1d02031047fb41a5": "2026-12-11T05:20:33.713307+00:00",
   "1d099122bf7df2af": "2026-12-10T18:10:40.425030+00:00",
@@ -1910,6 +1912,7 @@
   "27577529de020ceb": "2026-12-14T19:01:17.572796+00:00",
   "27587e5bcafe10a2": "2026-12-11T14:10:35.501676+00:00",
   "275beba0400cecf6": "2026-12-12T19:40:32.209210+00:00",
+  "275d2823c20d339b": "2026-12-15T11:20:31.199999+00:00",
   "275de3ba0731986e": "2026-12-14T15:20:36.509464+00:00",
   "275f8608c389c02b": "2026-12-13T08:40:34.320865+00:00",
   "276088103c581783": "2026-12-10T07:07:01.170204+00:00",
@@ -2278,6 +2281,7 @@
   "2f2d2a98d0daac42": "2026-12-13T00:50:42.444179+00:00",
   "2f42874319137791": "2026-12-12T23:00:59.865096+00:00",
   "2f4986a9f1de6943": "2026-12-11T20:00:58.992469+00:00",
+  "2f7159264be9235d": "2026-12-15T11:20:31.199999+00:00",
   "2f78027f7899e170": "2026-12-14T13:01:02.818133+00:00",
   "2f8bcaae91aa324c": "2026-12-13T07:30:56.018226+00:00",
   "2f8ef19eb91f1200": "2026-12-11T21:10:31.312819+00:00",
@@ -5504,6 +5508,7 @@
   "705ee88b354c1a08": "2026-12-11T06:10:39.749511+00:00",
   "7061f180a76cc65d": "2026-12-10T17:50:39.748844+00:00",
   "70633ecfe6329fd5": "2026-12-10T17:30:55.716870+00:00",
+  "706367c8a1a87312": "2026-12-15T11:20:31.199999+00:00",
   "706efe2da235a0d5": "2026-12-13T16:30:55.716334+00:00",
   "707259cab6e46f81": "2026-12-13T18:30:57.150913+00:00",
   "707c1d9e3d558161": "2026-12-13T23:50:28.266158+00:00",
@@ -7660,6 +7665,7 @@
   "9ba2335ffceff5af": "2026-12-11T16:00:59.533663+00:00",
   "9ba64b09d3fc03ea": "2026-12-12T08:50:36.588778+00:00",
   "9bb0adbdbc632a6f": "2026-12-15T11:00:47.651868+00:00",
+  "9bb1f01e104ac6da": "2026-12-15T11:20:31.199999+00:00",
   "9bb30d3880e339e2": "2026-12-09T17:23:50.724834+00:00",
   "9bb9c5cc92642737": "2026-12-12T18:00:58.138924+00:00",
   "9bbad71449181362": "2026-12-09T16:38:53.781578+00:00",
@@ -8943,6 +8949,7 @@
   "b5290c2a4aa57900": "2026-12-10T18:50:40.903595+00:00",
   "b52de6efba0cb75d": "2026-12-12T04:10:34.158808+00:00",
   "b539741886c718ad": "2026-12-11T00:00:58.400842+00:00",
+  "b53bef9a05c844a2": "2026-12-15T11:20:31.199999+00:00",
   "b5429147cd5e4f57": "2026-12-11T23:50:31.379095+00:00",
   "b5499ab6f3e1eb44": "2026-12-15T03:10:45.157818+00:00",
   "b54e756afa048008": "2026-12-14T01:30:49.474976+00:00",
@@ -9320,6 +9327,7 @@
   "bd2aa230a6a4df1c": "2026-12-14T17:40:33.505779+00:00",
   "bd2aab60482f6589": "2026-12-10T22:20:35.664077+00:00",
   "bd2ae14ce2511f98": "2026-12-10T22:00:56.258552+00:00",
+  "bd2e087284c15e00": "2026-12-15T11:20:31.199999+00:00",
   "bd334351bde69335": "2026-12-12T12:20:45.525831+00:00",
   "bd34097aa82c982d": "2026-12-13T15:01:05.662111+00:00",
   "bd4105a49af75aa4": "2026-12-14T11:01:02.854698+00:00",
@@ -10229,6 +10237,7 @@
   "ce6bd15be29b7f34": "2026-12-11T14:30:48.946328+00:00",
   "ce71a261982b8cbe": "2026-12-10T16:01:07.063859+00:00",
   "ce72fcf3aef182cc": "2026-12-11T15:20:34.577639+00:00",
+  "ce78d275e1038b07": "2026-12-15T11:20:31.199999+00:00",
   "ce7c8df6d246f286": "2026-12-11T12:01:00.197228+00:00",
   "ce824242ee201580": "2026-12-10T22:30:47.194487+00:00",
   "ce84bc3a2b527aa7": "2026-12-10T07:07:01.170204+00:00",
@@ -12226,6 +12235,7 @@
   "f6f48c11aad7eb0c": "2026-12-14T17:10:36.217764+00:00",
   "f6f7b7db9631ac59": "2026-12-12T17:40:36.411777+00:00",
   "f6fe2c8191f24945": "2026-12-10T17:50:39.748844+00:00",
+  "f7031ae304dac430": "2026-12-15T11:20:31.199999+00:00",
   "f7063c7f6cb9d70a": "2026-12-12T20:40:35.070236+00:00",
   "f709b33bf53f59dd": "2026-12-14T20:50:41.224867+00:00",
   "f70ae5317170306c": "2026-12-15T00:00:56.194653+00:00",
@@ -13087,7 +13097,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16998,6 +17008,16 @@
      "team_id": 10004,
      "value": 3793658
     },
+    "1200022": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gino Infantino",
+     "pos": "ST",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 580883
+    },
     "1200664": {
      "age": 23,
      "cc": "ARG",
@@ -17028,6 +17048,16 @@
      "team_id": 10004,
      "value": 4867011
     },
+    "1232259": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Joaqu\u00edn Gho",
+     "pos": "DM",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 1535208
+    },
     "1234653": {
      "age": 23,
      "cc": "GLP",
@@ -17037,6 +17067,16 @@
      "team": "Millwall",
      "team_id": 10004,
      "value": 2295760
+    },
+    "1246078": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Villegas",
+     "pos": "CM",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 870947
     },
     "1249605": {
      "age": 22,
@@ -17108,6 +17148,26 @@
      "team_id": 10004,
      "value": 852941
     },
+    "1336833": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Renzo Malanca",
+     "pos": "CB",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 764205
+    },
+    "1338015": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juli\u00e1n Fern\u00e1ndez",
+     "pos": "LW",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 3169251
+    },
     "1347567": {
      "age": 21,
      "cc": "ARG",
@@ -17127,6 +17187,36 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 2179993
+    },
+    "1372084": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mat\u00edas Hern\u00e1ndez",
+     "pos": "ST",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 638424
+    },
+    "1382059": {
+     "age": 22,
+     "cc": "PAR",
+     "country": "Paraguay",
+     "name": "Alan N\u00fa\u00f1ez",
+     "pos": "RB",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 1352302
+    },
+    "1383188": {
+     "age": 21,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Ryoga Kida",
+     "pos": null,
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 359726
     },
     "1385954": {
      "age": 22,
@@ -17178,6 +17268,16 @@
      "team_id": 10001,
      "value": 1678115
     },
+    "1416383": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucas Palavecino",
+     "pos": null,
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 554856
+    },
     "1417102": {
      "age": 22,
      "cc": "BEL",
@@ -17227,6 +17327,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 510593
+    },
+    "1436206": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mateo Mendoza",
+     "pos": "CB",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 2180146
     },
     "1439356": {
      "age": 21,
@@ -17438,6 +17548,16 @@
      "team_id": 10001,
      "value": 2226592
     },
+    "1554748": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Luca Raffin",
+     "pos": "CB",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 311229
+    },
     "1575429": {
      "age": 21,
      "cc": "ENG",
@@ -17447,6 +17567,16 @@
      "team": "Swansea City",
      "team_id": 10003,
      "value": 668464
+    },
+    "1575797": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Kevin Coronel",
+     "pos": "RB",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 973043
     },
     "1580546": {
      "age": 20,
@@ -17528,6 +17658,26 @@
      "team_id": 10076,
      "value": 5187313
     },
+    "1608141": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Federico Medina",
+     "pos": "RW",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 456785
+    },
+    "1608394": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gonzalo Siri Payer",
+     "pos": "GK",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
+    },
     "1609329": {
      "age": 20,
      "cc": "KOR",
@@ -17578,6 +17728,16 @@
      "team_id": 10083,
      "value": 441128
     },
+    "1624887": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Gim\u00e9nez",
+     "pos": "CB",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 1605584
+    },
     "1631575": {
      "age": 22,
      "cc": "ARG",
@@ -17608,6 +17768,26 @@
      "team_id": 10082,
      "value": 3774177
     },
+    "1645972": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro G\u00f3mez",
+     "pos": "CM",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 606660
+    },
+    "1647140": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Felipe Carnicero",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
+    },
     "1647589": {
      "age": 21,
      "cc": "CHI",
@@ -17617,6 +17797,26 @@
      "team": "Independiente",
      "team_id": 10078,
      "value": 0
+    },
+    "1648045": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Franco V\u00e1zquez",
+     "pos": "CB",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 1557957
+    },
+    "1648046": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Diego Porcel",
+     "pos": "RW",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 1102564
     },
     "1648262": {
      "age": 20,
@@ -17657,6 +17857,16 @@
      "team": "River Plate",
      "team_id": 10076,
      "value": 11048304
+    },
+    "1660382": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Daniele",
+     "pos": "CB",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 767811
     },
     "1661230": {
      "age": 20,
@@ -17738,6 +17948,16 @@
      "team_id": 10000,
      "value": 445396
     },
+    "1675394": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lisandro Pi\u00f1ero",
+     "pos": "LW",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 1511615
+    },
     "1677188": {
      "age": 17,
      "cc": "ENG",
@@ -17756,6 +17976,26 @@
      "pos": "RW",
      "team": "River Plate",
      "team_id": 10076,
+     "value": 0
+    },
+    "1680165": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Segovia",
+     "pos": "AM",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 463674
+    },
+    "1680187": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Agust\u00edn Mangiaut",
+     "pos": null,
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
      "value": 0
     },
     "1680585": {
@@ -17798,6 +18038,16 @@
      "team_id": 10003,
      "value": 9959742
     },
+    "1684305": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gaspar Duarte",
+     "pos": "RW",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 404233
+    },
     "1685377": {
      "age": 19,
      "cc": "ARG",
@@ -17807,6 +18057,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 0
+    },
+    "1685811": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Esquivel",
+     "pos": "CM",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 880068
     },
     "1688523": {
      "age": 22,
@@ -17828,6 +18088,16 @@
      "team_id": 10083,
      "value": 946583
     },
+    "1695058": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Brandon Oviedo",
+     "pos": "CB",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 827025
+    },
     "1695062": {
      "age": 21,
      "cc": "ARG",
@@ -17837,6 +18107,16 @@
      "team": "Hurac\u00e1n",
      "team_id": 10081,
      "value": 1296713
+    },
+    "1696260": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Dami\u00e1n Fern\u00e1ndez",
+     "pos": "LW",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
     },
     "1700405": {
      "age": 18,
@@ -17887,6 +18167,16 @@
      "team": "Racing Club",
      "team_id": 10080,
      "value": 1069232
+    },
+    "1716009": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Ignacio Ovando",
+     "pos": "CB",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 12530559
     },
     "1717471": {
      "age": 20,
@@ -17947,6 +18237,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 2333686
+    },
+    "1738033": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Giovanni Cantizano",
+     "pos": "RW",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 3203023
     },
     "1738382": {
      "age": 20,
@@ -18047,6 +18347,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 1078266
+    },
+    "1789719": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gast\u00f3n Bouhier",
+     "pos": "DM",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
     },
     "1790207": {
      "age": 18,
@@ -18248,6 +18558,16 @@
      "team_id": 10001,
      "value": 1013405
     },
+    "1842716": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Facundo Carrizo",
+     "pos": "CM",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 621005
+    },
     "1842740": {
      "age": 20,
      "cc": "ARG",
@@ -18267,6 +18587,26 @@
      "team": "River Plate",
      "team_id": 10076,
      "value": 0
+    },
+    "1843096": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Facundo Jainikoski",
+     "pos": "LW",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 3979883
+    },
+    "1843967": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "El\u00edas Ver\u00f3n",
+     "pos": "RB",
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 566664
     },
     "1844286": {
      "age": 18,
@@ -18298,6 +18638,26 @@
      "team_id": 10079,
      "value": 0
     },
+    "1844355": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Joaqu\u00edn Molina",
+     "pos": null,
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 0
+    },
+    "1847388": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Leonardo R\u00edos",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
+    },
     "1875914": {
      "age": 21,
      "cc": "BEL",
@@ -18318,6 +18678,16 @@
      "team_id": 10000,
      "value": 0
     },
+    "1896972": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Valent\u00edn Gonz\u00e1lez",
+     "pos": null,
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 0
+    },
     "1897208": {
      "age": 19,
      "cc": "ARG",
@@ -18326,6 +18696,16 @@
      "pos": "RB",
      "team": "San Lorenzo",
      "team_id": 10083,
+     "value": 0
+    },
+    "1897454": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "\u00c1lvaro G\u00fcich",
+     "pos": "CB",
+     "team": "Rosario Central",
+     "team_id": 10084,
      "value": 0
     },
     "1898389": {
@@ -18348,6 +18728,16 @@
      "team_id": 10081,
      "value": 1690820
     },
+    "1898998": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Paolo Giaccone",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
+    },
     "1899030": {
      "age": 19,
      "cc": "ARG",
@@ -18367,6 +18757,16 @@
      "team": "Boca Juniors",
      "team_id": 10077,
      "value": 14211324
+    },
+    "1899365": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Marcos L\u00f3pez",
+     "pos": "RB",
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 0
     },
     "1902036": {
      "age": 17,
@@ -18426,6 +18826,26 @@
      "pos": null,
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
+     "value": 0
+    },
+    "1924773": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santino Gianini",
+     "pos": null,
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
+    },
+    "1925924": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucas Ramos",
+     "pos": "DM",
+     "team": "Rosario Central",
+     "team_id": 10084,
      "value": 0
     },
     "1929752": {
@@ -18508,6 +18928,26 @@
      "team_id": 10082,
      "value": 0
     },
+    "1937605": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Benjam\u00edn Rey",
+     "pos": null,
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
+    },
+    "1937611": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Thiago G\u00f3mez",
+     "pos": null,
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
+    },
     "1944499": {
      "age": 21,
      "cc": "ARG",
@@ -18526,6 +18966,26 @@
      "pos": null,
      "team": "Independiente",
      "team_id": 10078,
+     "value": 0
+    },
+    "1946352": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Marcelo Cabrera",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
+    },
+    "1946353": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Bautista Cantero",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
      "value": 0
     },
     "1946519": {
@@ -18828,6 +19288,16 @@
      "team_id": 10080,
      "value": 0
     },
+    "2097589": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Alan Alcaraz",
+     "pos": "ST",
+     "team": "Argentinos Juniors",
+     "team_id": 10086,
+     "value": 0
+    },
     "2099186": {
      "age": 19,
      "cc": "ARG",
@@ -18868,6 +19338,16 @@
      "team_id": 10078,
      "value": 0
     },
+    "2107552": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jeremias Acosta",
+     "pos": null,
+     "team": "Banfield",
+     "team_id": 10087,
+     "value": 0
+    },
     "2114907": {
      "age": 19,
      "cc": "ARG",
@@ -18896,6 +19376,16 @@
      "pos": null,
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
+     "value": 0
+    },
+    "2119630": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mateo Mendizabal",
+     "pos": "CB",
+     "team": "Banfield",
+     "team_id": 10087,
      "value": 0
     },
     "2121615": {
@@ -18956,6 +19446,16 @@
      "pos": null,
      "team": "Racing Club",
      "team_id": 10080,
+     "value": 0
+    },
+    "2132153": {
+     "age": 17,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Isa\u00edas Guti\u00e9rrez",
+     "pos": null,
+     "team": "Banfield",
+     "team_id": 10087,
      "value": 0
     },
     "2135266": {
@@ -19078,6 +19578,16 @@
      "team_id": 10079,
      "value": 0
     },
+    "2473896": {
+     "age": 0,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lautaro Osorio",
+     "pos": null,
+     "team": "Rosario Central",
+     "team_id": 10084,
+     "value": 0
+    },
     "2474302": {
      "age": 19,
      "cc": "ARG",
@@ -19164,17 +19674,17 @@
     "10084": {
      "league": 112,
      "name": "Rosario Central",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10086": {
      "league": 112,
      "name": "Argentinos Juniors",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10087": {
      "league": 112,
      "name": "Banfield",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10089": {
      "league": 112,
