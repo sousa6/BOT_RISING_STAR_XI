@@ -4,11 +4,13 @@ from __future__ import annotations
 
 from datetime import UTC, date, datetime
 
+import pytest
+
 from u23scout.analyst import StoryFacts
 from u23scout.copywriter import Copywriter
 from u23scout.fotmob import SquadPlayer
 from u23scout.pipeline import AgeVerifier
-from u23scout.posts import PostContext, StatLeaderFormat, allowed_formats
+from u23scout.posts import FormatError, PostContext, StatLeaderFormat, allowed_formats
 from u23scout.sources import NewsItem
 from u23scout.statleaders import StatLeaderSettings, StatLeaderSource, format_value, is_rate_stat, parse_leaders
 
@@ -226,3 +228,45 @@ def test_config_accepts_league_ids_with_and_without_names():
     from u23scout.config import StatLeadersConfig
     cfg = StatLeadersConfig.from_dict({"enabled": True, "leagues": [47, {"id": 268, "name": "Brasileirão"}]})
     assert cfg.leagues == (47, 268) and cfg.league_names == ((268, "Brasileirão"),)
+
+
+def _single(claim: str | None, competition: str = "Premier League", label: str = "Successful dribbles per 90"):
+    """Post de uma liderança única com a frase dada."""
+    ctx = PostContext(name="Jérémy Doku", age=24, position="LW", flag="🇧🇪", competition=competition,
+                      leads=((label, "4.6"),))
+    return StatLeaderFormat().render({"emoji": "⚡", "claim": claim, "closer": "BRILLIANT", "closer_emoji": "👏"}, ctx)
+
+
+def test_single_lead_uses_claim_and_value_line():
+    post = _single("is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **the** Premier League")
+    assert post.text == ("🇧🇪⚡ **JÉRÉMY DOKU (24)** is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in "
+                         "**the** Premier League.\n\n**4.6** Successful Dribbles per 90.\n\nBRILLIANT 👏")
+
+
+@pytest.mark.parametrize("claim", [
+    None,                                                                      # sem frase
+    "has the most dribbles per 90 in the Premier League",                      # não começa por "is the"
+    "is the FASTEST U22 winger in the Premier League",                         # âmbito inventado (número)
+    "is the player with the MOST SUCCESSFUL DRIBBLES in the WORLD",            # sem a liga
+    "is the BEST WINGER in the Premier League",                                # sem a estatística
+])
+def test_single_lead_claim_is_validated(claim):
+    with pytest.raises(FormatError):
+        _single(claim)
+
+
+def test_lower_is_better_stats_say_lowest_not_most():
+    _, source = _source([_entry("Goals conceded per 90", "goals_conceded", "fraction", 0.7, GUARD, (999, 0.9)),
+                         _entry("Clean sheets", "clean_sheet", "number", 9, GUARD, (999, 7), 0)],
+                        ages={301: 24}, minutes={301: 1350})
+    [story] = source.collect(NOW)
+    assert any(f.startswith("Lowest Goals conceded per 90 in the LaLiga") for f in story.facts)
+    assert any(f.startswith("Most Clean sheets in the LaLiga") for f in story.facts)
+
+
+def test_credit_goes_after_a_short_value_line_but_before_a_closer():
+    from u23scout.copywriter import apply_credit
+    value_last = "HEAD is the player with the MOST X in the Premier League.\n\n**47** Chances Created."
+    assert apply_credit(value_last, "FotMob").endswith("**47** Chances Created.\n\n[FotMob]")
+    with_closer = value_last + "\n\nBRILLIANT 👏"
+    assert apply_credit(with_closer, "FotMob").endswith("Chances Created.\n\n[FotMob]\n\nBRILLIANT 👏")

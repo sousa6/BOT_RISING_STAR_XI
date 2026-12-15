@@ -66,8 +66,13 @@ duelos, desarmes, interceções, bloqueios, defesas, faltas sofridas, penáltis,
 
 ## Líderes de estatísticas sub-24 (FotMob, CIES, Opta, WhoScored, Sofascore, DataMB)
 
-Quando um jogador **até 24 anos** (`lead_max_age`) é o **1.º isolado** de uma estatística, sai um post no estilo das
-comparações: `🇪🇸📊 NOME (19, RW) vs LaLiga:` + `◉ Successful Dribbles per 90 – 1st (4.6)` + remate.
+Quando um jogador **até 24 anos** (`lead_max_age`) é o **1.º isolado** de uma estatística, sai um post:
+
+- **uma estatística**: `🇧🇪⚡ NOME (24) is the player with the MOST SUCCESSFUL DRIBBLES per 90 in the Premier League.`
+  + `**4.6** Successful Dribbles per 90.` + `[FotMob]`. A frase é do LLM e é validada: começa por "is the", nomeia a
+  liga e a estatística e não tem números (nada de "U22" ou "in the world": o FotMob compara com todos os jogadores
+  da liga);
+- **várias**: no estilo das comparações, `🇪🇸📊 NOME (19, RW) vs LaLiga:` + `◉ Assists – 1st (11)` … + remate.
 
 - **FotMob** (`stat_leaders`): a página de estatísticas de cada liga (~48 estatísticas) é lida de 12 em 12 horas.
   Idade e posição vêm do plantel; o mesmo jogador com várias lideranças na mesma liga sai num só post.

@@ -105,6 +105,7 @@ class StatLeader:
         value: Valor já formatado para o post ("4.6", "82.5%", "36.2 km/h").
         sole: Se lidera sozinho (sem empate com o 2.º).
         fmt: Formato do valor no FotMob ("number", "fraction", "percent"…).
+        lower_better: Se o 1.º é quem tem o valor mais baixo (ex.: golos sofridos por 90), visto pela ordem do top 3.
     """
 
     stat: str
@@ -117,6 +118,7 @@ class StatLeader:
     value: str
     sole: bool
     fmt: str = ""
+    lower_better: bool = False
 
 
 def format_value(stat: dict) -> str:
@@ -131,6 +133,11 @@ def format_value(stat: dict) -> str:
     return {"percent": f"{text}%", "kph": f"{text} km/h", "meter": f"{text} m"}.get(fmt, text)
 
 
+def _num(value: object) -> float:
+    """Valor numérico (0 se não for um número)."""
+    return float(value) if isinstance(value, int | float) else 0.0
+
+
 def parse_leaders(props: dict) -> tuple[str, list[StatLeader]]:
     """Nome da liga e líderes de cada estatística de jogadores (pageProps de /leagues/<id>/stats/x)."""
     competition = str((props.get("details") or {}).get("name") or "")
@@ -143,11 +150,13 @@ def parse_leaders(props: dict) -> tuple[str, list[StatLeader]]:
         three = entry.get("topThree") or []
         second = next((p for p in three if p.get("id") != top.get("id")), None)
         sole = top.get("rank") == 1 and (second is None or second.get("value") != top.get("value"))
+        lower = second is not None and _num(second.get("value")) > _num(top.get("value"))
         name = str(stat["name"])
         leaders.append(StatLeader(
             stat=name, label=LABELS.get(name) or str(entry.get("header") or name), player_id=int(top["id"]),
             name=str(top.get("name") or ""), country_code=top.get("ccode"), team_id=top.get("teamId"),
             team=top.get("teamName"), value=format_value(stat), sole=sole, fmt=str(stat.get("format") or ""),
+            lower_better=lower,
         ))
     return competition, leaders
 
@@ -211,7 +220,7 @@ class StatLeaderSource:
             self.leaders[key] = {
                 "stat": leader.stat, "label": leader.label, "player_id": leader.player_id, "name": leader.name,
                 "cc": leader.country_code, "team_id": leader.team_id, "team": leader.team, "value": leader.value,
-                "sole": leader.sole, "fmt": leader.fmt,
+                "sole": leader.sole, "fmt": leader.fmt, "low": leader.lower_better,
             }
 
     def _candidates(self) -> list[tuple[str, dict]]:
@@ -289,6 +298,14 @@ class StatLeaderSource:
         return [self._story(league, entries, now) for (league, pid), entries in grouped.items()
                 if (league, pid) not in waiting]
 
+    @staticmethod
+    def _fact(lead: dict, competition: str) -> str:
+        """Facto de uma liderança, com as palavras que o post pode usar ("most"/"lowest", "best in the league")."""
+        label = lead["label"]
+        amount = f"Lowest {label}" if lead.get("low") else f"Most {label}"
+        return (f"{amount} in the {competition} this season: {lead['value']}. {lead['name']} ranks 1st of all players "
+                f"in {label} (best in the league), according to FotMob")
+
     def _story(self, league: str, entries: list[tuple[str, dict]], now: datetime) -> StoryFacts:
         """História de um jogador que lidera uma ou mais estatísticas de uma liga."""
         headline = set(self.settings.headline_stats)
@@ -300,8 +317,7 @@ class StatLeaderSource:
         uid = f"statleaders-{league}-{lead['player_id']}-{now.date().isoformat()}"
         self._keys[uid] = [f"{key}|{e['player_id']}" for key, e in entries]
         bonus = 1 if any(e["stat"] in headline for _, e in entries) else 0
-        facts = [f"{lead['name']} ranks 1st in the {competition} this season in {label} ({value}) "
-                 "according to FotMob" for label, value in leads]
+        facts = [self._fact(e, competition) for _, e in entries]
         item = NewsItem(uid=uid, title=f"{lead['name']} leads the {competition} in {len(leads)} stat(s)", link="",
                         summary="", source="FotMob", published=now)
         return StoryFacts(

@@ -562,19 +562,28 @@ class TalentListFormat(PostFormat):
 class StatLeaderFormat(PostFormat):
     """Líder de uma ou mais estatísticas de uma liga (FotMob), com as linhas escolhidas pelo código.
 
-    O código põe a bandeira, o nome com a idade e a posição, a liga e uma linha por estatística liderada
-    ("◉ Successful Dribbles per 90 – 1st (4.6)"), como nos posts de comparação da conta. O LLM escolhe só o emoji
-    e o remate.
+    Uma só estatística: frase de superlativo escrita pelo LLM ("is the player with the MOST SUCCESSFUL DRIBBLES per
+    90 in the Premier League.") e o valor numa linha do código ("**4.6** Successful Dribbles per 90."), como nos
+    posts de uma liderança da conta. Duas ou mais: uma linha por estatística ("◉ Successful Dribbles per 90 – 1st
+    (4.6)"), como nos posts de comparação. Em ambos o código põe a bandeira e o nome; o LLM, o emoji e o remate.
+
+    A frase tem de começar por "is the", nomear a liga e a estatística e não ter números: os números são do código,
+    e o âmbito é o da fonte (todos os jogadores da liga), por isso não cabem "U22" nem "in the world".
     """
 
     key = "leader"
     use_when = ("the player LEADS (ranks 1st in) one or more statistics of a league; lines chosen by the code "
                 "(facts.leads).")
-    fields = ('{"emoji": "📊", "closer": "STARBOY", "closer_emoji": "⭐"}  (the code adds the name, the league and one '
-              'line per statistic in facts.leads. The closer is 1-6 words in CAPS that fit the statistics and the '
-              'position, e.g. "DRIBBLING MACHINE.", "BEST IN THE LEAGUE.")')
-    example = ("🇧🇪📊 **JÉRÉMY DOKU (24, LW)** vs Premier League:\n\n◉ Successful Dribbles per 90 – 1st (4.6)\n"
-               "◉ Shots per 90 – 1st (4.6)\n\nNOBODY CAN STOP HIM. 🌪️")
+    fields = ('{"emoji": "📊", "claim": "is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **the** '
+              'Premier League.", "closer": null, "closer_emoji": null}  ("claim" ONLY when facts.leads has exactly '
+              'ONE statistic, otherwise null: it follows the name, starts with "is the", names the statistic and the '
+              'league of facts.competition, has NO numbers and no other scope (no age group, no "world"); CAPS and ** '
+              'on the key words. The code adds the name, then the value line, or one line per statistic when there '
+              'are several. Optional closer: 1-6 words in CAPS, e.g. "BRILLIANT", "NOBODY CAN STOP HIM.")')
+    example = ("🇧🇪⚡ **JÉRÉMY DOKU (24)** is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **the** "
+               "Premier League.\n\n**4.6** Successful Dribbles per 90.\n\nBRILLIANT 👏\n\n—— several "
+               "statistics ——\n\n🇪🇸📊 **LAMINE YAMAL (19, RW)** vs LaLiga:\n\n◉ Assists – 1st (11)\n"
+               "◉ FotMob Rating – 1st (8.62)\n\nNOT NORMAL. 👽")
 
     def fits(self, facts: dict) -> bool:
         """Só para lideranças escolhidas pelo código."""
@@ -584,11 +593,36 @@ class StatLeaderFormat(PostFormat):
         """Monta o tweet com as estatísticas lideradas e o remate do LLM."""
         if not ctx.leads or not ctx.competition:
             raise FormatError("This format needs the statistics the player leads and the league.")
-        rows = [f"◉ {_title(label)} – 1st ({value})" for label, value in ctx.leads]
-        head = f"{ctx.flag}{emoji(data, default='📊')} {ctx.player(with_position=True)} vs {ctx.competition}:"
         end = closer(data)
+        mark = emoji(data, default="📊")
+        if len(ctx.leads) == 1:
+            claim = self._claim(data, ctx)
+            label, value = ctx.leads[0]
+            head = f"{ctx.flag}{mark} {ctx.player()} {claim}"
+            text = "\n\n".join(b for b in (head, f"**{value.upper()}** {_title(label)}.", end) if b)
+            return Post(self.key, text, "\n".join(p for p in (claim, end) if p))
+        rows = [f"◉ {_title(label)} – 1st ({value})" for label, value in ctx.leads]
+        head = f"{ctx.flag}{mark} {ctx.player(with_position=True)} vs {ctx.competition}:"
         text = "\n\n".join(b for b in (head, "\n".join(rows), end) if b)
         return Post(self.key, text, end)
+
+    @staticmethod
+    def _claim(data: dict, ctx: PostContext) -> str:
+        """Frase de superlativo de uma liderança única, validada (ver a docstring da classe)."""
+        claim = clean(data.get("claim"), max_len=160)
+        plain = _fold(claim.replace("*", ""))
+        if not plain.startswith("is the "):
+            raise FormatError('"claim" is required with one statistic and must start with "is the".')
+        if _HAS_DIGIT.search(plain.replace("per 90", "")):
+            raise FormatError('"claim" must not contain numbers or age groups: the code adds the value line.')
+        if _fold(ctx.competition or "") not in plain:
+            raise FormatError(f'"claim" must name the league exactly as "{ctx.competition}".')
+        words = [w for w in re.findall(r"[a-z]+", _fold(ctx.leads[0][0])) if len(w) >= 4]
+        if words and not any(w in plain for w in words):
+            raise FormatError(f'"claim" must name the statistic ("{ctx.leads[0][0]}").')
+        if len(plain.split()) > 25:
+            raise FormatError('"claim" must be at most 25 words.')
+        return claim if claim.endswith((".", "!")) else claim + "."
 
 
 def _title(label: str) -> str:

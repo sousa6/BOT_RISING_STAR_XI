@@ -63,7 +63,8 @@ _CLOSER_MAX_WORDS = 4
 def apply_credit(text: str, credit: str | None) -> str:
     """Remove linhas de crédito escritas pelo LLM e põe o crédito verdadeiro no formato da conta.
 
-    O crédito fica numa linha própria, "[Fonte]", antes do remate final (linha curta) ou no fim do texto.
+    O crédito fica numa linha própria, "[Fonte]", antes do remate final (linha curta em maiúsculas) ou no fim do
+    texto.
 
     Args:
         text: Copy gerado.
@@ -74,7 +75,11 @@ def apply_credit(text: str, credit: str | None) -> str:
     blocks = [b for b in blocks if b.strip()]
     if credit:
         line = f"[{credit.strip().strip('[]')}]"
-        is_closer = len(blocks) > 1 and "\n" not in blocks[-1] and len(blocks[-1].split()) <= _CLOSER_MAX_WORDS
+        last = blocks[-1] if blocks else ""
+        # O remate é uma linha curta em maiúsculas (closer() põe-no sempre assim); uma linha curta com minúsculas
+        # (ex.: a linha do valor "**4.6** Successful Dribbles per 90.") não é remate e o crédito fica depois dela.
+        is_closer = (len(blocks) > 1 and "\n" not in last and len(last.split()) <= _CLOSER_MAX_WORDS
+                     and last == last.upper())
         blocks.insert(len(blocks) - 1 if is_closer else len(blocks), line)
     text = "\n\n".join(blocks)
     text = re.sub(r"[ \t\u00a0\u200b]+\n", "\n", text)  # espaços (incl. invisíveis) no fim das linhas
