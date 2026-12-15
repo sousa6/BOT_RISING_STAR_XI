@@ -654,6 +654,7 @@
   "0bf622583ddfbd1f": "2026-12-11T12:01:00.197228+00:00",
   "0bf65bc2b59a161f": "2026-12-15T21:50:46.662254+00:00",
   "0bf6a5260a749d65": "2026-12-15T01:50:35.118266+00:00",
+  "0bfb2571624db3ac": "2026-12-15T22:50:31.539288+00:00",
   "0c00b673dc2249b1": "2026-12-12T02:50:34.038153+00:00",
   "0c03e4c359125060": "2026-12-12T19:50:32.320273+00:00",
   "0c060d34db2c847f": "2026-12-14T11:30:48.015107+00:00",
@@ -1505,6 +1506,7 @@
   "1bc7e1eef4b2653c": "2026-12-11T14:50:34.185157+00:00",
   "1bce1f0272042870": "2026-12-13T19:20:32.007568+00:00",
   "1bdd67aa14a3c942": "2026-12-14T15:01:00.197073+00:00",
+  "1be080f9390ecf6f": "2026-12-15T22:50:31.539288+00:00",
   "1becfe370d217b6c": "2026-12-11T18:20:35.795898+00:00",
   "1bf39d4181b7c6b8": "2026-12-11T10:01:00.038433+00:00",
   "1bf922e5eacdc946": "2026-12-12T14:40:35.962634+00:00",
@@ -2067,6 +2069,7 @@
   "25d6d73dfc9cd150": "2026-12-14T12:30:52.855832+00:00",
   "25d707aec51ee5ee": "2026-12-14T07:20:34.975508+00:00",
   "25dae73dac4cce77": "2026-12-14T07:00:58.802671+00:00",
+  "25de508b2690e612": "2026-12-15T22:50:31.539288+00:00",
   "25e0151d4979a751": "2026-12-15T01:10:36.477750+00:00",
   "25e4493afa968d9d": "2026-12-13T17:01:03.874574+00:00",
   "25e85c6e360a1a73": "2026-12-10T17:30:55.716870+00:00",
@@ -4616,6 +4619,7 @@
   "5571047e2bb0cd51": "2026-12-14T19:01:17.572796+00:00",
   "5579616634b32907": "2026-12-10T22:30:47.194487+00:00",
   "55818869c23f295e": "2026-12-12T15:40:31.248337+00:00",
+  "5583e715361c4059": "2026-12-15T22:50:31.539288+00:00",
   "55897c6c9de6454f": "2026-12-11T13:20:35.715941+00:00",
   "559d4b3a8a3dec73": "2026-12-13T18:50:37.374820+00:00",
   "55a1f6b7c34d7760": "2026-12-13T21:01:02.516828+00:00",
@@ -4888,6 +4892,7 @@
   "5a1a1b0684ea145d": "2026-12-14T22:00:55.819620+00:00",
   "5a1a3ead29780906": "2026-12-13T17:01:03.874574+00:00",
   "5a1a941ce495f954": "2026-12-14T15:50:35.537380+00:00",
+  "5a1aa19eba6c89ea": "2026-12-15T22:50:31.539288+00:00",
   "5a1d8a9412307254": "2026-12-15T00:40:41.341792+00:00",
   "5a1e6482b09ce688": "2026-12-10T18:20:34.952854+00:00",
   "5a2761d8fe1d7e57": "2026-12-10T17:30:55.716870+00:00",
@@ -5715,6 +5720,7 @@
   "684545ade744db1d": "2026-12-10T17:50:39.748844+00:00",
   "6854989356fbead7": "2026-12-14T19:01:17.572796+00:00",
   "685b7cbbc44c4819": "2026-12-11T03:01:01.363641+00:00",
+  "686653ef5e09f047": "2026-12-15T22:50:31.539288+00:00",
   "68666bf5ca09c9c4": "2026-12-14T22:00:55.819620+00:00",
   "6868162ba5ca3442": "2026-12-12T23:40:30.540859+00:00",
   "686ab7d0a9c10223": "2026-12-14T07:50:44.822294+00:00",
@@ -6934,6 +6940,7 @@
   "7ee64e071ecffab8": "2026-12-13T11:50:36.864805+00:00",
   "7ee852730608ba80": "2026-12-10T21:20:47.082442+00:00",
   "7ee85924e35482df": "2026-12-12T16:10:34.051475+00:00",
+  "7eeb2cb40be1481c": "2026-12-15T22:50:31.539288+00:00",
   "7ef1907856727ca6": "2026-12-14T20:30:48.419994+00:00",
   "7ef30dae75f378af": "2026-12-09T16:52:04.271123+00:00",
   "7ef6b41589b841d9": "2026-12-11T13:20:35.715941+00:00",
@@ -7185,6 +7192,7 @@
   "83397d21c7da3fc3": "2026-12-11T07:10:41.214699+00:00",
   "833b14e84788d89f": "2026-12-12T22:10:32.203066+00:00",
   "833b52cee33e2b56": "2026-12-15T20:00:43.666146+00:00",
+  "834244afc2870c37": "2026-12-15T22:50:31.539288+00:00",
   "83472381ee92bc20": "2026-12-11T13:40:35.721283+00:00",
   "834bdfdc1ee8c174": "2026-12-14T02:00:54.800475+00:00",
   "834be0fd4619e45d": "2026-12-12T05:40:33.528374+00:00",
@@ -7925,6 +7933,7 @@
   "903e51a37e132eb2": "2026-12-15T19:40:32.101754+00:00",
   "903e9f08d3161de6": "2026-12-13T09:40:38.053460+00:00",
   "904096e12a5a3fa9": "2026-12-14T22:00:55.819620+00:00",
+  "904dd667c8767d82": "2026-12-15T22:50:31.539288+00:00",
   "9054725b1560838b": "2026-12-11T15:30:48.048046+00:00",
   "905763dc846dcf16": "2026-12-11T15:10:39.774537+00:00",
   "905d9e3859cd8951": "2026-12-14T12:40:36.572846+00:00",
@@ -8680,6 +8689,7 @@
   "9cec1ea97e050524": "2026-12-14T06:30:46.259716+00:00",
   "9cef750c3ee9e984": "2026-12-15T13:40:30.761875+00:00",
   "9d0358703be36e20": "2026-12-15T01:10:36.477750+00:00",
+  "9d03af775fb9c8bc": "2026-12-15T22:50:31.539288+00:00",
   "9d0c363531e5e553": "2026-12-11T13:30:52.735850+00:00",
   "9d0f02da498a849f": "2026-12-13T21:30:49.903766+00:00",
   "9d1171b7c4a80e17": "2026-12-14T08:50:36.467498+00:00",
@@ -8829,6 +8839,7 @@
   "9f869889697dd6c0": "2026-12-13T07:30:56.018226+00:00",
   "9f8b0e1391838aee": "2026-12-11T13:40:35.721283+00:00",
   "9f8b78abf14161fb": "2026-12-10T17:30:55.716870+00:00",
+  "9f8f8236c1539c44": "2026-12-15T22:50:31.539288+00:00",
   "9f9577a2d8af2290": "2026-12-10T18:00:59.122264+00:00",
   "9f9665ab4930eafa": "2026-12-14T13:20:37.675317+00:00",
   "9f97b00a52c83c8c": "2026-12-11T21:50:33.218090+00:00",
@@ -9088,6 +9099,7 @@
   "a413dea2f7ba3974": "2026-12-15T09:30:45.627822+00:00",
   "a419cb733a1f36c9": "2026-12-11T15:40:34.055392+00:00",
   "a4209927d7adafcd": "2026-12-11T01:00:57.999962+00:00",
+  "a422733e980fa770": "2026-12-15T22:50:31.539288+00:00",
   "a426599885f28689": "2026-12-10T17:40:36.064435+00:00",
   "a42a1a8e613d4f00": "2026-12-12T17:40:36.411777+00:00",
   "a4347e00ed284dac": "2026-12-15T03:40:36.693342+00:00",
@@ -10472,6 +10484,7 @@
   "bd2e087284c15e00": "2026-12-15T11:20:31.199999+00:00",
   "bd334351bde69335": "2026-12-12T12:20:45.525831+00:00",
   "bd34097aa82c982d": "2026-12-13T15:01:05.662111+00:00",
+  "bd3edb2bb59262f9": "2026-12-15T22:50:31.539288+00:00",
   "bd4105a49af75aa4": "2026-12-14T11:01:02.854698+00:00",
   "bd487804c9647d4b": "2026-12-10T22:20:35.664077+00:00",
   "bd49a6e8d6a66d68": "2026-12-13T13:00:58.929754+00:00",
@@ -11371,6 +11384,7 @@
   "cce5da5cc2eb5acc": "2026-12-13T18:20:34.368466+00:00",
   "ccea334f29aad898": "2026-12-10T22:10:35.112282+00:00",
   "ccebfa9f0ebad20e": "2026-12-13T15:30:51.202522+00:00",
+  "ccec83d01020b980": "2026-12-15T22:50:31.539288+00:00",
   "cd0183277b04ac73": "2026-12-11T20:50:44.152609+00:00",
   "cd0446cdc959d55e": "2026-12-13T18:40:38.280038+00:00",
   "cd0930c843ea9fcb": "2026-12-12T12:10:36.794853+00:00",
@@ -12553,6 +12567,7 @@
   "e1bbc5bedfed4d16": "2026-12-10T21:10:32.463301+00:00",
   "e1bde9665da6bdb5": "2026-12-15T02:50:35.360541+00:00",
   "e1c29833e98ab284": "2026-12-12T16:40:36.591421+00:00",
+  "e1c5c61ceaa70ccd": "2026-12-15T22:50:31.539288+00:00",
   "e1c5df241af331d5": "2026-12-10T18:00:59.122264+00:00",
   "e1caf639a2313230": "2026-12-15T16:00:53.105829+00:00",
   "e1cbcd04cff70e1d": "2026-12-12T03:01:00.858357+00:00",
@@ -13667,6 +13682,7 @@
   "f6397546d87083da": "2026-12-10T17:30:55.716870+00:00",
   "f63de63eb6d2c7ec": "2026-12-14T07:20:34.975508+00:00",
   "f63e6327ab82d0c1": "2026-12-11T15:20:34.577639+00:00",
+  "f644cf0b5ab0bcba": "2026-12-15T22:50:31.539288+00:00",
   "f64d2136a50b5ff3": "2026-12-14T04:20:34.077842+00:00",
   "f652578f262c9356": "2026-12-10T19:01:05.049318+00:00",
   "f659a83cad069449": "2026-12-15T17:50:30.331630+00:00",
@@ -14628,8 +14644,8 @@
      "page_url": "/matches/villarreal-vs-antequera/6ssgbau#1000025097"
     },
     "1000025099": {
-     "attempts": 5,
-     "done": false,
+     "attempts": 6,
+     "done": true,
      "kickoff": "2026-12-15T20:00:00+00:00",
      "league": "Copa del Rey",
      "match": "Cartagena v Sevilla",
@@ -14705,7 +14721,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -48215,6 +48231,16 @@
      "team_id": 56453,
      "value": 428732
     },
+    "1107286": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Wilfried Gnonto",
+     "pos": "LW",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 16829401
+    },
     "1107620": {
      "age": 23,
      "cc": "ENG",
@@ -49095,6 +49121,16 @@
      "team_id": 8411,
      "value": 6363596
     },
+    "1196739": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Calvin Twigt",
+     "pos": "DM",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 1158560
+    },
     "1197250": {
      "age": 23,
      "cc": "FRA",
@@ -49725,6 +49761,16 @@
      "team_id": 10004,
      "value": 2295760
     },
+    "1236033": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Devin Haen",
+     "pos": "ST",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 3581085
+    },
     "1237977": {
      "age": 23,
      "cc": "BEL",
@@ -49824,6 +49870,16 @@
      "team": "Chicago Fire FC",
      "team_id": 6397,
      "value": 2420904
+    },
+    "1246009": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Cher Ndour",
+     "pos": "CM",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 23764929
     },
     "1246078": {
      "age": 22,
@@ -50425,6 +50481,16 @@
      "team_id": 8149,
      "value": 12225298
     },
+    "1282595": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Finn Stam",
+     "pos": "CB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 940625
+    },
     "1282622": {
      "age": 23,
      "cc": "AUT",
@@ -50554,6 +50620,16 @@
      "team": "Sunderland",
      "team_id": 8472,
      "value": 45141848
+    },
+    "1286065": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Maxim Dekker",
+     "pos": "CB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 916329
     },
     "1287010": {
      "age": 23,
@@ -50744,6 +50820,16 @@
      "team": "New England Revolution",
      "team_id": 6580,
      "value": 2679806
+    },
+    "1305226": {
+     "age": 20,
+     "cc": "BUL",
+     "country": "Bulgaria",
+     "name": "Ivan Sulev",
+     "pos": null,
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 735323
     },
     "1305664": {
      "age": 21,
@@ -51264,6 +51350,16 @@
      "team": "Sassuolo",
      "team_id": 7943,
      "value": 2000758
+    },
+    "1329487": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Jacopo Fazzini",
+     "pos": "LW",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 11296679
     },
     "1329774": {
      "age": 22,
@@ -52325,6 +52421,16 @@
      "team_id": 7943,
      "value": 9502739
     },
+    "1370583": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jaden Slory",
+     "pos": "RW",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 1261454
+    },
     "1372084": {
      "age": 21,
      "cc": "ARG",
@@ -52965,6 +53071,16 @@
      "team_id": 8475,
      "value": 807639
     },
+    "1396084": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Raphael Kofler",
+     "pos": "CB",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 6170557
+    },
     "1396375": {
      "age": 23,
      "cc": "GHA",
@@ -53415,6 +53531,16 @@
      "team_id": 10204,
      "value": 85805363
     },
+    "1414313": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Amine Lachkar",
+     "pos": "CM",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 672121
+    },
     "1414691": {
      "age": 21,
      "cc": "ENG",
@@ -53825,6 +53951,16 @@
      "team_id": 8121,
      "value": 2292171
     },
+    "1428426": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Arthur Atta",
+     "pos": "AM",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 26080064
+    },
     "1428511": {
      "age": 22,
      "cc": "BEL",
@@ -53854,6 +53990,16 @@
      "team": "RB Leipzig",
      "team_id": 178475,
      "value": 34199030
+    },
+    "1430319": {
+     "age": 23,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Armin \u0106ulum",
+     "pos": "RW",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 534819
     },
     "1430406": {
      "age": 23,
@@ -54705,6 +54851,16 @@
      "team_id": 8462,
      "value": 695075
     },
+    "1460076": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Amine Et-Ta\u00efbi",
+     "pos": "RB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 533328
+    },
     "1460862": {
      "age": 22,
      "cc": "ESP",
@@ -55424,6 +55580,16 @@
      "team": "Seattle Sounders FC",
      "team_id": 130394,
      "value": 586662
+    },
+    "1501917": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Viery",
+     "pos": "CB",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 15493768
     },
     "1504098": {
      "age": 23,
@@ -56185,6 +56351,16 @@
      "team_id": 10228,
      "value": 4439176
     },
+    "1526689": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "\u00c1lex Jim\u00e9nez",
+     "pos": "RB",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 20954492
+    },
     "1526773": {
      "age": 22,
      "cc": "FRA",
@@ -56704,6 +56880,16 @@
      "team": "Austin FC",
      "team_id": 1218886,
      "value": 0
+    },
+    "1557220": {
+     "age": 19,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Chido Obi",
+     "pos": "ST",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 6818598
     },
     "1558067": {
      "age": 21,
@@ -57445,6 +57631,16 @@
      "team_id": 197693,
      "value": 1076266
     },
+    "1607014": {
+     "age": 21,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Alieu Njie",
+     "pos": "LW",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 17894125
+    },
     "1607035": {
      "age": 19,
      "cc": "ARG",
@@ -57514,6 +57710,16 @@
      "team": "Hurac\u00e1n",
      "team_id": 10081,
      "value": 411689
+    },
+    "1607566": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Franco Mastantuono",
+     "pos": "RW",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 51505119
     },
     "1607567": {
      "age": 23,
@@ -57634,6 +57840,16 @@
      "team": "AZ Alkmaar",
      "team_id": 10229,
      "value": 348426
+    },
+    "1609512": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kasper Boogaard",
+     "pos": "DM",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 4070039
     },
     "1609545": {
      "age": 22,
@@ -58014,6 +58230,16 @@
      "team": "Rio Ave",
      "team_id": 7841,
      "value": 1395541
+    },
+    "1621219": {
+     "age": 21,
+     "cc": "URU",
+     "country": "Uruguay",
+     "name": "Juan Rodr\u00edguez",
+     "pos": "CB",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 18388400
     },
     "1622290": {
      "age": 23,
@@ -59195,6 +59421,16 @@
      "team_id": 8314,
      "value": 364077
     },
+    "1663296": {
+     "age": 19,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Alessandro Sugamele",
+     "pos": null,
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 1473167
+    },
     "1663512": {
      "age": 22,
      "cc": "UKR",
@@ -59395,6 +59631,16 @@
      "team_id": 10001,
      "value": 541221
     },
+    "1666494": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "Ivory Coast",
+     "name": "Christ Inao Oula\u00ef",
+     "pos": "CM",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 30424288
+    },
     "1666617": {
      "age": 19,
      "cc": "USA",
@@ -59445,6 +59691,16 @@
      "team_id": 10218,
      "value": 0
     },
+    "1667714": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Anass Zarrouk",
+     "pos": "CM",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 943393
+    },
     "1667715": {
      "age": 21,
      "cc": "NED",
@@ -59465,6 +59721,16 @@
      "team_id": 8464,
      "value": 0
     },
+    "1667721": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Thijs Muller",
+     "pos": "ST",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 1035545
+    },
     "1667731": {
      "age": 20,
      "cc": "ARG",
@@ -59484,6 +59750,26 @@
      "team": "Lan\u00fas",
      "team_id": 10082,
      "value": 0
+    },
+    "1667951": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Per van Loon",
+     "pos": "LB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 487177
+    },
+    "1667954": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jens Mathijsen",
+     "pos": "RB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 699963
     },
     "1668203": {
      "age": 23,
@@ -59514,6 +59800,16 @@
      "team": "Telstar",
      "team_id": 6414,
      "value": 653457
+    },
+    "1668219": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Riyad Idrissi",
+     "pos": "LW",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 5122342
     },
     "1668289": {
      "age": 21,
@@ -60395,6 +60691,16 @@
      "team_id": 7788,
      "value": 0
     },
+    "1697245": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Uri\u00ebl van Aalst",
+     "pos": "AM",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 1437433
+    },
     "1697612": {
      "age": 18,
      "cc": "URU",
@@ -60595,6 +60901,16 @@
      "team_id": 6413,
      "value": 0
     },
+    "1705649": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Alessandro Romano",
+     "pos": "CM",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 18105739
+    },
     "1705704": {
      "age": 20,
      "cc": "POR",
@@ -60614,6 +60930,16 @@
      "team": "Genoa",
      "team_id": 10233,
      "value": 7160415
+    },
+    "1708116": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Eser G\u00fcrb\u00fcz",
+     "pos": "RW",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 881166
     },
     "1708148": {
      "age": 20,
@@ -60814,6 +61140,16 @@
      "team": "Acad\u00e9mico Viseu",
      "team_id": 1786,
      "value": 1891220
+    },
+    "1712399": {
+     "age": 20,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Valde",
+     "pos": "LB",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 12274414
     },
     "1712442": {
      "age": 21,
@@ -61134,6 +61470,16 @@
      "team": "Go Ahead Eagles",
      "team_id": 6433,
      "value": 811443
+    },
+    "1724391": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Demi Akarakiri",
+     "pos": "DM",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 0
     },
     "1724409": {
      "age": 21,
@@ -62665,6 +63011,16 @@
      "team_id": 10214,
      "value": 624821
     },
+    "1791691": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Karst de Leeuw",
+     "pos": "GK",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 415407
+    },
     "1791789": {
      "age": 19,
      "cc": "RSA",
@@ -63025,6 +63381,16 @@
      "team_id": 10000,
      "value": 0
     },
+    "1797871": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Boet van der Linden",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
     "1797925": {
      "age": 20,
      "cc": "BRA",
@@ -63255,6 +63621,16 @@
      "team_id": 1323940,
      "value": 1442270
     },
+    "1807301": {
+     "age": 20,
+     "cc": "ZAM",
+     "country": "Zambia",
+     "name": "Joseph Liteta",
+     "pos": "DM",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 4599433
+    },
     "1807336": {
      "age": 18,
      "cc": "ARG",
@@ -63434,6 +63810,16 @@
      "team": "Vasco da Gama",
      "team_id": 10276,
      "value": 0
+    },
+    "1817272": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Nicola Grandu",
+     "pos": "LB",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 329129
     },
     "1817631": {
      "age": 21,
@@ -63765,6 +64151,16 @@
      "team_id": 158085,
      "value": 0
     },
+    "1837401": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Edoardo Sadotti",
+     "pos": "RB",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 335537
+    },
     "1837495": {
      "age": 18,
      "cc": "ITA",
@@ -63794,6 +64190,46 @@
      "team": "Remo",
      "team_id": 1626,
      "value": 0
+    },
+    "1838587": {
+     "age": 19,
+     "cc": "GAM",
+     "country": "The Gambia",
+     "name": "Sulayman Jallow",
+     "pos": null,
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 0
+    },
+    "1838591": {
+     "age": 18,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Mattia Magalotti",
+     "pos": null,
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 0
+    },
+    "1838598": {
+     "age": 19,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Piergiorgio Bonanno",
+     "pos": "DM",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 0
+    },
+    "1838599": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Gabriele Bertolini",
+     "pos": "ST",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 180549
     },
     "1838697": {
      "age": 18,
@@ -64105,6 +64541,16 @@
      "team_id": 7788,
      "value": 0
     },
+    "1847348": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Tygo Kotte",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
     "1847386": {
      "age": 22,
      "cc": "ARG",
@@ -64164,6 +64610,16 @@
      "team": "Go Ahead Eagles",
      "team_id": 6433,
      "value": 0
+    },
+    "1861022": {
+     "age": 20,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Yael Trepy",
+     "pos": "RW",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 2080190
     },
     "1863048": {
      "age": 19,
@@ -64765,6 +65221,16 @@
      "team_id": 161730,
      "value": 0
     },
+    "1901814": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kayen Scheepens",
+     "pos": "RB",
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
     "1902036": {
      "age": 17,
      "cc": "PAR",
@@ -64784,6 +65250,16 @@
      "team": "Genoa",
      "team_id": 10233,
      "value": 5938554
+    },
+    "1902196": {
+     "age": 19,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Paul Mendy",
+     "pos": "ST",
+     "team": "Cagliari",
+     "team_id": 8529,
+     "value": 11857072
     },
     "1902399": {
      "age": 19,
@@ -65935,6 +66411,16 @@
      "team_id": 197693,
      "value": 0
     },
+    "1945733": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Julian van Esdonk",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
     "1945735": {
      "age": 20,
      "cc": "FRA",
@@ -67025,6 +67511,16 @@
      "team_id": 1218886,
      "value": 907245
     },
+    "2018923": {
+     "age": 16,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Federico Croci",
+     "pos": "ST",
+     "team": "Fiorentina",
+     "team_id": 8535,
+     "value": 0
+    },
     "2022716": {
      "age": 18,
      "cc": "ALB",
@@ -67064,6 +67560,16 @@
      "team": "Union Berlin",
      "team_id": 8149,
      "value": 932817
+    },
+    "2076146": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Noeh de Bruijn",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
     },
     "2087553": {
      "age": 19,
@@ -67693,6 +68199,46 @@
      "pos": "CM",
      "team": "Estoril",
      "team_id": 7842,
+     "value": 0
+    },
+    "2130406": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Divano Iglesias",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
+    "2130408": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Luca Maal",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
+    "2130409": {
+     "age": 0,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Sebas Wermenbol",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
+     "value": 0
+    },
+    "2130410": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Ismael Mouhoul",
+     "pos": null,
+     "team": "Willem II",
+     "team_id": 8525,
      "value": 0
     },
     "2130433": {
@@ -68423,6 +68969,16 @@
      "pos": null,
      "team": "PEC Zwolle",
      "team_id": 6413,
+     "value": 0
+    },
+    "2444144": {
+     "age": 18,
+     "cc": "HUN",
+     "country": "Hungary",
+     "name": "Marton Prettenhoffer",
+     "pos": null,
+     "team": "Cagliari",
+     "team_id": 8529,
      "value": 0
     },
     "2444668": {
@@ -69426,17 +69982,17 @@
     "8525": {
      "league": 57,
      "name": "Willem II",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8529": {
      "league": 55,
      "name": "Cagliari",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8535": {
      "league": 55,
      "name": "Fiorentina",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8543": {
      "league": 55,
@@ -70263,6 +70819,7 @@
   "news/gonzalez:2026-12-15:manu": "2026-12-15T20:20:30.427091+00:00",
   "news/goren:2026-12-15:orian": "2026-12-15T21:20:31.428156+00:00",
   "news/gui:2026-12-15:davy": "2026-12-15T17:10:26.409692+00:00",
+  "news/guilherme:2026-12-15:arthur": "2026-12-15T22:50:31.539288+00:00",
   "news/he:2026-12-15:tobias": "2026-12-15T17:20:34.527961+00:00",
   "news/henrique:2026-12-15:pedro": "2026-12-15T19:20:28.108913+00:00",
   "news/kaylane:2026-12-15": "2026-12-15T18:20:34.009085+00:00",
