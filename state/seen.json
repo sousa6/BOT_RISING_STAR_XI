@@ -839,6 +839,7 @@
   "10fae972f4565959": "2026-12-10T07:07:01.170204+00:00",
   "10fbd22e5341cc75": "2026-12-14T22:00:55.819620+00:00",
   "10feede9eb68a81e": "2026-12-14T06:30:46.259716+00:00",
+  "1100158f4f1e1344": "2026-12-15T13:30:34.901250+00:00",
   "1101298b2515eece": "2026-12-11T18:31:04.418290+00:00",
   "11098cedf973e1fc": "2026-12-15T10:30:31.863705+00:00",
   "110d069dff59d9fe": "2026-12-10T17:40:36.064435+00:00",
@@ -2982,6 +2983,7 @@
   "3d6aac520f7bfb5a": "2026-12-14T12:01:05.911939+00:00",
   "3d6e4d9da3fda0d0": "2026-12-12T12:01:03.383284+00:00",
   "3d70ec248b40840f": "2026-12-10T16:01:07.063859+00:00",
+  "3d7792b8e3fb8f2e": "2026-12-15T13:30:34.901250+00:00",
   "3d85a184eeead124": "2026-12-10T23:40:35.360710+00:00",
   "3d89ad5594cba53a": "2026-12-11T16:00:59.533663+00:00",
   "3d9236c79dc215bc": "2026-12-14T14:01:00.195715+00:00",
@@ -4504,6 +4506,7 @@
   "5b0696aafb73fec8": "2026-12-11T09:00:59.790297+00:00",
   "5b11d1dfcc238e28": "2026-12-10T17:40:36.064435+00:00",
   "5b127d2ba77ca569": "2026-12-12T16:10:34.051475+00:00",
+  "5b160a53d0046187": "2026-12-15T13:30:34.901250+00:00",
   "5b28ca79c6f67d7e": "2026-12-10T20:20:35.422451+00:00",
   "5b2de675654abb02": "2026-12-15T08:30:58.761297+00:00",
   "5b2fcad2b4abac0b": "2026-12-09T17:23:50.724834+00:00",
@@ -4974,6 +4977,7 @@
   "63e3b53455e5e802": "2026-12-13T15:30:51.202522+00:00",
   "63e68fd7d80b9a9f": "2026-12-14T19:10:34.636954+00:00",
   "63e720e7c09e4703": "2026-12-11T09:50:31.007967+00:00",
+  "63eb388318f20055": "2026-12-15T13:30:34.901250+00:00",
   "63f5be9a8c104126": "2026-12-10T17:20:33.411446+00:00",
   "640158a8ef93b869": "2026-12-14T10:20:34.029346+00:00",
   "64044d3679bd826f": "2026-12-15T11:30:33.113878+00:00",
@@ -5736,6 +5740,7 @@
   "729db9a66438337d": "2026-12-13T17:50:36.087109+00:00",
   "72a04cad48ca96c6": "2026-12-11T13:30:52.735850+00:00",
   "72a52e067489338b": "2026-12-12T11:20:34.398691+00:00",
+  "72ac87b925a6279b": "2026-12-15T13:30:34.901250+00:00",
   "72b0cacbe4022b96": "2026-12-10T21:01:03.194726+00:00",
   "72baaa582cf83657": "2026-12-14T03:30:44.809217+00:00",
   "72bfd6b221d10640": "2026-12-14T22:50:35.240107+00:00",
@@ -6426,6 +6431,7 @@
   "80e4539333b24163": "2026-12-12T00:00:57.773118+00:00",
   "80ebed61c461740e": "2026-12-13T16:30:55.716334+00:00",
   "80edb2e63dd64b30": "2026-12-12T15:30:45.151491+00:00",
+  "80f1842bac79dc9c": "2026-12-15T13:30:34.901250+00:00",
   "80f2908799c3760d": "2026-12-10T21:50:38.624601+00:00",
   "80f6ab974c83245c": "2026-12-13T15:30:51.202522+00:00",
   "80fa81f72c15f971": "2026-12-09T16:38:53.781578+00:00",
@@ -6886,6 +6892,7 @@
   "89e58f459c7f1814": "2026-12-13T14:10:38.169181+00:00",
   "89e9d08d7135749e": "2026-12-11T02:20:36.412427+00:00",
   "89f0ef11e8b966b8": "2026-12-11T16:50:33.895598+00:00",
+  "8a0696751885d754": "2026-12-15T13:30:34.901250+00:00",
   "8a11f763f4ea3065": "2026-12-11T20:20:39.648442+00:00",
   "8a14e3f0f1e078b5": "2026-12-11T14:20:32.615754+00:00",
   "8a1657e3c1430718": "2026-12-14T21:30:54.828686+00:00",
@@ -7202,6 +7209,7 @@
   "8fcc93ed71ccc3c7": "2026-12-11T09:30:46.609846+00:00",
   "8fce70f992764dbb": "2026-12-11T06:00:59.402572+00:00",
   "8fd0491c079732cd": "2026-12-12T01:10:36.600038+00:00",
+  "8fd2f9ab71741f1a": "2026-12-15T13:30:34.901250+00:00",
   "8fd5ccfe5273811f": "2026-12-11T04:00:59.864368+00:00",
   "8fd62c096d025109": "2026-12-14T18:20:36.502697+00:00",
   "8fddafbc8eacfdef": "2026-12-09T16:52:04.271123+00:00",
@@ -7752,6 +7760,7 @@
   "9a6636da42d642f8": "2026-12-13T11:50:36.864805+00:00",
   "9a6a5a5853e7b468": "2026-12-14T09:50:35.555155+00:00",
   "9a6b85cc0c43b870": "2026-12-13T22:46:43.511339+00:00",
+  "9a6f1fcf6f03903a": "2026-12-15T13:30:34.901250+00:00",
   "9a719f6e74793874": "2026-12-12T23:10:30.763215+00:00",
   "9a757ba9d1f7d655": "2026-12-12T07:20:33.782587+00:00",
   "9a79c24ae77d3921": "2026-12-13T19:30:49.086058+00:00",
@@ -7900,6 +7909,7 @@
   "9d13b8bcf163a6d8": "2026-12-12T15:01:00.815310+00:00",
   "9d14e52cdc9b86c6": "2026-12-10T18:50:40.903595+00:00",
   "9d1d4064ee523488": "2026-12-12T15:20:35.417217+00:00",
+  "9d20aed104005aea": "2026-12-15T13:30:34.901250+00:00",
   "9d22dc1791ed9cb0": "2026-12-13T12:50:35.146472+00:00",
   "9d29c60a3808f285": "2026-12-12T14:01:10.186199+00:00",
   "9d345afad2b95309": "2026-12-12T14:01:10.186199+00:00",
@@ -8445,6 +8455,7 @@
   "a7a117e685bbf326": "2026-12-14T08:01:01.052465+00:00",
   "a7a9067465c15cda": "2026-12-11T19:20:34.620086+00:00",
   "a7ab9defdc0fe5a7": "2026-12-10T07:07:01.170204+00:00",
+  "a7ad89a6a8ac0a39": "2026-12-15T13:30:34.901250+00:00",
   "a7b39b57efca4bc8": "2026-12-10T21:50:38.624601+00:00",
   "a7b702acf203dae3": "2026-12-14T10:30:52.426425+00:00",
   "a7b7b9e1b13ad7d1": "2026-12-10T16:20:49.945244+00:00",
@@ -9824,6 +9835,7 @@
   "c333f8ec5e15474c": "2026-12-13T09:50:40.212283+00:00",
   "c33aa6f6cd555046": "2026-12-14T08:40:35.891128+00:00",
   "c33d0a9a1fe60908": "2026-12-10T20:40:37.572070+00:00",
+  "c341fcd1350259d0": "2026-12-15T13:30:34.901250+00:00",
   "c35113414a6ddecf": "2026-12-12T17:40:36.411777+00:00",
   "c359ff9c294b29ba": "2026-12-10T07:07:01.170204+00:00",
   "c35cb700c67f567f": "2026-12-11T23:40:32.660506+00:00",
@@ -12428,6 +12440,7 @@
   "f5ef6f923be4dd8a": "2026-12-14T09:30:52.186534+00:00",
   "f5f10f4bc3d14e96": "2026-12-11T10:30:50.420875+00:00",
   "f5f73947bbfc61a7": "2026-12-11T10:20:33.701954+00:00",
+  "f5f997e1b218e5a7": "2026-12-15T13:30:34.901250+00:00",
   "f600facdb8bed099": "2026-12-13T21:30:49.903766+00:00",
   "f60186accb728e90": "2026-12-11T11:40:35.077856+00:00",
   "f601ccc098068711": "2026-12-14T11:40:38.239297+00:00",
@@ -13351,7 +13364,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -14024,6 +14037,18 @@
    },
    "carlo galliera|": {
     "at": "2026-12-14",
+    "info": {
+     "birth_date": null,
+     "image_url": null,
+     "label": "Carlo Galliera",
+     "nationality": "Italy",
+     "nationality_code": "IT",
+     "nationality_qid": "Q38",
+     "qid": "Q142468205"
+    }
+   },
+   "carlo galliera|inter primavera": {
+    "at": "2026-12-15",
     "info": {
      "birth_date": null,
      "image_url": null,
@@ -17908,6 +17933,16 @@
      "team_id": 10170,
      "value": 2188299
     },
+    "1274400": {
+     "age": 23,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Alan Minda",
+     "pos": "AM",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 7496143
+    },
     "1276045": {
      "age": 23,
      "cc": "IRL",
@@ -18177,6 +18212,16 @@
      "team": "Schalke 04",
      "team_id": 10189,
      "value": 803218
+    },
+    "1320948": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Renan",
+     "pos": "ST",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
     },
     "1321124": {
      "age": 22,
@@ -18558,6 +18603,16 @@
      "team_id": 10260,
      "value": 57558863
     },
+    "1360308": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Robert Renan",
+     "pos": "CB",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 14179280
+    },
     "1362433": {
      "age": 23,
      "cc": "ARG",
@@ -18567,6 +18622,16 @@
      "team": "Estudiantes",
      "team_id": 10094,
      "value": 4375336
+    },
+    "1363368": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Victor Hugo",
+     "pos": "AM",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 10236149
     },
     "1366602": {
      "age": 21,
@@ -18768,6 +18833,16 @@
      "team_id": 10203,
      "value": 28459646
     },
+    "1391210": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alexsander",
+     "pos": "DM",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 6259520
+    },
     "1393542": {
      "age": 22,
      "cc": "ARG",
@@ -18817,6 +18892,26 @@
      "team": "Independiente",
      "team_id": 10078,
      "value": 6557561
+    },
+    "1400078": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Mycael",
+     "pos": "GK",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1400079": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Derik",
+     "pos": "LB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 4823219
     },
     "1400227": {
      "age": 22,
@@ -19338,6 +19433,16 @@
      "team_id": 10171,
      "value": 14860510
     },
+    "1459657": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Cauan Barros",
+     "pos": "DM",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 9097857
+    },
     "1464263": {
      "age": 20,
      "cc": "ARG",
@@ -19397,6 +19502,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 554982
+    },
+    "1476545": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Cuiabano",
+     "pos": "LB",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 15505291
     },
     "1477407": {
      "age": 22,
@@ -19538,6 +19653,16 @@
      "team_id": 10101,
      "value": 0
     },
+    "1508514": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tom\u00e1s P\u00e9rez",
+     "pos": "DM",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 5187017
+    },
     "1509081": {
      "age": 22,
      "cc": "ARG",
@@ -19547,6 +19672,16 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 973922
+    },
+    "1509713": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Dudu Kogitzki",
+     "pos": "AM",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
     },
     "1510567": {
      "age": 22,
@@ -19818,6 +19953,16 @@
      "team_id": 10214,
      "value": 621667
     },
+    "1535528": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Paulinho",
+     "pos": "LB",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 1009105
+    },
     "1536269": {
      "age": 23,
      "cc": "BRA",
@@ -19957,6 +20102,16 @@
      "team": "Manchester United",
      "team_id": 10260,
      "value": 41132478
+    },
+    "1560035": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Chiqueti",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
     },
     "1561249": {
      "age": 19,
@@ -20098,6 +20253,16 @@
      "team_id": 10204,
      "value": 26617048
     },
+    "1590303": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Cruz",
+     "pos": "AM",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 12048883
+    },
     "1593857": {
      "age": 18,
      "cc": "SEN",
@@ -20197,6 +20362,16 @@
      "team": "Excelsior",
      "team_id": 10218,
      "value": 626470
+    },
+    "1604114": {
+     "age": 23,
+     "cc": "COL",
+     "country": "Colombia",
+     "name": "Jorge Rivaldo",
+     "pos": "ST",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 1895816
     },
     "1604809": {
      "age": 20,
@@ -20518,6 +20693,16 @@
      "team_id": 10077,
      "value": 11935705
     },
+    "1635399": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pablo",
+     "pos": "GK",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
     "1635812": {
      "age": 19,
      "cc": "ARG",
@@ -20538,6 +20723,26 @@
      "team_id": 10267,
      "value": 1264584
     },
+    "1638937": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Dantas",
+     "pos": "CB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1640740": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Samuel",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1641227": {
      "age": 21,
      "cc": "USA",
@@ -20557,6 +20762,16 @@
      "team": "Gimnasia LP",
      "team_id": 10103,
      "value": 456627
+    },
+    "1641727": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Guilherme Estrella",
+     "pos": "CM",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
     },
     "1643770": {
      "age": 18,
@@ -20788,6 +21003,26 @@
      "team_id": 10252,
      "value": 21458605
     },
+    "1658898": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bruno Lopes",
+     "pos": "ST",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1658902": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Diogo Riquelme",
+     "pos": "CB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 1296114
+    },
     "1659420": {
      "age": 21,
      "cc": "GER",
@@ -20886,6 +21121,16 @@
      "pos": null,
      "team": "Nacional",
      "team_id": 10214,
+     "value": 0
+    },
+    "1665038": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Matheus Soares",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
      "value": 0
     },
     "1665606": {
@@ -21097,6 +21342,26 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 1871623
+    },
+    "1680587": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Veiga",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1681911": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Arthur Dias",
+     "pos": "CB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 20714618
     },
     "1683398": {
      "age": 21,
@@ -21326,6 +21591,16 @@
      "pos": "LW",
      "team": "Rosario Central",
      "team_id": 10084,
+     "value": 0
+    },
+    "1697612": {
+     "age": 18,
+     "cc": "URU",
+     "country": "Uruguay",
+     "name": "Nicol\u00e1s Azambuja",
+     "pos": "ST",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
      "value": 0
     },
     "1698688": {
@@ -21658,6 +21933,16 @@
      "team_id": 10101,
      "value": 3960510
     },
+    "1736563": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Robert",
+     "pos": "GK",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1737699": {
      "age": 19,
      "cc": "SUR",
@@ -21728,6 +22013,46 @@
      "team_id": 10101,
      "value": 742801
     },
+    "1742626": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "\u00cdndio",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1744378": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lukas Zuccarello",
+     "pos": "RW",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1748486": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Phillipe Gabriel",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1748487": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Avellar",
+     "pos": "LW",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
     "1749926": {
      "age": 19,
      "cc": "ARG",
@@ -21737,6 +22062,16 @@
      "team": "Independiente",
      "team_id": 10078,
      "value": 830992
+    },
+    "1750535": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Carlos Eduardo",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
     },
     "1752228": {
      "age": 21,
@@ -21817,6 +22152,16 @@
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
      "value": 1276033
+    },
+    "1769987": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vitinho",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
     },
     "1777474": {
      "age": 20,
@@ -21978,6 +22323,16 @@
      "team_id": 10000,
      "value": 1078266
     },
+    "1785964": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Breno Vereza",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
     "1789719": {
      "age": 18,
      "cc": "ARG",
@@ -22118,6 +22473,16 @@
      "team_id": 10242,
      "value": 2191169
     },
+    "1797632": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Daniel Troiano",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
     "1797854": {
      "age": 21,
      "cc": "BEL",
@@ -22168,6 +22533,16 @@
      "team_id": 10214,
      "value": 0
     },
+    "1804861": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vit\u00e3o",
+     "pos": "CB",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1805952": {
      "age": 21,
      "cc": "SUR",
@@ -22176,6 +22551,16 @@
      "pos": "GK",
      "team": "Westerlo",
      "team_id": 10001,
+     "value": 0
+    },
+    "1806130": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bruno Andr\u00e9",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
      "value": 0
     },
     "1807336": {
@@ -22218,6 +22603,16 @@
      "team_id": 10082,
      "value": 0
     },
+    "1815988": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gilberto",
+     "pos": "RB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 2220433
+    },
     "1816464": {
      "age": 21,
      "cc": "ARG",
@@ -22248,6 +22643,16 @@
      "team_id": 10079,
      "value": 0
     },
+    "1816824": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Euder",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
     "1817631": {
      "age": 21,
      "cc": "PAR",
@@ -22268,6 +22673,16 @@
      "team_id": 10171,
      "value": 0
     },
+    "1817870": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Diego Minete",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
     "1818806": {
      "age": 21,
      "cc": "ARG",
@@ -22277,6 +22692,16 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 587641
+    },
+    "1819536": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro Cobra",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
     },
     "1821216": {
      "age": 19,
@@ -22316,6 +22741,16 @@
      "pos": "CB",
      "team": "Estudiantes",
      "team_id": 10094,
+     "value": 0
+    },
+    "1823596": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Veneno",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
      "value": 0
     },
     "1826057": {
@@ -22388,6 +22823,16 @@
      "team_id": 10201,
      "value": 0
     },
+    "1838697": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Mosquito",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1839169": {
      "age": 19,
      "cc": "BEL",
@@ -22398,6 +22843,16 @@
      "team_id": 10001,
      "value": 1013405
     },
+    "1839370": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Wanderson",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1841906": {
      "age": 18,
      "cc": "ESP",
@@ -22407,6 +22862,16 @@
      "team": "Villarreal",
      "team_id": 10205,
      "value": 5819523
+    },
+    "1842406": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lu\u00eds Gustavo",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
     },
     "1842492": {
      "age": 21,
@@ -22598,6 +23063,16 @@
      "team_id": 10228,
      "value": 0
     },
+    "1863048": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro Fachineti",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1872929": {
      "age": 17,
      "cc": "POR",
@@ -22677,6 +23152,16 @@
      "team": "Parma",
      "team_id": 10167,
      "value": 2158105
+    },
+    "1895006": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kau\u00e3 Pascini",
+     "pos": "LB",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 6084740
     },
     "1896972": {
      "age": 21,
@@ -22768,6 +23253,16 @@
      "team_id": 10081,
      "value": 1690820
     },
+    "1898808": {
+     "age": 19,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Mamady Ciss\u00e9",
+     "pos": "DM",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 2579664
+    },
     "1898998": {
      "age": 19,
      "cc": "ARG",
@@ -22807,6 +23302,26 @@
      "team": "Boca Juniors",
      "team_id": 10077,
      "value": 14211324
+    },
+    "1899336": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Andrey Fernandes",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1899342": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Vitor",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
     },
     "1899365": {
      "age": 20,
@@ -22938,6 +23453,26 @@
      "team_id": 10080,
      "value": 0
     },
+    "1922440": {
+     "age": 20,
+     "cc": "UKR",
+     "country": "Ukraine",
+     "name": "Maksym Voronov",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1922441": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Benjam\u00edn Brito",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
     "1924630": {
      "age": 19,
      "cc": "ARG",
@@ -22968,6 +23503,96 @@
      "team_id": 10084,
      "value": 0
     },
+    "1927462": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Murillo Fernandes",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1927842": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bruno Baldini",
+     "pos": "CB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1927890": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Murilo Camargo",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1927898": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Guilherme Back",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1927899": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Juliano Santini",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1927904": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Claudinho",
+     "pos": "LB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1928469": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kauan Stabelini",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1928498": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucas Marezi",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
+    "1928510": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Cau\u00e3 Soares",
+     "pos": "ST",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 2071561
+    },
     "1928887": {
      "age": 20,
      "cc": "ARG",
@@ -22976,6 +23601,16 @@
      "pos": "GK",
      "team": "Gimnasia LP",
      "team_id": 10103,
+     "value": 0
+    },
+    "1928975": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alem\u00e3o",
+     "pos": "CB",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
      "value": 0
     },
     "1929752": {
@@ -22996,6 +23631,16 @@
      "pos": null,
      "team": "Instituto",
      "team_id": 10090,
+     "value": 0
+    },
+    "1931804": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucas Amorim",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
      "value": 0
     },
     "1932786": {
@@ -23136,6 +23781,16 @@
      "pos": "CB",
      "team": "Uni\u00f3n",
      "team_id": 10096,
+     "value": 0
+    },
+    "1946081": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jotavve Fonseca",
+     "pos": "RB",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
      "value": 0
     },
     "1946352": {
@@ -23286,6 +23941,116 @@
      "pos": null,
      "team": "Racing Club",
      "team_id": 10080,
+     "value": 0
+    },
+    "1950784": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Guimar\u00e3es",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950786": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alison",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950787": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alex Bruno",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950788": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Melim",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950789": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Ramon Rique",
+     "pos": "AM",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 9386140
+    },
+    "1950790": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Luiz L\u00f3cio",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950791": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucca Guima",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950792": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "L\u00e9o F\u00e9lix",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950793": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Marc\u00e3o",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950795": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Juninho",
+     "pos": null,
+     "team": "Vasco da Gama",
+     "team_id": 10276,
+     "value": 0
+    },
+    "1950797": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Breno Sales",
+     "pos": "CB",
+     "team": "Vasco da Gama",
+     "team_id": 10276,
      "value": 0
     },
     "1950908": {
@@ -23528,6 +24293,56 @@
      "team_id": 10076,
      "value": 550189
     },
+    "1958498": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kaio",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1958499": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Mateus Romero",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1958500": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Eric",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1958502": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Teixeira",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
+    "1958504": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Riquelme",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "1958556": {
      "age": 19,
      "cc": "ARG",
@@ -23698,6 +24513,16 @@
      "team_id": 10167,
      "value": 0
     },
+    "1997624": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Arthur Monteiro",
+     "pos": null,
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
     "2023847": {
      "age": 18,
      "cc": "CRO",
@@ -23736,6 +24561,16 @@
      "pos": "CB",
      "team": "Feyenoord",
      "team_id": 10235,
+     "value": 0
+    },
+    "2094340": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gutte",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
      "value": 0
     },
     "2097589": {
@@ -24198,6 +25033,16 @@
      "team_id": 10171,
      "value": 0
     },
+    "2155281": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro Lemos",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "2168492": {
      "age": 18,
      "cc": "ARG",
@@ -24278,6 +25123,16 @@
      "team_id": 10094,
      "value": 0
     },
+    "2352105": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Guilherme Pires",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
+     "value": 0
+    },
     "2356992": {
      "age": 20,
      "cc": "GRE",
@@ -24318,6 +25173,16 @@
      "team_id": 10103,
      "value": 0
     },
+    "2386368": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Leonardo Cerci",
+     "pos": "DM",
+     "team": "Athletico Paranaense",
+     "team_id": 10273,
+     "value": 0
+    },
     "2407719": {
      "age": 19,
      "cc": "NED",
@@ -24326,6 +25191,16 @@
      "pos": null,
      "team": "Excelsior",
      "team_id": 10218,
+     "value": 0
+    },
+    "2437695": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vinicius Almeida",
+     "pos": null,
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
      "value": 0
     },
     "2439352": {
@@ -24366,6 +25241,16 @@
      "pos": "CM",
      "team": "Independiente",
      "team_id": 10078,
+     "value": 0
+    },
+    "2454178": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Samuel Almeida",
+     "pos": "LB",
+     "team": "Atl\u00e9tico-MG",
+     "team_id": 10272,
      "value": 0
     },
     "2470094": {
@@ -24674,17 +25559,17 @@
     "10272": {
      "league": 268,
      "name": "Atl\u00e9tico-MG",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10273": {
      "league": 268,
      "name": "Athletico Paranaense",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10276": {
      "league": 268,
      "name": "Vasco da Gama",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10277": {
      "league": 268,
@@ -25870,6 +26755,7 @@
   "galliera:2026-12-12": "2026-12-12T13:30:46.351472+00:00",
   "galliera:2026-12-13": "2026-12-13T19:30:49.086058+00:00",
   "galliera:2026-12-14": "2026-12-14T00:50:34.792990+00:00",
+  "galliera:2026-12-15:carlo": "2026-12-15T13:30:34.901250+00:00",
   "ghanem:2026-12-10": "2026-12-10T17:10:38.429214+00:00",
   "giammattei:2026-12-15": "2026-12-15T12:00:42.338054+00:00",
   "gineitis:2026-12-13": "2026-12-13T16:01:00.165577+00:00",
