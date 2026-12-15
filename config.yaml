@@ -68,6 +68,20 @@ match_stats:
     - {id: 57, name: Eredivisie}
     - {id: 40, name: Belgian Pro League}
     - {id: 114, name: International Friendlies}
+    # Taças nacionais (nas primeiras eliminatórias o FotMob muitas vezes não tem notas: esses jogos não dão post).
+    - {id: 132, name: FA Cup}
+    - {id: 133, name: Carabao Cup}
+    - {id: 138, name: Copa del Rey}
+    - {id: 141, name: Coppa Italia}
+    - {id: 209, name: DFB-Pokal}
+    - {id: 134, name: Coupe de France}
+    - {id: 186, name: Taça de Portugal}
+    - {id: 187, name: Taça da Liga}
+    - {id: 235, name: KNVB Beker}
+    - {id: 149, name: Belgian Cup}
+    # Formação e América do Sul.
+    - {id: 9741, name: UEFA Youth League}
+    - {id: 45, name: Copa Libertadores}
   # Só para provider: api-football (nomes e países tal como a API-Football os escreve).
   daily_request_limit: 90        # margem de segurança em relação aos 100 do plano grátis
   min_leads: 2                   # ou ser o melhor do jogo em pelo menos N indicadores
