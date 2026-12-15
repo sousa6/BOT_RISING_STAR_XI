@@ -133,6 +133,7 @@
   "02ac9710c88a62ba": "2026-12-11T17:10:36.993027+00:00",
   "02b324cc284d12e1": "2026-12-14T00:20:45.439066+00:00",
   "02cfdb4835f51e5e": "2026-12-12T07:20:33.782587+00:00",
+  "02d9872ca3415469": "2026-12-15T12:50:26.652468+00:00",
   "02e13ff166739f70": "2026-12-12T08:50:36.588778+00:00",
   "02ebf2313a954694": "2026-12-10T18:00:59.122264+00:00",
   "02f50353b59c14a0": "2026-12-13T20:30:48.332157+00:00",
@@ -252,6 +253,7 @@
   "054205166a5a274a": "2026-12-11T02:20:36.412427+00:00",
   "054d5bf1ff6fcb46": "2026-12-14T16:01:01.195561+00:00",
   "054e3752759cc642": "2026-12-13T04:40:36.554799+00:00",
+  "05529a886b25ad28": "2026-12-15T12:50:26.652468+00:00",
   "0554c46354e02c6d": "2026-12-10T20:10:33.838182+00:00",
   "0554d8fce9a9c030": "2026-12-12T21:00:52.812603+00:00",
   "05579d1b0515c5f3": "2026-12-11T22:10:35.825239+00:00",
@@ -1336,6 +1338,7 @@
   "1b340c3ebb83e112": "2026-12-12T16:40:36.591421+00:00",
   "1b59b10316c8ffae": "2026-12-15T10:10:29.254243+00:00",
   "1b612a273cd023ff": "2026-12-13T10:10:34.548807+00:00",
+  "1b61f51691c42df3": "2026-12-15T12:50:26.652468+00:00",
   "1b647dc9012e8717": "2026-12-14T20:30:48.419994+00:00",
   "1b656c1e8f4a766c": "2026-12-14T13:20:37.675317+00:00",
   "1b660f1090a8ad75": "2026-12-10T15:40:35.467707+00:00",
@@ -1839,6 +1842,7 @@
   "25618614f83bbf78": "2026-12-11T18:01:00.195812+00:00",
   "25628fb68f0cde30": "2026-12-15T07:40:35.205319+00:00",
   "256d231d5ae6de59": "2026-12-11T19:20:34.620086+00:00",
+  "257481ab19391ae4": "2026-12-15T12:50:26.652468+00:00",
   "2574c12901bcadf8": "2026-12-11T15:01:03.964368+00:00",
   "2579159bd33aa562": "2026-12-12T20:50:38.236295+00:00",
   "2579e27f99194a0f": "2026-12-11T21:50:33.218090+00:00",
@@ -2406,6 +2410,7 @@
   "3125ee7bd91d2aa3": "2026-12-11T16:40:38.209019+00:00",
   "312892011916ebae": "2026-12-14T12:30:52.855832+00:00",
   "312facfb5ce5b439": "2026-12-11T14:20:32.615754+00:00",
+  "313588acd64c409c": "2026-12-15T12:50:26.652468+00:00",
   "31365a353c9f6849": "2026-12-13T20:10:35.053175+00:00",
   "313a8eafeb5cc9ef": "2026-12-11T20:10:37.505199+00:00",
   "313e3b69870a3b5c": "2026-12-13T12:30:48.120454+00:00",
@@ -4361,6 +4366,7 @@
   "58b941a6559af79e": "2026-12-14T16:30:49.587646+00:00",
   "58c105eb44767555": "2026-12-11T03:01:01.363641+00:00",
   "58c84f70f2d27fdf": "2026-12-11T08:40:46.893674+00:00",
+  "58cc0783ee55e41d": "2026-12-15T12:50:26.652468+00:00",
   "58cd2b537df1cddc": "2026-12-11T15:20:34.577639+00:00",
   "58cda98f6f2db566": "2026-12-12T18:30:47.780548+00:00",
   "58de9b190642e8bc": "2026-12-12T19:10:33.381812+00:00",
@@ -5157,6 +5163,7 @@
   "680cca7d5dbd6a59": "2026-12-10T15:40:35.467707+00:00",
   "680cf73c5a7be4b5": "2026-12-12T10:20:36.438652+00:00",
   "6811909ee6d135ad": "2026-12-10T19:50:36.429765+00:00",
+  "68159b08675a43c9": "2026-12-15T12:50:26.652468+00:00",
   "6816d2a6095f641e": "2026-12-13T03:30:48.117496+00:00",
   "682361b0b822c425": "2026-12-11T14:20:32.615754+00:00",
   "68268b7493f175cd": "2026-12-11T17:40:35.651365+00:00",
@@ -8162,6 +8169,7 @@
   "a331ae0fea8d0919": "2026-12-15T05:00:59.952717+00:00",
   "a331d05e85196146": "2026-12-13T20:00:55.987441+00:00",
   "a332d4f144d77aab": "2026-12-09T16:38:53.781578+00:00",
+  "a334329b86b3c702": "2026-12-15T12:50:26.652468+00:00",
   "a343e7f77a4e84f1": "2026-12-10T15:50:37.960775+00:00",
   "a344fb508cf4ffa8": "2026-12-12T02:10:33.637620+00:00",
   "a345e9b55354e1fe": "2026-12-15T05:00:59.952717+00:00",
@@ -9266,6 +9274,7 @@
   "b8f30023f89e8bcc": "2026-12-11T11:10:46.944866+00:00",
   "b8f497b9b19e1033": "2026-12-11T18:01:00.195812+00:00",
   "b8f9c67d21951462": "2026-12-15T09:30:45.627822+00:00",
+  "b9061b59638f55ba": "2026-12-15T12:50:26.652468+00:00",
   "b90a7039e4781184": "2026-12-14T22:30:55.792641+00:00",
   "b90edf95596bdd2f": "2026-12-13T16:30:55.716334+00:00",
   "b91024940be7e135": "2026-12-14T11:10:38.082857+00:00",
@@ -10595,6 +10604,7 @@
   "d27bb2ab463f70b8": "2026-12-14T23:20:35.892052+00:00",
   "d28c8ad328fa1758": "2026-12-12T13:40:36.923982+00:00",
   "d28ebb0438874d4f": "2026-12-12T15:10:30.950399+00:00",
+  "d2910323031ce7de": "2026-12-15T12:50:26.652468+00:00",
   "d292a28644c2fbc9": "2026-12-14T14:31:02.515313+00:00",
   "d293d9dc0f5a2825": "2026-12-13T07:50:42.427740+00:00",
   "d29994a9a83fea22": "2026-12-10T21:50:38.624601+00:00",
@@ -11353,6 +11363,7 @@
   "e1af9fb06ed610ae": "2026-12-10T20:50:31.737958+00:00",
   "e1b09c0dd2b06d24": "2026-12-14T14:50:45.179132+00:00",
   "e1b29659ac249d32": "2026-12-12T17:10:35.270058+00:00",
+  "e1b46b081e6e3ecc": "2026-12-15T12:50:26.652468+00:00",
   "e1b7d302ca6ba2a7": "2026-12-14T10:30:52.426425+00:00",
   "e1bbc5bedfed4d16": "2026-12-10T21:10:32.463301+00:00",
   "e1bde9665da6bdb5": "2026-12-15T02:50:35.360541+00:00",
@@ -13272,7 +13283,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -17177,6 +17188,16 @@
      "team_id": 10172,
      "value": 1508360
     },
+    "1067741": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Luca Oyen",
+     "pos": "LW",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 1165225
+    },
     "1068482": {
      "age": 22,
      "cc": "IRL",
@@ -17196,6 +17217,16 @@
      "team": "Nacional",
      "team_id": 10214,
      "value": 619029
+    },
+    "1080660": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Ringo Meerveld",
+     "pos": "AM",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 5746290
     },
     "1089687": {
      "age": 23,
@@ -17257,6 +17288,16 @@
      "team_id": 10218,
      "value": 1228165
     },
+    "1162514": {
+     "age": 22,
+     "cc": "IRQ",
+     "country": "Iraq",
+     "name": "Marko Lawk Farji",
+     "pos": "LW",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 1449714
+    },
     "1168311": {
      "age": 23,
      "cc": "SWE",
@@ -17316,6 +17357,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 4219481
+    },
+    "1184458": {
+     "age": 23,
+     "cc": "ALB",
+     "country": "Albania",
+     "name": "Mario Mitaj",
+     "pos": "LB",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 6527036
     },
     "1184694": {
      "age": 23,
@@ -17397,6 +17448,16 @@
      "team_id": 10086,
      "value": 580883
     },
+    "1200591": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Tommaso Baldanzi",
+     "pos": "AM",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 10913711
+    },
     "1200664": {
      "age": 23,
      "cc": "ARG",
@@ -17446,6 +17507,16 @@
      "team": "Gimnasia LP",
      "team_id": 10103,
      "value": 2101769
+    },
+    "1206846": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Stije Resink",
+     "pos": "CM",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 8079423
     },
     "1213403": {
      "age": 22,
@@ -17516,6 +17587,16 @@
      "team": "Club Atl\u00e9tico Platense",
      "team_id": 10089,
      "value": 1412235
+    },
+    "1231904": {
+     "age": 23,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "Elias Havel",
+     "pos": "ST",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 2093229
     },
     "1231927": {
      "age": 22,
@@ -17687,6 +17768,16 @@
      "team_id": 10004,
      "value": 1069936
     },
+    "1285774": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Levi Smans",
+     "pos": "AM",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 1379080
+    },
     "1292100": {
      "age": 22,
      "cc": "BEL",
@@ -17736,6 +17827,16 @@
      "team": "Mar\u00edtimo",
      "team_id": 10212,
      "value": 0
+    },
+    "1307387": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Wouter Goes",
+     "pos": "CB",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 19476986
     },
     "1308624": {
      "age": 23,
@@ -17797,6 +17898,26 @@
      "team_id": 10189,
      "value": 803218
     },
+    "1321124": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Rome Owusu-Oduro",
+     "pos": "GK",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 5336592
+    },
+    "1321125": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Mexx Meerdink",
+     "pos": "ST",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 17123126
+    },
     "1325368": {
      "age": 20,
      "cc": "ENG",
@@ -17807,6 +17928,16 @@
      "team_id": 10004,
      "value": 852941
     },
+    "1329774": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Lewis Schouten",
+     "pos": "CB",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 4225162
+    },
     "1330872": {
      "age": 21,
      "cc": "ENG",
@@ -17816,6 +17947,16 @@
      "team": "Derby County",
      "team_id": 10170,
      "value": 5090689
+    },
+    "1332217": {
+     "age": 21,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Valdemar Byskov",
+     "pos": "AM",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 6410280
     },
     "1335046": {
      "age": 22,
@@ -17967,6 +18108,16 @@
      "team_id": 10094,
      "value": 4015668
     },
+    "1352213": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Ro-Zangelo Daal",
+     "pos": "LW",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 10236149
+    },
     "1353126": {
      "age": 23,
      "cc": "ARG",
@@ -18107,6 +18258,16 @@
      "team_id": 10086,
      "value": 359726
     },
+    "1383534": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Weslley Pinto",
+     "pos": "RW",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 4897339
+    },
     "1384881": {
      "age": 22,
      "cc": "ESP",
@@ -18156,6 +18317,36 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 1898292
+    },
+    "1389199": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Dave Kwakman",
+     "pos": "DM",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 6418305
+    },
+    "1389243": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Sten Kremers",
+     "pos": "GK",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 362652
+    },
+    "1389300": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Maas Willemsen",
+     "pos": "CB",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 4856286
     },
     "1391209": {
      "age": 21,
@@ -18227,6 +18418,16 @@
      "team_id": 10201,
      "value": 308394
     },
+    "1404077": {
+     "age": 22,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Sebastian Otoa",
+     "pos": "CB",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 2253680
+    },
     "1405419": {
      "age": 23,
      "cc": "ARG",
@@ -18236,6 +18437,16 @@
      "team": "Newell's Old Boys",
      "team_id": 10201,
      "value": 476883
+    },
+    "1405996": {
+     "age": 21,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "David Puczka",
+     "pos": "CB",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 5131343
     },
     "1406446": {
      "age": 22,
@@ -18316,6 +18527,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 1572523
+    },
+    "1417581": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kees Smit",
+     "pos": "DM",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 20598334
     },
     "1420144": {
      "age": 21,
@@ -18407,6 +18628,16 @@
      "team_id": 10214,
      "value": 0
     },
+    "1432212": {
+     "age": 22,
+     "cc": "MEX",
+     "country": "Mexico",
+     "name": "Mateo Ch\u00e1vez",
+     "pos": "LB",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 10236149
+    },
     "1433070": {
      "age": 23,
      "cc": "COL",
@@ -18456,6 +18687,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 510593
+    },
+    "1435849": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Bernt Klaverboer",
+     "pos": "GK",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 6279402
     },
     "1436206": {
      "age": 22,
@@ -18547,6 +18788,16 @@
      "team_id": 10096,
      "value": 1520693
     },
+    "1451503": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jur Schipper",
+     "pos": "GK",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 386011
+    },
     "1456369": {
      "age": 20,
      "cc": "ARG",
@@ -18607,6 +18858,16 @@
      "team_id": 10094,
      "value": 648504
     },
+    "1466557": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Elijah Dijkstra",
+     "pos": "RB",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 14170369
+    },
     "1467546": {
      "age": 21,
      "cc": "BOL",
@@ -18616,6 +18877,16 @@
      "team": "Talleres",
      "team_id": 10101,
      "value": 0
+    },
+    "1469120": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Amorim",
+     "pos": "DM",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 9798561
     },
     "1469332": {
      "age": 23,
@@ -18877,6 +19148,16 @@
      "team_id": 10212,
      "value": 0
     },
+    "1526199": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Mats Egbring",
+     "pos": "RB",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 822671
+    },
     "1526543": {
      "age": 21,
      "cc": "ALG",
@@ -18886,6 +19167,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 1814469
+    },
+    "1526603": {
+     "age": 22,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Oliver Braude",
+     "pos": "RB",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 4439176
     },
     "1528896": {
      "age": 19,
@@ -19027,6 +19318,16 @@
      "team_id": 10217,
      "value": 1165332
     },
+    "1553437": {
+     "age": 19,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Nolhan Courtens",
+     "pos": "DM",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 1040625
+    },
     "1554748": {
      "age": 20,
      "cc": "ARG",
@@ -19076,6 +19377,16 @@
      "team": "Club Atl\u00e9tico Platense",
      "team_id": 10089,
      "value": 0
+    },
+    "1574200": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Wassim Bouziane",
+     "pos": "LW",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 1070154
     },
     "1575429": {
      "age": 21,
@@ -19176,6 +19487,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 1051347
+    },
+    "1595975": {
+     "age": 22,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Darling Bladi",
+     "pos": "CM",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 605896
     },
     "1599289": {
      "age": 22,
@@ -19317,6 +19638,16 @@
      "team_id": 10086,
      "value": 0
     },
+    "1608454": {
+     "age": 23,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Marcus Linday",
+     "pos": "DM",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 9028669
+    },
     "1609329": {
      "age": 20,
      "cc": "KOR",
@@ -19326,6 +19657,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 3958481
+    },
+    "1609509": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Rio Robbemond",
+     "pos": "DM",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 348426
     },
     "1609545": {
      "age": 22,
@@ -19727,6 +20068,16 @@
      "team_id": 10089,
      "value": 575490
     },
+    "1656600": {
+     "age": 20,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Ayoub Oufkir",
+     "pos": "RW",
+     "team": "AZ Alkmaar",
+     "team_id": 10229,
+     "value": 4561945
+    },
     "1659420": {
      "age": 21,
      "cc": "GER",
@@ -19927,6 +20278,16 @@
      "team_id": 10087,
      "value": 1511615
     },
+    "1677025": {
+     "age": 21,
+     "cc": "SUI",
+     "country": "Switzerland",
+     "name": "Franz-Ethan Meichtry",
+     "pos": "RW",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 8271836
+    },
     "1677188": {
      "age": 17,
      "cc": "ENG",
@@ -19946,6 +20307,16 @@
      "team": "River Plate",
      "team_id": 10076,
      "value": 0
+    },
+    "1679735": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Anass Bouziane",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 475779
     },
     "1680165": {
      "age": 19,
@@ -20277,6 +20648,26 @@
      "team_id": 10201,
      "value": 5828665
     },
+    "1701657": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Robin Bouw",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
+    },
+    "1707510": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Lorenzo Venturino",
+     "pos": "AM",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 7160415
+    },
     "1709096": {
      "age": 22,
      "cc": "ARG",
@@ -20397,6 +20788,16 @@
      "team_id": 10201,
      "value": 6484199
     },
+    "1727037": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kai Jansen",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
+    },
     "1727054": {
      "age": 21,
      "cc": "ARG",
@@ -20405,6 +20806,16 @@
      "pos": null,
      "team": "Independiente",
      "team_id": 10078,
+     "value": 0
+    },
+    "1729334": {
+     "age": 19,
+     "cc": "ALB",
+     "country": "Albania",
+     "name": "Joi Xheto Nuredini",
+     "pos": null,
+     "team": "Genoa",
+     "team_id": 10233,
      "value": 0
     },
     "1729352": {
@@ -20536,6 +20947,16 @@
      "team": "Independiente",
      "team_id": 10078,
      "value": 830992
+    },
+    "1752228": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Lanroy Machine",
+     "pos": "ST",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 1688071
     },
     "1752395": {
      "age": 21,
@@ -20737,6 +21158,16 @@
      "team_id": 10076,
      "value": 3081682
     },
+    "1784631": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Robinho J\u00fanior",
+     "pos": "RW",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 0
+    },
     "1785676": {
      "age": 22,
      "cc": "SEN",
@@ -20846,6 +21277,16 @@
      "team": "Parma",
      "team_id": 10167,
      "value": 694834
+    },
+    "1797586": {
+     "age": 21,
+     "cc": "SUR",
+     "country": "Suriname",
+     "name": "Jermaine Rijssel",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
     },
     "1797854": {
      "age": 21,
@@ -21317,6 +21758,16 @@
      "team_id": 10092,
      "value": 577775
     },
+    "1858582": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kirayno Schaken",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
+    },
     "1872929": {
      "age": 17,
      "cc": "POR",
@@ -21355,6 +21806,16 @@
      "pos": null,
      "team": "Zulte Waregem",
      "team_id": 10000,
+     "value": 0
+    },
+    "1888955": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Timo Schreuder",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
      "value": 0
     },
     "1891769": {
@@ -21507,6 +21968,16 @@
      "team_id": 10087,
      "value": 0
     },
+    "1899979": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Ingmar Mulder",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
+    },
     "1900263": {
      "age": 21,
      "cc": "ARG",
@@ -21526,6 +21997,16 @@
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
      "value": 0
+    },
+    "1902062": {
+     "age": 18,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Samuel Wiafe",
+     "pos": "CM",
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 5938554
     },
     "1902399": {
      "age": 19,
@@ -21556,6 +22037,16 @@
      "team": "Racing Club",
      "team_id": 10080,
      "value": 0
+    },
+    "1910652": {
+     "age": 19,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Mamedi Doucour\u00e9",
+     "pos": null,
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 474285
     },
     "1911034": {
      "age": 18,
@@ -22197,6 +22688,16 @@
      "team_id": 10094,
      "value": 0
     },
+    "1959202": {
+     "age": 19,
+     "cc": "LTU",
+     "country": "Lithuania",
+     "name": "Lukas Klisys",
+     "pos": null,
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 0
+    },
     "1959870": {
      "age": 19,
      "cc": "ARG",
@@ -22287,6 +22788,16 @@
      "team_id": 10089,
      "value": 0
     },
+    "1981085": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Clayton Bonevacia",
+     "pos": null,
+     "team": "SC Heerenveen",
+     "team_id": 10228,
+     "value": 0
+    },
     "1981156": {
      "age": 17,
      "cc": "ARG",
@@ -22316,6 +22827,16 @@
      "team": "Zulte Waregem",
      "team_id": 10000,
      "value": 813551
+    },
+    "2029779": {
+     "age": 19,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Marcelo Vaz",
+     "pos": null,
+     "team": "Genoa",
+     "team_id": 10233,
+     "value": 0
     },
     "2087553": {
      "age": 19,
@@ -22665,6 +23186,16 @@
      "pos": null,
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
+     "value": 0
+    },
+    "2130940": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jimte Scholten",
+     "pos": "RB",
+     "team": "SC Heerenveen",
+     "team_id": 10228,
      "value": 0
     },
     "2131179": {
@@ -23173,17 +23704,17 @@
     "10228": {
      "league": 57,
      "name": "SC Heerenveen",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10229": {
      "league": 57,
      "name": "AZ Alkmaar",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10233": {
      "league": 55,
      "name": "Genoa",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "10235": {
      "league": 57,
