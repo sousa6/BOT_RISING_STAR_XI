@@ -14,6 +14,7 @@ from .notifier import Notification, Notifier
 from .players import PlayerInfo, PlayerLookup, age_on
 from .sources import NewsCollector
 from .state import SeenStore, same_story, story_key
+from .statleaders import StatLeaderSource
 from .talents import TalentListSource
 
 log = logging.getLogger(__name__)
@@ -38,6 +39,10 @@ class AgeVerifier:
         self.lookup = lookup
         self.max_age = max_age
 
+    def limit(self, story: StoryFacts) -> int:
+        """Idade máxima da história: a própria (liderança de uma estatística, sub-24) ou a geral."""
+        return story.age_limit if story.age_limit is not None else self.max_age
+
     def apply(self, story: StoryFacts, today: date) -> bool:
         """Preenche a idade verificada e a foto livre, e diz se a história deve seguir.
 
@@ -49,10 +54,11 @@ class AgeVerifier:
             today: Data de referência.
 
         Returns:
-            True se o jogador tem (ou pode ter) até max_age anos.
+            True se o jogador tem (ou pode ter) até max_age anos (ou até story.age_limit, numa liderança).
         """
+        limit = self.limit(story)
         if story.ranking:  # ranking de uma fonte de dados: o escalão da fonte define a idade
-            if story.ranking_age_limit is not None and story.ranking_age_limit <= self.max_age:
+            if story.ranking_age_limit is not None and story.ranking_age_limit <= limit:
                 return True
             log.info("Rejeitado ranking %s: escalão %s", story.player_name, story.ranking_age_limit or "desconhecido")
             return False
@@ -67,11 +73,11 @@ class AgeVerifier:
                 break
         if info and info.birth_date:
             wiki_age = age_on(info.birth_date, today)
-            if wiki_age <= self.max_age:
+            if wiki_age <= limit:
                 self._adopt(story, info)
                 story.verified_age = wiki_age
                 return True
-            young_in_text = any(a is not None and a <= self.max_age for a in (story.age_in_text, story.age_group))
+            young_in_text = any(a is not None and a <= limit for a in (story.age_in_text, story.age_group))
             if young_in_text:
                 story.notes.append(f"Wikidata ({info.label}) indica {wiki_age} anos: possível homónimo")
                 return True  # outra pessoa: não se usa a foto nem a nacionalidade dela
@@ -83,11 +89,11 @@ class AgeVerifier:
             log.info("Rejeitado %s: idade não confirmada na Wikidata", story.player_name)
             return False
         if story.age_in_text is not None:
-            if story.age_in_text > self.max_age:
+            if story.age_in_text > limit:
                 return False
             story.notes.append("Idade só confirmada pelo texto da notícia")
             return True
-        if story.age_group is not None and story.age_group <= self.max_age:
+        if story.age_group is not None and story.age_group <= limit:
             story.notes.append(f"Idade não confirmada: joga num escalão Sub-{story.age_group}")
             return True
         story.notes.append("⚠️ Idade não verificada: confirma antes de publicar")
@@ -99,7 +105,7 @@ class AgeVerifier:
         A foto só é usada se a data de nascimento da Wikidata der a mesma idade (evita a foto de um homónimo). Uma
         falha da Wikidata (429 nos IPs do GitHub Actions) não impede a história de seguir.
         """
-        if story.verified_age is None or story.verified_age > self.max_age:
+        if story.verified_age is None or story.verified_age > self.limit(story):
             log.info("Rejeitado %s: %s anos (%s)", story.player_name, story.verified_age, story.age_source)
             return False
         story.notes.append(f"Idade confirmada pelo {story.age_source}")
@@ -159,7 +165,8 @@ class ScoutPipeline:
                  store: SeenStore, *, max_item_age_hours: int, min_score: int, max_notifications: int,
                  priority: CompetitionPriority | None = None, match_source: MatchSource | None = None,
                  match_min_score: int = 7, max_extractions: int = 20,
-                 talent_source: TalentListSource | None = None) -> None:
+                 talent_source: TalentListSource | None = None,
+                 stat_leader_source: StatLeaderSource | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -177,6 +184,7 @@ class ScoutPipeline:
         self.match_min_score = match_min_score
         self.max_extractions = max_extractions
         self.talent_source = talent_source
+        self.stat_leader_source = stat_leader_source
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -198,6 +206,8 @@ class ScoutPipeline:
         candidates: list[tuple[StoryFacts, int]] = []
         if self.talent_source:  # lista de talentos do dia (relevância 10: sai primeiro)
             candidates += [(s, 0) for s in self.talent_source.collect(now)]
+        if self.stat_leader_source:  # lideranças de estatísticas sub-24 por publicar (sem limiar próprio)
+            candidates += [(s, 0) for s in self.stat_leader_source.collect(now)]
         if self.match_source:  # estatísticas primeiro: chegam logo após o jogo
             candidates += [(s, self.match_min_score) for s in self.match_source.collect(now)]
         candidates += [(s, self.min_score) for s in self._news_stories(now)]
@@ -213,6 +223,8 @@ class ScoutPipeline:
                 self.store.add_story(story_key(story.player_name, now), now)
                 if story.talents and self.talent_source:
                     self.talent_source.mark_posted(story, now)
+                if story.leads and self.stat_leader_source:
+                    self.stat_leader_source.mark_posted(story, now)
                 sent += 1
         log.info("Enviadas %d notificações", sent)
         return sent

@@ -69,6 +69,8 @@ class PostContext:
         bullets: Linhas de uma exibição já escolhidas pelo código (ver highlights.StatSelector).
         exceptional: Exibição excecional: aceita a frase de abertura e o verbo no lugar de "vs".
         talents: Linhas de uma lista de talentos, pela ordem do post.
+        leads: Estatísticas que o jogador lidera (rótulo, valor), pela ordem do post.
+        competition: Competição em que lidera essas estatísticas.
     """
 
     name: str
@@ -81,6 +83,8 @@ class PostContext:
     bullets: tuple[str, ...] = ()
     exceptional: bool = False
     talents: tuple[TalentRow, ...] = ()
+    leads: tuple[tuple[str, str], ...] = ()
+    competition: str | None = None
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -555,6 +559,46 @@ class TalentListFormat(PostFormat):
         return Post(self.key, text, "\n".join(p for p in (headline, end) if p))
 
 
+class StatLeaderFormat(PostFormat):
+    """Líder de uma ou mais estatísticas de uma liga (FotMob), com as linhas escolhidas pelo código.
+
+    O código põe a bandeira, o nome com a idade e a posição, a liga e uma linha por estatística liderada
+    ("◉ Successful Dribbles per 90 – 1st (4.6)"), como nos posts de comparação da conta. O LLM escolhe só o emoji
+    e o remate.
+    """
+
+    key = "leader"
+    use_when = ("the player LEADS (ranks 1st in) one or more statistics of a league; lines chosen by the code "
+                "(facts.leads).")
+    fields = ('{"emoji": "📊", "closer": "STARBOY", "closer_emoji": "⭐"}  (the code adds the name, the league and one '
+              'line per statistic in facts.leads. The closer is 1-6 words in CAPS that fit the statistics and the '
+              'position, e.g. "DRIBBLING MACHINE.", "BEST IN THE LEAGUE.")')
+    example = ("🇧🇪📊 **JÉRÉMY DOKU (24, LW)** vs Premier League:\n\n◉ Successful Dribbles per 90 – 1st (4.6)\n"
+               "◉ Shots per 90 – 1st (4.6)\n\nNOBODY CAN STOP HIM. 🌪️")
+
+    def fits(self, facts: dict) -> bool:
+        """Só para lideranças escolhidas pelo código."""
+        return bool(facts.get("leads"))
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta o tweet com as estatísticas lideradas e o remate do LLM."""
+        if not ctx.leads or not ctx.competition:
+            raise FormatError("This format needs the statistics the player leads and the league.")
+        rows = [f"◉ {_title(label)} – 1st ({value})" for label, value in ctx.leads]
+        head = f"{ctx.flag}{emoji(data, default='📊')} {ctx.player(with_position=True)} vs {ctx.competition}:"
+        end = closer(data)
+        text = "\n\n".join(b for b in (head, "\n".join(rows), end) if b)
+        return Post(self.key, text, end)
+
+
+def _title(label: str) -> str:
+    """Rótulo em Title Case, mantendo siglas e "per" ("Expected goals (xG) per 90" → "Expected Goals (xG) per 90")."""
+    small = {"per", "in", "of", "on", "and", "+"}
+    words = label.split()
+    return " ".join(w.capitalize() if w.islower() and w.isalpha() and not (i and w in small) else w
+                    for i, w in enumerate(words))
+
+
 FORMATS: tuple[PostFormat, ...] = (MatchFormat(), SeasonFormat(), ComparisonFormat(), QuoteFormat(), HighlightFormat(),
                                    TransferFormat(), NewsFormat(), RankingFormat())
 
@@ -562,10 +606,10 @@ FORMATS: tuple[PostFormat, ...] = (MatchFormat(), SeasonFormat(), ComparisonForm
 def allowed_formats(facts: dict) -> list[PostFormat]:
     """Tipos possíveis para estes factos.
 
-    Uma lista de talentos só pode ser publicada como lista; uma exibição com as linhas escolhidas pelo código, só
-    nesse formato; um ranking, só como ranking.
+    Uma lista de talentos só pode ser publicada como lista; uma liderança ou uma exibição com as linhas escolhidas
+    pelo código, só nesse formato; um ranking, só como ranking.
     """
-    for special in (TalentListFormat(), PresetMatchFormat()):
+    for special in (TalentListFormat(), StatLeaderFormat(), PresetMatchFormat()):
         if special.fits(facts):
             return [special]
     ranking = [f for f in FORMATS if isinstance(f, RankingFormat) and f.fits(facts)]

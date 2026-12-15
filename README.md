@@ -64,6 +64,21 @@ duelos, desarmes, interceções, bloqueios, defesas, faltas sofridas, penáltis,
 - Idade e nacionalidade vêm da Wikidata; sem idade confirmada, a exibição **não** é enviada.
 - Liga-se ao definir `API_FOOTBALL_KEY` (no `.env` e nos segredos do GitHub). Sem chave fica desligado.
 
+## Líderes de estatísticas sub-24 (FotMob, CIES, Opta, WhoScored, Sofascore, DataMB)
+
+Quando um jogador **até 24 anos** (`lead_max_age`) é o **1.º isolado** de uma estatística, sai um post no estilo das
+comparações: `🇪🇸📊 NOME (19, RW) vs LaLiga:` + `◉ Successful Dribbles per 90 – 1st (4.6)` + remate.
+
+- **FotMob** (`stat_leaders`): a página de estatísticas de cada liga (~48 estatísticas) é lida de 12 em 12 horas.
+  Idade e posição vêm do plantel; o mesmo jogador com várias lideranças na mesma liga sai num só post.
+  - Ficam de fora as estatísticas de `excluded_stats` (cartões, faltas, erros, minutos…) e os empates com o 2.º.
+  - Estatísticas de taxa (por 90, percentagens, nota): pelo menos `min_minutes_rate_stats` (450) minutos na liga.
+    O FotMob só exige metade dos jogos, e um suplente com 94 minutos chegava a liderar os remates por 90.
+  - Cada liderança sai uma vez; se for perdida e recuperada, volta a sair. Sem limite próprio por dia.
+- **Notícias** (CIES, Opta, WhoScored, Sofascore, DataMB citados no texto): o LLM marca `leads_statistic` quando o
+  jogador é o 1.º de uma estatística entre pares, e aí o limite de idade passa a 24; nas restantes, continua 23.
+- O Sofascore e o WhoScored recusam pedidos automáticos (403), por isso só entram através das notícias e das redes.
+
 ## Listas de talentos sub-23 de um clube ou de uma seleção (Transfermarkt)
 
 Um post por dia, a partir de `talents.post_hour_utc` (11h UTC): alterna entre um clube e uma seleção e escolhe o

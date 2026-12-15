@@ -2,6 +2,9 @@
 
 # Idade máxima (inclusive) para um jogador contar como "sub-23".
 max_age: 23
+# Idade máxima quando o jogador LIDERA (1.º lugar) uma estatística: líderes do FotMob e notícias com dados
+# (CIES, Opta, WhoScored, Sofascore, DataMB…). Sub-24, com os 24 anos incluídos.
+lead_max_age: 24
 
 # Só considera notícias publicadas nas últimas N horas.
 max_item_age_hours: 12
@@ -101,6 +104,26 @@ talents:
   # Só com source: fotmob
   squads_per_run: 3
   leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40, 268, 112, 130]   # + Brasil, Argentina e MLS (seleções sul-americanas)
+
+# Líderes de estatísticas das ligas (FotMob): um post quando um jogador até lead_max_age anos passa a ser o 1.º
+# isolado de uma estatística da época (golos, xG, dribles por 90, desarmes por 90, defesas…). O FotMob só põe nos
+# rankings quem jogou pelo menos metade dos jogos. Cada liderança sai uma vez (volta a sair se for perdida e
+# recuperada) e as que o mesmo jogador tem na mesma liga saem juntas. Sem limite próprio: só o de cada execução.
+stat_leaders:
+  enabled: true
+  leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40, 268, 112, 130]   # os ids das ligas do FotMob, como em talents
+  # Estatísticas que nunca dão post: negativas ou que não medem talento (nomes internos do FotMob).
+  excluded_stats: [mins_played, big_chance_missed, penalty_conceded, error_lead_to_shot, fouls, yellow_card,
+                   red_card]
+  # Estatísticas principais: aparecem primeiro e dão mais relevância ao post.
+  headline_stats: [goals, goal_assist, _goals_and_goal_assist, rating, expected_goals, expected_assists,
+                   total_att_assist, big_chance_created, won_contest]
+  refresh_hours: 12              # cada liga é relida de 12 em 12 horas
+  leagues_per_run: 3             # páginas de estatísticas lidas por execução
+  squads_per_run: 6              # plantéis lidos por execução para saber a idade e a posição dos líderes
+  # Estatísticas de taxa (por 90, percentagens, nota): minutos mínimos na liga (o FotMob só exige metade dos jogos).
+  min_minutes_rate_stats: 450
+  players_per_run: 10            # páginas de jogadores lidas por execução (minutos na liga)
 
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8

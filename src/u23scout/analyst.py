@@ -22,6 +22,9 @@ Select the items whose main subject is a specific individual footballer who is, 
 {max_age} years old or younger, and the story is about: a match performance, statistics or a record,
 a transfer or contract, a national-team call-up, an award, a debut, a significant injury, or other notable news.
 Also select rankings of young players published by a data source (CIES, Opta, Transfermarkt, etc.).
+Exception to the age limit: a player aged {lead_age} or under also counts when the story is that he LEADS (ranks 1st
+in) a statistic among a peer group (a league, a position, players of an age), e.g. CIES, Opta, WhoScored, Sofascore,
+FotMob or DataMB data.
 Exclude: generic match reports without an individual young player at the centre, managers, veterans,
 opinion listicles, betting, retrospectives/anniversaries of old events, round-ups of past weeks, and items about
 players clearly older than {max_age}. The account posts news of the day: skip items clearly about older events.
@@ -49,6 +52,10 @@ Reply with JSON:
                                        // players from a data source (see "ranking"). A player in an age-group team or
                                        // competition (U17, U19, U20, U21, Youth League, academy) counts as young even
                                        // if the text gives no age
+ "leads_statistic": bool,              // true only if the main player RANKS 1ST in a statistic among a peer group
+                                       // (league, position, age group) according to a data source (CIES, Opta,
+                                       // WhoScored, Sofascore, FotMob, DataMB...). Then a player aged {lead_age} or
+                                       // under also counts as young for is_young_player_story
  "reject_reason": str|null,            // when is_young_player_story is false: short reason in English
  "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal"). If several young players
                                        // feature, pick the most prominent (decisive goal/save, transfer target, most
@@ -201,6 +208,9 @@ class StoryFacts:
         talents: Lista de talentos sub-23 de uma equipa ou seleção (posts de lista).
         talents_for_llm: Se os jogadores da lista podem seguir para o LLM; False quando a fonte o proíbe
             (Transfermarkt): o LLM recebe só o número de jogadores e escreve a frase e o remate sem os nomes.
+        age_limit: Idade máxima desta história, quando é diferente da geral: numa liderança de uma estatística
+            (1.º lugar) aceita-se um ano a mais (sub-24). None = a idade máxima geral.
+        leads: Estatísticas que o jogador lidera (rótulo, valor), já escolhidas pelo código (ver statleaders).
     """
 
     item: NewsItem
@@ -238,6 +248,8 @@ class StoryFacts:
     match_url: str | None = None
     talents: list[TalentEntry] = field(default_factory=list)
     talents_for_llm: bool = True
+    age_limit: int | None = None
+    leads: list[tuple[str, str]] = field(default_factory=list)
 
     @property
     def best_age(self) -> int | None:
@@ -248,7 +260,8 @@ class StoryFacts:
 class StoryAnalyst:
     """Usa o LLM para escolher as notícias relevantes e extrair os factos."""
 
-    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 1) -> None:
+    def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 1,
+                 lead_age: int | None = None) -> None:
         """Cria o analista.
 
         Args:
@@ -257,9 +270,11 @@ class StoryAnalyst:
             batch_size: Número de títulos por pedido de triagem.
             max_event_age_days: Dias máximos entre o acontecimento e hoje (1 = hoje ou ontem: o jogo da noite
                 anterior ainda conta).
+            lead_age: Idade máxima quando o jogador lidera uma estatística (por omissão, max_age).
         """
         self.llm = llm
         self.max_age = max_age
+        self.lead_age = max(lead_age or max_age, max_age)
         self.max_event_age = timedelta(days=max_event_age_days)
         self.batch_size = batch_size
 
@@ -273,7 +288,7 @@ class StoryAnalyst:
             As notícias que o LLM considerou sobre um jogador jovem.
         """
         selected: list[NewsItem] = []
-        system = PREFILTER_SYSTEM.format(max_age=self.max_age)
+        system = PREFILTER_SYSTEM.format(max_age=self.max_age, lead_age=self.lead_age)
         for start in range(0, len(items), self.batch_size):
             batch = items[start : start + self.batch_size]
             listing = "\n".join(
@@ -300,7 +315,8 @@ class StoryAnalyst:
             StoryFacts, ou None se não for uma história atual de futebol sobre um jogador jovem.
         """
         today = (now or datetime.now().astimezone()).date()
-        system = EXTRACT_SYSTEM.format(max_age=self.max_age, categories=list(CATEGORIES), today=today.isoformat())
+        system = EXTRACT_SYSTEM.format(max_age=self.max_age, lead_age=self.lead_age, categories=list(CATEGORIES),
+                                       today=today.isoformat())
         body = article_text or item.summary
         user = f"TITLE: {item.title}\nSOURCE: {item.source}\nPUBLISHED: {item.published or 'unknown'}\n\nTEXT:\n{body}"
         data = self.llm.json(system, user)
@@ -342,6 +358,7 @@ class StoryAnalyst:
             ranking_metric=_text(data.get("ranking_metric")) or None,
             event_date=self.event_date(data),
             image_url=image_url,
+            age_limit=self.lead_age if data.get("leads_statistic") is True and self.lead_age > self.max_age else None,
         )
 
     def rejection(self, data: dict, item: NewsItem, today: date) -> str | None:

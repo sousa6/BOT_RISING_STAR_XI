@@ -33,6 +33,7 @@ from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
+from .statleaders import StatLeaderSettings, StatLeaderSource
 from .talent_providers import FotmobTalentIndex, TransfermarktTalents
 from .talents import TalentListSource, TalentProvider, TalentSettings
 from .transfermarkt import TransfermarktClient
@@ -74,7 +75,8 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     snapshot = RatingSnapshot() if settings.match_stats.rating_print else None
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
-        analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days),
+        analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days,
+                             lead_age=settings.lead_max_age),
         fetcher=ArticleFetcher(session),
         verifier=AgeVerifier(player_lookup, settings.max_age),
         copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,
@@ -91,6 +93,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         match_source=match_source,
         match_min_score=settings.match_stats.min_score,
         talent_source=build_talent_source(settings, session, store, player_lookup),
+        stat_leader_source=build_stat_leader_source(settings, session, store),
     )
 
 
@@ -177,6 +180,21 @@ def build_talent_source(settings: Settings, session, store: SeenStore,
     else:
         provider = TransfermarktTalents(TransfermarktClient(session), store.meta, talent_settings)
     return TalentListSource(provider, store.meta, talent_settings, lookup)
+
+
+def build_stat_leader_source(settings: Settings, session, store: SeenStore) -> StatLeaderSource | None:
+    """Cria a fonte dos líderes de estatísticas das ligas (FotMob), se estiver ligada."""
+    cfg = settings.stat_leaders
+    if not cfg.enabled or not cfg.leagues:
+        return None
+    leader_settings = StatLeaderSettings(
+        leagues=cfg.leagues, max_age=settings.lead_max_age, excluded_stats=cfg.excluded_stats,
+        headline_stats=cfg.headline_stats, refresh_hours=cfg.refresh_hours, leagues_per_run=cfg.leagues_per_run,
+        squads_per_run=cfg.squads_per_run, age_cache_days=cfg.age_cache_days,
+        min_minutes_rate_stats=cfg.min_minutes_rate_stats, players_per_run=cfg.players_per_run,
+    )
+    client = FotmobClient(session, settings.match_stats.fotmob_interval_seconds)
+    return StatLeaderSource(client, store.meta, leader_settings)
 
 
 def main(argv: list[str] | None = None) -> int:

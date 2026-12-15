@@ -97,6 +97,32 @@ class TalentsConfig:
 
 
 @dataclass(frozen=True)
+class StatLeadersConfig:
+    """Líderes de estatísticas das ligas (secção stat_leaders do config.yaml); ver statleaders.StatLeaderSettings."""
+
+    enabled: bool = False
+    leagues: tuple[int, ...] = ()
+    excluded_stats: tuple[str, ...] = ()
+    headline_stats: tuple[str, ...] = ()
+    refresh_hours: int = 12
+    leagues_per_run: int = 3
+    squads_per_run: int = 6
+    age_cache_days: int = 7
+    min_minutes_rate_stats: int = 450
+    players_per_run: int = 10
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> StatLeadersConfig:
+        """Cria a configuração a partir do YAML (secção ausente = desligado)."""
+        raw = raw or {}
+        known = {k: raw[k] for k in ("enabled", "refresh_hours", "leagues_per_run", "squads_per_run",
+                                     "age_cache_days", "min_minutes_rate_stats", "players_per_run") if k in raw}
+        return cls(leagues=tuple(int(x) for x in raw.get("leagues") or []),
+                   excluded_stats=tuple(str(x) for x in raw.get("excluded_stats") or []),
+                   headline_stats=tuple(str(x) for x in raw.get("headline_stats") or []), **known)
+
+
+@dataclass(frozen=True)
 class SocialConfig:
     """Redes sociais como fontes (secção social do config.yaml).
 
@@ -139,6 +165,7 @@ class Settings:
     news_searches_per_run: int
     news_search_interval: float
     max_age: int
+    lead_max_age: int
     max_item_age_hours: int
     max_event_age_days: int
     min_score: int
@@ -149,6 +176,7 @@ class Settings:
     match_stats: MatchStatsConfig
     social: SocialConfig
     talents: TalentsConfig
+    stat_leaders: StatLeadersConfig
     copy_language: str
     max_copy_chars: int
     bold_style: str
@@ -224,6 +252,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         news_searches_per_run=int(gnews.get("max_searches_per_run", 10)),
         news_search_interval=float(gnews.get("seconds_between_searches", 2)),
         max_age=int(raw.get("max_age", 23)),
+        lead_max_age=max(int(raw.get("lead_max_age", raw.get("max_age", 23))), int(raw.get("max_age", 23))),
         max_item_age_hours=int(raw.get("max_item_age_hours", 12)),
         max_event_age_days=int(raw.get("max_event_age_days", 1)),
         min_score=int(raw.get("min_score", 6)),
@@ -235,6 +264,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         match_stats=MatchStatsConfig.from_dict(raw.get("match_stats")),
         social=SocialConfig.from_dict(raw.get("social")),
         talents=TalentsConfig.from_dict(raw.get("talents")),
+        stat_leaders=StatLeadersConfig.from_dict(raw.get("stat_leaders")),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),

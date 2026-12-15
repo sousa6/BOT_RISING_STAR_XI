@@ -260,13 +260,14 @@ class Copywriter:
     @staticmethod
     def context(story: StoryFacts) -> PostContext:
         """O que o código põe no tweet: bandeira, nome, idade, posição, adversário, citações, ranking, as linhas de
-        uma exibição e as de uma lista de talentos."""
+        uma exibição, as de uma lista de talentos e as estatísticas lideradas."""
         return PostContext(
             name=story.full_name or story.player_name, age=story.best_age, position=story.position,
             flag=flag_emoji(story.nationality_code), opponent=story.opponent, quotes=tuple(story.quotes),
             ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code), e.value) for e in story.ranking),
             bullets=tuple(story.bullets), exceptional=story.exceptional,
             talents=tuple(TalentRow(t.name, t.age, t.position, flag_emoji(t.nationality_code)) for t in story.talents),
+            leads=tuple(story.leads), competition=story.competition,
         )
 
     @staticmethod
@@ -305,4 +306,5 @@ class Copywriter:
             "talents": [f"{t.name} ({t.age}, {t.position or '?'}, {t.club or '?'})" for t in story.talents]
             if story.talents_for_llm else [],
             "talent_count": len(story.talents) or None,
+            "leads": [f"{label}: {value}" for label, value in story.leads],
         }
