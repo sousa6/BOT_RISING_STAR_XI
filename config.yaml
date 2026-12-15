@@ -43,11 +43,11 @@ match_stats:
   provider: fotmob
   check_after_minutes: 115       # verifica o jogo ~115 min depois do início
   max_attempts: 6                # verificações por jogo antes de desistir (prolongamentos, atrasos)
-  min_minutes: 30                # minutos mínimos jogados
+  min_minutes: 30                # minutos mínimos jogados (não se aplica com nota >= always_post_rating)
   min_rating: 7.5                # nota FotMob mínima sem golo/assistência nem MOTM
   exceptional_rating: 9.0        # a partir daqui o post pode ter frase de abertura ("Probably the MASTERCLASS…")
   min_score: 7                   # relevância mínima (1-10) para notificar (ver performances.StandoutRules.score)
-  always_post_rating: 8.0        # nota FotMob a partir da qual a exibição sai sempre, seja qual for a relevância
+  always_post_rating: 8.0        # nota FotMob a partir da qual a exibição sai sempre (relevância e minutos à parte)
   max_notifications_per_run: 25  # exibições por execução, à parte do limite geral (saem antes de tudo o resto)
   max_matches_per_run: 40        # páginas de jogos lidas por execução: cobre uma jornada inteira a acabar à mesma hora
   fotmob_interval_seconds: 2     # intervalo entre pedidos ao FotMob

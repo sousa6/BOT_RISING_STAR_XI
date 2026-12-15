@@ -143,7 +143,8 @@ def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSo
         return FotmobMatchSource(
             FotmobClient(session, cfg.fotmob_interval_seconds), store.meta,
             [TrackedLeague(league_id, name) for league_id, name in cfg.fotmob_leagues],
-            StandoutRules(settings.max_age, cfg.min_minutes, cfg.min_rating, cfg.exceptional_rating),
+            StandoutRules(settings.max_age, cfg.min_minutes, cfg.min_rating, cfg.exceptional_rating,
+                          cfg.always_post_rating),
             check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
             max_matches_per_run=cfg.max_matches_per_run,
         )

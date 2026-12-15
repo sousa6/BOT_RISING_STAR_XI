@@ -45,18 +45,27 @@ class StandoutRules:
         min_minutes: Minutos mínimos jogados.
         min_rating: Nota FotMob mínima sem golo/assistência nem MOTM.
         exceptional_rating: Nota a partir da qual a exibição é excecional (frase de abertura no post).
+        always_rating: Nota a partir da qual a exibição conta mesmo com menos de min_minutes (suplentes); None =
+            os minutos mínimos valem para todos.
     """
 
     max_age: int = 23
     min_minutes: int = 30
     min_rating: float = 7.5
     exceptional_rating: float = 9.0
+    always_rating: float | None = None
 
     def is_standout(self, player: PlayerPerformance) -> bool:
-        """Sub-23 com minutos e nota alta, golo/assistência ou MOTM."""
-        if player.age is None or player.age > self.max_age or player.minutes < self.min_minutes:
+        """Sub-23 com nota >= always_rating (com quaisquer minutos), ou com minutos e nota alta, golo/assistência
+        ou MOTM."""
+        if player.age is None or player.age > self.max_age or player.minutes <= 0:
             return False
-        return (player.rating or 0) >= self.min_rating or player.goals + player.assists > 0 or player.potm
+        rating = player.rating or 0
+        if self.always_rating is not None and rating >= self.always_rating:
+            return True
+        if player.minutes < self.min_minutes:
+            return False
+        return rating >= self.min_rating or player.goals + player.assists > 0 or player.potm
 
     def score(self, player: PlayerPerformance) -> int:
         """Relevância 1-10 a partir de critérios objetivos.

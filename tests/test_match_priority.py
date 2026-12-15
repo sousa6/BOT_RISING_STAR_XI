@@ -106,3 +106,20 @@ def test_transfer_news_does_not_block_the_same_players_performance(tmp_path):
     assert p2.run(NOW) == 1                            # outro tipo de história no mesmo dia: segue
     p3, rec3 = _pipeline(tmp_path, matches=[performance("João Silva", 8.3, 8, 9)])
     assert p3.run(NOW) == 0                            # a mesma exibição, com o nome escrito de outra forma
+
+
+def _played(minutes: int, rating: float, age: int = 20, goals: int = 0):
+    """Exibição de um jogador num jogo do FotMob."""
+    from u23scout.fotmob import PlayerPerformance
+    return PlayerPerformance(1, "Sub", "Team", "Rival", minutes, rating, age, "ESP", "Spain", "ST", "FWD", "9",
+                             goals, 0)
+
+
+def test_substitute_with_rating_8_counts_even_with_few_minutes():
+    from u23scout.performances import StandoutRules
+    rules = StandoutRules(max_age=23, min_minutes=30, min_rating=7.5, always_rating=8.0)
+    assert rules.is_standout(_played(12, 8.0))            # suplente com nota 8.0: sai
+    assert not rules.is_standout(_played(12, 7.9, goals=1))  # abaixo de 8.0 continua a precisar de 30 minutos
+    assert rules.is_standout(_played(45, 7.6))
+    assert not rules.is_standout(_played(12, 8.4, age=24))   # idade continua a contar
+    assert not rules.is_standout(_played(0, 8.0))            # não jogou

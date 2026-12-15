@@ -98,8 +98,8 @@ novo para o mais velho, com idade, posição e bandeira.
 
 - O jogo é verificado ~115 minutos depois do início e, se ainda não acabou, em cada execução seguinte: a exibição sai
   na primeira execução depois do apito final (até 40 jogos por execução).
-- **Nota FotMob 8.0 ou mais** (`always_post_rating`): sai sempre (com 30+ minutos jogados). Abaixo disso, só com
-  relevância 7+ (golo, assistência, MOTM, idade…).
+- **Nota FotMob 8.0 ou mais** (`always_post_rating`): sai sempre, também para suplentes com menos de 30 minutos.
+  Abaixo disso, só com 30+ minutos e relevância 7+ (golo, assistência, MOTM, idade…).
 - As exibições têm limite próprio (`match_stats.max_notifications_per_run: 25`) e saem antes de tudo o resto; as
   notícias vêm a seguir e os líderes de estatísticas e as listas de talentos, que podem esperar, no fim.
 - Repetições: uma história por jogador, dia e tipo (exibição/recorde, estatísticas, outras notícias). Uma notícia de
