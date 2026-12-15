@@ -378,6 +378,7 @@
   "06e15860ee3823c5": "2026-12-14T17:01:03.242058+00:00",
   "06e89ec82a20b86e": "2026-12-13T23:20:35.759038+00:00",
   "06f280103c9df115": "2026-12-11T04:10:34.287614+00:00",
+  "06f892c388a811c5": "2026-12-15T23:50:39.024172+00:00",
   "06fa7226bd5ddf7b": "2026-12-13T02:00:56.876750+00:00",
   "06ff81585bf8e9d9": "2026-12-13T16:50:32.137551+00:00",
   "07034d87881f9397": "2026-12-10T20:20:35.422451+00:00",
@@ -2549,12 +2550,14 @@
   "2e3003c194ec021f": "2026-12-14T14:50:45.179132+00:00",
   "2e32382513c6f724": "2026-12-13T18:40:38.280038+00:00",
   "2e493dc5372d92ba": "2026-12-09T17:23:50.724834+00:00",
+  "2e4d159b6210c59b": "2026-12-15T23:50:39.024172+00:00",
   "2e4f3724e78d7668": "2026-12-10T17:40:36.064435+00:00",
   "2e513856ad72b5dc": "2026-12-11T17:01:03.538139+00:00",
   "2e5543dad2303c1d": "2026-12-15T15:40:27.934771+00:00",
   "2e5c9c1bac25f25f": "2026-12-12T12:50:35.981165+00:00",
   "2e5d34ea3ef01094": "2026-12-10T17:30:55.716870+00:00",
   "2e5d535e6a14d540": "2026-12-10T19:10:34.880926+00:00",
+  "2e67775f72641317": "2026-12-15T23:50:39.024172+00:00",
   "2e6b766dab18a887": "2026-12-12T17:10:35.270058+00:00",
   "2e6ff91f1f2009e0": "2026-12-14T18:01:01.516278+00:00",
   "2e81bb12065a23d1": "2026-12-11T19:50:33.320397+00:00",
@@ -6320,6 +6323,7 @@
   "71d221742be52bc4": "2026-12-15T15:00:45.416348+00:00",
   "71d45f7282acbfe9": "2026-12-12T10:10:35.571681+00:00",
   "71dbda3483b1ee6c": "2026-12-15T20:10:30.423873+00:00",
+  "71faf754aeed3b58": "2026-12-15T23:50:39.024172+00:00",
   "7206c164e2649550": "2026-12-14T15:30:54.108847+00:00",
   "7208cdea34bc90eb": "2026-12-14T06:30:46.259716+00:00",
   "7216d1def00efff2": "2026-12-10T18:20:34.952854+00:00",
@@ -7170,6 +7174,7 @@
   "81a2627d8bc5b03b": "2026-12-14T20:40:35.030101+00:00",
   "81a276e18556b02d": "2026-12-12T00:50:38.644779+00:00",
   "81b06883f2662220": "2026-12-11T20:10:37.505199+00:00",
+  "81b31933d29afae7": "2026-12-15T23:50:39.024172+00:00",
   "81c0dd7bf64b5097": "2026-12-15T16:00:53.105829+00:00",
   "81c3435aeeb5a99a": "2026-12-14T18:20:36.502697+00:00",
   "81c43666d27ffafe": "2026-12-15T19:20:28.108913+00:00",
@@ -9341,6 +9346,7 @@
   "a69ad0be2c81cc3f": "2026-12-13T20:20:36.405252+00:00",
   "a6a4b146ff787c5e": "2026-12-11T10:30:50.420875+00:00",
   "a6a797fddfa6a9a4": "2026-12-15T16:20:32.556878+00:00",
+  "a6aa92f4926375a8": "2026-12-15T23:50:39.024172+00:00",
   "a6b3bb98bdb75925": "2026-12-15T18:50:31.858172+00:00",
   "a6bb569cdfdc3abd": "2026-12-10T20:40:37.572070+00:00",
   "a6c484a16f5af569": "2026-12-13T15:50:43.934129+00:00",
@@ -9357,6 +9363,7 @@
   "a6f99e386a832fb7": "2026-12-15T14:50:34.483564+00:00",
   "a6fbea3bafba05fa": "2026-12-10T17:30:55.716870+00:00",
   "a6fc87a35f161874": "2026-12-14T22:30:55.792641+00:00",
+  "a6fe30254b93dbb4": "2026-12-15T23:50:39.024172+00:00",
   "a6fea31bb7cc69c1": "2026-12-11T19:01:09.668589+00:00",
   "a70aafc621d7f204": "2026-12-11T03:30:54.008843+00:00",
   "a70e217495a92fec": "2026-12-15T18:10:34.718108+00:00",
@@ -11435,6 +11442,7 @@
   "cc04824161b559ba": "2026-12-11T16:20:33.557975+00:00",
   "cc0518fce5170fa6": "2026-12-14T01:20:45.883902+00:00",
   "cc0d9f08c3873d58": "2026-12-15T23:40:29.046750+00:00",
+  "cc0e4634c95f46e5": "2026-12-15T23:50:39.024172+00:00",
   "cc107fd6320ee1e3": "2026-12-13T13:20:45.308921+00:00",
   "cc11ddc6d8c9b2a6": "2026-12-11T07:30:48.835112+00:00",
   "cc12dcc183029ab0": "2026-12-11T10:50:32.843297+00:00",
@@ -11523,6 +11531,7 @@
   "cd5cb183686b8fed": "2026-12-12T00:40:32.470863+00:00",
   "cd60dd90cdf66276": "2026-12-11T20:20:39.648442+00:00",
   "cd65e128d7b1db20": "2026-12-12T10:50:34.529767+00:00",
+  "cd67a4cd6edc1971": "2026-12-15T23:50:39.024172+00:00",
   "cd68dfca98afb642": "2026-12-11T10:30:50.420875+00:00",
   "cd697aa0d304b681": "2026-12-15T04:30:52.161860+00:00",
   "cd6b30f64cfa94fa": "2026-12-12T03:40:39.225724+00:00",
@@ -12390,6 +12399,7 @@
   "dcb02d0cbd8aeb6a": "2026-12-14T12:40:36.572846+00:00",
   "dcb1ca374975787b": "2026-12-15T00:40:41.341792+00:00",
   "dcb6b206adb0eb84": "2026-12-10T21:20:47.082442+00:00",
+  "dcb812dea3e18d6a": "2026-12-15T23:50:39.024172+00:00",
   "dcb9ab23812f6465": "2026-12-14T21:40:39.966370+00:00",
   "dcc2dc96b35999d1": "2026-12-11T09:30:46.609846+00:00",
   "dcc7a24e0f15f902": "2026-12-12T11:40:35.159807+00:00",
@@ -14856,7 +14866,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -48196,6 +48206,16 @@
      "team_id": 8455,
      "value": 4453002
     },
+    "1050856": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Naci \u00dcn\u00fcvar",
+     "pos": "LW",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 1186451
+    },
     "1052689": {
      "age": 23,
      "cc": "ENG",
@@ -48286,6 +48306,16 @@
      "team_id": 6514,
      "value": 1763579
     },
+    "1087574": {
+     "age": 23,
+     "cc": "FIN",
+     "country": "Finland",
+     "name": "Casper Terho",
+     "pos": "RW",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 1182538
+    },
     "1089687": {
      "age": 23,
      "cc": "ENG",
@@ -48335,6 +48365,16 @@
      "team": "Real Sociedad",
      "team_id": 8560,
      "value": 23877729
+    },
+    "1098086": {
+     "age": 22,
+     "cc": "ISL",
+     "country": "Iceland",
+     "name": "Kristian Hlynsson",
+     "pos": "AM",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 4705523
     },
     "1098752": {
      "age": 23,
@@ -49226,6 +49266,16 @@
      "team_id": 8592,
      "value": 11947668
     },
+    "1188299": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Pascal Kuiper",
+     "pos": "GK",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 324171
+    },
     "1188588": {
      "age": 23,
      "cc": "USA",
@@ -49625,6 +49675,16 @@
      "team": "Getafe",
      "team_id": 8305,
      "value": 9698739
+    },
+    "1206283": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Joel Ideho",
+     "pos": "LW",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 608636
     },
     "1206287": {
      "age": 23,
@@ -50375,6 +50435,16 @@
      "team": "Real Salt Lake",
      "team_id": 6606,
      "value": 6246868
+    },
+    "1252642": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Isaac Babadi",
+     "pos": "LW",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 1661041
     },
     "1252908": {
      "age": 21,
@@ -51135,6 +51205,16 @@
      "team": "Middlesbrough",
      "team_id": 8549,
      "value": 9076163
+    },
+    "1291881": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Milan Zonneveld",
+     "pos": "ST",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 1086916
     },
     "1292100": {
      "age": 22,
@@ -52106,6 +52186,16 @@
      "team_id": 10084,
      "value": 3169251
     },
+    "1338016": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Valent\u00edn G\u00f3mez",
+     "pos": "CB",
+     "team": "Real Betis",
+     "team_id": 8603,
+     "value": 15463037
+    },
     "1338045": {
      "age": 22,
      "cc": "ARG",
@@ -52575,6 +52665,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 2179993
+    },
+    "1353293": {
+     "age": 23,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Sondre \u00d8rjas\u00e6ter",
+     "pos": "LW",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 18108401
     },
     "1354085": {
      "age": 22,
@@ -53276,6 +53376,16 @@
      "team_id": 10086,
      "value": 1352302
     },
+    "1382346": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Daouda Weidmann",
+     "pos": "DM",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 6395865
+    },
     "1382375": {
      "age": 20,
      "cc": "MNE",
@@ -53635,6 +53745,16 @@
      "team": "Atl\u00e9tico-MG",
      "team_id": 10272,
      "value": 6259520
+    },
+    "1391319": {
+     "age": 23,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Aske Adelgaard",
+     "pos": "LB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 1665809
     },
     "1392779": {
      "age": 23,
@@ -54105,6 +54225,16 @@
      "team": "Barracas Central",
      "team_id": 213534,
      "value": 772815
+    },
+    "1408459": {
+     "age": 23,
+     "cc": "ISR",
+     "country": "Israel",
+     "name": "Stav Lemkin",
+     "pos": "CB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 6350063
     },
     "1408628": {
      "age": 20,
@@ -55036,6 +55166,16 @@
      "team_id": 213596,
      "value": 1127869
     },
+    "1436133": {
+     "age": 23,
+     "cc": "URU",
+     "country": "Uruguay",
+     "name": "Facundo Bernal",
+     "pos": "DM",
+     "team": "Real Betis",
+     "team_id": 8603,
+     "value": 12637930
+    },
     "1436176": {
      "age": 23,
      "cc": "URU",
@@ -55326,6 +55466,16 @@
      "team_id": 8314,
      "value": 2134169
     },
+    "1442493": {
+     "age": 21,
+     "cc": "POL",
+     "country": "Poland",
+     "name": "Micha\u0142 Rosiak",
+     "pos": "RB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 0
+    },
     "1442709": {
      "age": 23,
      "cc": "ARG",
@@ -55375,6 +55525,16 @@
      "team": "ADO Den Haag",
      "team_id": 10217,
      "value": 1650350
+    },
+    "1445408": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Gijs Besselink",
+     "pos": "CM",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 861693
     },
     "1445416": {
      "age": 20,
@@ -55606,6 +55766,16 @@
      "team_id": 8178,
      "value": 60812233
     },
+    "1457688": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Juli\u00ebn Mesbahi",
+     "pos": "RB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 430135
+    },
     "1457715": {
      "age": 22,
      "cc": "ARG",
@@ -55745,6 +55915,16 @@
      "team": "Willem II",
      "team_id": 8525,
      "value": 533328
+    },
+    "1460786": {
+     "age": 20,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Filip Thorvaldsen",
+     "pos": "ST",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 6584967
     },
     "1460862": {
      "age": 22,
@@ -56546,6 +56726,16 @@
      "team_id": 10101,
      "value": 0
     },
+    "1506448": {
+     "age": 22,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Alwande Roalds\u00f8y",
+     "pos": "CM",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 855845
+    },
     "1507697": {
      "age": 22,
      "cc": "GEO",
@@ -57306,6 +57496,16 @@
      "team_id": 10228,
      "value": 4439176
     },
+    "1526656": {
+     "age": 20,
+     "cc": "POL",
+     "country": "Poland",
+     "name": "Krzysztof Kurowski",
+     "pos": "LB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 939013
+    },
     "1526689": {
      "age": 21,
      "cc": "ESP",
@@ -57676,6 +57876,16 @@
      "team_id": 10094,
      "value": 0
     },
+    "1552456": {
+     "age": 20,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Jordy Bawuah",
+     "pos": "DM",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 1761827
+    },
     "1552554": {
      "age": 23,
      "cc": "ITA",
@@ -57866,6 +58076,16 @@
      "team_id": 8149,
      "value": 766967
     },
+    "1556871": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Max de Ligt",
+     "pos": "CB",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 400485
+    },
     "1557051": {
      "age": 23,
      "cc": "ESP",
@@ -57995,6 +58215,16 @@
      "team": "Manchester City",
      "team_id": 8456,
      "value": 125999937
+    },
+    "1562023": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Nick Verschuren",
+     "pos": "CB",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 1587147
     },
     "1562171": {
      "age": 22,
@@ -58225,6 +58455,16 @@
      "team": "Freiburg",
      "team_id": 8358,
      "value": 6370840
+    },
+    "1580522": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "\u00c1ngel Ortiz",
+     "pos": "RB",
+     "team": "Real Betis",
+     "team_id": 8603,
+     "value": 7663681
     },
     "1580546": {
      "age": 20,
@@ -58586,6 +58826,16 @@
      "team_id": 6413,
      "value": 0
     },
+    "1603786": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Cedric Hatenboer",
+     "pos": "DM",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 2219073
+    },
     "1603990": {
      "age": 21,
      "cc": "FRA",
@@ -58635,6 +58885,16 @@
      "team": "Venezia",
      "team_id": 7881,
      "value": 9317374
+    },
+    "1605894": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Giannino Vianello",
+     "pos": "LB",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 1084697
     },
     "1605930": {
      "age": 23,
@@ -58735,6 +58995,16 @@
      "team": "Barracas Central",
      "team_id": 213534,
      "value": 1813639
+    },
+    "1607488": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Lucas Vennegoor of Hesselink",
+     "pos": "ST",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 768563
     },
     "1607565": {
      "age": 23,
@@ -60426,6 +60696,16 @@
      "team_id": 10189,
      "value": 4686062
     },
+    "1659858": {
+     "age": 19,
+     "cc": "MNE",
+     "country": "Montenegro",
+     "name": "Andrej Kosti\u0107",
+     "pos": "ST",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 8313425
+    },
     "1660382": {
      "age": 21,
      "cc": "ARG",
@@ -60935,6 +61215,16 @@
      "team": "Willem II",
      "team_id": 8525,
      "value": 699963
+    },
+    "1668089": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Marvin Young",
+     "pos": "CB",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 7688421
     },
     "1668203": {
      "age": 23,
@@ -62186,6 +62476,16 @@
      "team_id": 1701119,
      "value": 1111694
     },
+    "1709029": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Ruud Nijstad",
+     "pos": "CB",
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 16251290
+    },
     "1709096": {
      "age": 22,
      "cc": "ARG",
@@ -63214,6 +63514,16 @@
      "pos": "LB",
      "team": "Botafogo",
      "team_id": 8517,
+     "value": 0
+    },
+    "1741493": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Yannick Gerritsen",
+     "pos": null,
+     "team": "FC Twente",
+     "team_id": 8611,
      "value": 0
     },
     "1741574": {
@@ -64656,6 +64966,16 @@
      "team_id": 10228,
      "value": 0
     },
+    "1797591": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Robin van Cruijsen",
+     "pos": "AM",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 2500000
+    },
     "1797614": {
      "age": 20,
      "cc": "FRA",
@@ -64896,6 +65216,16 @@
      "team_id": 7881,
      "value": 1275856
     },
+    "1804213": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Lushendry Martes",
+     "pos": "RB",
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 9074505
+    },
     "1804416": {
      "age": 19,
      "cc": "SVN",
@@ -65114,6 +65444,16 @@
      "pos": null,
      "team": "PEC Zwolle",
      "team_id": 6413,
+     "value": 0
+    },
+    "1815956": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Benjamin Nagel",
+     "pos": null,
+     "team": "FC Twente",
+     "team_id": 8611,
      "value": 0
     },
     "1815988": {
@@ -65846,6 +66186,16 @@
      "team_id": 10084,
      "value": 566664
     },
+    "1844071": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Rik Suur",
+     "pos": null,
+     "team": "Sparta Rotterdam",
+     "team_id": 8614,
+     "value": 0
+    },
     "1844134": {
      "age": 20,
      "cc": "FRA",
@@ -66015,6 +66365,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 577775
+    },
+    "1853308": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Bjorn Titulaer",
+     "pos": null,
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 0
     },
     "1858582": {
      "age": 18,
@@ -66614,6 +66974,16 @@
      "pos": null,
      "team": "Belgrano",
      "team_id": 10092,
+     "value": 0
+    },
+    "1900482": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Nigel Groenewald",
+     "pos": null,
+     "team": "FC Twente",
+     "team_id": 8611,
      "value": 0
     },
     "1900962": {
@@ -70006,6 +70376,16 @@
      "team_id": 8543,
      "value": 0
     },
+    "2168463": {
+     "age": 19,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jip Meilink",
+     "pos": null,
+     "team": "FC Twente",
+     "team_id": 8611,
+     "value": 0
+    },
     "2168492": {
      "age": 18,
      "cc": "ARG",
@@ -71597,17 +71977,17 @@
     "8603": {
      "league": 87,
      "name": "Real Betis",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8611": {
      "league": 57,
      "name": "FC Twente",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8614": {
      "league": 57,
      "name": "Sparta Rotterdam",
-     "refreshed": ""
+     "refreshed": "2026-12-15"
     },
     "8633": {
      "league": 87,
