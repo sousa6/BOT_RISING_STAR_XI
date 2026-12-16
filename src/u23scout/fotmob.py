@@ -1,10 +1,13 @@
 """Dados do FotMob lidos das páginas públicas (o JSON que a própria página traz em __NEXT_DATA__).
 
-Três páginas chegam para tudo:
+Páginas usadas:
 - calendário de uma liga (/leagues/<id>/fixtures/x): jogos, hora, estado e endereço de cada jogo;
 - jogo (/matches/...): nota FotMob, estatísticas de todos os jogadores, idade, seleção, posição, eventos e o
   melhor em campo;
-- plantel de uma equipa (/teams/<id>/squad/x): idade, posição, seleção e valor de mercado de cada jogador.
+- plantel de uma equipa (/teams/<id>/squad/x): idade, posição, seleção e valor de mercado de cada jogador;
+- jogador (/players/<id>/x): os jogos recentes, do mais novo para o mais antigo.
+
+A pesquisa de jogadores pelo nome usa o serviço de sugestões do FotMob (SEARCH_URL), que devolve JSON simples.
 
 As estatísticas são as mesmas que a conta usa nos posts ("Touches in opposition box", "Ground duels won"…) e a
 nota é a que aparece no print do FotMob.
@@ -27,6 +30,7 @@ from .http import DEFAULT_TIMEOUT, Throttle
 log = logging.getLogger(__name__)
 
 BASE_URL = "https://www.fotmob.com"
+SEARCH_URL = "https://apigw.fotmob.com/searchapi/suggest"
 _NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 GOALKEEPER, DEFENDER, MIDFIELDER, FORWARD = "GK", "DEF", "MID", "FWD"
@@ -217,6 +221,25 @@ class SquadPlayer:
     market_value: int | None = None
 
 
+@dataclass(frozen=True)
+class PlayerRef:
+    """Um jogador encontrado na pesquisa do FotMob."""
+
+    player_id: int
+    name: str
+    team: str
+
+
+@dataclass(frozen=True)
+class RecentMatch:
+    """Um jogo recente em que o jogador entrou em campo."""
+
+    page_url: str
+    kickoff: datetime
+    home: str
+    away: str
+
+
 def absolute(page_url: str) -> str:
     """Endereço completo de uma página do FotMob, sem o fragmento (#id)."""
     path = page_url.split("#", 1)[0]
@@ -402,6 +425,33 @@ def parse_league_teams(props: dict) -> list[tuple[int, str]]:
     return list(teams.items())
 
 
+def parse_player_search(data: dict) -> list[PlayerRef]:
+    """Jogadores das sugestões da pesquisa, pela ordem do FotMob (sem treinadores nem repetições)."""
+    found: dict[int, PlayerRef] = {}
+    for block in data.get("squadMemberSuggest") or []:
+        for option in block.get("options") or []:
+            payload = option.get("payload") or {}
+            player_id = _int_or_none(payload.get("id"))
+            if player_id is None or payload.get("isCoach"):
+                continue
+            name = str(option.get("text") or "").rsplit("|", 1)[0]
+            found.setdefault(player_id, PlayerRef(player_id, name, str(payload.get("teamName") or "")))
+    return list(found.values())
+
+
+def parse_recent_matches(props: dict) -> list[RecentMatch]:
+    """Jogos recentes em que o jogador jogou (pageProps da página /players/<id>), do mais novo para o mais antigo."""
+    matches = []
+    for entry in (props.get("data") or {}).get("recentMatches") or []:
+        kickoff = _parse_time((entry.get("matchDate") or {}).get("utcTime"))
+        if not kickoff or not entry.get("matchPageUrl") or not (_number(entry.get("minutesPlayed")) or 0) > 0:
+            continue
+        teams = [str(entry.get("teamName") or ""), str(entry.get("opponentTeamName") or "")]
+        home, away = teams if entry.get("isHomeTeam") else reversed(teams)
+        matches.append(RecentMatch(str(entry["matchPageUrl"]), kickoff, home, away))
+    return sorted(matches, key=lambda m: m.kickoff, reverse=True)
+
+
 class FotmobClient:
     """Lê páginas do FotMob com intervalo mínimo entre pedidos."""
 
@@ -424,13 +474,33 @@ class FotmobClient:
         Raises:
             FotmobError: se a página falhar ou não trouxer os dados.
         """
+        return page_props(self._get(absolute(path)).text)
+
+    def _get(self, url: str, params: dict | None = None) -> requests.Response:
+        """GET com o intervalo mínimo entre pedidos; qualquer falha de rede ou HTTP passa a FotmobError."""
         self.throttle.wait()
         try:
-            response = self.session.get(absolute(path), timeout=DEFAULT_TIMEOUT * 2)
+            response = self.session.get(url, timeout=DEFAULT_TIMEOUT * 2, **({"params": params} if params else {}))
             response.raise_for_status()
         except requests.RequestException as exc:
-            raise FotmobError(f"{path}: {exc}") from exc
-        return page_props(response.text)
+            raise FotmobError(f"{url}: {exc}") from exc
+        return response
+
+    def search_players(self, name: str) -> list[PlayerRef]:
+        """Jogadores com um nome parecido, do mais para o menos provável.
+
+        Raises:
+            FotmobError: se a pesquisa falhar ou não devolver JSON.
+        """
+        response = self._get(SEARCH_URL, {"term": name, "lang": "en"})
+        try:
+            return parse_player_search(response.json())
+        except (ValueError, AttributeError) as exc:
+            raise FotmobError(f"pesquisa inválida: {exc}") from exc
+
+    def recent_matches(self, player_id: int) -> list[RecentMatch]:
+        """Jogos recentes em que o jogador entrou em campo, do mais novo para o mais antigo."""
+        return parse_recent_matches(self.props(f"/players/{player_id}/x"))
 
     def league_fixtures(self, league_id: int) -> list[FixtureRef]:
         """Calendário completo da época atual de uma liga."""

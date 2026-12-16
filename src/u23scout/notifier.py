@@ -44,6 +44,10 @@ class Notifier(ABC):
     def send(self, notification: Notification) -> bool:
         """Envia a notificação; devolve True se correu bem."""
 
+    def send_text(self, text: str) -> bool:
+        """Envia uma mensagem de texto simples (respostas a comandos); devolve True se correu bem."""
+        raise NotImplementedError
+
 
 class ConsoleNotifier(Notifier):
     """Escreve as notificações na consola e guarda as imagens numa pasta (modo --dry-run)."""
@@ -55,6 +59,11 @@ class ConsoleNotifier(Notifier):
             preview_dir: Pasta onde guardar as imagens; None para não guardar.
         """
         self.preview_dir = preview_dir
+
+    def send_text(self, text: str) -> bool:
+        """Imprime a mensagem."""
+        print(text)
+        return True
 
     def send(self, notification: Notification) -> bool:
         """Imprime a notificação e grava as imagens."""

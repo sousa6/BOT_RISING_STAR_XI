@@ -1,0 +1,37 @@
+name: Comando /performance
+
+on:
+  workflow_dispatch:          # chamado pelo Cloudflare Worker (deploy/telegram-worker) ou à mão
+    inputs:
+      query:
+        description: Nome do jogador ou id do FotMob
+        required: true
+
+permissions:
+  contents: read              # não grava o estado: pode correr ao mesmo tempo que o U23 Scout
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run command
+        env:
+          PYTHONPATH: src
+          QUERY: ${{ inputs.query }}   # por variável, nunca dentro do comando: o texto vem do chat
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_REASONING_EFFORT: ${{ vars.LLM_REASONING_EFFORT }}
+        run: python -m u23scout.main --performance="$QUERY"

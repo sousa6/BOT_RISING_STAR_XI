@@ -1,0 +1,12 @@
+name = "u23-scout-telegram"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+GITHUB_REPO = "sousa6/BOT_RISING_STAR_XI"
+GITHUB_WORKFLOW = "performance.yml"
+GITHUB_REF = "main"
