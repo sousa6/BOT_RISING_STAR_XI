@@ -2980,6 +2980,7 @@
   "358bcd2b69ccce0b": "2026-12-15T13:50:28.137093+00:00",
   "3590945fb10582dd": "2026-12-12T19:50:32.320273+00:00",
   "3590ea1444e809bb": "2026-12-15T14:50:34.483564+00:00",
+  "359152128af88aab": "2026-12-16T03:20:28.847559+00:00",
   "359a43bd6af0d23c": "2026-12-13T10:20:30.397769+00:00",
   "359aa2d58ef57355": "2026-12-14T20:40:35.030101+00:00",
   "359b42242892ccfb": "2026-12-10T15:40:35.467707+00:00",
@@ -3445,6 +3446,7 @@
   "3e53e03d938322ee": "2026-12-11T09:00:59.790297+00:00",
   "3e55452955ea02d3": "2026-12-13T14:30:44.577157+00:00",
   "3e5e918dda7155da": "2026-12-13T19:30:49.086058+00:00",
+  "3e63a3fb17e5df7a": "2026-12-16T03:20:28.847559+00:00",
   "3e679195c874cc30": "2026-12-15T14:40:30.294205+00:00",
   "3e715c0fa7e612d5": "2026-12-14T11:30:48.015107+00:00",
   "3e7a620457611c81": "2026-12-15T18:00:41.361987+00:00",
@@ -8243,6 +8245,7 @@
   "9109a9b7077a8190": "2026-12-13T14:40:32.642408+00:00",
   "910bca9783091a37": "2026-12-14T13:30:58.524621+00:00",
   "91224b1b80702a55": "2026-12-13T10:50:40.643684+00:00",
+  "912254fe6f2a53d9": "2026-12-16T03:20:28.847559+00:00",
   "912c4ddda5800b56": "2026-12-12T23:00:59.865096+00:00",
   "912c93867ae2ea51": "2026-12-11T19:10:33.910743+00:00",
   "91328e7aa1c6c618": "2026-12-15T18:40:34.630888+00:00",
@@ -13932,6 +13935,7 @@
   "f2df58d1c1498984": "2026-12-13T19:30:49.086058+00:00",
   "f2dff7195a1e366c": "2026-12-10T15:40:35.467707+00:00",
   "f2e01c0a0d711d29": "2026-12-09T17:23:50.724834+00:00",
+  "f2e1436eda9556bf": "2026-12-16T03:20:28.847559+00:00",
   "f2e316bfef9dd3c2": "2026-12-14T09:30:52.186534+00:00",
   "f2e40daa78eda8ba": "2026-12-15T14:40:30.294205+00:00",
   "f2e573e7f97d54a5": "2026-12-12T01:30:46.399832+00:00",
@@ -15316,7 +15320,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -49799,6 +49803,16 @@
      "team_id": 8191,
      "value": 16266490
     },
+    "1113790": {
+     "age": 23,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Oscar Bobb",
+     "pos": "RW",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 36322584
+    },
     "1113804": {
      "age": 23,
      "cc": "ENG",
@@ -50439,6 +50453,16 @@
      "team_id": 9769,
      "value": 1912076
     },
+    "1175969": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Hugo Novoa",
+     "pos": "RB",
+     "team": "Deportivo Alav\u00e9s",
+     "team_id": 9866,
+     "value": 961365
+    },
     "1176780": {
      "age": 22,
      "cc": "GER",
@@ -50638,6 +50662,16 @@
      "team": "Genoa",
      "team_id": 10233,
      "value": 6527036
+    },
+    "1184663": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Miguel Rodr\u00edguez",
+     "pos": "ST",
+     "team": "Deportivo Alav\u00e9s",
+     "team_id": 9866,
+     "value": 5875039
     },
     "1184694": {
      "age": 23,
@@ -51038,6 +51072,16 @@
      "team": "KV Mechelen",
      "team_id": 8203,
      "value": 1463159
+    },
+    "1199272": {
+     "age": 23,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Rasmus H\u00f8jlund",
+     "pos": "ST",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 57299412
     },
     "1199360": {
      "age": 23,
@@ -53009,6 +53053,16 @@
      "team_id": 8232,
      "value": 661100
     },
+    "1281452": {
+     "age": 23,
+     "cc": "NIR",
+     "country": "Northern Ireland",
+     "name": "Shea Charles",
+     "pos": "DM",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 27679301
+    },
     "1282000": {
      "age": 23,
      "cc": "FRA",
@@ -54059,6 +54113,16 @@
      "team_id": 9864,
      "value": 2261453
     },
+    "1318400": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kevin",
+     "pos": "LW",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 27772836
+    },
     "1318686": {
      "age": 23,
      "cc": "AUS",
@@ -54128,6 +54192,16 @@
      "team": "Roma",
      "team_id": 8686,
      "value": 44387088
+    },
+    "1320863": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Antonio Vergara",
+     "pos": "AM",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 24215713
     },
     "1320866": {
      "age": 23,
@@ -54879,6 +54953,16 @@
      "team_id": 9847,
      "value": 97049814
     },
+    "1339269": {
+     "age": 22,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Hugo Larsson",
+     "pos": "DM",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 28714715
+    },
     "1339345": {
      "age": 23,
      "cc": "ITA",
@@ -55538,6 +55622,16 @@
      "team": "Cardiff City",
      "team_id": 8344,
      "value": 736498
+    },
+    "1355574": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Giovane Nascimento",
+     "pos": "ST",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 15317103
     },
     "1355853": {
      "age": 22,
@@ -57469,6 +57563,16 @@
      "team_id": 9857,
      "value": 10196109
     },
+    "1403328": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Costantino Favasuli",
+     "pos": "RB",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 10236149
+    },
     "1403332": {
      "age": 22,
      "cc": "GER",
@@ -57498,6 +57602,26 @@
      "team": "Cambuur",
      "team_id": 7788,
      "value": 888963
+    },
+    "1403691": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "C\u00e9sar Palacios",
+     "pos": "LW",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 18881361
+    },
+    "1403692": {
+     "age": 21,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Youssef Enr\u00edquez",
+     "pos": "LB",
+     "team": "Deportivo Alav\u00e9s",
+     "team_id": 9866,
+     "value": 0
     },
     "1403695": {
      "age": 22,
@@ -57899,6 +58023,16 @@
      "team_id": 8455,
      "value": 59393863
     },
+    "1413847": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Gonzalo Garc\u00eda",
+     "pos": "ST",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 43629529
+    },
     "1413851": {
      "age": 21,
      "cc": "ROU",
@@ -58299,6 +58433,16 @@
      "team_id": 8427,
      "value": 2377973
     },
+    "1422593": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Joshua King",
+     "pos": "AM",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 55176649
+    },
     "1422964": {
      "age": 22,
      "cc": "GER",
@@ -58688,6 +58832,16 @@
      "team": "Birmingham City",
      "team_id": 8658,
      "value": 7951541
+    },
+    "1431307": {
+     "age": 23,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Selu Diallo",
+     "pos": "DM",
+     "team": "Deportivo Alav\u00e9s",
+     "team_id": 9866,
+     "value": 731797
     },
     "1431456": {
      "age": 21,
@@ -61099,6 +61253,16 @@
      "team_id": 212821,
      "value": 359745
     },
+    "1508427": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Manuel \u00c1ngel",
+     "pos": "RW",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 0
+    },
     "1508514": {
      "age": 21,
      "cc": "ARG",
@@ -62099,6 +62263,16 @@
      "team_id": 10001,
      "value": 2004385
     },
+    "1529148": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Luca Marianucci",
+     "pos": "CB",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 9290438
+    },
     "1529161": {
      "age": 22,
      "cc": "GER",
@@ -62318,6 +62492,16 @@
      "team": "Udinese",
      "team_id": 8600,
      "value": 11294290
+    },
+    "1532672": {
+     "age": 19,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Jonah Kusi-Asare",
+     "pos": "ST",
+     "team": "Fulham",
+     "team_id": 9879,
+     "value": 13458900
     },
     "1533543": {
      "age": 22,
@@ -62658,6 +62842,16 @@
      "team": "Flamengo",
      "team_id": 9770,
      "value": 373304
+    },
+    "1553663": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Aitor Ma\u00f1as",
+     "pos": "ST",
+     "team": "Deportivo Alav\u00e9s",
+     "team_id": 9866,
+     "value": 0
     },
     "1554575": {
      "age": 18,
@@ -72789,6 +72983,16 @@
      "team_id": 10218,
      "value": 0
     },
+    "1830797": {
+     "age": 18,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Claudio Pugliese",
+     "pos": "GK",
+     "team": "Napoli",
+     "team_id": 9875,
+     "value": 0
+    },
     "1832448": {
      "age": 22,
      "cc": "ARG",
@@ -80435,17 +80639,17 @@
     "9866": {
      "league": 87,
      "name": "Deportivo Alav\u00e9s",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9875": {
      "league": 55,
      "name": "Napoli",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9879": {
      "league": 47,
      "name": "Fulham",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9885": {
      "league": 55,
