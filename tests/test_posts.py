@@ -376,3 +376,26 @@ def test_extraction_prompt_covers_several_players_and_youth_teams():
     from u23scout.analyst import EXTRACT_SYSTEM
     for phrase in ("most prominent", "age-group team", "disciplinary", "transfer interest", "reject_reason"):
         assert phrase in EXTRACT_SYSTEM
+
+
+@pytest.mark.parametrize(("category", "fmt", "bad", "good"), [
+    ("debut", "news", "{player} starts the final against {opponent}.", "{player} starts the final against Getafe."),
+    ("transfer", "transfer", "{club} want to sign {player}.", "Porto want to sign {player}."),
+])
+def test_invented_placeholders_never_reach_the_post(category, fmt, bad, good):
+    facts = StoryFacts(item=NewsItem("u", "t", "", "", "S", None), player_name="Senny Mayulu", category=category,
+                       facts=["Porto want to sign him", "He starts the final against Getafe"], stats=[], score=8,
+                       opponent="Getafe", related_club="Porto")
+
+    class LLM:
+        def __init__(self, *headlines):
+            self.headlines, self.prompts = list(headlines), []
+
+        def json(self, system, user, temperature=0.2):
+            self.prompts.append(user)
+            return {"format": fmt, "fields": {"emoji": "📸", "headline": self.headlines.pop(0), "lines": []}}
+
+    llm = LLM(bad, good)
+    result = Copywriter(llm, StyleProfile([], ""), "en", 600, "none").write(facts)
+    assert "{" not in result.text and result.text and "Unknown placeholders" in llm.prompts[1]
+    assert Copywriter(LLM(bad, bad), StyleProfile([], ""), "en", 600, "none").write(facts).text == ""
