@@ -20,6 +20,7 @@ from dataclasses import dataclass, replace
 from datetime import date, datetime, timedelta
 
 from .analyst import StoryFacts, TalentEntry
+from .backoff import CopyBackoff
 from .players import PlayerLookup, age_on
 from .sources import NewsItem
 
@@ -161,6 +162,7 @@ class TalentListSource:
         self.provider = provider
         self.settings = settings
         self.lookup = lookup
+        self.backoff = CopyBackoff(meta)
         state = meta.setdefault("talents", {})
         self.posted: dict[str, str] = state.setdefault("posted", {})     # assunto → dia da publicação
         self.attempts: dict[str, int] = state.setdefault("attempts", {})  # dia → tentativas
@@ -178,7 +180,7 @@ class TalentListSource:
         count = self.attempts.get(day, 0) + 1
         self.attempts.clear()  # só interessa o contador de hoje
         self.attempts[day] = count
-        subject = self.choose(today)
+        subject = self.choose(today, now)
         if subject is None:
             log.info("Listas de talentos: nenhum grupo com %d+ jogadores", self.settings.min_players)
             return []
@@ -190,22 +192,23 @@ class TalentListSource:
         self.posted[ident] = now.date().isoformat()
         self.state["last_post"] = now.date().isoformat()
 
-    def choose(self, today: date) -> Subject | None:
+    def choose(self, today: date, now: datetime | None = None) -> Subject | None:
         """Assunto do dia: o primeiro, por ordem, com jogadores suficientes.
 
         A ordem é a da lista fixa ou, sem ela, do grupo mais forte para o mais fraco (do tipo do dia). Só se
         verificam os max_subject_checks primeiros, porque cada verificação pode ler páginas da fonte. Num dia de
-        seleção sem nenhuma seleção possível, tenta-se um clube.
+        seleção sem nenhuma seleção possível, tenta-se um clube. Com ``now``, ficam de fora os assuntos à espera
+        depois de um copy falhado: as tentativas seguintes do dia vão para outro assunto.
         """
         kinds = [NATION, CLUB] if today.toordinal() % 2 else [CLUB]
         for kind in ([None] if self.settings.subjects else kinds):
-            subject = self._first_valid(self._ordered(today, kind))
+            subject = self._first_valid(self._ordered(today, kind, now))
             if subject is not None:
                 return subject
         return None
 
-    def _ordered(self, today: date, kind: str | None) -> list[Subject]:
-        """Assuntos possíveis, pela ordem em que são tentados (os publicados há pouco ficam de fora)."""
+    def _ordered(self, today: date, kind: str | None, now: datetime | None = None) -> list[Subject]:
+        """Assuntos possíveis, pela ordem em que são tentados (sem os publicados há pouco nem os que esperam)."""
         recent = (today - timedelta(days=self.settings.repeat_after_days)).isoformat()
         if kind is None:
             found = []
@@ -215,7 +218,13 @@ class TalentListSource:
                           if value.strip().lower() in (s.key.lower(), s.name.lower())]
         else:
             found = sorted(self.provider.subjects(kind), key=self.provider.strength, reverse=True)
-        return [s for s in found if self.posted.get(s.ident, "") < recent and self.provider.covers(s)]
+        return [s for s in found if self.posted.get(s.ident, "") < recent and self.provider.covers(s)
+                and not (now and self.backoff.waiting(self._uid(s, today), now))]
+
+    @staticmethod
+    def _uid(subject: Subject, today: date) -> str:
+        """Identificador da lista de um assunto num dia (mark_posted lê o assunto a seguir a "|")."""
+        return f"talents-{today.isoformat()}|{subject.ident}"
 
     def _first_valid(self, ordered: list[Subject]) -> Subject | None:
         """Primeiro assunto com min_players jogadores elegíveis, entre os max_subject_checks primeiros."""
@@ -232,7 +241,7 @@ class TalentListSource:
                                club=t.club) for t in ordered]
         entries = self._with_photos(entries, chosen, now.date())
         kind = "club" if subject.kind == CLUB else "national team"
-        item = NewsItem(uid=f"talents-{now.date().isoformat()}|{subject.ident}",
+        item = NewsItem(uid=self._uid(subject, now.date()),
                         title=f"U23 talents of {subject.name} ({kind})", link="",
                         summary="", source=self.provider.source_name, published=now)
         facts = [f"The best U{self.settings.max_age} players of {subject.name} ({kind}) by market value, "

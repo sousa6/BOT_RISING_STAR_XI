@@ -20,6 +20,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 
 from .analyst import StoryFacts
+from .backoff import CopyBackoff
 from .countries import iso_code
 from .fotmob import FotmobClient, FotmobError
 from .players import age_on
@@ -127,6 +128,7 @@ class SeasonStatsSource:
         """
         self.client = client
         self.settings = settings
+        self.backoff = CopyBackoff(meta)
         state = meta.setdefault("season_stats", {})
         self.checked: dict[str, str] = state.setdefault("checked", {})        # liga → última leitura (ISO)
         self.candidates: dict[str, dict] = state.setdefault("candidates", {})  # "liga|jogador" → totais do ranking
@@ -143,7 +145,9 @@ class SeasonStatsSource:
         today = now.date().isoformat()
         if now.hour < self.settings.post_hour_utc or self.days.get(today, 0) >= self.settings.posts_per_day:
             return []
-        for key in self._due(now.date())[: self.settings.players_per_run]:
+        # Só sai uma história por execução: a que espera depois de um copy falhado não pode travar as outras.
+        due = [key for key in self._due(now.date()) if not self.backoff.waiting(self._uid(key, now.date()), now)]
+        for key in due[: self.settings.players_per_run]:
             story = self._story(key, now)
             if story:
                 return [story]
@@ -222,6 +226,11 @@ class SeasonStatsSource:
         """Patamar de golos + assistências, a contar do mínimo (com mínimo 8 e step 5: 8-12 → 0, 13-17 → 1)."""
         return (contributions - self.settings.min_contributions) // self.settings.step
 
+    @staticmethod
+    def _uid(key: str, today: date) -> str:
+        """Identificador da história de um candidato ("liga|jogador") num dia."""
+        return f"season-{key.replace('|', '-')}-{today.isoformat()}"
+
     def _story(self, key: str, now: datetime) -> StoryFacts | None:
         """História com os totais atuais da página do jogador, ou None se não servir ou já tiver saído."""
         league, pid = key.split("|")
@@ -242,7 +251,7 @@ class SeasonStatsSource:
         competition = dict(self.settings.league_names).get(int(league)) or str(
             ((props.get("data") or {}).get("mainLeague") or {}).get("leagueName") or "")
         lines = totals.lines()
-        uid = f"season-{league}-{pid}-{now.date().isoformat()}"
+        uid = self._uid(key, now.date())
         self._keys[uid] = (posted_key, level)
         item = NewsItem(uid=uid, title=f"{known['name']}: {totals.season} {competition} totals",
                         link=f"https://www.fotmob.com/players/{pid}", summary="", source="FotMob", published=now)

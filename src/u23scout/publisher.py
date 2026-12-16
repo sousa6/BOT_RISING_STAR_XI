@@ -6,6 +6,7 @@ Usado pelas execuções automáticas (pipeline) e pelo comando /performance do T
 from __future__ import annotations
 
 import logging
+from enum import Enum
 
 from .analyst import StoryFacts
 from .copywriter import Copywriter
@@ -20,6 +21,18 @@ CATEGORY_LABELS = {
     "quote": "Declarações", "callup": "Convocatória", "award": "Prémio", "debut": "Estreia", "injury": "Lesão",
     "news": "Notícia",
 }
+
+
+class PublishResult(Enum):
+    """Resultado de uma publicação; em contexto booleano, só SENT conta como verdadeiro."""
+
+    SENT = "sent"
+    NO_COPY = "no_copy"    # o LLM não conseguiu um copy válido
+    NOT_SENT = "not_sent"  # copy escrito, mas o envio falhou
+
+    def __bool__(self) -> bool:
+        """Se a história foi enviada."""
+        return self is PublishResult.SENT
 
 
 class StoryPublisher:
@@ -37,19 +50,20 @@ class StoryPublisher:
         self.media = media
         self.notifier = notifier
 
-    def publish(self, story: StoryFacts) -> bool:
+    def publish(self, story: StoryFacts) -> PublishResult:
         """Escreve o copy, prepara as imagens e envia a notificação de uma história."""
         result = self.copywriter.write(story)
         if not result.text:
             log.warning("Copy vazio para %s", story.player_name)
-            return False
+            return PublishResult.NO_COPY
         story.notes.extend(result.warnings)
         story.card_stats = result.card  # o cartão mostra só números que estão no tweet
         log.info("A enviar %s (%s, acontecimento %s, %s): %s", story.player_name, result.format,
                  story.event_date or "?", story.item.source, story.item.title[:90])
-        return self.notifier.send(Notification(copy=result.text, details=self.details(story),
+        sent = self.notifier.send(Notification(copy=result.text, details=self.details(story),
                                                photos=self.media.build(story), slug=story.player_name,
                                                topic=topic_of(story, result.format)))
+        return PublishResult.SENT if sent else PublishResult.NOT_SENT
 
     @staticmethod
     def details(story: StoryFacts) -> str:

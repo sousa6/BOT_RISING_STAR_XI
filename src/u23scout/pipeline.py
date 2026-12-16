@@ -8,12 +8,13 @@ from datetime import UTC, date, datetime
 
 from .analyst import StoryAnalyst, StoryFacts
 from .article import Article, ArticleFetcher
+from .backoff import CopyBackoff
 from .copywriter import Copywriter
 from .matchstats import MatchSource
 from .media import MediaBuilder
 from .notifier import Notifier
 from .players import PlayerInfo, PlayerLookup, age_on
-from .publisher import StoryPublisher
+from .publisher import PublishResult, StoryPublisher
 from .seasonstats import SeasonStatsSource
 from .sources import NewsCollector
 from .state import SeenStore, same_story, story_key
@@ -201,6 +202,7 @@ class ScoutPipeline:
         self.verifier = verifier
         self.publisher = StoryPublisher(copywriter, media, notifier)
         self.store = store
+        self.backoff = CopyBackoff(store.meta)
         self.max_item_age_hours = max_item_age_hours
         self.min_score = min_score
         self.max_notifications = max_notifications
@@ -241,6 +243,7 @@ class ScoutPipeline:
         if self.match_source:  # exibições logo após o jogo; com nota >= match_always_rating saem sempre
             candidates += [(s, self._match_threshold(s)) for s in self.match_source.collect(now)]
         candidates += [(s, self.min_score) for s in self._news_stories(now)]
+        candidates = [c for c in candidates if not self.backoff.waiting(c[0].item.uid, now)]  # copy falhado há pouco
         if not candidates:
             log.info("Nada de novo")
             return 0
@@ -249,7 +252,9 @@ class ScoutPipeline:
         if self.match_source:  # exibições que não couberam nesta execução seguem na próxima
             self.match_source.defer([s for s in overflow if s.category == "performance"])
         for story in chosen:
-            if self.publisher.publish(story):
+            result = self.publisher.publish(story)
+            self.backoff.record(story.item.uid, result is not PublishResult.NO_COPY, now)
+            if result:
                 self.store.add_story(story_key(story.player_name, now, story_kind(story)), now)
                 if story.talents and self.talent_source:
                     self.talent_source.mark_posted(story, now)
