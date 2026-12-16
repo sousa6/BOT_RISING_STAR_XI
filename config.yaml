@@ -17,6 +17,18 @@ max_event_age_days: 1
 # Relevância mínima (1-10, atribuída pelo LLM) para enviar notificação.
 min_score: 6
 
+# Interesse mínimo (1-10, atribuído pelo LLM na triagem e na extração) para um público internacional que segue jovens
+# talentos: nível dos clubes e da competição e perfil do jogador. À parte de min_score, e sem o bónus das competições.
+#   1-2 amadores e regionais · 3-4 divisões secundárias sem mais nada · 5-6 jovens internacionais, academias de clubes
+#   conhecidos, titulares de uma 1.ª divisão · 7-8 clubes seguidos lá fora, destaques de torneios · 9-10 nomes mundiais
+# Sobe para receber menos. 0 desliga o filtro (e com ele o efeito do botão «Não interessa» na triagem).
+min_interest: 5
+
+# A mesma notícia sobre o mesmo jogador não volta a sair durante N dias, mesmo contada por outro jornal (0 = desligado).
+# Uma novidade (nova proposta, outro clube, novo recorde, outro jogo) sai. Só gasta uma chamada ao LLM quando o jogador
+# já teve uma notícia enviada nesses dias. Não se aplica às histórias do FotMob.
+repeat_news_days: 4
+
 # Competições prioritárias: histórias nestas competições recebem um bónus de relevância.
 # Cada entrada é uma lista de nomes alternativos (comparação sem maiúsculas e por inclusão).
 priority_bonus: 2
@@ -259,7 +271,14 @@ social:
 # (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.
 photo_preference: [wikimedia, article]
 
+# Resumo diário no chat geral: o que saiu na véspera, o que falhou e se há algo para ver.
+health_report:
+  enabled: true
+  hour: 7                        # hora UTC; sai na primeira execução a partir daqui
+  expected_runs_per_day: 144     # de 10 em 10 minutos; com menos de 3/4 disto, o resumo avisa (0 = não verifica)
+
 # Ficheiros de estilo e de estado.
 style_dir: style
 state_path: state/seen.json
+feedback_path: state/feedback.json   # histórias marcadas «Não interessa»: as 20 mais recentes são exemplos na triagem
 state_retention_days: 7

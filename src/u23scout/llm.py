@@ -7,11 +7,17 @@ import logging
 
 from openai import OpenAI, OpenAIError
 
+from .health import COUNTERS, LLM_CALLS
+
 log = logging.getLogger(__name__)
 
 
 class LLMError(RuntimeError):
     """Erro irrecuperável ao chamar o LLM."""
+
+
+class LLMResponseError(LLMError):
+    """O LLM respondeu, mas a resposta não serve: é um problema deste pedido, não da API."""
 
 
 class LLMClient:
@@ -60,10 +66,12 @@ class LLMClient:
             O objeto JSON devolvido pelo modelo.
 
         Raises:
-            LLMError: se a API falhar ou o JSON continuar inválido após as tentativas.
+            LLMError: se a API falhar.
+            LLMResponseError: se o JSON continuar inválido após as tentativas.
         """
         last_error: Exception | None = None
         for _ in range(self.retries + 1):
+            COUNTERS[LLM_CALLS] += 1
             try:
                 response = self.client.chat.completions.create(
                     model=self.model,
@@ -77,4 +85,4 @@ class LLMClient:
                 log.warning("Resposta do LLM não é JSON válido; a repetir")
             except OpenAIError as exc:
                 raise LLMError(str(exc)) from exc
-        raise LLMError(f"JSON inválido após {self.retries + 1} tentativas: {last_error}")
+        raise LLMResponseError(f"JSON inválido após {self.retries + 1} tentativas: {last_error}")

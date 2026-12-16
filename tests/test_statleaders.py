@@ -255,6 +255,42 @@ def test_single_lead_claim_is_validated(claim):
         _single(claim)
 
 
+@pytest.mark.parametrize(("claim", "competition", "label"), [
+    ("is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **Ligue 1**", "Ligue 1",
+     "Successful dribbles per 90"),                                            # caso real (Martial Godo)
+    ("is the player with the MOST PENALTIES WON in Ligue 1", "Ligue 1", "Penalties won"),
+    ("is the defender with the MOST CLEARANCES per 90 in the 2. BUNDESLIGA", "2. Bundesliga", "Clearances per 90"),
+    ("is the J1 League's player with the MOST ASSISTS", "J1 League", "Assists"),
+    ("is the player who won the MOST POSSESSION in the FINAL 3RD, per 90, in the Premier League", "Premier League",
+     "Possession won final 3rd per 90"),                                       # números do rótulo, noutra ordem
+    ("is the player with the MOST GOALS from outside the 18-yard box in LaLiga 2", "LaLiga 2",
+     "Goals from outside 18-yard box"),
+])
+def test_claim_accepts_numbers_of_the_league_and_of_the_statistic(claim, competition, label):
+    assert claim in _single(claim, competition, label).text
+
+
+@pytest.mark.parametrize(("claim", "competition", "label"), [
+    ("is the U21 player with the MOST PENALTIES WON in Ligue 1", "Ligue 1", "Penalties won"),
+    ("is the player with the MOST PENALTIES WON (1) in Ligue 1", "Ligue 1", "Penalties won"),   # o "1" da liga, solto
+    ("is the player with the MOST PENALTIES WON in Ligue 10", "Ligue 1", "Penalties won"),
+    ("is the player with the MOST PENALTIES WON per 90 in Ligue 1", "Ligue 1", "Penalties won"),  # não é por 90
+    ("is the player with the MOST CLEARANCES (90) in the 2. Bundesliga", "2. Bundesliga", "Clearances per 90"),
+    ("is the player with the MOST CLEARANCES per 90, 9.1, in the 2. Bundesliga", "2. Bundesliga",
+     "Clearances per 90"),
+    ("is the UNDER-23 with the MOST ASSISTS in the J1 League", "J1 League", "Assists"),
+])
+def test_claim_still_rejects_every_other_number(claim, competition, label):
+    with pytest.raises(FormatError, match="must not contain numbers"):
+        _single(claim, competition, label)
+
+
+def test_leader_payload_gives_the_league_name_the_claim_must_use():
+    _, source = _source([_entry("Assists", "goal_assist", "number", 11, YAMAL, (999, 7), 0)], ages={101: 19})
+    [story] = source.collect(NOW)
+    assert Copywriter.facts_payload(story)["competition"] == "LaLiga"
+
+
 def test_lower_is_better_stats_say_lowest_not_most():
     _, source = _source([_entry("Goals conceded per 90", "goals_conceded", "fraction", 0.7, GUARD, (999, 0.9)),
                          _entry("Clean sheets", "clean_sheet", "number", 9, GUARD, (999, 7), 0)],

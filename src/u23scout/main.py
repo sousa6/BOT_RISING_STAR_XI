@@ -1,19 +1,25 @@
-"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance JOGADOR]`."""
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--performance|--season JOGADOR] [--button …]`."""
 
 from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
+from contextlib import AbstractContextManager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
 
 from .analyst import StoryAnalyst
 from .article import ArticleFetcher
+from .button_command import ButtonCommand
+from .buttons import REJECT, VERSION, CommandButtons, KnownPostButtons, NewPostButtons
 from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
+from .feedback import FEEDBACK_FILE, FeedbackStore
 from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
+from .health_report import HealthMonitor
 from .http import Throttle, build_session
 from .llm import LLMClient, LLMError
 from .matchstats import (
@@ -26,16 +32,22 @@ from .matchstats import (
 )
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
-from .performance_command import ANY_AGE, PerformanceCommand
+from .owner_feedback import load_rejections
+from .performance_command import PerformanceCommand
 from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
+from .player_command import ANY_AGE
 from .players import ClubLookup, PlayerCache, PlayerLookup
+from .poststore import POSTS_FILE, PostStore
 from .publisher import StoryPublisher
+from .repeats import NewsRepeatGuard
+from .season_command import SeasonCommand
 from .seasonstats import SeasonStatsSettings, SeasonStatsSource
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
+from .statebranch import StateBranch
 from .statleaders import StatLeaderSettings, StatLeaderSource
 from .talent_providers import FotmobTalentIndex, TransfermarktTalents
 from .talents import TalentListSource, TalentProvider, TalentSettings
@@ -72,7 +84,8 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days,
-                             lead_age=settings.lead_max_age),
+                             lead_age=settings.lead_max_age, min_interest=settings.min_interest,
+                             rejections=load_rejections(settings.feedback_path)),
         fetcher=ArticleFetcher(session),
         verifier=AgeVerifier(player_lookup, settings.max_age),
         copywriter=build_copywriter(settings, llm),
@@ -91,14 +104,29 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
         season_stats_source=build_season_stats_source(settings, session, store),
+        repeat_guard=NewsRepeatGuard(llm, store.meta, settings.repeat_news_days),
+        buttons=NewPostButtons(PostStore(settings.state_path.with_name(POSTS_FILE), persist=not dry_run)),
     )
 
 
 def build_performance_command(settings: Settings, dry_run: bool,
                               preview_dir: Path | None = None) -> PerformanceCommand:
-    """Constrói o comando /performance com as mesmas peças das notificações automáticas.
+    """Constrói o comando /performance com as mesmas peças das notificações automáticas."""
+    client, *tools = build_command_tools(settings, dry_run, preview_dir)
+    return PerformanceCommand(client, FotmobStoryFactory(rules=build_standout_rules(settings)), *tools)
 
-    O estado só é lido (idades já conhecidas) e nunca gravado: o comando corre ao lado das execuções automáticas.
+
+def build_season_command(settings: Settings, dry_run: bool, preview_dir: Path | None = None) -> SeasonCommand:
+    """Constrói o comando /season com as mesmas peças das notificações automáticas."""
+    client, *tools = build_command_tools(settings, dry_run, preview_dir)
+    return SeasonCommand(client, season_league_names(settings), *tools)
+
+
+def build_command_tools(settings: Settings, dry_run: bool, preview_dir: Path | None,
+                        ) -> tuple[FotmobClient, AgeVerifier, StoryPublisher, Notifier]:
+    """Peças comuns dos comandos do Telegram (ver PlayerCommand).
+
+    O estado só é lido (idades já conhecidas) e nunca gravado: os comandos correm ao lado das execuções automáticas.
     """
     if not settings.llm_api_key:
         raise SystemExit("Falta LLM_API_KEY")
@@ -107,13 +135,41 @@ def build_performance_command(settings: Settings, dry_run: bool,
     store = SeenStore(settings.state_path, settings.state_retention_days)
     lookup = PlayerLookup(session, cache=PlayerCache(store.meta.setdefault("players", {})),
                           today=datetime.now(UTC).date())
-    return PerformanceCommand(
+    return (
         FotmobClient(session, settings.match_stats.fotmob_interval_seconds),
-        FotmobStoryFactory(rules=build_standout_rules(settings)),
         AgeVerifier(lookup, ANY_AGE),
-        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier),
+        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier,
+                       CommandButtons()),
         notifier,
     )
+
+
+def build_button_command(settings: Settings, dry_run: bool, post_id: str,
+                         preview_dir: Path | None = None) -> ButtonCommand:
+    """Constrói o comando dos botões para uma história já enviada.
+
+    No GitHub Actions a rejeição é gravada no ramo do workflow; fora dele, só no ficheiro local.
+    """
+    if not settings.llm_api_key:
+        raise SystemExit("Falta LLM_API_KEY")
+    session = build_session()
+    notifier = build_notifier(settings, session, dry_run, preview_dir)
+    on_github = os.environ.get("GITHUB_ACTIONS") == "true" and not dry_run
+    return ButtonCommand(
+        PostStore(settings.state_path.with_name(POSTS_FILE), persist=False),
+        FeedbackStore(settings.state_path.with_name(FEEDBACK_FILE), persist=not dry_run),
+        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier,
+                       KnownPostButtons(post_id)),
+        notifier,
+        StateBranch(settings.state_path.parent, os.environ["GITHUB_REF_NAME"]) if on_github else None,
+    )
+
+
+def build_health_monitor(settings: Settings, pipeline: ScoutPipeline, dry_run: bool) -> AbstractContextManager:
+    """Contagem de falhas e resumo diário da execução; no modo dry-run não conta, não envia nem grava."""
+    if dry_run:
+        return nullcontext()
+    return HealthMonitor(pipeline.store, pipeline.publisher.notifier, settings.health_report, settings.secrets)
 
 
 def build_notifier(settings: Settings, session, dry_run: bool, preview_dir: Path | None) -> Notifier:
@@ -264,16 +320,20 @@ def build_stat_leader_source(settings: Settings, session, store: SeenStore) -> S
     return StatLeaderSource(client, store.meta, leader_settings)
 
 
+def season_league_names(settings: Settings) -> dict[int, str]:
+    """Nome de cada liga nos posts com os números da época (id → nome)."""
+    return dict(settings.match_stats.fotmob_leagues + settings.stat_leaders.league_names)
+
+
 def build_season_stats_source(settings: Settings, session, store: SeenStore) -> SeasonStatsSource | None:
     """Cria a fonte dos números da época sub-23 (FotMob), se estiver ligada."""
     cfg = settings.season_stats
     if not cfg.enabled or not cfg.leagues:
         return None
-    names = dict(settings.match_stats.fotmob_leagues + settings.stat_leaders.league_names)
     return SeasonStatsSource(
         FotmobClient(session, settings.match_stats.fotmob_interval_seconds), store.meta,
-        SeasonStatsSettings(leagues=cfg.leagues, league_names=tuple(names.items()), max_age=settings.max_age,
-                            **dict(cfg.options)),
+        SeasonStatsSettings(leagues=cfg.leagues, league_names=tuple(season_league_names(settings).items()),
+                            max_age=settings.max_age, **dict(cfg.options)),
     )
 
 
@@ -290,6 +350,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
     parser.add_argument("--performance", metavar="JOGADOR",
                         help="envia o copy do último jogo deste jogador (nome ou id do FotMob) e sai")
+    parser.add_argument("--button", choices=(VERSION, REJECT),
+                        help="trata um botão de uma história já enviada (outra versão / não interessa) e sai")
+    parser.add_argument("--post", metavar="ID", default="", help="id da história do botão (state/posts.json)")
+    parser.add_argument("--previous-copy", metavar="TEXTO", default="",
+                        help="copy já enviado: a nova versão tem de ser diferente (com --button ou um comando)")
+    parser.add_argument("--season", metavar="JOGADOR",
+                        help="envia os números da época deste jogador (nome ou id do FotMob) e sai")
     parser.add_argument("--setup-topics", action="store_true", help="cria os tópicos do chat do Telegram e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -307,9 +374,17 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
     if args.performance is not None:
         command = build_performance_command(settings, args.dry_run, Path(args.preview_dir))
-        return 0 if command.run(args.performance) else 1
+        return 0 if command.run(args.performance, previous=args.previous_copy) else 1
+    if args.button:
+        command = build_button_command(settings, args.dry_run, args.post, Path(args.preview_dir))
+        return 0 if command.run(args.button, args.post, args.previous_copy) else 1
+    if args.season is not None:
+        command = build_season_command(settings, args.dry_run, Path(args.preview_dir))
+        return 0 if command.run(args.season, previous=args.previous_copy) else 1
     try:
-        build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
+        pipeline = build_pipeline(settings, args.dry_run, Path(args.preview_dir))
+        with build_health_monitor(settings, pipeline, args.dry_run):
+            pipeline.run()
     except LLMError as exc:
         log.error("Erro no LLM: %s", exc)
         return 1

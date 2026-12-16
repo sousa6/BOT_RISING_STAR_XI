@@ -6,6 +6,10 @@ on:
       query:
         description: Nome do jogador ou id do FotMob
         required: true
+      previous:
+        description: Copy já enviado (botão «Outra versão»); vazio num pedido novo
+        required: false
+        default: ""
 
 permissions:
   contents: read              # não grava o estado: pode correr ao mesmo tempo que o U23 Scout
@@ -28,10 +32,11 @@ jobs:
         env:
           PYTHONPATH: src
           QUERY: ${{ inputs.query }}   # por variável, nunca dentro do comando: o texto vem do chat
+          PREVIOUS: ${{ inputs.previous }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           LLM_REASONING_EFFORT: ${{ vars.LLM_REASONING_EFFORT }}
-        run: python -m u23scout.main --performance="$QUERY"
+        run: python -m u23scout.main --performance="$QUERY" --previous-copy="$PREVIOUS"

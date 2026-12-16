@@ -8,12 +8,15 @@ from datetime import UTC, date, datetime
 
 from .analyst import StoryAnalyst, StoryFacts
 from .article import Article, ArticleFetcher
+from .backoff import CopyBackoff
+from .buttons import PostButtons
 from .copywriter import Copywriter
 from .matchstats import MatchSource
 from .media import MediaBuilder
 from .notifier import Notifier
 from .players import PlayerInfo, PlayerLookup, age_on
-from .publisher import StoryPublisher
+from .publisher import PublishResult, StoryPublisher
+from .repeats import NewsRepeatGuard
 from .seasonstats import SeasonStatsSource
 from .sources import NewsCollector
 from .state import SeenStore, same_story, story_key
@@ -182,6 +185,11 @@ def urgency(story: StoryFacts) -> int:
     return 2 if story.leads or story.talents or story.season_totals else 1
 
 
+def is_news(story: StoryFacts) -> bool:
+    """Se veio da imprensa ou das redes, e não das fontes de estatísticas (com regras de repetição próprias)."""
+    return not (is_match_performance(story) or story.leads or story.talents or story.season_totals)
+
+
 class ScoutPipeline:
     """Executa um ciclo completo do monitor."""
 
@@ -193,14 +201,16 @@ class ScoutPipeline:
                  talent_source: TalentListSource | None = None,
                  stat_leader_source: StatLeaderSource | None = None,
                  match_always_rating: float | None = None, max_match_notifications: int = 25,
-                 season_stats_source: SeasonStatsSource | None = None) -> None:
+                 season_stats_source: SeasonStatsSource | None = None,
+                 repeat_guard: NewsRepeatGuard | None = None, buttons: PostButtons | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
         self.fetcher = fetcher
         self.verifier = verifier
-        self.publisher = StoryPublisher(copywriter, media, notifier)
+        self.publisher = StoryPublisher(copywriter, media, notifier, buttons)
         self.store = store
+        self.backoff = CopyBackoff(store.meta)
         self.max_item_age_hours = max_item_age_hours
         self.min_score = min_score
         self.max_notifications = max_notifications
@@ -213,6 +223,7 @@ class ScoutPipeline:
         self.season_stats_source = season_stats_source
         self.match_always_rating = match_always_rating
         self.max_match_notifications = max_match_notifications
+        self.repeat_guard = repeat_guard
 
     def run(self, now: datetime | None = None) -> int:
         """Corre um ciclo.
@@ -241,6 +252,7 @@ class ScoutPipeline:
         if self.match_source:  # exibições logo após o jogo; com nota >= match_always_rating saem sempre
             candidates += [(s, self._match_threshold(s)) for s in self.match_source.collect(now)]
         candidates += [(s, self.min_score) for s in self._news_stories(now)]
+        candidates = [c for c in candidates if not self.backoff.waiting(c[0].item.uid, now)]  # copy falhado há pouco
         if not candidates:
             log.info("Nada de novo")
             return 0
@@ -249,8 +261,12 @@ class ScoutPipeline:
         if self.match_source:  # exibições que não couberam nesta execução seguem na próxima
             self.match_source.defer([s for s in overflow if s.category == "performance"])
         for story in chosen:
-            if self.publisher.publish(story):
+            result = self.publisher.publish(story)
+            self.backoff.record(story.item.uid, result is not PublishResult.NO_COPY, now)
+            if result:
                 self.store.add_story(story_key(story.player_name, now, story_kind(story)), now)
+                if self.repeat_guard and is_news(story):
+                    self.repeat_guard.register(story, now)
                 if story.talents and self.talent_source:
                     self.talent_source.mark_posted(story, now)
                 if story.leads and self.stat_leader_source:
@@ -292,6 +308,10 @@ class ScoutPipeline:
                 stories.append(story)
         return stories
 
+    def _repeats_news(self, story: StoryFacts, now: datetime) -> bool:
+        """Se é uma notícia já enviada nos últimos dias, contada por outro jornal (ver repeats)."""
+        return self.repeat_guard is not None and is_news(story) and self.repeat_guard.is_repeat(story, now)
+
     def _select(self, candidates: list[tuple[StoryFacts, int]],
                 now: datetime) -> tuple[list[StoryFacts], list[StoryFacts]]:
         """Aplica o limiar, evita repetições e verifica a idade; a melhor por jogador, dia e tipo de história.
@@ -300,7 +320,8 @@ class ScoutPipeline:
         estatísticas e listas de talentos, que voltam na execução seguinte); dentro de cada grupo, por relevância.
         As exibições do FotMob têm um limite próprio (max_match_notifications); o resto partilha max_notifications.
         A verificação da idade só é feita às que cabem no limite: cada verificação custa pedidos à Wikidata (que
-        trava os IPs partilhados do GitHub Actions).
+        trava os IPs partilhados do GitHub Actions). Só depois se compara uma notícia com as já enviadas sobre o
+        mesmo jogador nos últimos dias, o que pode custar uma chamada ao LLM.
 
         Returns:
             (histórias a enviar, por relevância; histórias acima do limiar que não couberam nesta execução).
@@ -321,7 +342,7 @@ class ScoutPipeline:
             if used[is_match] >= (self.max_match_notifications if is_match else self.max_notifications):
                 overflow.append(story)
                 continue
-            if self.verifier.apply(story, now.date()):
+            if self.verifier.apply(story, now.date()) and not self._repeats_news(story, now):
                 best[key] = story
                 used[is_match] += 1
         return sorted(best.values(), key=lambda s: (urgency(s), -s.score)), overflow

@@ -13,6 +13,7 @@ import re
 import unicodedata
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
+from itertools import pairwise
 
 from .graphics import CardStat
 
@@ -72,6 +73,7 @@ class PostContext:
         leads: Estatísticas que o jogador lidera (rótulo, valor), pela ordem do post.
         competition: Competição em que lidera essas estatísticas ou a que dizem respeito os totais da época.
         season_totals: Totais da época (rótulo, valor), pela ordem do post.
+        past_season: Época dos totais quando já não é a atual ("2025/2026"); None = «this season».
     """
 
     name: str
@@ -87,6 +89,7 @@ class PostContext:
     leads: tuple[tuple[str, str], ...] = ()
     competition: str | None = None
     season_totals: tuple[tuple[str, str], ...] = ()
+    past_season: str | None = None
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -191,9 +194,28 @@ def card_from_lines(lines: list[str]) -> list[CardStat]:
 
 
 def _fold(text: str) -> str:
-    """Minúsculas sem acentos nem pontuação (para comparar citações e nomes)."""
-    text = unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+    """Minúsculas sem acentos, pontuação nem negrito Unicode (para comparar citações, nomes e copies)."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+
+def stray_numbers(text: str, name: str, label: str) -> list[str]:
+    """Palavras com algarismos que não pertencem a um nome próprio nem ao rótulo de uma estatística.
+
+    O nome conta por inteiro ("Ligue 1", "2. Bundesliga"). O rótulo pode ser reescrito pelo LLM ("Successful dribbles
+    per 90" → "MOST DRIBBLES per 90"), por isso cada número dele vale junto de uma das palavras que lá tem ao lado
+    ("per 90", "final 3rd").
+
+    Args:
+        text: Texto escrito pelo LLM.
+        name: Nome que o texto pode conter (ex.: a liga).
+        label: Rótulo da estatística.
+    """
+    whole_name = rf"(?<![a-z0-9]){re.escape(_fold(name))}(?![a-z0-9])"
+    words = re.sub(whole_name, " | ", _fold(text)).split()
+    allowed = set(pairwise(_fold(label).split()))
+    return [word for before, word, after in zip(["", *words], words, [*words[1:], ""], strict=False)
+            if _HAS_DIGIT.search(word) and not {(before, word), (word, after)} & allowed]
 
 
 # ---------------------------------------------------------------- tipos de tweet
@@ -569,8 +591,9 @@ class StatLeaderFormat(PostFormat):
     posts de uma liderança da conta. Duas ou mais: uma linha por estatística ("◉ Successful Dribbles per 90 – 1st
     (4.6)"), como nos posts de comparação. Em ambos o código põe a bandeira e o nome; o LLM, o emoji e o remate.
 
-    A frase tem de começar por "is the", nomear a liga e a estatística e não ter números: os números são do código,
-    e o âmbito é o da fonte (todos os jogadores da liga), por isso não cabem "U22" nem "in the world".
+    A frase tem de começar por "is the", nomear a liga e a estatística e não ter outros números além dos que fazem
+    parte desses nomes ("Ligue 1", "per 90"): os valores são do código, e o âmbito é o da fonte (todos os jogadores da
+    liga), por isso não cabem "U22" nem "in the world".
     """
 
     key = "leader"
@@ -579,9 +602,10 @@ class StatLeaderFormat(PostFormat):
     fields = ('{"emoji": "📊", "claim": "is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **the** '
               'Premier League.", "closer": null, "closer_emoji": null}  ("claim" ONLY when facts.leads has exactly '
               'ONE statistic, otherwise null: it follows the name, starts with "is the", names the statistic and the '
-              'league of facts.competition, has NO numbers and no other scope (no age group, no "world"); CAPS and ** '
-              'on the key words. The code adds the name, then the value line, or one line per statistic when there '
-              'are several. Optional closer: 1-6 words in CAPS, e.g. "BRILLIANT", "NOBODY CAN STOP HIM.")')
+              'league exactly as in facts.competition, has NO numbers except those inside these two names and no other '
+              'scope (no age group, no "world"); CAPS and ** on the key words. The code adds the name, then the value '
+              'line, or one line per statistic when there are several. Optional closer: 1-6 words in CAPS, e.g. '
+              '"BRILLIANT", "NOBODY CAN STOP HIM.")')
     example = ("🇧🇪⚡ **JÉRÉMY DOKU (24)** is the player with the **MOST SUCCESSFUL DRIBBLES** per 90 in **the** "
                "Premier League.\n\n**4.6** Successful Dribbles per 90.\n\nBRILLIANT 👏\n\n—— several "
                "statistics ——\n\n🇪🇸📊 **LAMINE YAMAL (19, RW)** vs LaLiga:\n\n◉ Assists – 1st (11)\n"
@@ -612,16 +636,18 @@ class StatLeaderFormat(PostFormat):
     def _claim(data: dict, ctx: PostContext) -> str:
         """Frase de superlativo de uma liderança única, validada (ver a docstring da classe)."""
         claim = clean(data.get("claim"), max_len=160)
-        plain = _fold(claim.replace("*", ""))
+        plain, label = _fold(claim.replace("*", "")), ctx.leads[0][0]
         if not plain.startswith("is the "):
             raise FormatError('"claim" is required with one statistic and must start with "is the".')
-        if _HAS_DIGIT.search(plain.replace("per 90", "")):
-            raise FormatError('"claim" must not contain numbers or age groups: the code adds the value line.')
+        if stray := stray_numbers(plain, ctx.competition or "", label):
+            raise FormatError(f'"claim" must not contain numbers or age groups other than those in the names '
+                              f'"{ctx.competition}" and "{label}" (found: {", ".join(stray)}): the code adds the value '
+                              'line.')
         if _fold(ctx.competition or "") not in plain:
             raise FormatError(f'"claim" must name the league exactly as "{ctx.competition}".')
-        words = [w for w in re.findall(r"[a-z]+", _fold(ctx.leads[0][0])) if len(w) >= 4]
+        words = [w for w in re.findall(r"[a-z]+", _fold(label)) if len(w) >= 4]
         if words and not any(w in plain for w in words):
-            raise FormatError(f'"claim" must name the statistic ("{ctx.leads[0][0]}").')
+            raise FormatError(f'"claim" must name the statistic ("{label}").')
         if len(plain.split()) > 25:
             raise FormatError('"claim" must be at most 25 words.')
         return claim if claim.endswith((".", "!")) else claim + "."
@@ -636,7 +662,7 @@ class SeasonTotalsFormat(PostFormat):
     key = "season"
     use_when = "a player's league totals this season; lines chosen by the code (facts.season_totals)."
     fields = ('{"emoji": "🔥", "closer": "UNREAL NUMBERS", "closer_emoji": "👏"}  (the code adds the lines, the name '
-              'and the league. Optional closer: 1-6 words in CAPS, without numbers)')
+              'and the league. Optional closer: 1-6 words in CAPS, without numbers; null when the totals are modest)')
     example = ("15 GAMES.\n12 GOALS.\n11 ASSISTS.\n54 MINUTES PER G/A.\n\n**LAMINE YAMAL (19)** in LaLiga this "
                "season. 🇪🇸🔥\n\nUNREAL NUMBERS 👏")
 
@@ -650,7 +676,10 @@ class SeasonTotalsFormat(PostFormat):
             raise FormatError("This format needs the season totals and the league.")
         end = closer(data)
         body = "\n".join(f"{value} {label}." for label, value in ctx.season_totals)
-        name = f"{ctx.player()} in {ctx.competition} this season. {ctx.flag}{emoji(data, default='🔥')}"
+        scope = f"{ctx.competition} this season"
+        if ctx.past_season:
+            scope = f"the {ctx.past_season} {ctx.competition} season"
+        name = f"{ctx.player()} in {scope}. {ctx.flag}{emoji(data, default='🔥')}"
         text = "\n\n".join(b for b in (body, name, end) if b)
         return Post(self.key, text, end, card=[CardStat(value, label) for label, value in ctx.season_totals])
 
@@ -699,6 +728,22 @@ def missing_stats(written: str, facts: dict) -> list[str]:
 def _numbers(text: str) -> set[str]:
     """Números de um texto, normalizados (vírgula decimal → ponto)."""
     return {n.replace(",", ".") for n in re.findall(r"\d+(?:[.,]\d+)?", text)}
+
+
+def repeats(written: str, text: str, copies: list[str]) -> bool:
+    """Indica se um tweet repete um copy já enviado: o texto todo ou a última linha do LLM (remate ou frase).
+
+    Nos formatos com as linhas escolhidas pelo código, o remate é a única parte que muda; sem nada escrito pelo LLM,
+    o tweet sairia igual e conta como repetido. Emojis e negrito não contam na comparação (ver _fold).
+
+    Args:
+        written: Texto escrito pelo LLM.
+        text: Tweet completo.
+        copies: Copies já enviados da mesma história (vazio na primeira versão).
+    """
+    last, whole = _fold(written.strip().rpartition("\n")[2]), _fold(text)
+    sent = [_fold(copy) for copy in copies]
+    return any(not last or whole == copy or f" {last} " in f" {copy} " for copy in sent)
 
 
 def mentions_name(written: str, name: str) -> bool:

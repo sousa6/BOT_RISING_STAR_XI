@@ -35,6 +35,9 @@ e põe sempre a bandeira, o **NOME (idade, posição)** a negrito, o adversário
   (ex.: um total da época num tweet de jogo) aparecem como aviso nos detalhes.
   Números e superlativos têm de estar nos factos. Se o LLM falhar, recebe os problemas e corrige uma vez;
   se mesmo assim não houver um tweet válido, a notícia não é enviada.
+- **Copy falhado**: as fontes que voltam a oferecer a história (líderes, números da época, listas) só a tentam outra
+  vez passada 1 h, depois 6 h e depois de 24 em 24 h (`src/u23scout/backoff.py`). Uma falha do Telegram não conta:
+  o envio repete-se na execução seguinte.
 - **Bandeiras**: do código ISO do país na Wikidata (Inglaterra/Escócia/País de Gales incluídos) ou, sem Wikidata,
   do código que o LLM leu. Sem código válido, não há bandeira (nunca uma inventada).
 - **Crédito** `[Fonte]`: só a origem dos dados citada no texto (CIES, Opta, um jornalista), nunca a conta ou a
@@ -70,8 +73,8 @@ Quando um jogador **até 24 anos** (`lead_max_age`) é o **1.º isolado** de uma
 
 - **uma estatística**: `🇧🇪⚡ NOME (24) is the player with the MOST SUCCESSFUL DRIBBLES per 90 in the Premier League.`
   + `**4.6** Successful Dribbles per 90.` + `[FotMob]`. A frase é do LLM e é validada: começa por "is the", nomeia a
-  liga e a estatística e não tem números (nada de "U22" ou "in the world": o FotMob compara com todos os jogadores
-  da liga);
+  liga e a estatística e não tem outros números além dos desses nomes ("Ligue 1", "per 90"; nada de "U22" ou "in the
+  world": o FotMob compara com todos os jogadores da liga);
 - **várias**: no estilo das comparações, `🇪🇸📊 NOME (19, RW) vs LaLiga:` + `◉ Assists – 1st (11)` … + remate.
 
 - **FotMob** (`stat_leaders`): a página de estatísticas de cada liga (~48 estatísticas) é lida de 12 em 12 horas.
@@ -116,13 +119,33 @@ novo para o mais velho, com idade, posição e bandeira.
 |---|---|
 | ⚽ Performances | exibições após os jogos, recordes e respostas ao `/performance` |
 | 📋 Listas Sub-23 | a lista diária de um clube ou seleção |
-| 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias |
+| 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias; respostas ao `/season` |
 | 🏅 Statistical Stats | líderes de uma estatística («the player with the MOST BIG CHANCES CREATED in the Premier League»), comparações e rankings |
 | 📰 News | transferências, estreias, convocatórias, prémios, lesões, declarações |
 
 Para ligar: ativa os tópicos do bot no **@BotFather**, corre
 `PYTHONPATH=src .venv/bin/python -m u23scout.main --setup-topics` e envia o `state/topics.json` para o GitHub.
 Sem esse ficheiro, ou se um tópico for apagado, as mensagens seguem para o chat geral. Regras em `src/u23scout/topics.py`.
+
+## Resumo diário: está tudo a funcionar?
+
+Uma mensagem por dia no chat geral, na primeira execução a partir das 7h UTC, sobre o dia anterior (UTC): histórias
+enviadas por tópico, o que falhou e quantas vezes o bot correu e chamou a IA. A primeira linha diz tudo:
+
+- **✅ Tudo normal**: sem falhas, ou só falhas passageiras e recusas de rotina (o Google News recusa pesquisas todos os
+  dias).
+- **⚠️ Há algo para ver**: a mesma falha em várias execuções (5, ou 3 nos textos, prints e envios), um texto ou o print a
+  falhar dois dias seguidos, menos de 3/4 das execuções esperadas, ou um tópico vazio depois de 7 dias seguidos com histórias.
+
+As falhas vêm dos avisos do log (`WARNING`/`ERROR`): um aviso novo aparece sozinho, com a mensagem original. Para o
+mostrar em linguagem corrente, junta uma linha a `FAILURE_KINDS` em `src/u23scout/health_report.py`.
+
+- **Se a mensagem não chegar, o bot está parado** (ou o Telegram recusou-a: nesse caso volta a tentar na execução
+  seguinte). Vê o separador *Actions* do GitHub.
+- O que se pede no chat (`/performance`…) corre à parte e não grava estas contagens. Também não entra uma execução
+  cujo estado não chegou a ser gravado no repositório.
+- Os totais ficam em `state/seen.json` (`meta.health`, 8 dias), sem endereços, tokens nem chaves.
+- Configura-se em `health_report` no `config.yaml` (`enabled`, `hour`, `expected_runs_per_day`).
 
 ## Season Stats: números da época sub-23 (FotMob)
 
@@ -145,7 +168,25 @@ depois. Serve para qualquer idade e qualquer nota, mesmo que a exibição já te
 
 Caminho: Telegram → Cloudflare Worker (`deploy/telegram-worker`) → workflow `performance.yml` → Telegram.
 
-Para instalar (depois de o workflow estar no `main`):
+### Comando `/season`
+
+`/season Lamine Yamal` envia para o tópico 📊 os números da época na liga do jogador (jogos, golos, assistências e
+minutos por G/A), para qualquer idade e sem mínimos, mesmo que já tenham saído. Escolhe-se entre homónimos como no
+`/performance`, com `/season_<id>`. Usa o workflow `season.yml`.
+
+- Guarda-redes: jogos, defesas e jogos sem sofrer golos. Defesas: também os jogos completos sem sofrer golos.
+- Sem golos nem assistências não há minutos por G/A. Só com jogos para mostrar, juntam-se os minutos.
+- Nas ligas com duas fases no mesmo ano (Argentina, México) conta o ano todo.
+- Se a época já não for a atual, o post diz qual é («in the 2025/2026 LaLiga season») e os detalhes avisam.
+- Sem clube, retirado ou sem jogos na liga: o bot explica no chat.
+
+Quem já tem o Worker instalado só precisa de colar o novo `worker.js` no painel da Cloudflare: não há variáveis novas.
+Para o comando aparecer no menu do bot, corre o `./setup.sh` ou envia a lista completa ao **@BotFather** (`/setcommands`):
+`performance - Copy do último jogo de um jogador` e `season - Números da época de um jogador na liga`.
+
+### Instalar os comandos
+
+Depois de os workflows estarem no `main`:
 1. **Token do GitHub**: *fine-grained*, só para este repositório, com *Actions: Read and write* (como no passo 5 da
    configuração). Quando expirar, o bot avisa no chat: cria outro e repete o passo 3.
 2. `cd deploy/telegram-worker && npx -y -p node@22 -p wrangler@4 wrangler login` (abre a Cloudflare no browser). Numa conta nova, abre antes
@@ -154,7 +195,31 @@ Para instalar (depois de o workflow estar no `main`):
 
 Com o bot ligado ao Worker, o `getUpdates` deixa de funcionar (só serve para descobrir o chat id).
 Testes do Worker: `cd deploy/telegram-worker && node --test`. Sem Telegram:
-`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"`.
+`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"` (ou `--season=`).
+
+## Botões por baixo de cada história
+
+A mensagem dos detalhes traz três botões (o Telegram não aceita botões em álbuns):
+
+| Botão | O que faz |
+|---|---|
+| **Publicar no X** | abre o X com o copy já escrito (as imagens têm de ser juntas à mão) |
+| **Outra versão** | o LLM escreve outro copy com os mesmos factos e outro remate; chega ao mesmo tópico, com botões |
+| **Não interessa** | regista a história em `state/feedback.json`, para o filtro das notícias aprender; o bot confirma no chat |
+
+- As histórias ficam 3 dias em `state/posts.json`; depois disso, o bot responde que a história expirou.
+- Uma mensagem pode chegar antes de a execução que a enviou gravar o estado. Se tocares logo num botão, a resposta
+  espera por essa gravação (até 18 minutos).
+- As respostas ao `/performance` não têm «Não interessa», e «Outra versão» repete o comando com o id do jogador: se ele
+  jogou entretanto, vem o jogo novo.
+- `state/` está no repositório: se for público, as histórias rejeitadas também são públicas.
+
+Caminho: Telegram → Cloudflare Worker → workflow `buttons.yml` (ou `performance.yml`) → Telegram. Cada ficheiro de
+estado tem um só workflow a escrevê-lo (`seen.json` e `posts.json`: `scout.yml`; `feedback.json`: `buttons.yml`), por isso
+podem gravar ao mesmo tempo sem conflitos.
+
+O Worker só recebe os toques se o webhook incluir `callback_query` em `allowed_updates` (o `setup.sh` já o faz). Num bot
+já instalado é preciso publicar o `worker.js` novo e repetir o `setWebhook`.
 
 ## Pesquisas de notícias em várias línguas (Bing News + Google News)
 
@@ -175,6 +240,22 @@ execução; o resto segue na seguinte.
 Na extração, uma notícia com vários jovens fica com o principal (os outros vão para os factos), e um jogador de uma
 equipa ou competição de formação (Sub-17, Sub-19, Sub-20, Sub-21, Youth League) conta como jovem mesmo sem idade na
 Wikidata. Cada notícia descartada fica no log com o motivo dado pelo LLM.
+
+## Menos notícias e melhores: interesse, repetições e «Não interessa»
+
+- **Interesse internacional** (`min_interest: 5`): o LLM dá a cada notícia 1-10 pelo interesse para quem segue jovens
+  talentos de todo o mundo (nível dos clubes e da competição, perfil do jogador), na triagem e outra vez depois de ler
+  o artigo, sem chamadas a mais. Abaixo do mínimo é rejeitada, com o valor e o motivo no log. Jovens internacionais,
+  torneios de formação e academias de clubes conhecidos ficam acima do mínimo; amadores e entrevistas de circunstância,
+  abaixo. É independente de `min_score` e não recebe o bónus das competições prioritárias.
+- **A mesma notícia em dias seguidos** (`repeat_news_days: 4`): se o jogador já teve uma notícia enviada nesses dias, o
+  LLM compara os factos das duas (não os títulos) e a repetida não sai. Uma novidade (nova proposta, outro clube, novo
+  recorde, outro jogo) sai. Só há chamada extra nesse caso; se a resposta não servir, a notícia segue. Não se aplica às
+  histórias do FotMob, que têm regras próprias.
+- **«Não interessa»**: as 20 rejeições mais recentes de `state/feedback.json` vão na triagem como exemplos do *tipo* de
+  história a evitar, sem banir o jogador. Sem o ficheiro, ou com ele estragado, nada muda.
+
+Para afinar, procura no log `interesse` (valor dado a cada notícia) e `repete a notícia`.
 
 ## Redes sociais (Reddit e Bluesky)
 
@@ -199,14 +280,15 @@ aparece a conta e o link da publicação. Configura-se na secção `social` do `
 ```
 RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Bing News + Google News (9 edições/línguas) + Reddit + Bluesky
   → filtra por data e remove duplicados
-  → LLM faz a triagem pelos títulos (barato)
-  → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números)
+  → LLM faz a triagem pelos títulos (barato): jogador jovem e interesse internacional
+  → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números) e confirma o interesse
   → confirma a idade na Wikidata (e vai buscar uma foto livre da Wikimedia como alternativa)
-  → junta a mesma história vinda de vários jornais e fica com a melhor
+  → junta a mesma história vinda de vários jornais e fica com a melhor; não repete a que já saiu nos últimos dias
   → LLM escreve o copy → Telegram
 ```
 
-`state/seen.json` guarda o que já foi visto, para nunca repetir notificações.
+`state/seen.json` guarda o que já foi visto, para nunca repetir notificações; `state/posts.json`, as histórias dos
+últimos dias, para os botões.
 
 ## Configuração (≈10 minutos)
 
@@ -270,6 +352,8 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
 |---|---|
 | `max_age` | idade máxima (inclusive) |
 | `min_score` | relevância mínima 1-10 (sobe para receber menos, desce para receber mais) |
+| `min_interest` | interesse internacional mínimo 1-10 (sobe para receber menos; 0 desliga) |
+| `repeat_news_days` | dias em que a mesma notícia de um jogador não volta a sair (0 desliga) |
 | `max_notifications_per_run` | limite por execução (a idade só é verificada até haver este número de histórias) |
 | `match_stats.min_request_interval_seconds` | segundos entre pedidos à API-Football (o plano grátis limita por minuto) |
 | `copy_language` / `max_copy_chars` | língua e tamanho do copy |
@@ -291,6 +375,8 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
   paga (ex.: API-Football) — pode ser acrescentada como nova fonte.
 - A mesma história (jogador + tipo + dia) só é notificada uma vez; um segundo feito do mesmo tipo no mesmo dia
   não gera nova notificação.
+- A mesma notícia pode ainda sair duas vezes se dois jornais a derem na **mesma execução** e o LLM lhes der tipos
+  diferentes, ou se a primeira tiver sido uma exibição do FotMob e a notícia do jogo chegar no dia seguinte.
 - A Wikimedia trava os IPs partilhados do GitHub Actions (erro 429).
   Cada execução espera no máximo 60 s no total; depois disso, as pesquisas que faltam falham logo.
   Uma exibição de jogo sem idade confirmada por causa disso não é enviada (e não volta a ser tentada).

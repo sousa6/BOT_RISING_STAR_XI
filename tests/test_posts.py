@@ -12,7 +12,7 @@ from datetime import UTC, date, datetime
 
 import pytest
 
-from u23scout.analyst import RankedPlayer, StoryAnalyst, StoryFacts, clean_credit
+from u23scout.analyst import RankedPlayer, StoryAnalyst, StoryFacts, TalentEntry, clean_credit
 from u23scout.copywriter import Copywriter, StyleProfile
 from u23scout.flags import flag_emoji
 from u23scout.graphics import CardStat
@@ -195,6 +195,21 @@ def story(**over) -> StoryFacts:
 def copywriter(answers, max_chars=600):
     llm = ScriptedLLM(answers)
     return Copywriter(llm, StyleProfile(["ex"], "guide"), "en", max_chars, bold_style="sans"), llm
+
+
+@pytest.mark.parametrize(("over", "answer"), [
+    ({"category": "transfer", "club": "Schalke 04", "facts": ["Schalke 04 want €5M"], "stats": []},
+     {"format": "transfer", "fields": {"headline": "Schalke 04 want **€5M** for {player}."}}),
+    ({"category": "performance", "opponent": "Mainz 05", "bullets": ["2 GOALS", "1 ASSIST"], "exceptional": True},
+     {"format": "match", "fields": {"intro": "Nobody does this to Mainz 05...", "verb": "completely DESTROYED"}}),
+    ({"category": "talents", "player_name": "Hannover 96", "full_name": None, "club": "Hannover 96", "facts": [],
+      "stats": [], "talents": [TalentEntry(f"P{i}", 19, "CM", "DE") for i in range(3)], "talents_for_llm": False},
+     {"format": "talents", "fields": {"closer": "Hannover 96 have a serious future"}}),
+])
+def test_club_names_with_digits_are_not_treated_as_invented_numbers(over, answer):
+    writer, llm = copywriter([answer])
+    result = writer.write(story(credit=None, **over))
+    assert result.text and result.warnings == [] and len(llm.prompts) == 1
 
 
 def test_copywriter_builds_gadou_post_with_bold_and_credit_at_the_end():

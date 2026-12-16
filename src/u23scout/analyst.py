@@ -8,7 +8,9 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 
 from .graphics import CardStat
+from .interest import INTEREST_SCALE, InterestFilter, to_int
 from .llm import LLMClient
+from .owner_feedback import RejectedStory, feedback_prompt
 from .sources import NewsItem
 
 log = logging.getLogger(__name__)
@@ -28,7 +30,12 @@ FotMob or DataMB data.
 Exclude: generic match reports without an individual young player at the centre, managers, veterans,
 opinion listicles, betting, retrospectives/anniversaries of old events, round-ups of past weeks, and items about
 players clearly older than {max_age}. The account posts news of the day: skip items clearly about older events.
-Reply with JSON: {{"relevant": [<item numbers>]}}"""
+Then score the interest of every selected item. Do not leave an item out because its interest is low: select it and
+give it the low score.
+{interest_scale}
+Reply with JSON: {{"relevant": [{{"item": int, "interest": int|null, "why": str}}]}}
+"interest" is null when the title and summary do not show the level of the clubs and of the player (the article is
+read and scored later); "why" is the reason for the score in at most 10 words, in English."""
 
 EXTRACT_SYSTEM = """You extract facts about a young footballer from a news article or social-media post.
 Use ONLY information present in the text. Never invent numbers, ages, clubs or quotes. Use null when unknown.
@@ -93,12 +100,15 @@ Reply with JSON:
                                        // value = the measured figure for that player if given ("€80M", "2,345'")
  "ranking_metric": str|null,           // only for a ranking: what the value measures ("Transfer value")
  "ranking_age_limit": int|null,        // only for a ranking: its age group (U23 → 23, U21 → 21)
- "newsworthiness": int                 // 1-10: how much followers of a wonderkid account would care
+ "newsworthiness": int,                // 1-10: how much followers of a wonderkid account would care
+ "audience_interest": int,             // 1-10: see the interest scale; judged separately from newsworthiness
+ "interest_reason": str                // why that interest score, in at most 10 words, in English
 }}
 Newsworthiness scale: 9-10 historic record, standout big-match performance with stats, major transfer (fee stated);
 7-8 award, notable stats ranking, first senior call-up, debut at a top club, concrete transfer interest;
 4-6 routine appearance, contract talk, generic praise; 1-3 press-conference previews, routine quotes, rumours
-without a named source."""
+without a named source.
+{interest_scale}"""
 
 FOOTBALL_WORDS = ("football", "soccer", "association football", "futebol", "futbol", "fútbol", "calcio")
 _PLATFORMS = re.compile(r"\b(bluesky|bsky|reddit|r/\w+|twitter|x\.com|instagram|tiktok|youtube)\b", re.I)
@@ -212,6 +222,8 @@ class StoryFacts:
             (1.º lugar) aceita-se um ano a mais (sub-24). None = a idade máxima geral.
         leads: Estatísticas que o jogador lidera (rótulo, valor), já escolhidas pelo código (ver statleaders).
         season_totals: Totais da época numa liga (rótulo, valor), já escolhidos pelo código (ver seasonstats).
+        previous_copies: Copies já enviados desta história, quando se pede outra versão (a nova tem de ser diferente).
+        past_season: Época desses totais ("2025/2026") quando já não é a atual; None = «this season».
     """
 
     item: NewsItem
@@ -252,6 +264,8 @@ class StoryFacts:
     age_limit: int | None = None
     leads: list[tuple[str, str]] = field(default_factory=list)
     season_totals: list[tuple[str, str]] = field(default_factory=list)
+    previous_copies: list[str] = field(default_factory=list)
+    past_season: str | None = None
 
     @property
     def best_age(self) -> int | None:
@@ -263,7 +277,8 @@ class StoryAnalyst:
     """Usa o LLM para escolher as notícias relevantes e extrair os factos."""
 
     def __init__(self, llm: LLMClient, max_age: int, batch_size: int = 40, max_event_age_days: int = 1,
-                 lead_age: int | None = None) -> None:
+                 lead_age: int | None = None, min_interest: int = 0,
+                 rejections: list[RejectedStory] | None = None) -> None:
         """Cria o analista.
 
         Args:
@@ -273,8 +288,12 @@ class StoryAnalyst:
             max_event_age_days: Dias máximos entre o acontecimento e hoje (1 = hoje ou ontem: o jogo da noite
                 anterior ainda conta).
             lead_age: Idade máxima quando o jogador lidera uma estatística (por omissão, max_age).
+            min_interest: Interesse internacional mínimo (1-10), na triagem e na extração; 0 = sem filtro.
+            rejections: Histórias que o dono marcou como «Não interessa» (exemplos para a triagem).
         """
         self.llm = llm
+        self.interest = InterestFilter(min_interest)
+        self.rejections = rejections or []
         self.max_age = max_age
         self.lead_age = max(lead_age or max_age, max_age)
         self.max_event_age = timedelta(days=max_event_age_days)
@@ -287,21 +306,40 @@ class StoryAnalyst:
             items: Notícias candidatas.
 
         Returns:
-            As notícias que o LLM considerou sobre um jogador jovem.
+            As notícias que o LLM considerou sobre um jogador jovem e com interesse internacional.
         """
         selected: list[NewsItem] = []
-        system = PREFILTER_SYSTEM.format(max_age=self.max_age, lead_age=self.lead_age)
+        system = PREFILTER_SYSTEM.format(max_age=self.max_age, lead_age=self.lead_age,
+                                         interest_scale=INTEREST_SCALE) + feedback_prompt(self.rejections)
         for start in range(0, len(items), self.batch_size):
             batch = items[start : start + self.batch_size]
             listing = "\n".join(
                 f"{n}. {it.title} — {it.summary[:200]}" for n, it in enumerate(batch, start=1)
             )
             answer = self.llm.json(system, listing)
-            for number in answer.get("relevant", []):
-                if isinstance(number, int) and 1 <= number <= len(batch):
-                    selected.append(batch[number - 1])
+            for number, entry in self._triaged(answer.get("relevant"), len(batch)).items():
+                item = batch[number - 1]
+                reason = self.interest.rejection(entry.get("interest"), entry.get("why"))
+                if reason:
+                    log.info("Rejeitado na triagem (%s): %s — %s", item.source, reason, item.title[:90])
+                else:
+                    selected.append(item)
         log.info("Triagem: %d de %d notícias selecionadas", len(selected), len(items))
         return selected
+
+    @staticmethod
+    def _triaged(raw: object, count: int) -> dict[int, dict]:
+        """Notícias escolhidas na triagem, por número, com o interesse e o motivo.
+
+        Aceita também só o número, sem interesse: a notícia segue e é avaliada na extração.
+        """
+        chosen: dict[int, dict] = {}
+        for entry in raw if isinstance(raw, list) else []:
+            data = entry if isinstance(entry, dict) else {"item": entry}
+            number = to_int(data.get("item"))
+            if number is not None and 1 <= number <= count:
+                chosen.setdefault(number, data)
+        return chosen
 
     def extract(self, item: NewsItem, article_text: str, image_url: str | None,
                 now: datetime | None = None) -> StoryFacts | None:
@@ -314,11 +352,12 @@ class StoryAnalyst:
             now: Momento de referência (por omissão, agora).
 
         Returns:
-            StoryFacts, ou None se não for uma história atual de futebol sobre um jogador jovem.
+            StoryFacts, ou None se não for uma história atual de futebol sobre um jogador jovem, com interesse
+            internacional.
         """
         today = (now or datetime.now().astimezone()).date()
         system = EXTRACT_SYSTEM.format(max_age=self.max_age, lead_age=self.lead_age, categories=list(CATEGORIES),
-                                       today=today.isoformat())
+                                       today=today.isoformat(), interest_scale=INTEREST_SCALE)
         body = article_text or item.summary
         user = f"TITLE: {item.title}\nSOURCE: {item.source}\nPUBLISHED: {item.published or 'unknown'}\n\nTEXT:\n{body}"
         data = self.llm.json(system, user)
@@ -329,11 +368,11 @@ class StoryAnalyst:
             return None
         reason = self.rejection(data, item, today)
         if reason:
-            log.info("Rejeitado %s (%s): %s", name, item.source, reason)
+            log.info("Rejeitado %s (%s): %s — %s", name, item.source, reason, item.title[:90])
             return None
         category = data.get("category") if data.get("category") in CATEGORIES else "news"
-        log.info("Extraído %s (%s, acontecimento %s): %s", name, item.source, _text(data.get("event_date")) or "?",
-                 item.title[:90])
+        log.info("Extraído %s (%s, acontecimento %s, interesse %s): %s", name, item.source,
+                 _text(data.get("event_date")) or "?", _text(data.get("audience_interest")) or "?", item.title[:90])
         age = data.get("age_in_text")
         credit = _text(data.get("credit"))
         return StoryFacts(
@@ -364,7 +403,7 @@ class StoryAnalyst:
         )
 
     def rejection(self, data: dict, item: NewsItem, today: date) -> str | None:
-        """Motivo para rejeitar a história (outro desporto, acontecimento que não é do dia), ou None se é atual.
+        """Motivo para rejeitar a história (outro desporto, não é do dia, interesse só local), ou None se segue.
 
         A referência é hoje, não a data de publicação: uma notícia publicada hoje sobre um jogo de há três dias
         já não é do dia. Sem data do acontecimento não há como garantir que é atual, e a notícia é rejeitada.
@@ -384,7 +423,7 @@ class StoryAnalyst:
             return "sem data do acontecimento"
         if event < today - self.max_event_age:
             return f"acontecimento de {event.isoformat()}, não é do dia ({today.isoformat()})"
-        return None
+        return self.interest.rejection(data.get("audience_interest"), data.get("interest_reason"))
 
     @staticmethod
     def event_date(data: dict) -> date | None:
