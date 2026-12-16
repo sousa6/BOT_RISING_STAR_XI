@@ -2934,6 +2934,7 @@
   "34b056a2cab89de9": "2026-12-13T19:00:56.178754+00:00",
   "34b069e0ac22c4d5": "2026-12-15T01:20:39.088139+00:00",
   "34b06c11bb57f18e": "2026-12-15T17:10:26.409692+00:00",
+  "34b988e40492819b": "2026-12-16T04:10:31.259311+00:00",
   "34beb50bdf4354e6": "2026-12-14T19:31:00.057956+00:00",
   "34c361baffdc8494": "2026-12-12T13:30:46.351472+00:00",
   "34d13035948f1b68": "2026-12-16T02:30:36.915840+00:00",
@@ -5288,6 +5289,7 @@
   "5e113e9ffd847dae": "2026-12-12T14:50:43.294206+00:00",
   "5e1192cca0418a99": "2026-12-14T17:30:49.697268+00:00",
   "5e15959081dd2383": "2026-12-11T11:40:35.077856+00:00",
+  "5e1a6521f492b52f": "2026-12-16T04:10:31.259311+00:00",
   "5e1b1ea5f1a04789": "2026-12-11T05:30:46.106206+00:00",
   "5e1e727ac47c9790": "2026-12-15T07:10:36.329407+00:00",
   "5e1f4182c35c1add": "2026-12-10T23:30:53.565265+00:00",
@@ -5942,6 +5944,7 @@
   "68c1e6538b88aa35": "2026-12-11T18:20:35.795898+00:00",
   "68c5b1925078649f": "2026-12-14T11:50:35.070201+00:00",
   "68c717a672dd836b": "2026-12-13T13:20:45.308921+00:00",
+  "68d33d97f07beb51": "2026-12-16T04:10:31.259311+00:00",
   "68d6c3e6d0f324ac": "2026-12-11T00:30:52.168223+00:00",
   "68df9070b6dd02b1": "2026-12-12T20:20:31.625516+00:00",
   "68e9ff2faa152de4": "2026-12-14T19:20:36.402642+00:00",
@@ -8208,6 +8211,7 @@
   "904096e12a5a3fa9": "2026-12-14T22:00:55.819620+00:00",
   "904dd667c8767d82": "2026-12-15T22:50:31.539288+00:00",
   "9054725b1560838b": "2026-12-11T15:30:48.048046+00:00",
+  "90547c5834cf409d": "2026-12-16T04:10:31.259311+00:00",
   "905763dc846dcf16": "2026-12-11T15:10:39.774537+00:00",
   "905d9e3859cd8951": "2026-12-14T12:40:36.572846+00:00",
   "905eb530b23c64de": "2026-12-13T11:30:46.962061+00:00",
@@ -8474,6 +8478,7 @@
   "94d8c86279594d9a": "2026-12-11T13:30:52.735850+00:00",
   "94e07a8d28da1aba": "2026-12-10T19:50:36.429765+00:00",
   "94e0fcf47adeee01": "2026-12-13T12:50:35.146472+00:00",
+  "94e22d4f7dd27ab1": "2026-12-16T04:10:31.259311+00:00",
   "94eaafbd545e411f": "2026-12-14T08:40:35.891128+00:00",
   "94ecd8de47225d5b": "2026-12-11T12:50:41.893921+00:00",
   "94ee6aa9f7e352b6": "2026-12-10T19:20:36.346409+00:00",
@@ -13307,6 +13312,7 @@
   "e74263b29f0f0bc9": "2026-12-10T18:50:40.903595+00:00",
   "e7441dab352109f2": "2026-12-11T09:10:43.771039+00:00",
   "e744420b3dfad7ec": "2026-12-11T21:20:42.088308+00:00",
+  "e744fbfd050927cd": "2026-12-16T04:10:31.259311+00:00",
   "e747a699fff501c0": "2026-12-11T01:00:57.999962+00:00",
   "e750cd3f8e5deb75": "2026-12-12T10:40:33.009672+00:00",
   "e7557bb9c7620c02": "2026-12-13T21:30:49.903766+00:00",
@@ -15339,7 +15345,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 20,
+  "news_search_cursor": 40,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -50092,6 +50098,16 @@
      "team_id": 9841,
      "value": 7156306
     },
+    "1134460": {
+     "age": 23,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Taishi Brandon Nozawa",
+     "pos": "GK",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 5682671
+    },
     "1136099": {
      "age": 23,
      "cc": "USA",
@@ -51152,6 +51168,16 @@
      "team_id": 8203,
      "value": 1463159
     },
+    "1199243": {
+     "age": 22,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "Nikolas Sattlberger",
+     "pos": "DM",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 2090474
+    },
     "1199272": {
      "age": 23,
      "cc": "DEN",
@@ -52071,6 +52097,16 @@
      "team": "Parma",
      "team_id": 10167,
      "value": 9134924
+    },
+    "1233852": {
+     "age": 23,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Ayumu Yokoyama",
+     "pos": "LW",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 2099803
     },
     "1234653": {
      "age": 23,
@@ -53282,6 +53318,16 @@
      "team_id": 8358,
      "value": 6177746
     },
+    "1281232": {
+     "age": 22,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Jakob Napoleon Romsaas",
+     "pos": "AM",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 1658423
+    },
     "1281256": {
      "age": 23,
      "cc": "GER",
@@ -54031,6 +54077,16 @@
      "team": "Atlanta United",
      "team_id": 773958,
      "value": 340935
+    },
+    "1305763": {
+     "age": 23,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Rafiu Durosinmi",
+     "pos": "ST",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 12381743
     },
     "1305787": {
      "age": 23,
@@ -56132,6 +56188,16 @@
      "team_id": 10218,
      "value": 1402256
     },
+    "1358007": {
+     "age": 21,
+     "cc": "UZB",
+     "country": "Uzbekistan",
+     "name": "Mukhammadali Urinboev",
+     "pos": null,
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 512020
+    },
     "1358337": {
      "age": 22,
      "cc": "ESP",
@@ -56331,6 +56397,16 @@
      "team": "FC Cincinnati",
      "team_id": 722265,
      "value": 1734733
+    },
+    "1362985": {
+     "age": 21,
+     "cc": "MNE",
+     "country": "Montenegro",
+     "name": "Milan Roganovi\u0107",
+     "pos": "RB",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 5464659
     },
     "1362998": {
      "age": 22,
@@ -57012,6 +57088,16 @@
      "team_id": 867280,
      "value": 2085195
     },
+    "1381103": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Martin Delavall\u00e9e",
+     "pos": "GK",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 945659
+    },
     "1381262": {
      "age": 23,
      "cc": "MNE",
@@ -57352,6 +57438,16 @@
      "team_id": 10001,
      "value": 2257199
     },
+    "1387389": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Arthur Vermeeren",
+     "pos": "DM",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 18763790
+    },
     "1387418": {
      "age": 22,
      "cc": "SWE",
@@ -57532,6 +57628,16 @@
      "team_id": 8657,
      "value": 1513164
     },
+    "1390101": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Matte Smets",
+     "pos": "CB",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 12871457
+    },
     "1390336": {
      "age": 22,
      "cc": "FRA",
@@ -57591,6 +57697,16 @@
      "team": "FC Twente",
      "team_id": 8611,
      "value": 1665809
+    },
+    "1391753": {
+     "age": 22,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Yaimar Medina",
+     "pos": "LB",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 4821945
     },
     "1391768": {
      "age": 23,
@@ -58062,6 +58178,16 @@
      "team_id": 9780,
      "value": 0
     },
+    "1402347": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mauricio Ben\u00edtez",
+     "pos": "DM",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 2023592
+    },
     "1402457": {
      "age": 22,
      "cc": "SVN",
@@ -58182,6 +58308,16 @@
      "team_id": 9864,
      "value": 0
     },
+    "1403864": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Noah Solheid",
+     "pos": "CB",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 469774
+    },
     "1404077": {
      "age": 22,
      "cc": "DEN",
@@ -58242,6 +58378,16 @@
      "team_id": 10201,
      "value": 476883
     },
+    "1405862": {
+     "age": 20,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Josue Kongolo",
+     "pos": "CB",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 10113739
+    },
     "1405996": {
      "age": 21,
      "cc": "AUT",
@@ -58292,6 +58438,16 @@
      "team_id": 10218,
      "value": 869930
     },
+    "1406567": {
+     "age": 23,
+     "cc": "MLI",
+     "country": "Mali",
+     "name": "Cheick Keita",
+     "pos": "CB",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 2230191
+    },
     "1406645": {
      "age": 21,
      "cc": "FRA",
@@ -58301,6 +58457,16 @@
      "team": "Lens",
      "team_id": 8588,
      "value": 35554634
+    },
+    "1406676": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Freddy Mbemba",
+     "pos": "LW",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 1451055
     },
     "1406702": {
      "age": 22,
@@ -58701,6 +58867,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 556749
+    },
+    "1415104": {
+     "age": 23,
+     "cc": "BIH",
+     "country": "Bosnia and Herzegovina",
+     "name": "Benjamin Tahirovi\u0107",
+     "pos": "DM",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 4008511
     },
     "1415326": {
      "age": 22,
@@ -59812,6 +59988,16 @@
      "team_id": 8600,
      "value": 6647684
     },
+    "1436275": {
+     "age": 22,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Ibrahima Sory Bangoura",
+     "pos": "DM",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 7485947
+    },
     "1436305": {
      "age": 22,
      "cc": "SEN",
@@ -59891,6 +60077,16 @@
      "team": "Central C\u00f3rdoba de Santiago",
      "team_id": 213596,
      "value": 627646
+    },
+    "1437365": {
+     "age": 22,
+     "cc": "URU",
+     "country": "Uruguay",
+     "name": "Kevin Amaro",
+     "pos": "RB",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 2094299
     },
     "1437367": {
      "age": 21,
@@ -60141,6 +60337,16 @@
      "team": "FC Twente",
      "team_id": 8611,
      "value": 0
+    },
+    "1442496": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Triston Rowe",
+     "pos": "RB",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 1662832
     },
     "1442709": {
      "age": 23,
@@ -60902,6 +61108,16 @@
      "team_id": 1567,
      "value": 315822
     },
+    "1463600": {
+     "age": 22,
+     "cc": "CMR",
+     "country": "Cameroon",
+     "name": "Aaron Bibout",
+     "pos": "ST",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 5195662
+    },
     "1463762": {
      "age": 20,
      "cc": "USA",
@@ -61331,6 +61547,16 @@
      "team": "VfB Stuttgart",
      "team_id": 10269,
      "value": 15099772
+    },
+    "1478147": {
+     "age": 22,
+     "cc": "GAM",
+     "country": "Gambia",
+     "name": "Adama Bojang",
+     "pos": "ST",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 1211536
     },
     "1478148": {
      "age": 22,
@@ -64192,6 +64418,16 @@
      "team_id": 9804,
      "value": 1700470
     },
+    "1577582": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Noah Adedeji-Sternberg",
+     "pos": "LW",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 4432598
+    },
     "1577900": {
      "age": 21,
      "cc": "FRA",
@@ -64471,6 +64707,16 @@
      "team": "Tigre",
      "team_id": 89396,
      "value": 0
+    },
+    "1583858": {
+     "age": 20,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Gaku Nawata",
+     "pos": "AM",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 450486
     },
     "1583872": {
      "age": 19,
@@ -66382,6 +66628,16 @@
      "team_id": 8592,
      "value": 6448625
     },
+    "1638934": {
+     "age": 20,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Kenan Haroun",
+     "pos": "DM",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 789871
+    },
     "1638937": {
      "age": 22,
      "cc": "BRA",
@@ -67752,6 +68008,16 @@
      "team_id": 267810,
      "value": 4823781
     },
+    "1664993": {
+     "age": 22,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Massamba Sow",
+     "pos": "CB",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 0
+    },
     "1665038": {
      "age": 21,
      "cc": "BRA",
@@ -68492,6 +68758,16 @@
      "team_id": 1218969,
      "value": 0
     },
+    "1676874": {
+     "age": 18,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Semm Renders",
+     "pos": "RB",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 2075174
+    },
     "1676895": {
      "age": 22,
      "cc": "CIV",
@@ -68562,6 +68838,16 @@
      "team_id": 8406,
      "value": 11721350
     },
+    "1679130": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Farouck Adekami",
+     "pos": "LW",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 1645428
+    },
     "1679329": {
      "age": 22,
      "cc": "COL",
@@ -68591,6 +68877,16 @@
      "team": "SC Heerenveen",
      "team_id": 10228,
      "value": 475779
+    },
+    "1679949": {
+     "age": 18,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Lucca Brughmans",
+     "pos": "GK",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 22581111
     },
     "1679978": {
      "age": 21,
@@ -69332,6 +69628,16 @@
      "team_id": 9984,
      "value": 1997213
     },
+    "1695011": {
+     "age": 20,
+     "cc": "GHA",
+     "country": "Ghana",
+     "name": "Jerry Afriyie",
+     "pos": "ST",
+     "team": "Genk",
+     "team_id": 9987,
+     "value": 6932788
+    },
     "1695058": {
      "age": 21,
      "cc": "ARG",
@@ -69411,6 +69717,16 @@
      "team": "Levante",
      "team_id": 8581,
      "value": 12458304
+    },
+    "1695867": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "\u00c1lvaro Cort\u00e9s",
+     "pos": "CB",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 0
     },
     "1695966": {
      "age": 21,
@@ -69921,6 +70237,16 @@
      "team": "Monaco",
      "team_id": 9829,
      "value": 25282383
+    },
+    "1709474": {
+     "age": 18,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Youssef Hamdaoui",
+     "pos": "ST",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 2174400
     },
     "1709488": {
      "age": 21,
@@ -72322,6 +72648,16 @@
      "team_id": 10101,
      "value": 0
     },
+    "1783428": {
+     "age": 20,
+     "cc": "MTN",
+     "country": "Mauritania",
+     "name": "Bahmed Deuff",
+     "pos": "DM",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 2020695
+    },
     "1783627": {
      "age": 18,
      "cc": "ARG",
@@ -72341,6 +72677,16 @@
      "team": "River Plate",
      "team_id": 10076,
      "value": 3081682
+    },
+    "1783815": {
+     "age": 21,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Yassine Khalifi",
+     "pos": "DM",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 4109463
     },
     "1783963": {
      "age": 20,
@@ -73632,6 +73978,16 @@
      "team_id": 9857,
      "value": 0
     },
+    "1813995": {
+     "age": 19,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Snayder Porozo",
+     "pos": "ST",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 4883175
+    },
     "1815149": {
      "age": 19,
      "cc": "ESP",
@@ -73681,6 +74037,16 @@
      "team": "Defensa y Justicia",
      "team_id": 161730,
      "value": 0
+    },
+    "1816242": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Isaac Ciss\u00e9",
+     "pos": "CM",
+     "team": "Sporting Charleroi",
+     "team_id": 9986,
+     "value": 1345063
     },
     "1816464": {
      "age": 21,
@@ -73881,6 +74247,16 @@
      "team": "Uni\u00f3n",
      "team_id": 10096,
      "value": 587641
+    },
+    "1818984": {
+     "age": 17,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Louie Van Gelder",
+     "pos": "DM",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 990646
     },
     "1819218": {
      "age": 18,
@@ -74491,6 +74867,16 @@
      "team": "PEC Zwolle",
      "team_id": 6413,
      "value": 0
+    },
+    "1842901": {
+     "age": 17,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Xander Dierckx",
+     "pos": "DM",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 8317730
     },
     "1842911": {
      "age": 19,
@@ -75552,6 +75938,16 @@
      "team_id": 10228,
      "value": 0
     },
+    "1900024": {
+     "age": 19,
+     "cc": "JPN",
+     "country": "Japan",
+     "name": "Koki Ando",
+     "pos": null,
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 0
+    },
     "1900187": {
      "age": 19,
      "cc": "BRA",
@@ -76001,6 +76397,16 @@
      "team": "Atlanta United",
      "team_id": 773958,
      "value": 287213
+    },
+    "1916867": {
+     "age": 19,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Luca Schelfhout",
+     "pos": "RB",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 0
     },
     "1918387": {
      "age": 19,
@@ -78452,6 +78858,16 @@
      "team_id": 8564,
      "value": 0
     },
+    "1991136": {
+     "age": 19,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Modibo Fofana",
+     "pos": "RW",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 3371910
+    },
     "1994304": {
      "age": 20,
      "cc": "BRA",
@@ -79460,6 +79876,26 @@
      "pos": "RB",
      "team": "SC Heerenveen",
      "team_id": 10228,
+     "value": 0
+    },
+    "2131031": {
+     "age": 19,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Carlos Mejia",
+     "pos": "RW",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
+     "value": 0
+    },
+    "2131033": {
+     "age": 18,
+     "cc": "GHA",
+     "country": "Ghana",
+     "name": "Luis Narh",
+     "pos": "LW",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
      "value": 0
     },
     "2131161": {
@@ -80570,6 +81006,16 @@
      "pos": null,
      "team": "Angers",
      "team_id": 8121,
+     "value": 0
+    },
+    "2488888": {
+     "age": 18,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Aaron Ibrahim",
+     "pos": "CB",
+     "team": "Royal Antwerp",
+     "team_id": 9988,
      "value": 0
     },
     "2493115": {
@@ -81893,17 +82339,17 @@
     "9986": {
      "league": 40,
      "name": "Sporting Charleroi",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9987": {
      "league": 40,
      "name": "Genk",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9988": {
      "league": 40,
      "name": "Royal Antwerp",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9991": {
      "league": 40,
