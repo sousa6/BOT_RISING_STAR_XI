@@ -107,6 +107,7 @@
   "01967cff33fa565a": "2026-12-10T18:50:40.903595+00:00",
   "01a4a16514859808": "2026-12-14T13:01:02.818133+00:00",
   "01a574c50e15760e": "2026-12-11T15:20:34.577639+00:00",
+  "01abd2e8113fcda4": "2026-12-16T22:40:32.073414+00:00",
   "01ac0c5330aaf948": "2026-12-15T07:50:35.785137+00:00",
   "01ade0b468b5b6f3": "2026-12-12T11:10:30.931700+00:00",
   "01b3a48cb449382a": "2026-12-13T18:30:57.150913+00:00",
@@ -797,6 +798,7 @@
   "0cbe859e5f37f7cb": "2026-12-14T14:40:37.676370+00:00",
   "0cc269f8e4153c4f": "2026-12-15T11:00:47.651868+00:00",
   "0cc7f75caa98b9d6": "2026-12-14T22:40:37.421148+00:00",
+  "0cc97c0fb9d6b892": "2026-12-16T22:40:32.073414+00:00",
   "0ccd76f70f17115c": "2026-12-16T04:30:33.369021+00:00",
   "0cd5ca3d5732cfbe": "2026-12-16T14:30:37.536752+00:00",
   "0cd87b5e2027cac2": "2026-12-14T01:00:57.019861+00:00",
@@ -1736,6 +1738,7 @@
   "1badcfbbe630b334": "2026-12-16T01:30:34.184405+00:00",
   "1bb2fd68b1f595d8": "2026-12-12T04:30:45.411800+00:00",
   "1bb31c3d5af3a9a5": "2026-12-15T03:40:36.693342+00:00",
+  "1bb42c935d681eab": "2026-12-16T22:40:32.073414+00:00",
   "1bb45cd05929fc3a": "2026-12-14T15:30:54.108847+00:00",
   "1bb6611415a4c565": "2026-12-10T19:01:05.049318+00:00",
   "1bb6c5c33513aa66": "2026-12-14T13:30:58.524621+00:00",
@@ -1892,6 +1895,7 @@
   "1e11c61e68d55473": "2026-12-15T21:20:31.428156+00:00",
   "1e187342cfa3b7d5": "2026-12-13T17:10:43.530731+00:00",
   "1e1df9381c188995": "2026-12-13T17:01:03.874574+00:00",
+  "1e1eeb5062877dea": "2026-12-16T22:40:32.073414+00:00",
   "1e206ea6e25c1dae": "2026-12-11T17:01:03.538139+00:00",
   "1e25bc78d120a73a": "2026-12-16T10:20:26.510116+00:00",
   "1e2908f966c416dc": "2026-12-11T16:50:33.895598+00:00",
@@ -2773,6 +2777,7 @@
   "2bc7efacd08aece8": "2026-12-15T14:30:36.355388+00:00",
   "2bc9198d06fc5645": "2026-12-14T16:50:34.090969+00:00",
   "2bd2fe6e7bf7f41c": "2026-12-14T20:40:35.030101+00:00",
+  "2bd4c3c3cc080e1b": "2026-12-16T22:40:32.073414+00:00",
   "2bd99291dd7e62a6": "2026-12-10T18:50:40.903595+00:00",
   "2bda07cd594449fe": "2026-12-11T12:01:00.197228+00:00",
   "2bda6d46e915d5f7": "2026-12-11T02:20:36.412427+00:00",
@@ -3130,6 +3135,7 @@
   "31dca4e910f1bf97": "2026-12-11T11:50:33.462319+00:00",
   "31de03cb5ac47141": "2026-12-16T14:30:37.536752+00:00",
   "31e02f9665aad439": "2026-12-13T00:00:58.257576+00:00",
+  "31e2f96cbc8d4c51": "2026-12-16T22:40:32.073414+00:00",
   "31e5e3f8ef87b297": "2026-12-14T15:20:36.509464+00:00",
   "31e610edfd8c469e": "2026-12-16T20:20:41.974897+00:00",
   "31f1d1fd7b050678": "2026-12-10T19:01:05.049318+00:00",
@@ -5306,6 +5312,7 @@
   "54f490c04a4ade63": "2026-12-15T13:10:32.244757+00:00",
   "54f4ed3a31778d17": "2026-12-11T11:40:35.077856+00:00",
   "54f66623f29aa26d": "2026-12-14T18:01:01.516278+00:00",
+  "54fb3d4e3c39f730": "2026-12-16T22:40:32.073414+00:00",
   "54fb85db90074a28": "2026-12-12T22:50:32.767782+00:00",
   "54fce3803e726d5a": "2026-12-12T16:20:36.176322+00:00",
   "54ffde909466e7b9": "2026-12-16T21:20:33.147003+00:00",
@@ -5572,6 +5579,7 @@
   "58e51deb7644cc4f": "2026-12-15T11:30:33.113878+00:00",
   "58e673b8eff885a1": "2026-12-14T20:20:45.712213+00:00",
   "58ea46fbfe09ce55": "2026-12-12T22:30:54.524761+00:00",
+  "58ee28a52b4fe930": "2026-12-16T22:40:32.073414+00:00",
   "58ef3a9a394f8dcf": "2026-12-10T23:50:34.227803+00:00",
   "58ef9cecdcae4ddc": "2026-12-15T10:50:26.086588+00:00",
   "58fcb526954342fa": "2026-12-14T18:40:38.007906+00:00",
@@ -5700,6 +5708,7 @@
   "5ae1cd938d13aad8": "2026-12-15T18:30:37.353195+00:00",
   "5ae54aa974f45c52": "2026-12-11T08:50:34.784363+00:00",
   "5aeef95beab59c14": "2026-12-15T21:10:37.213504+00:00",
+  "5afc9a86bfa8c087": "2026-12-16T22:40:32.073414+00:00",
   "5afe75233824b174": "2026-12-14T11:40:38.239297+00:00",
   "5b03fae066c1083f": "2026-12-10T15:40:35.467707+00:00",
   "5b0696aafb73fec8": "2026-12-11T09:00:59.790297+00:00",
@@ -7539,6 +7548,7 @@
   "7724dc0831755491": "2026-12-15T00:00:56.194653+00:00",
   "772962d11b99b37b": "2026-12-16T19:00:52.597010+00:00",
   "773e95df2d3eb1b4": "2026-12-11T06:50:34.706493+00:00",
+  "773ffbb139450e71": "2026-12-16T22:40:32.073414+00:00",
   "774983e9e7107bef": "2026-12-16T15:00:57.967297+00:00",
   "774e96e055bf0f20": "2026-12-10T17:40:36.064435+00:00",
   "774f60a3abe4ac44": "2026-12-10T21:01:03.194726+00:00",
@@ -7677,6 +7687,7 @@
   "7977ac866c4488da": "2026-12-14T19:20:36.402642+00:00",
   "797817e9e0daf0d4": "2026-12-14T23:40:37.351748+00:00",
   "797cad965106f601": "2026-12-11T16:00:59.533663+00:00",
+  "798109760f37c7ab": "2026-12-16T22:40:32.073414+00:00",
   "79877a067dd34e14": "2026-12-15T01:50:35.118266+00:00",
   "79898fd37b4fa5ae": "2026-12-15T23:40:29.046750+00:00",
   "798b12a830751829": "2026-12-11T13:00:59.957056+00:00",
@@ -7916,6 +7927,7 @@
   "7d8efc8746fd83cd": "2026-12-12T10:50:34.529767+00:00",
   "7d8fffc2df37dd39": "2026-12-16T00:00:41.805161+00:00",
   "7d915134cb46e8f4": "2026-12-13T20:40:38.216203+00:00",
+  "7d9d06aeec5c854d": "2026-12-16T22:40:32.073414+00:00",
   "7da05c28a76e158a": "2026-12-10T18:00:59.122264+00:00",
   "7da51169f395dc9e": "2026-12-14T03:30:44.809217+00:00",
   "7da526b7c5f531a4": "2026-12-15T11:00:47.651868+00:00",
@@ -11393,6 +11405,7 @@
   "b21273e2ff873e59": "2026-12-16T17:50:36.222533+00:00",
   "b2145b560b07ce12": "2026-12-10T20:10:33.838182+00:00",
   "b21517d46ce204a3": "2026-12-10T17:40:36.064435+00:00",
+  "b21782f8f2d41eec": "2026-12-16T22:40:32.073414+00:00",
   "b21830ede970c139": "2026-12-11T11:30:53.695136+00:00",
   "b225eea92b083a1a": "2026-12-16T08:00:47.761569+00:00",
   "b227f7e987f52641": "2026-12-12T12:01:03.383284+00:00",
@@ -11604,6 +11617,7 @@
   "b55615906e31f0ea": "2026-12-15T22:40:26.189291+00:00",
   "b55c5b0542dc8a28": "2026-12-13T18:30:57.150913+00:00",
   "b55cb4f10d4d06f8": "2026-12-16T19:10:29.892258+00:00",
+  "b55fa2de9f909072": "2026-12-16T22:40:32.073414+00:00",
   "b5659f17398226d4": "2026-12-13T08:40:34.320865+00:00",
   "b56696996e06cda9": "2026-12-15T02:00:55.878562+00:00",
   "b5685fde3d9256cc": "2026-12-14T21:40:39.966370+00:00",
@@ -11660,6 +11674,7 @@
   "b634b74a2c24ab16": "2026-12-16T14:30:37.536752+00:00",
   "b6381d82a9a4561f": "2026-12-13T13:00:58.929754+00:00",
   "b638d78baf73017e": "2026-12-15T14:50:34.483564+00:00",
+  "b63a189b152788bb": "2026-12-16T22:40:32.073414+00:00",
   "b63b799dd7855799": "2026-12-13T15:20:36.837384+00:00",
   "b63ecde52b3ed2cd": "2026-12-13T19:00:56.178754+00:00",
   "b644c3624478b7db": "2026-12-12T11:40:35.159807+00:00",
@@ -11781,6 +11796,7 @@
   "b83366cbd9392b49": "2026-12-10T15:40:35.467707+00:00",
   "b8368e94dcdf56c1": "2026-12-10T15:40:35.467707+00:00",
   "b83facf066cfdb49": "2026-12-13T00:10:34.488205+00:00",
+  "b844af499982458e": "2026-12-16T22:40:32.073414+00:00",
   "b84dd25b2fb83ec9": "2026-12-15T13:10:32.244757+00:00",
   "b84e2491bd26918f": "2026-12-16T02:10:31.864147+00:00",
   "b85016717425f1e3": "2026-12-13T19:30:49.086058+00:00",
@@ -13103,6 +13119,7 @@
   "cc92995822fe649d": "2026-12-12T08:10:34.401745+00:00",
   "cc9c1f2568c23080": "2026-12-13T17:01:03.874574+00:00",
   "cc9dbb8d41a94405": "2026-12-15T21:20:31.428156+00:00",
+  "cca5ce0b2df30601": "2026-12-16T22:40:32.073414+00:00",
   "cca689a6eb44b77d": "2026-12-15T07:01:02.528459+00:00",
   "ccab47ae31a27cdb": "2026-12-10T17:01:06.928041+00:00",
   "ccb3c42acfe8f879": "2026-12-16T17:20:26.532080+00:00",
@@ -13197,6 +13214,7 @@
   "ce12e94936d3d3c1": "2026-12-11T21:20:42.088308+00:00",
   "ce15745b7515bb0b": "2026-12-11T18:50:34.345329+00:00",
   "ce15febece4ec1f1": "2026-12-13T16:20:35.985517+00:00",
+  "ce1bb31ac4f48742": "2026-12-16T22:40:32.073414+00:00",
   "ce1c7dd1e73edea8": "2026-12-15T11:30:33.113878+00:00",
   "ce1cc2238b96738d": "2026-12-10T17:30:55.716870+00:00",
   "ce2681a2a3ed808c": "2026-12-14T23:10:33.684099+00:00",
@@ -16972,7 +16990,7 @@
      "page_url": "/matches/vianense-vs-mafra/kipd1y#6739521"
     },
     "6739522": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-16T20:45:00+00:00",
      "league": "Ta\u00e7a de Portugal",
@@ -17023,10 +17041,10 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbol) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 66,
-       "runs": 28,
+       "n": 68,
+       "runs": 29,
        "who": {
-        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
+        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
@@ -17047,7 +17065,7 @@
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 5,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 5,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 6,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
@@ -17081,18 +17099,18 @@
        }
       }
      },
-     "llm": 256,
-     "runs": 43,
+     "llm": 268,
+     "runs": 44,
      "sent": {
-      "news": 12,
-      "performances": 22,
+      "news": 14,
+      "performances": 23,
       "statistical": 3
      }
     }
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 42,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -19812,6 +19830,18 @@
      "qid": "Q140960933"
     }
    },
+   "jorge castillo|atl\u00e9tico de madrid": {
+    "at": "2026-12-16",
+    "info": {
+     "birth_date": "2006-05-23",
+     "image_url": null,
+     "label": "Jorge Castillo",
+     "nationality": "Spain",
+     "nationality_code": "ES",
+     "nationality_qid": "Q29",
+     "qid": "Q142063289"
+    }
+   },
    "jorge dom\u00ednguez|atl\u00e9tico de madrid": {
     "at": "2026-12-15",
     "info": {
@@ -20374,6 +20404,18 @@
      "nationality_code": "CZ",
      "nationality_qid": "Q213",
      "qid": "Q100271491"
+    }
+   },
+   "lu\u00eds guilherme|sporting cp": {
+    "at": "2026-12-16",
+    "info": {
+     "birth_date": "2006-02-09",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis-Guilherme-Palmeiras-Liverpool-abr24-2.jpg?width=1080",
+     "label": "Luis Guilherme",
+     "nationality": "Brazil",
+     "nationality_code": "BR",
+     "nationality_qid": "Q155",
+     "qid": "Q114825343"
     }
    },
    "l\u00e9o lema\u00eetre|": {
@@ -23505,6 +23547,56 @@
     "opponent": "Bournemouth",
     "sent": "2026-12-16T21:30:36.817754+00:00",
     "title": "Liverpool academy graduate shines with quickfire goal and assist"
+   },
+   {
+    "category": "transfer",
+    "event_date": "2026-12-16",
+    "facts": [
+     "The headline says Cardinale is turning to Tresoldi for Milan after Mourinho blocks Endrick.",
+     "The headline names Endrick as the other player in the transfer story."
+    ],
+    "names": [
+     "Tresoldi"
+    ],
+    "related_club": "Milan",
+    "sent": "2026-12-16T22:40:32.073414+00:00",
+    "title": "Milan, Mourinho blocca Endrick: Cardinale vira su Tresoldi - TaorminaNews24"
+   },
+   {
+    "category": "debut",
+    "club": "Atl\u00e9tico de Madrid",
+    "competition": "Copa del Rey",
+    "event_date": "2026-12-15",
+    "facts": [
+     "Jorge Castillo made his official debut for Atl\u00e9tico de Madrid's first team in a 5-0 win over Arosa.",
+     "The Copa del Rey round-of-32 match was 1-0 when Castillo came on at half-time for Giuliano.",
+     "Castillo played the 45 minutes of the second half.",
+     "In the match, he won 6 of the 8 duels he contested.",
+     "In the match, he completed 94% of his passes."
+    ],
+    "names": [
+     "Jorge Castillo"
+    ],
+    "opponent": "Arosa",
+    "sent": "2026-12-16T22:40:32.073414+00:00",
+    "title": "Jorge Castillo debuta con el Atleti"
+   },
+   {
+    "category": "performance",
+    "club": "Sporting CP",
+    "event_date": "2026-12-16",
+    "facts": [
+     "Lu\u00eds Guilherme scored Sporting's third goal of the match in the 53rd minute.",
+     "It was the first goal of the second half, assisted by Vagiannidis.",
+     "He cut inside from the right and struck into the far upper corner.",
+     "The move followed Altimira's recovery in the visitors' half and eight consecutive passes involving seven different players."
+    ],
+    "names": [
+     "Lu\u00eds Guilherme"
+    ],
+    "opponent": "Atl\u00e9tico",
+    "sent": "2026-12-16T22:40:32.073414+00:00",
+    "title": "Lu\u00eds Guilherme faz o terceiro do Sporting com um remate ao \u00e2ngulo"
    }
   ],
   "stat_leaders": {
@@ -86219,6 +86311,7 @@
   "news/casagrande:2026-12-15": "2026-12-15T16:30:37.480477+00:00",
   "news/cassano:2026-12-15:riccardo": "2026-12-15T18:00:41.361987+00:00",
   "news/cassano:2026-12-16": "2026-12-16T15:20:26.749408+00:00",
+  "news/castillo:2026-12-16:jorge": "2026-12-16T22:40:32.073414+00:00",
   "news/chambon:2026-12-16:mathis": "2026-12-16T04:20:28.102345+00:00",
   "news/coulibaly:2026-12-16:karim": "2026-12-16T13:10:31.200691+00:00",
   "news/croci:2026-12-15": "2026-12-15T15:30:37.335779+00:00",
@@ -86301,6 +86394,7 @@
   "news/soldani:2026-12-16:alessandro": "2026-12-16T11:40:29.186424+00:00",
   "news/sylla:2026-12-15:amara": "2026-12-15T17:50:30.331630+00:00",
   "news/tiehi:2026-12-16:noha": "2026-12-16T13:50:26.566512+00:00",
+  "news/tresoldi:2026-12-16": "2026-12-16T22:40:32.073414+00:00",
   "news/tunkara:2026-12-16:ebrima": "2026-12-16T18:10:41.861287+00:00",
   "news/varela:2026-12-15:gustavo": "2026-12-15T18:20:34.009085+00:00",
   "news/varela:2026-12-16:gustavo": "2026-12-16T08:40:30.523734+00:00",
@@ -86363,6 +86457,7 @@
   "performance/flamingo:2026-12-16:ryan": "2026-12-16T22:00:42.633995+00:00",
   "performance/freeman:2026-12-15:alex": "2026-12-15T22:40:26.189291+00:00",
   "performance/gonzalez:2026-12-15:manu": "2026-12-15T20:00:43.666146+00:00",
+  "performance/guilherme:2026-12-16:luis": "2026-12-16T22:40:32.073414+00:00",
   "performance/koutsias:2026-12-16:georgios": "2026-12-16T04:40:32.086024+00:00",
   "performance/kovacs:2026-12-16:bendeguz": "2026-12-16T21:00:52.431007+00:00",
   "performance/kraaijeveld:2026-12-16:thijs": "2026-12-16T20:00:43.827689+00:00",
