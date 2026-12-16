@@ -4,11 +4,12 @@ O primeiro é uma ligação. Os outros dois devolvem um texto curto (callback_da
 Worker (deploy/telegram-worker), que acorda o workflow certo:
 
 - "version:<id>" e "reject:<id>" → buttons.yml, com uma história guardada em state/posts.json;
-- "performance:<jogador>" → performance.yml: as respostas ao /performance não ficam guardadas.
+- "performance:<jogador>" e "season:<jogador>" → o workflow do comando: estas respostas não ficam guardadas.
 """
 
 from __future__ import annotations
 
+import re
 from urllib.parse import quote
 
 from .analyst import StoryFacts
@@ -17,6 +18,7 @@ from .poststore import PostStore
 
 VERSION, REJECT = "version", "reject"
 X_INTENT = "https://x.com/intent/post?text="
+_SEASON_UID = re.compile(r"season-\d+-(\d+)-")  # ver seasonstats.season_uid
 MAX_URL = 8000  # o Telegram aceitou ligações até este tamanho; um copy normal dá cerca de 800
 
 Button = dict[str, str]
@@ -86,10 +88,13 @@ class NewPostButtons(PostButtons):
         return KnownPostButtons(self.posts.add(story, copy, topic)).actions(story, copy, topic)
 
 
-class PerformanceButtons(PostButtons):
-    """Botões das respostas ao /performance: sem «Não interessa», porque o jogador foi pedido."""
+class CommandButtons(PostButtons):
+    """Botões das respostas ao /performance e ao /season: sem «Não interessa», porque o jogador foi pedido."""
 
     def actions(self, story: StoryFacts, copy: str, topic: str | None) -> list[Button]:
         """«Outra versão» repete o comando com o id do jogador no FotMob."""
-        ids = parse_uid(story.item.uid)
-        return [version_button(f"performance:{ids[1]}")] if ids else []
+        uid = story.item.uid
+        if ids := parse_uid(uid):
+            return [version_button(f"performance:{ids[1]}")]
+        season = _SEASON_UID.match(uid)
+        return [version_button(f"season:{season[1]}")] if season else []

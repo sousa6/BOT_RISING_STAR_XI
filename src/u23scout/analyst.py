@@ -223,6 +223,7 @@ class StoryFacts:
         leads: Estatísticas que o jogador lidera (rótulo, valor), já escolhidas pelo código (ver statleaders).
         season_totals: Totais da época numa liga (rótulo, valor), já escolhidos pelo código (ver seasonstats).
         previous_copies: Copies já enviados desta história, quando se pede outra versão (a nova tem de ser diferente).
+        past_season: Época desses totais ("2025/2026") quando já não é a atual; None = «this season».
     """
 
     item: NewsItem
@@ -264,6 +265,7 @@ class StoryFacts:
     leads: list[tuple[str, str]] = field(default_factory=list)
     season_totals: list[tuple[str, str]] = field(default_factory=list)
     previous_copies: list[str] = field(default_factory=list)
+    past_season: str | None = None
 
     @property
     def best_age(self) -> int | None:

@@ -1,12 +1,20 @@
 /**
- * Recebe as mensagens e os botões do bot do Telegram e acorda o workflow certo no GitHub:
- * /performance → performance.yml; botões «Outra versão» e «Não interessa» → buttons.yml.
+ * Recebe as mensagens e os botões do bot do Telegram e acorda o workflow certo no GitHub: o do comando (ver COMMANDS)
+ * ou, nos botões «Outra versão» e «Não interessa» de uma história guardada, buttons.yml.
  *
  * Variáveis (wrangler.toml): GITHUB_REPO, GITHUB_WORKFLOW, GITHUB_REF.
  * Segredos (setup.sh): TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET, GITHUB_TOKEN.
  */
 
-const USAGE = "Escreve o nome do jogador a seguir ao comando. Exemplo: /performance Lamine Yamal";
+/** Workflow do /season: fica no código para não obrigar a criar uma variável no painel da Cloudflare. */
+const SEASON_WORKFLOW = "season.yml";
+/** Comandos do bot: o workflow que cada um acorda e o que se responde logo no chat. */
+const COMMANDS = new Map([
+  ["performance", { workflow: (env) => env.GITHUB_WORKFLOW, started: "🔎 A procurar o último jogo." }],
+  ["season", { workflow: () => SEASON_WORKFLOW, started: "📊 A ler os números da época." }],
+]);
+/** "/comando nome do jogador" ou "/comando_id", com ou sem "@NomeDoBot". */
+const COMMAND = /^\/([a-z]+)(?:_(\d+))?(?:@\w+)?(?:\s+([\s\S]*))?$/i;
 const MAX_QUERY = 80;
 const BUTTONS_WORKFLOW = "buttons.yml";
 const SHARE_URL = "https://x.com/intent/post?";
@@ -16,12 +24,14 @@ const GITHUB_DOWN = "⚠️ Não consegui acordar o GitHub. O token pode ter exp
 /**
  * Lê o comando de uma mensagem.
  * @param {string} text Texto da mensagem.
- * @returns {string|null} Nome ou id do jogador ("" se faltar); null se não for o comando /performance.
+ * @returns {{name: string, query: string}|null} Comando e nome ou id do jogador ("" se faltar); null se não for um
+ *   dos COMMANDS.
  */
 export function parseCommand(text) {
-  const match = /^\/performance(?:_(\d+))?(?:@\w+)?(?:\s+([\s\S]*))?$/i.exec((text || "").trim());
-  if (!match) return null;
-  return (match[1] || match[2] || "").replace(/\s+/g, " ").trim().slice(0, MAX_QUERY);
+  const match = COMMAND.exec((text || "").trim());
+  const name = match?.[1].toLowerCase();
+  if (!COMMANDS.has(name)) return null;
+  return { name, query: (match[2] || match[3] || "").replace(/\s+/g, " ").trim().slice(0, MAX_QUERY) };
 }
 
 /**
@@ -30,7 +40,9 @@ export function parseCommand(text) {
  * @returns {{action: string, id: string}|null} null se não for um botão deste bot.
  */
 export function parseButton(data) {
-  const match = /^(version|reject):([0-9a-f]{12})$/.exec(data || "") || /^(performance):(\d{1,12})$/.exec(data || "");
+  const stored = /^(version|reject):([0-9a-f]{12})$/.exec(data || "");
+  const command = /^([a-z]+):(\d{1,12})$/.exec(data || "");
+  const match = stored || (command && COMMANDS.has(command[1]) ? command : null);
   return match && { action: match[1], id: match[2] };
 }
 
@@ -56,8 +68,9 @@ async function pressed(callback, env) {
   if (!button) return new Response("ok");
   const copy = button.action === "reject" ? "" : sharedCopy(callback.message);
   const previous = copy ? { previous: copy } : {}; // a nova versão tem de ser diferente desta
-  const accepted = button.action === "performance"
-    ? await dispatch(env, env.GITHUB_WORKFLOW, { query: button.id, ...previous })
+  const command = COMMANDS.get(button.action); // resposta a um comando: repete-o com o id do jogador
+  const accepted = command
+    ? await dispatch(env, command.workflow(env), { query: button.id, ...previous })
     : await dispatch(env, BUTTONS_WORKFLOW, { action: button.action, post: button.id, ...previous });
   const text = button.action === "reject"
     ? "👎 A registar. Confirmo no chat daqui a pouco."
@@ -82,7 +95,7 @@ function reply(message, text) {
 }
 
 /**
- * Acorda o workflow no GitHub.
+ * Acorda um workflow no GitHub.
  * @param {object} env Variáveis e segredos do Worker.
  * @param {string} workflow Nome do ficheiro do workflow.
  * @param {object} inputs Valores do workflow_dispatch.
@@ -123,11 +136,13 @@ export default {
     const message = callback ? callback.message : update.message || update.channel_post;
     if (!message || String(message.chat.id) !== String(env.TELEGRAM_CHAT_ID)) return new Response("ok");
     if (callback) return pressed(callback, env);
-    const query = parseCommand(message.text);
-    if (query === null) return new Response("ok");
-    if (!query) return reply(message, USAGE);
-    return (await dispatch(env, env.GITHUB_WORKFLOW, { query }))
-      ? reply(message, "🔎 A procurar o último jogo. O copy chega dentro de 1 a 3 minutos.")
+    const command = parseCommand(message.text);
+    if (!command) return new Response("ok");
+    const { name, query } = command;
+    if (!query) return reply(message, `Escreve o nome do jogador a seguir ao comando. Exemplo: /${name} Lamine Yamal`);
+    const { workflow, started } = COMMANDS.get(name);
+    return (await dispatch(env, workflow(env), { query }))
+      ? reply(message, `${started} O copy chega dentro de 1 a 3 minutos.`)
       : reply(message, GITHUB_DOWN);
   },
 };

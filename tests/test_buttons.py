@@ -17,17 +17,19 @@ from test_topics import Response, Session
 from u23scout import main as main_module
 from u23scout.analyst import RankedPlayer, StoryFacts, TalentEntry
 from u23scout.button_command import EXPIRED, POLL_SECONDS, ButtonCommand
-from u23scout.buttons import MAX_URL, KnownPostButtons, NewPostButtons, PerformanceButtons, PostButtons, share_button
+from u23scout.buttons import MAX_URL, CommandButtons, KnownPostButtons, NewPostButtons, PostButtons, share_button
 from u23scout.copywriter import CopyResult, Copywriter, StyleProfile
 from u23scout.feedback import MAX_REJECTED, FeedbackStore
 from u23scout.llm import LLMError
 from u23scout.notifier import ConsoleNotifier, Notification, Notifier, TelegramNotifier
-from u23scout.performance_command import ANY_AGE, PerformanceCommand
+from u23scout.performance_command import PerformanceCommand
 from u23scout.performances import FotmobStoryFactory
 from u23scout.pipeline import AgeVerifier
+from u23scout.player_command import ANY_AGE
 from u23scout.posts import repeats
 from u23scout.poststore import MAX_POSTS, PostStore, decode, encode, new_post_id, sent_at
 from u23scout.publisher import StoryPublisher
+from u23scout.seasonstats import SeasonPlayer, SeasonTotals, season_story
 
 NOW = datetime(2026, 12, 16, 12, tzinfo=UTC)
 COPY = "🇪🇸💥 𝗬𝗔𝗠𝗔𝗟 (𝟭𝟵) vs Getafe & Co:\n\n• 100% Passes + 1\n\nSTARBOY ⭐"
@@ -349,12 +351,19 @@ def test_every_failure_is_answered_in_the_topic(tmp_path, action, writer, branch
 def test_performance_offers_another_version_by_player_id():
     chat, writer = PerformanceChat(), Writer()
     command = PerformanceCommand(FakeClient(), FotmobStoryFactory(), AgeVerifier(NoLookup(), ANY_AGE),
-                                 StoryPublisher(writer, NoPhotos(), chat, PerformanceButtons()), chat)
+                                 StoryPublisher(writer, NoPhotos(), chat, CommandButtons()), chat)
     assert command.run("1", NOW, previous="FIRST") and command.run("1", NOW)
     assert [facts.previous_copies for facts in writer.stories] == [["FIRST"], []]
     buttons = [b for row in chat.sent[0].buttons for b in row]
     assert [b["text"] for b in buttons] == ["Publicar no X", "Outra versão"]
     assert buttons[1]["callback_data"] == "performance:1"
+
+
+def test_season_offers_another_version_by_player_id():
+    story = season_story(SeasonPlayer(1467236, "Lamine Yamal", "Barcelona", "ESP", None),
+                         SeasonTotals(87, "2026/2027", 15, 12, 11, 1237), "LaLiga", NOW)
+    rows = CommandButtons().keyboard(story, "COPY", "season")
+    assert [b.get("callback_data") for row in rows for b in row] == [None, "season:1467236"]
 
 
 # ---------- linha de comandos e workflows ----------

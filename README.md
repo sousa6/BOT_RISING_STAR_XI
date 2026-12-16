@@ -119,7 +119,7 @@ novo para o mais velho, com idade, posição e bandeira.
 |---|---|
 | ⚽ Performances | exibições após os jogos, recordes e respostas ao `/performance` |
 | 📋 Listas Sub-23 | a lista diária de um clube ou seleção |
-| 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias |
+| 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias; respostas ao `/season` |
 | 🏅 Statistical Stats | líderes de uma estatística («the player with the MOST BIG CHANCES CREATED in the Premier League»), comparações e rankings |
 | 📰 News | transferências, estreias, convocatórias, prémios, lesões, declarações |
 
@@ -148,7 +148,25 @@ depois. Serve para qualquer idade e qualquer nota, mesmo que a exibição já te
 
 Caminho: Telegram → Cloudflare Worker (`deploy/telegram-worker`) → workflow `performance.yml` → Telegram.
 
-Para instalar (depois de o workflow estar no `main`):
+### Comando `/season`
+
+`/season Lamine Yamal` envia para o tópico 📊 os números da época na liga do jogador (jogos, golos, assistências e
+minutos por G/A), para qualquer idade e sem mínimos, mesmo que já tenham saído. Escolhe-se entre homónimos como no
+`/performance`, com `/season_<id>`. Usa o workflow `season.yml`.
+
+- Guarda-redes: jogos, defesas e jogos sem sofrer golos. Defesas: também os jogos completos sem sofrer golos.
+- Sem golos nem assistências não há minutos por G/A. Só com jogos para mostrar, juntam-se os minutos.
+- Nas ligas com duas fases no mesmo ano (Argentina, México) conta o ano todo.
+- Se a época já não for a atual, o post diz qual é («in the 2025/2026 LaLiga season») e os detalhes avisam.
+- Sem clube, retirado ou sem jogos na liga: o bot explica no chat.
+
+Quem já tem o Worker instalado só precisa de colar o novo `worker.js` no painel da Cloudflare: não há variáveis novas.
+Para o comando aparecer no menu do bot, corre o `./setup.sh` ou envia a lista completa ao **@BotFather** (`/setcommands`):
+`performance - Copy do último jogo de um jogador` e `season - Números da época de um jogador na liga`.
+
+### Instalar os comandos
+
+Depois de os workflows estarem no `main`:
 1. **Token do GitHub**: *fine-grained*, só para este repositório, com *Actions: Read and write* (como no passo 5 da
    configuração). Quando expirar, o bot avisa no chat: cria outro e repete o passo 3.
 2. `cd deploy/telegram-worker && npx -y -p node@22 -p wrangler@4 wrangler login` (abre a Cloudflare no browser). Numa conta nova, abre antes
@@ -157,7 +175,7 @@ Para instalar (depois de o workflow estar no `main`):
 
 Com o bot ligado ao Worker, o `getUpdates` deixa de funcionar (só serve para descobrir o chat id).
 Testes do Worker: `cd deploy/telegram-worker && node --test`. Sem Telegram:
-`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"`.
+`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"` (ou `--season=`).
 
 ## Botões por baixo de cada história
 
