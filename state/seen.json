@@ -1085,6 +1085,7 @@
   "139cbe7d72cb4487": "2026-12-13T01:30:45.354273+00:00",
   "13a0bdc9d12dfc5f": "2026-12-11T08:50:34.784363+00:00",
   "13a33c9edd583725": "2026-12-15T22:20:46.097915+00:00",
+  "13a5654a24ae2427": "2026-12-16T00:20:27.165491+00:00",
   "13b674ff25e5dcc1": "2026-12-12T23:40:30.540859+00:00",
   "13b8e9eb838e400b": "2026-12-11T07:10:41.214699+00:00",
   "13bb7f0c994019ee": "2026-12-15T07:20:33.958777+00:00",
@@ -2797,6 +2798,7 @@
   "3317b706242b63c0": "2026-12-11T22:20:35.076384+00:00",
   "331b948403711fcc": "2026-12-11T19:40:31.393039+00:00",
   "33214ed88d15167b": "2026-12-15T11:30:33.113878+00:00",
+  "3323dc0f589d673c": "2026-12-16T00:20:27.165491+00:00",
   "3326296d508c10c3": "2026-12-12T16:48:52.014350+00:00",
   "332b050cd08a41be": "2026-12-12T03:50:33.709344+00:00",
   "3333ebf1ed5ad566": "2026-12-11T00:50:32.593414+00:00",
@@ -4558,6 +4560,7 @@
   "535d1d75b25b6a4d": "2026-12-15T14:10:29.103785+00:00",
   "5362494ed5a809f7": "2026-12-15T18:20:34.009085+00:00",
   "5364ea1ee14f5fe7": "2026-12-11T15:50:34.351024+00:00",
+  "536665473c43e9ec": "2026-12-16T00:20:27.165491+00:00",
   "5369290440ebc96d": "2026-12-15T05:10:36.928771+00:00",
   "536fa5eb1d31f538": "2026-12-11T22:30:48.986200+00:00",
   "53777100a57addc9": "2026-12-10T18:00:59.122264+00:00",
@@ -7541,6 +7544,7 @@
   "87a71441698723b2": "2026-12-14T14:20:38.891871+00:00",
   "87add65f889d0d90": "2026-12-14T18:10:42.232193+00:00",
   "87b13804b25d6765": "2026-12-12T09:50:30.204199+00:00",
+  "87b322bc99e68bf2": "2026-12-16T00:20:27.165491+00:00",
   "87b882229328aa8a": "2026-12-13T10:40:37.818385+00:00",
   "87b9b976577633d4": "2026-12-11T15:50:34.351024+00:00",
   "87bb8576a0cca43a": "2026-12-12T23:40:30.540859+00:00",
@@ -8997,6 +9001,7 @@
   "a03146f7c1464bed": "2026-12-15T21:50:46.662254+00:00",
   "a03669eda8a88433": "2026-12-12T18:30:47.780548+00:00",
   "a0382a2b3be57a76": "2026-12-11T08:00:59.952083+00:00",
+  "a03a15345c7a45d4": "2026-12-16T00:20:27.165491+00:00",
   "a0414e12439d4033": "2026-12-11T09:30:46.609846+00:00",
   "a04571ecdd246ddd": "2026-12-14T02:00:54.800475+00:00",
   "a04a07f0f42d957d": "2026-12-10T23:01:01.939271+00:00",
@@ -11104,6 +11109,7 @@
   "c5580c537e12d07b": "2026-12-14T22:40:37.421148+00:00",
   "c559fe0c7a5203e6": "2026-12-11T21:20:42.088308+00:00",
   "c55aa790f8ae466e": "2026-12-12T18:10:35.864265+00:00",
+  "c55ab277ebf524aa": "2026-12-16T00:20:27.165491+00:00",
   "c55ea255361d70fe": "2026-12-12T10:30:47.219573+00:00",
   "c56453b462a1db05": "2026-12-11T02:10:33.389818+00:00",
   "c56ac356ebfe091a": "2026-12-13T16:20:35.985517+00:00",
@@ -12812,6 +12818,7 @@
   "e36dac9c7e5ad3fe": "2026-12-11T15:10:39.774537+00:00",
   "e36fe397b60306b7": "2026-12-10T17:50:39.748844+00:00",
   "e372069073af0661": "2026-12-12T23:00:59.865096+00:00",
+  "e37349dba63b5048": "2026-12-16T00:20:27.165491+00:00",
   "e375c3ef85eb9e66": "2026-12-10T22:10:35.112282+00:00",
   "e379cf7e75113cb6": "2026-12-10T17:30:55.716870+00:00",
   "e382ba71fffd2fa0": "2026-12-11T23:20:34.889563+00:00",
@@ -13797,6 +13804,7 @@
   "f556f5e21cf54751": "2026-12-11T01:00:57.999962+00:00",
   "f557db22e2b5fa9f": "2026-12-14T16:30:49.587646+00:00",
   "f5588613d29384e3": "2026-12-14T18:50:42.293899+00:00",
+  "f55f1052fd9e5b23": "2026-12-16T00:20:27.165491+00:00",
   "f561a407f24db00b": "2026-12-12T18:50:33.503321+00:00",
   "f562b0f80a16f1ee": "2026-12-12T03:20:49.036241+00:00",
   "f5650b440cc1e2fb": "2026-12-11T15:20:34.577639+00:00",
@@ -13818,6 +13826,7 @@
   "f5af4ef8107d8a98": "2026-12-12T22:00:59.414149+00:00",
   "f5afaa1483f2b096": "2026-12-12T06:01:06.970903+00:00",
   "f5b005f74ee826a3": "2026-12-11T13:40:35.721283+00:00",
+  "f5ba87822005b860": "2026-12-16T00:20:27.165491+00:00",
   "f5c101e239a661d8": "2026-12-14T08:01:01.052465+00:00",
   "f5c605a015d3f433": "2026-12-13T14:20:44.962626+00:00",
   "f5ca5a7735d2ab73": "2026-12-13T21:01:02.516828+00:00",
@@ -15035,7 +15044,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -48705,6 +48714,16 @@
      "team_id": 8191,
      "value": 6048789
     },
+    "1113690": {
+     "age": 23,
+     "cc": "NIR",
+     "country": "Northern Ireland",
+     "name": "Conor Bradley",
+     "pos": "RB",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 26385643
+    },
     "1113692": {
      "age": 22,
      "cc": "ENG",
@@ -48744,6 +48763,16 @@
      "team": "Burnley",
      "team_id": 8191,
      "value": 16266490
+    },
+    "1113804": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jake Garrett",
+     "pos": "DM",
+     "team": "Blackburn Rovers",
+     "team_id": 8655,
+     "value": 337271
     },
     "1113903": {
      "age": 23,
@@ -48964,6 +48993,16 @@
      "team": "Udinese",
      "team_id": 8600,
      "value": 402179
+    },
+    "1152455": {
+     "age": 23,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Florian Wirtz",
+     "pos": "AM",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 74658674
     },
     "1155130": {
      "age": 23,
@@ -49325,6 +49364,16 @@
      "team_id": 8121,
      "value": 10236149
     },
+    "1178443": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Arne Engels",
+     "pos": "CM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 25781102
+    },
     "1178444": {
      "age": 22,
      "cc": "BEL",
@@ -49654,6 +49703,26 @@
      "team": "Preston North End",
      "team_id": 8411,
      "value": 6363596
+    },
+    "1195281": {
+     "age": 23,
+     "cc": "HUN",
+     "country": "Hungary",
+     "name": "Milo\u0161 Kerkez",
+     "pos": "LB",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 48271580
+    },
+    "1195742": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jayden Fevrier",
+     "pos": "RW",
+     "team": "Blackburn Rovers",
+     "team_id": 8655,
+     "value": 579585
     },
     "1196739": {
      "age": 23,
@@ -50245,6 +50314,16 @@
      "team_id": 8549,
      "value": 2181564
     },
+    "1227326": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pablo",
+     "pos": "ST",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 21366996
+    },
     "1227590": {
      "age": 21,
      "cc": "BEL",
@@ -50294,6 +50373,16 @@
      "team": "Famalic\u00e3o",
      "team_id": 1634,
      "value": 1956106
+    },
+    "1231075": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "James McConnell",
+     "pos": "DM",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 1594558
     },
     "1231677": {
      "age": 23,
@@ -50414,6 +50503,16 @@
      "team": "Willem II",
      "team_id": 8525,
      "value": 3581085
+    },
+    "1236818": {
+     "age": 23,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Harvey Davies",
+     "pos": "GK",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 510268
     },
     "1237977": {
      "age": 23,
@@ -50784,6 +50883,16 @@
      "team": "Levante",
      "team_id": 8581,
      "value": 5734828
+    },
+    "1254270": {
+     "age": 22,
+     "cc": "SCO",
+     "country": "Scotland",
+     "name": "Kristi Montgomery",
+     "pos": "DM",
+     "team": "Blackburn Rovers",
+     "team_id": 8655,
+     "value": 1343468
     },
     "1254278": {
      "age": 22,
@@ -51945,6 +52054,16 @@
      "team_id": 10090,
      "value": 7529620
     },
+    "1315319": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Oliver Scarles",
+     "pos": "LB",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 14680345
+    },
     "1315475": {
      "age": 21,
      "cc": "SWE",
@@ -52314,6 +52433,16 @@
      "team": "Paris FC",
      "team_id": 6379,
      "value": 23954781
+    },
+    "1331666": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Lewis Orford",
+     "pos": "DM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 2064310
     },
     "1332217": {
      "age": 21,
@@ -53045,6 +53174,16 @@
      "team_id": 8342,
      "value": 43326764
     },
+    "1354086": {
+     "age": 23,
+     "cc": "VEN",
+     "country": "Venezuela",
+     "name": "Keiber Lamadrid",
+     "pos": "LW",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 837848
+    },
     "1354177": {
      "age": 21,
      "cc": "USA",
@@ -53315,6 +53454,16 @@
      "team_id": 1634,
      "value": 1985457
     },
+    "1364042": {
+     "age": 21,
+     "cc": "WAL",
+     "country": "Wales",
+     "name": "Lewis Koumas",
+     "pos": "ST",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 13287960
+    },
     "1364069": {
      "age": 21,
      "cc": "BEL",
@@ -53454,6 +53603,16 @@
      "team": "Real Madrid",
      "team_id": 8633,
      "value": 67235486
+    },
+    "1367620": {
+     "age": 21,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Edvin Austb\u00f8",
+     "pos": "LW",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 15127799
     },
     "1367703": {
      "age": 23,
@@ -53894,6 +54053,16 @@
      "team": "Milan",
      "team_id": 8564,
      "value": 28189812
+    },
+    "1385894": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Soungoutou Magassa",
+     "pos": "DM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 18108401
     },
     "1385954": {
      "age": 22,
@@ -55685,6 +55854,16 @@
      "team_id": 161728,
      "value": 630054
     },
+    "1436258": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Trey Nyoni",
+     "pos": "DM",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 26595522
+    },
     "1436260": {
      "age": 19,
      "cc": "ENG",
@@ -55974,6 +56153,16 @@
      "team": "Wolverhampton Wanderers",
      "team_id": 8602,
      "value": 1420044
+    },
+    "1443861": {
+     "age": 20,
+     "cc": "NIR",
+     "country": "Northern Ireland",
+     "name": "Tom Atcheson",
+     "pos": "CB",
+     "team": "Blackburn Rovers",
+     "team_id": 8655,
+     "value": 4676080
     },
     "1444195": {
      "age": 20,
@@ -56445,6 +56634,16 @@
      "team_id": 6702,
      "value": 1381893
     },
+    "1463282": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Divine Mukasa",
+     "pos": "AM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 13882055
+    },
     "1463449": {
      "age": 22,
      "cc": "ROU",
@@ -56594,6 +56793,16 @@
      "team": "Charlotte FC",
      "team_id": 1323940,
      "value": 551202
+    },
+    "1473534": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "J\u00e9r\u00e9my Jacquet",
+     "pos": "CB",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 85165952
     },
     "1473603": {
      "age": 22,
@@ -58125,6 +58334,16 @@
      "team_id": 178475,
      "value": 6423916
     },
+    "1529203": {
+     "age": 21,
+     "cc": "MLI",
+     "country": "Mali",
+     "name": "Mohamadou Kant\u00e9",
+     "pos": "CM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 9727176
+    },
     "1529204": {
      "age": 20,
      "cc": "FRA",
@@ -58174,6 +58393,16 @@
      "team": "Venezia",
      "team_id": 7881,
      "value": 1934637
+    },
+    "1529880": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Joshua Ajala",
+     "pos": "AM",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 0
     },
     "1529948": {
      "age": 20,
@@ -58454,6 +58683,16 @@
      "team": "Vit\u00f3ria de Guimar\u00e3es",
      "team_id": 7844,
      "value": 2057465
+    },
+    "1553105": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "V\u00edctor Mu\u00f1oz",
+     "pos": "LW",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 50304031
     },
     "1553130": {
      "age": 20,
@@ -59175,6 +59414,16 @@
      "team_id": 10204,
      "value": 26617048
     },
+    "1588011": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Mason Terry",
+     "pos": "GK",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 0
+    },
     "1589647": {
      "age": 22,
      "cc": "POR",
@@ -59264,6 +59513,16 @@
      "team": "SC Heerenveen",
      "team_id": 10228,
      "value": 605896
+    },
+    "1597668": {
+     "age": 18,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Rio Ngumoha",
+     "pos": "LW",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 71257391
     },
     "1599289": {
      "age": 22,
@@ -59644,6 +59903,16 @@
      "team": "SC Heerenveen",
      "team_id": 10228,
      "value": 9028669
+    },
+    "1609209": {
+     "age": 19,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Giovanni Leoni",
+     "pos": "CB",
+     "team": "Liverpool",
+     "team_id": 8650,
+     "value": 30454803
     },
     "1609213": {
      "age": 19,
@@ -61905,6 +62174,16 @@
      "team_id": 7841,
      "value": 0
     },
+    "1669642": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Gady Beyuku",
+     "pos": "RW",
+     "team": "Blackburn Rovers",
+     "team_id": 8655,
+     "value": 1914473
+    },
     "1669656": {
      "age": 22,
      "cc": "BRA",
@@ -62364,6 +62643,16 @@
      "team": "LA Galaxy",
      "team_id": 6637,
      "value": 1586218
+    },
+    "1683802": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Finlay Herrick",
+     "pos": "GK",
+     "team": "West Ham United",
+     "team_id": 8654,
+     "value": 0
     },
     "1683850": {
      "age": 21,
@@ -72701,17 +72990,17 @@
     "8650": {
      "league": 47,
      "name": "Liverpool",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "8654": {
      "league": 48,
      "name": "West Ham United",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "8655": {
      "league": 48,
      "name": "Blackburn Rovers",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "8657": {
      "league": 48,
@@ -73427,6 +73716,7 @@
   "news/piero:2026-12-15:tobias": "2026-12-15T21:20:31.428156+00:00",
   "news/quansah:2026-12-15:jarell": "2026-12-15T21:10:37.213504+00:00",
   "news/rodriguez:2026-12-15:randall": "2026-12-15T15:50:30.739003+00:00",
+  "news/sales:2026-12-16:breno": "2026-12-16T00:20:27.165491+00:00",
   "news/samu:2026-12-15": "2026-12-15T18:40:34.630888+00:00",
   "news/scarlett:2026-12-15:leon": "2026-12-15T16:20:32.556878+00:00",
   "news/sylla:2026-12-15:amara": "2026-12-15T17:50:30.331630+00:00",
