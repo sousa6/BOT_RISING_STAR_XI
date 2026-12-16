@@ -218,7 +218,7 @@ feeds:
 #   bing   → link direto do artigo (o texto e a foto são lidos);
 #   google → mais resultados, mas o link não abre (consentimento da Google): fica só o título e o resumo.
 # Os motores recusam rajadas: cada execução faz só as próximas max_searches_per_run (por turnos), espaçadas.
-# Com 30 pesquisas × 2 motores, 20 por execução e execuções de 10 em 10 minutos, cada uma repete-se a cada ~30 min.
+# Com 31 pesquisas × 2 motores, 20 por execução e execuções de 10 em 10 minutos, cada uma repete-se a cada ~30 min.
 news_search:
   engines: [bing, google]
   max_searches_per_run: 20
@@ -245,6 +245,7 @@ news_search:
     - {query: '"U21" OR "under-21" call-up', editions: [en-GB]}
     - {query: '"academy graduate" debut', editions: [en-GB]}
     - {query: 'CIES young players OR U23 OR U21', editions: [en-GB]}
+    - {query: '"Gradient Sports" football', editions: [en-GB]}
     - {query: '"jovem promessa" OR "joia" futebol', editions: [pt-PT, pt-BR]}
     - {query: 'canterano debut OR "joven promesa" fútbol', editions: [es-ES]}
     - {query: '"giovane talento" calcio OR "classe 2007" OR "classe 2008"', editions: [it-IT]}
@@ -264,8 +265,14 @@ social:
       - '"Youth League"'
       - wonderkid
       - '"first senior goal"'
+      # Gradient Sports (ex-PFF FC): contas e jornalistas que publicam dados dela. O site e a app não servem de fonte:
+      # recusam programas (Cloudflare) e a API é paga.
+      - gradientsports.bsky.social
+      - '"Gradient Sports"'
+    # Com "credit", a conta é da própria empresa que produz os dados e é ela que fica creditada no post.
     accounts:
       - footballspotlight.bsky.social   # resumos de jogos de formação (Youth League, U19, U21)
+      - {account: gradientsports.bsky.social, credit: Gradient Sports}
 
 # Ordem de preferência para a foto: foto livre da Wikimedia Commons (limpa, sem marcas) ou imagem do artigo
 # (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.

@@ -156,14 +156,14 @@ class SocialConfig:
         reddit_subreddits: Subreddits cujas publicações novas são lidas.
         reddit_searches: Pares (subreddit, pesquisa) com publicações do último dia.
         bluesky_queries: Pesquisas no Bluesky.
-        bluesky_accounts: Contas do Bluesky a seguir.
+        bluesky_accounts: Contas do Bluesky a seguir: pares (conta, crédito dos dados ou None).
         bluesky_language: Língua das publicações nas pesquisas (ex.: "en"); vazio = todas.
     """
 
     reddit_subreddits: tuple[str, ...] = ()
     reddit_searches: tuple[tuple[str, str], ...] = ()
     bluesky_queries: tuple[str, ...] = ()
-    bluesky_accounts: tuple[str, ...] = ()
+    bluesky_accounts: tuple[tuple[str, str | None], ...] = ()
     bluesky_language: str | None = None
 
     @classmethod
@@ -172,11 +172,12 @@ class SocialConfig:
         raw = raw or {}
         reddit = raw.get("reddit") or {}
         bluesky = raw.get("bluesky") or {}
+        accounts = [a if isinstance(a, dict) else {"account": a} for a in bluesky.get("accounts") or []]
         return cls(
             reddit_subreddits=tuple(str(s) for s in reddit.get("subreddits") or []),
             reddit_searches=tuple((str(x["subreddit"]), str(x["query"])) for x in reddit.get("searches") or []),
             bluesky_queries=tuple(str(q) for q in bluesky.get("queries") or []),
-            bluesky_accounts=tuple(str(a) for a in bluesky.get("accounts") or []),
+            bluesky_accounts=tuple((str(a["account"]), a.get("credit") or None) for a in accounts),
             bluesky_language=bluesky.get("language") or None,
         )
 
