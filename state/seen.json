@@ -183,6 +183,7 @@
   "03281744729e0bf8": "2026-12-12T11:40:35.159807+00:00",
   "032822de05856aba": "2026-12-13T05:10:32.628723+00:00",
   "0330337a93e354cb": "2026-12-12T08:40:43.494237+00:00",
+  "0331793c3bd7ef8b": "2026-12-16T23:20:32.291041+00:00",
   "0333d21f7666297a": "2026-12-15T20:30:36.468194+00:00",
   "0339749f89b50dc0": "2026-12-12T12:20:45.525831+00:00",
   "0339bfd7385c0bc3": "2026-12-11T16:30:52.771892+00:00",
@@ -1336,6 +1337,7 @@
   "15095b66676be5aa": "2026-12-13T03:00:58.932368+00:00",
   "15096d27f902f080": "2026-12-14T20:30:48.419994+00:00",
   "150f94bdce5f61e6": "2026-12-13T10:00:55.210174+00:00",
+  "15140735612f286d": "2026-12-16T23:20:32.291041+00:00",
   "151c697e140e3b45": "2026-12-13T09:50:40.212283+00:00",
   "151ee5cd0854b881": "2026-12-12T20:40:35.070236+00:00",
   "15211887d76713d4": "2026-12-14T18:40:38.007906+00:00",
@@ -7255,6 +7257,7 @@
   "71b2851d372893de": "2026-12-12T19:10:33.381812+00:00",
   "71bb77de27e27dd1": "2026-12-12T10:00:54.314813+00:00",
   "71bc9cff57889cb7": "2026-12-14T17:20:42.824366+00:00",
+  "71bda109b59d6738": "2026-12-16T23:20:32.291041+00:00",
   "71c16a7923793725": "2026-12-15T22:10:29.765145+00:00",
   "71d221742be52bc4": "2026-12-15T15:00:45.416348+00:00",
   "71d45f7282acbfe9": "2026-12-12T10:10:35.571681+00:00",
@@ -7346,6 +7349,7 @@
   "733aeb9202f4fc0c": "2026-12-15T08:10:36.296993+00:00",
   "733bd803d9584ad5": "2026-12-14T04:30:46.289860+00:00",
   "733dcec380bbf65c": "2026-12-15T23:00:42.412276+00:00",
+  "73458d69d836ed04": "2026-12-16T23:20:32.291041+00:00",
   "7345d982cee45138": "2026-12-16T12:40:41.655617+00:00",
   "735068c3714aebf7": "2026-12-11T17:50:29.574165+00:00",
   "735cadf225d547a8": "2026-12-14T18:01:01.516278+00:00",
@@ -8822,6 +8826,7 @@
   "8acfcb2a5d92fd70": "2026-12-13T00:00:58.257576+00:00",
   "8ad251219b7522fc": "2026-12-16T16:00:55.819871+00:00",
   "8ad789ba4afe7b08": "2026-12-15T08:10:36.296993+00:00",
+  "8ad909edc9aa0d1d": "2026-12-16T23:20:32.291041+00:00",
   "8ad949d49106361e": "2026-12-15T01:50:35.118266+00:00",
   "8ae3b81a2595b162": "2026-12-14T18:30:55.654711+00:00",
   "8aec0fcdc200250e": "2026-12-15T00:20:33.111344+00:00",
@@ -10804,6 +10809,7 @@
   "a8131bfde16b8553": "2026-12-14T12:10:42.303219+00:00",
   "a814d1ff0d5b96d9": "2026-12-14T10:20:34.029346+00:00",
   "a81967d6594df2cb": "2026-12-11T17:40:35.651365+00:00",
+  "a81e2c32d81c67ba": "2026-12-16T23:20:32.291041+00:00",
   "a81ecda644d8b3ef": "2026-12-10T23:50:34.227803+00:00",
   "a8358f65945d4981": "2026-12-14T14:20:38.891871+00:00",
   "a83ed39732dc4717": "2026-12-14T13:50:43.026910+00:00",
@@ -13944,6 +13950,7 @@
   "d8413a888f73377b": "2026-12-14T20:00:54.959195+00:00",
   "d84db14f66174725": "2026-12-15T05:30:45.895447+00:00",
   "d85739f2ce558573": "2026-12-13T03:00:58.932368+00:00",
+  "d85e62902f096dd4": "2026-12-16T23:20:32.291041+00:00",
   "d862e5be9d91f617": "2026-12-13T09:40:38.053460+00:00",
   "d8742f92d6d4bdc7": "2026-12-14T20:10:47.503513+00:00",
   "d87500278b64c76a": "2026-12-14T20:10:47.503513+00:00",
@@ -14587,6 +14594,7 @@
   "e21563952fd95dae": "2026-12-16T21:10:26.622078+00:00",
   "e2162b724a97aee7": "2026-12-16T14:01:01.084132+00:00",
   "e217ee664651f92d": "2026-12-14T09:30:52.186534+00:00",
+  "e2197aaa1133ede1": "2026-12-16T23:20:32.291041+00:00",
   "e21f71cff5c7096d": "2026-12-14T08:50:36.467498+00:00",
   "e2220ad24bfe703e": "2026-12-14T00:50:34.792990+00:00",
   "e2221b0c244f4f85": "2026-12-15T15:30:37.335779+00:00",
@@ -15750,6 +15758,7 @@
   "f4b2ecc8f02ed100": "2026-12-16T09:30:38.241231+00:00",
   "f4b45d9b7e589718": "2026-12-11T07:40:42.300935+00:00",
   "f4b6129e6af781c6": "2026-12-13T21:30:49.903766+00:00",
+  "f4c618cb627b7f1b": "2026-12-16T23:20:32.291041+00:00",
   "f4dc3e4a96bcb9e4": "2026-12-12T03:01:00.858357+00:00",
   "f4dc5abfaa48be4f": "2026-12-16T16:10:29.618534+00:00",
   "f4e2a6cd9385e6ee": "2026-12-13T05:00:56.987615+00:00",
@@ -17122,11 +17131,11 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbol) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 68,
-       "runs": 29,
+       "n": 70,
+       "runs": 30,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
@@ -17143,7 +17152,7 @@
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 5,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 4,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 3,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 5,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 6,
@@ -17180,10 +17189,10 @@
        }
       }
      },
-     "llm": 280,
-     "runs": 47,
+     "llm": 283,
+     "runs": 48,
      "sent": {
-      "news": 14,
+      "news": 15,
       "performances": 23,
       "statistical": 3
      }
@@ -17191,7 +17200,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 60,
+  "news_search_cursor": 18,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -23678,6 +23687,25 @@
     "opponent": "Atl\u00e9tico",
     "sent": "2026-12-16T22:40:32.073414+00:00",
     "title": "Lu\u00eds Guilherme faz o terceiro do Sporting com um remate ao \u00e2ngulo"
+   },
+   {
+    "category": "debut",
+    "club": "Sporting",
+    "competition": "Ta\u00e7a de Portugal",
+    "event_date": "2026-12-16",
+    "facts": [
+     "Callai made his debut for Sporting's first team in a 7-1 match win over Atl\u00e9tico.",
+     "The match was in the round of 16 of the Ta\u00e7a de Portugal.",
+     "Paulo Fonseca selected Callai to play as goalkeeper.",
+     "Callai said he had been told he would never become a goalkeeper for a big team.",
+     "He credited teammates Rui Silva and Kaique with helping him reach his debut."
+    ],
+    "names": [
+     "Diego Callai"
+    ],
+    "opponent": "Atl\u00e9tico",
+    "sent": "2026-12-16T23:20:32.291041+00:00",
+    "title": "Callai e a estreia no Sporting: \u00abUma pessoa entendida do futebol disse-me que nunca iria ser guarda-redes de equipa grande\u00bb"
    }
   ],
   "stat_leaders": {
@@ -86384,6 +86412,7 @@
   "news/brunner:2026-12-16:paris": "2026-12-16T12:00:43.188631+00:00",
   "news/bruti:2026-12-15:tiberio": "2026-12-15T16:50:28.924576+00:00",
   "news/callai:2026-12-15:diego": "2026-12-15T16:10:34.370116+00:00",
+  "news/callai:2026-12-16:diego": "2026-12-16T23:20:32.291041+00:00",
   "news/camara:2026-12-16:lamine": "2026-12-16T14:30:37.536752+00:00",
   "news/camarda:2026-12-15": "2026-12-15T18:50:31.858172+00:00",
   "news/camarda:2026-12-16:francesco": "2026-12-16T07:10:28.662814+00:00",
