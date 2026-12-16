@@ -48,18 +48,19 @@ class PerformanceCommand:
         self.publisher = publisher
         self.notifier = notifier
 
-    def run(self, query: str, now: datetime | None = None) -> bool:
+    def run(self, query: str, now: datetime | None = None, previous: str = "") -> bool:
         """Trata um pedido. Responde sempre no chat, também quando falha.
 
         Args:
             query: Nome do jogador ou o seu id do FotMob (só algarismos).
             now: Momento de referência (útil nos testes).
+            previous: Copy já enviado, quando o pedido vem do botão «Outra versão».
 
         Returns:
             False se houve um erro (a execução fica marcada como falhada no GitHub).
         """
         try:
-            return self._answer(" ".join(query.split()), now or datetime.now(UTC))
+            return self._answer(" ".join(query.split()), now or datetime.now(UTC), previous.strip())
         except FotmobError as exc:
             log.error("FotMob: %s", exc)
             self._reply("⚠️ O FotMob não respondeu como esperado. Tenta outra vez daqui a pouco.")
@@ -75,7 +76,7 @@ class PerformanceCommand:
         """Responde em texto no tópico das exibições."""
         return self.notifier.send_text(text, PERFORMANCES)
 
-    def _answer(self, query: str, now: datetime) -> bool:
+    def _answer(self, query: str, now: datetime, previous: str) -> bool:
         """Corpo de run(), sem o tratamento de erros."""
         if not query:
             return self._reply(USAGE)
@@ -87,6 +88,7 @@ class PerformanceCommand:
             return self._reply("Não encontrei um jogo recente deste jogador com estatísticas no FotMob.")
         if not self.verifier.apply(story, now.date()):
             story.notes.append("⚠️ Idade não confirmada: confirma antes de publicar")
+        story.previous_copies = [previous] if previous else []
         if self.publisher.publish(story):
             return True
         self._reply(f"⚠️ Não consegui escrever ou enviar o copy de {story.player_name}. Tenta outra vez.")

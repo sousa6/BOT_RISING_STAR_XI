@@ -8,6 +8,7 @@ from datetime import UTC, date, datetime
 
 from .analyst import StoryAnalyst, StoryFacts
 from .article import Article, ArticleFetcher
+from .buttons import PostButtons
 from .copywriter import Copywriter
 from .matchstats import MatchSource
 from .media import MediaBuilder
@@ -193,13 +194,14 @@ class ScoutPipeline:
                  talent_source: TalentListSource | None = None,
                  stat_leader_source: StatLeaderSource | None = None,
                  match_always_rating: float | None = None, max_match_notifications: int = 25,
-                 season_stats_source: SeasonStatsSource | None = None) -> None:
+                 season_stats_source: SeasonStatsSource | None = None,
+                 buttons: PostButtons | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
         self.fetcher = fetcher
         self.verifier = verifier
-        self.publisher = StoryPublisher(copywriter, media, notifier)
+        self.publisher = StoryPublisher(copywriter, media, notifier, buttons)
         self.store = store
         self.max_item_age_hours = max_item_age_hours
         self.min_score = min_score

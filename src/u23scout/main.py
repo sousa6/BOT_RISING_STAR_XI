@@ -1,17 +1,21 @@
-"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance JOGADOR]`."""
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance JOGADOR] [--button …]`."""
 
 from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
 from .analyst import StoryAnalyst
 from .article import ArticleFetcher
+from .button_command import ButtonCommand
+from .buttons import REJECT, VERSION, KnownPostButtons, NewPostButtons, PerformanceButtons
 from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
+from .feedback import FEEDBACK_FILE, FeedbackStore
 from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
 from .http import Throttle, build_session
@@ -30,12 +34,14 @@ from .performance_command import ANY_AGE, PerformanceCommand
 from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
+from .poststore import POSTS_FILE, PostStore
 from .publisher import StoryPublisher
 from .seasonstats import SeasonStatsSettings, SeasonStatsSource
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
 from .state import SeenStore
+from .statebranch import StateBranch
 from .statleaders import StatLeaderSettings, StatLeaderSource
 from .talent_providers import FotmobTalentIndex, TransfermarktTalents
 from .talents import TalentListSource, TalentProvider, TalentSettings
@@ -91,6 +97,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
         season_stats_source=build_season_stats_source(settings, session, store),
+        buttons=NewPostButtons(PostStore(settings.state_path.with_name(POSTS_FILE), persist=not dry_run)),
     )
 
 
@@ -111,8 +118,30 @@ def build_performance_command(settings: Settings, dry_run: bool,
         FotmobClient(session, settings.match_stats.fotmob_interval_seconds),
         FotmobStoryFactory(rules=build_standout_rules(settings)),
         AgeVerifier(lookup, ANY_AGE),
-        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier),
+        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier,
+                       PerformanceButtons()),
         notifier,
+    )
+
+
+def build_button_command(settings: Settings, dry_run: bool, post_id: str,
+                         preview_dir: Path | None = None) -> ButtonCommand:
+    """Constrói o comando dos botões para uma história já enviada.
+
+    No GitHub Actions a rejeição é gravada no ramo do workflow; fora dele, só no ficheiro local.
+    """
+    if not settings.llm_api_key:
+        raise SystemExit("Falta LLM_API_KEY")
+    session = build_session()
+    notifier = build_notifier(settings, session, dry_run, preview_dir)
+    on_github = os.environ.get("GITHUB_ACTIONS") == "true" and not dry_run
+    return ButtonCommand(
+        PostStore(settings.state_path.with_name(POSTS_FILE), persist=False),
+        FeedbackStore(settings.state_path.with_name(FEEDBACK_FILE), persist=not dry_run),
+        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier,
+                       KnownPostButtons(post_id)),
+        notifier,
+        StateBranch(settings.state_path.parent, os.environ["GITHUB_REF_NAME"]) if on_github else None,
     )
 
 
@@ -290,6 +319,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
     parser.add_argument("--performance", metavar="JOGADOR",
                         help="envia o copy do último jogo deste jogador (nome ou id do FotMob) e sai")
+    parser.add_argument("--button", choices=(VERSION, REJECT),
+                        help="trata um botão de uma história já enviada (outra versão / não interessa) e sai")
+    parser.add_argument("--post", metavar="ID", default="", help="id da história do botão (state/posts.json)")
+    parser.add_argument("--previous-copy", metavar="TEXTO", default="",
+                        help="copy já enviado: a nova versão tem de ser diferente (com --button ou --performance)")
     parser.add_argument("--setup-topics", action="store_true", help="cria os tópicos do chat do Telegram e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -307,7 +341,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
     if args.performance is not None:
         command = build_performance_command(settings, args.dry_run, Path(args.preview_dir))
-        return 0 if command.run(args.performance) else 1
+        return 0 if command.run(args.performance, previous=args.previous_copy) else 1
+    if args.button:
+        command = build_button_command(settings, args.dry_run, args.post, Path(args.preview_dir))
+        return 0 if command.run(args.button, args.post, args.previous_copy) else 1
     try:
         build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
     except LLMError as exc:

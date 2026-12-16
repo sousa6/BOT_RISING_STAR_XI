@@ -1,0 +1,54 @@
+name: Botões do Telegram
+
+on:
+  workflow_dispatch:          # chamado pelo Cloudflare Worker (deploy/telegram-worker) quando se toca num botão
+    inputs:
+      action:
+        description: Botão (outra versão / não interessa)
+        required: true
+        type: choice
+        options: [version, reject]
+      post:
+        description: Id da história em state/posts.json
+        required: true
+      previous:
+        description: Copy da mensagem em que se tocou (a nova versão tem de ser diferente)
+        required: false
+        default: ""
+
+permissions:
+  contents: write             # para gravar state/feedback.json
+
+# Um grupo por botão e história: dois toques seguidos correm um a seguir ao outro. Um grupo único para todos perdia
+# toques, porque o GitHub só guarda uma execução em espera por grupo e cancela as restantes.
+concurrency:
+  group: buttons-${{ inputs.action }}-${{ inputs.post }}
+  cancel-in-progress: false
+
+jobs:
+  button:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30       # pode ter de esperar que o scout.yml acabe e grave a história (ver button_command.py)
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run button
+        env:
+          PYTHONPATH: src
+          ACTION: ${{ inputs.action }}   # por variável, nunca dentro do comando
+          POST: ${{ inputs.post }}
+          PREVIOUS: ${{ inputs.previous }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_REASONING_EFFORT: ${{ vars.LLM_REASONING_EFFORT }}
+        run: python -m u23scout.main --button="$ACTION" --post="$POST" --previous-copy="$PREVIOUS"

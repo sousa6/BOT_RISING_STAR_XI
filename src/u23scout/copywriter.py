@@ -22,6 +22,7 @@ from .posts import (
     allowed_formats,
     mentions_name,
     missing_stats,
+    repeats,
 )
 from .textstyle import render_bold_markers, x_length
 
@@ -53,6 +54,12 @@ REAL POSTS FROM THE ACCOUNT (tone reference only, never reuse their facts):
 {examples}
 
 Reply with JSON: {{"format": "<format key>", "fields": {{...}}}}"""
+
+REWRITE = """
+
+This story was already posted. Write ANOTHER version that reads clearly different: a new angle and opening (another
+format, if another one fits), other emoji and, above all, a NEW closer with another idea, not a synonym. Same facts,
+same rules."""
 
 TWEET_SEPARATOR = "---"
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
@@ -193,14 +200,14 @@ class Copywriter:
         formats = allowed_formats(facts)
         context = self.context(story)
         system = self._system_prompt(formats)
-        user = json.dumps(facts, ensure_ascii=False)
+        user = json.dumps(facts, ensure_ascii=False) + self._rewrite_request(story)
         answer = self.llm.json(system, user, temperature=0.7)
-        post, problems = self._build(answer, formats, context, facts, story.credit)
+        post, problems = self._build(answer, formats, context, facts, story)
         if problems:
             retry = (f"{user}\n\nYour previous answer:\n{json.dumps(answer, ensure_ascii=False)}\n\n"
                      "Problems to fix:\n- " + "\n- ".join(problems))
             answer = self.llm.json(system, retry, temperature=0.7)
-            fixed, fixed_problems = self._build(answer, formats, context, facts, story.credit)
+            fixed, fixed_problems = self._build(answer, formats, context, facts, story)
             if fixed is not None or post is None:  # uma correção que nem se monta não substitui um tweet válido
                 post, problems = fixed, fixed_problems
         if post is None:
@@ -209,8 +216,24 @@ class Copywriter:
         final = render_bold_markers(apply_credit(post.text, story.credit), self.bold_style)
         return CopyResult(text=final, warnings=[f"⚠️ {p}" for p in problems], format=post.format, card=post.card)
 
+    @staticmethod
+    def _rewrite_request(story: StoryFacts) -> str:
+        """Pedido de outra versão, com os copies já enviados; vazio na primeira versão de uma história.
+
+        Se os jogadores da lista não podem seguir para o LLM (``StoryFacts.talents_for_llm``), as linhas dos copies
+        com eles também não seguem: fica só o que o LLM escreveu (a frase e o remate).
+        """
+        if not story.previous_copies:
+            return ""
+        copies = story.previous_copies
+        if not story.talents_for_llm:
+            copies = ["\n".join(line for line in copy.splitlines() if not line.startswith("★")
+                                and not any(mentions_name(line, t.name) for t in story.talents)).strip()
+                      for copy in copies]
+        return REWRITE + "".join(f"\n\nVERSION ALREADY POSTED:\n{copy}" for copy in copies if copy)
+
     def _build(self, answer: dict, formats: list[PostFormat], context: PostContext, facts: dict,
-               credit: str | None) -> tuple[Post | None, list[str]]:
+               story: StoryFacts) -> tuple[Post | None, list[str]]:
         """Monta e valida o tweet a partir da resposta do LLM.
 
         Returns:
@@ -230,7 +253,10 @@ class Copywriter:
             problems.append(f"Stats from the facts left out: {'; '.join(missing)}. {chosen.completeness_hint}")
         if chosen.names_player and mentions_name(post.written, context.name):
             problems.append("Do not write the player's name: use {player} once and only where the format asks.")
-        length = x_length(render_bold_markers(apply_credit(post.text, credit), self.bold_style))
+        final = apply_credit(post.text, story.credit)
+        if repeats(post.written, final, story.previous_copies):
+            problems.append("Too close to a version already posted: change the opening and write a different closer.")
+        length = x_length(render_bold_markers(final, self.bold_style))
         if length > self.max_chars:
             problems.append(f"Too long ({length} > {self.max_chars}): shorten labels or drop the least important "
                             "lines.")
