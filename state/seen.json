@@ -374,6 +374,7 @@
   "06c56ca4275f843c": "2026-12-13T15:40:32.741943+00:00",
   "06ce087977c65e9f": "2026-12-14T17:10:36.217764+00:00",
   "06cff6fa4ce8f537": "2026-12-14T10:20:34.029346+00:00",
+  "06d49216b8235e18": "2026-12-16T01:20:26.139470+00:00",
   "06d83bb5a01122be": "2026-12-15T14:30:36.355388+00:00",
   "06da017216208c41": "2026-12-11T23:20:34.889563+00:00",
   "06db55c9e53d6219": "2026-12-10T18:20:34.952854+00:00",
@@ -2881,6 +2882,7 @@
   "342feb26f925629b": "2026-12-12T15:30:45.151491+00:00",
   "3431f4bf866a566b": "2026-12-15T17:00:45.462186+00:00",
   "3438a0ce6965f8a1": "2026-12-11T09:50:31.007967+00:00",
+  "343fefda664f90c6": "2026-12-16T01:20:26.139470+00:00",
   "34464932e0699df1": "2026-12-11T06:30:58.655959+00:00",
   "3447dec9fab8054f": "2026-12-12T23:30:50.469248+00:00",
   "34492727ee6871cd": "2026-12-15T12:40:28.269826+00:00",
@@ -6172,6 +6174,7 @@
   "6db2ce8450383a86": "2026-12-10T17:50:39.748844+00:00",
   "6db3497370ad2e62": "2026-12-13T01:00:52.857772+00:00",
   "6db4fdb57cb7c26c": "2026-12-13T10:40:37.818385+00:00",
+  "6db5b77470942dc6": "2026-12-16T01:20:26.139470+00:00",
   "6dbd4eddc2016c98": "2026-12-14T12:20:42.795904+00:00",
   "6dbf12b9c9eea495": "2026-12-13T19:30:49.086058+00:00",
   "6dc28f9c662ca92a": "2026-12-14T13:50:43.026910+00:00",
@@ -10037,6 +10040,7 @@
   "b0de663bee1fbfb5": "2026-12-11T20:40:47.999481+00:00",
   "b0dec62825624678": "2026-12-11T23:30:50.240502+00:00",
   "b0e53a5d7988a6a8": "2026-12-14T10:50:41.276209+00:00",
+  "b0e651abab425dad": "2026-12-16T01:20:26.139470+00:00",
   "b0e733a254755807": "2026-12-12T15:10:30.950399+00:00",
   "b0ef00a4c52f12ec": "2026-12-13T16:30:55.716334+00:00",
   "b0f0165154bad4b0": "2026-12-15T12:40:28.269826+00:00",
@@ -10864,6 +10868,7 @@
   "bfc103f1c663fc10": "2026-12-12T10:00:54.314813+00:00",
   "bfc116870c85d05e": "2026-12-10T22:00:56.258552+00:00",
   "bfc5fe388da33bec": "2026-12-13T18:30:57.150913+00:00",
+  "bfc9e3770f6b5609": "2026-12-16T01:20:26.139470+00:00",
   "bfcf6b10bcee4b76": "2026-12-15T10:40:26.830674+00:00",
   "bfd4704c021b57d3": "2026-12-11T18:31:04.418290+00:00",
   "bfd4b1dd3b706ac0": "2026-12-10T20:20:35.422451+00:00",
@@ -14003,6 +14008,7 @@
   "f6922021e7b40a29": "2026-12-12T11:30:46.283078+00:00",
   "f69478a14d6fa7e7": "2026-12-12T17:01:06.076181+00:00",
   "f6961d6202c436f9": "2026-12-12T17:20:30.918517+00:00",
+  "f69ac27d96d3c77d": "2026-12-16T01:20:26.139470+00:00",
   "f6ab0df287f7c577": "2026-12-15T13:20:35.033998+00:00",
   "f6ab5b1268dcee11": "2026-12-14T20:00:54.959195+00:00",
   "f6af4d588b564127": "2026-12-15T01:50:35.118266+00:00",
@@ -15171,7 +15177,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -48483,6 +48489,16 @@
     "87": "2026-12-15"
    },
    "players": {
+    "1000428": {
+     "age": 23,
+     "cc": "ISL",
+     "country": "Iceland",
+     "name": "\u00cdsak J\u00f3hannesson",
+     "pos": "CM",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 10236149
+    },
     "1021336": {
      "age": 23,
      "cc": "CRC",
@@ -49863,6 +49879,16 @@
      "team_id": 8314,
      "value": 2102909
     },
+    "1190765": {
+     "age": 21,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Reed Baker-Whiting",
+     "pos": "LB",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 1271945
+    },
     "1190867": {
      "age": 22,
      "cc": "BEL",
@@ -50062,6 +50088,16 @@
      "team": "Inter",
      "team_id": 8636,
      "value": 40676005
+    },
+    "1199391": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Rav van den Berg",
+     "pos": "CB",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 7682503
     },
     "1199638": {
      "age": 23,
@@ -50602,6 +50638,16 @@
      "team": "Lincoln City",
      "team_id": 8430,
      "value": 1100789
+    },
+    "1224691": {
+     "age": 23,
+     "cc": "IRQ",
+     "country": "Iraq",
+     "name": "Ahmed Qasem",
+     "pos": "LW",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 3578154
     },
     "1225704": {
      "age": 21,
@@ -51742,6 +51788,16 @@
      "team": "Cambuur",
      "team_id": 7788,
      "value": 1160000
+    },
+    "1280335": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Sim\u00f3n Rivero",
+     "pos": "RW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 823318
     },
     "1280734": {
      "age": 22,
@@ -53333,6 +53389,16 @@
      "team_id": 10283,
      "value": 41686482
     },
+    "1339603": {
+     "age": 22,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Thomas Williams",
+     "pos": "CB",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 322414
+    },
     "1339609": {
      "age": 21,
      "cc": "USA",
@@ -53402,6 +53468,16 @@
      "team": "San Diego FC",
      "team_id": 1701119,
      "value": 1802248
+    },
+    "1341159": {
+     "age": 20,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Matthew Corcoran",
+     "pos": "CM",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 2016737
     },
     "1341387": {
      "age": 22,
@@ -53892,6 +53968,16 @@
      "team": "Famalic\u00e3o",
      "team_id": 1634,
      "value": 682929
+    },
+    "1357558": {
+     "age": 23,
+     "cc": "DOM",
+     "country": "Dominican Republic",
+     "name": "Xavier Valdez",
+     "pos": "GK",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 123764
     },
     "1357944": {
      "age": 21,
@@ -55573,6 +55659,16 @@
      "team_id": 8633,
      "value": 49227558
     },
+    "1407250": {
+     "age": 19,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Mikey Moore",
+     "pos": "LW",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 22680204
+    },
     "1407741": {
      "age": 23,
      "cc": "ESP",
@@ -55732,6 +55828,16 @@
      "team": "Elversberg",
      "team_id": 8232,
      "value": 7274763
+    },
+    "1413189": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jabes Saralegui",
+     "pos": "RW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 3840543
     },
     "1413628": {
      "age": 22,
@@ -56463,6 +56569,16 @@
      "team_id": 8462,
      "value": 878872
     },
+    "1431651": {
+     "age": 22,
+     "cc": "CRC",
+     "country": "Costa Rica",
+     "name": "Warren Madrigal",
+     "pos": "LW",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 1513990
+    },
     "1431813": {
      "age": 21,
      "cc": "POR",
@@ -56702,6 +56818,16 @@
      "team": "Aldosivi",
      "team_id": 161728,
      "value": 630054
+    },
+    "1436222": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jer\u00f3nimo D\u00f3mina",
+     "pos": "ST",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 2167626
     },
     "1436258": {
      "age": 19,
@@ -57143,6 +57269,16 @@
      "team_id": 109705,
      "value": 5190824
     },
+    "1448714": {
+     "age": 23,
+     "cc": "GHA",
+     "country": "Ghana",
+     "name": "Shak Mohammed",
+     "pos": "RW",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 302403
+    },
     "1449690": {
      "age": 21,
      "cc": "HUN",
@@ -57242,6 +57378,16 @@
      "team": "Red Bull New York",
      "team_id": 6514,
      "value": 1414434
+    },
+    "1453094": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gonzalo Requena",
+     "pos": "CB",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 1218494
     },
     "1453218": {
      "age": 21,
@@ -57552,6 +57698,16 @@
      "team": "Lommel",
      "team_id": 6702,
      "value": 1381893
+    },
+    "1463271": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jahmai Simpson-Pusey",
+     "pos": "CB",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 12546375
     },
     "1463282": {
      "age": 19,
@@ -58182,6 +58338,16 @@
      "team": "Club Brugge",
      "team_id": 8342,
      "value": 10037915
+    },
+    "1485158": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago L\u00f3pez",
+     "pos": "LW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 2318458
     },
     "1485380": {
      "age": 21,
@@ -58893,6 +59059,16 @@
      "team_id": 8460,
      "value": 588200
     },
+    "1520633": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Valent\u00edn Moreno",
+     "pos": "RB",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 1477445
+    },
     "1520636": {
      "age": 19,
      "cc": "JAM",
@@ -59282,6 +59458,16 @@
      "team": "Famalic\u00e3o",
      "team_id": 1634,
      "value": 892023
+    },
+    "1527363": {
+     "age": 21,
+     "cc": "AUS",
+     "country": "Australia",
+     "name": "Paul Okon-Engstler",
+     "pos": "DM",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 2168248
     },
     "1528275": {
      "age": 22,
@@ -60383,6 +60569,16 @@
      "team_id": 10082,
      "value": 251435
     },
+    "1582679": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Ian Subiabre",
+     "pos": "LW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1583872": {
      "age": 19,
      "cc": "ESP",
@@ -60432,6 +60628,16 @@
      "team": "Athletic Club",
      "team_id": 8315,
      "value": 12708702
+    },
+    "1585863": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Nicol\u00e1s Dubersarsky",
+     "pos": "CM",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 1642129
     },
     "1586390": {
      "age": 21,
@@ -60622,6 +60828,16 @@
      "team": "New York City FC",
      "team_id": 546238,
      "value": 174757
+    },
+    "1600849": {
+     "age": 18,
+     "cc": "CHI",
+     "country": "Chile",
+     "name": "Zidane Y\u00e1\u00f1ez",
+     "pos": "ST",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 0
     },
     "1601917": {
      "age": 23,
@@ -61063,6 +61279,16 @@
      "team_id": 202757,
      "value": 720014
     },
+    "1609504": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Tiago Serrago",
+     "pos": "RW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 1235024
+    },
     "1609509": {
      "age": 21,
      "cc": "NED",
@@ -61342,6 +61568,16 @@
      "team": "San Diego FC",
      "team_id": 1701119,
      "value": 750608
+    },
+    "1613676": {
+     "age": 20,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Sa\u00efd El Mala",
+     "pos": "ST",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 71826046
     },
     "1614583": {
      "age": 21,
@@ -61743,6 +61979,16 @@
      "team_id": 10092,
      "value": 0
     },
+    "1630645": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Gonz\u00e1lez",
+     "pos": "CM",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 1706266
+    },
     "1630736": {
      "age": 17,
      "cc": "USA",
@@ -62133,6 +62379,16 @@
      "team_id": 8564,
      "value": 1785597
     },
+    "1642567": {
+     "age": 20,
+     "cc": "JAM",
+     "country": "Jamaica",
+     "name": "Malachi Molina",
+     "pos": "RB",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 0
+    },
     "1642605": {
      "age": 19,
      "cc": "ROU",
@@ -62222,6 +62478,16 @@
      "team": "Fortuna Sittard",
      "team_id": 6422,
      "value": 0
+    },
+    "1644103": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "\u00c1ngelo Marchese",
+     "pos": "LB",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 432441
     },
     "1644112": {
      "age": 22,
@@ -62362,6 +62628,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 0
+    },
+    "1647191": {
+     "age": 20,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Owen Presthus",
+     "pos": "RB",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 464245
     },
     "1647589": {
      "age": 21,
@@ -62783,6 +63059,16 @@
      "team_id": 10077,
      "value": 3504394
     },
+    "1661674": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Luka Fuster",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1661689": {
      "age": 20,
      "cc": "ARG",
@@ -63032,6 +63318,16 @@
      "team": "Vancouver Whitecaps",
      "team_id": 307691,
      "value": 3455243
+    },
+    "1665352": {
+     "age": 18,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Reigan Heskey",
+     "pos": "LW",
+     "team": "1. FC K\u00f6ln",
+     "team_id": 8722,
+     "value": 2254604
     },
     "1665354": {
      "age": 22,
@@ -64683,6 +64979,16 @@
      "team_id": 8611,
      "value": 16251290
     },
+    "1709066": {
+     "age": 22,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Manuel Fern\u00e1ndez",
+     "pos": "RW",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 445516
+    },
     "1709096": {
      "age": 22,
      "cc": "ARG",
@@ -65343,6 +65649,16 @@
      "team_id": 8558,
      "value": 5008376
     },
+    "1727696": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Villalba",
+     "pos": "CB",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 721099
+    },
     "1727842": {
      "age": 20,
      "cc": "ARG",
@@ -65612,6 +65928,16 @@
      "team": "Sassuolo",
      "team_id": 7943,
      "value": 3630997
+    },
+    "1736094": {
+     "age": 21,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Famara Camara",
+     "pos": "CM",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 1889861
     },
     "1736526": {
      "age": 21,
@@ -66353,6 +66679,16 @@
      "team_id": 161730,
      "value": 2445430
     },
+    "1778730": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Luciano Minniti",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1779251": {
      "age": 21,
      "cc": "ARG",
@@ -66592,6 +66928,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 2365989
+    },
+    "1781686": {
+     "age": 18,
+     "cc": "USA",
+     "country": "USA",
+     "name": "William Joshua Mackay",
+     "pos": "GK",
+     "team": "Nashville SC",
+     "team_id": 915807,
+     "value": 0
     },
     "1781726": {
      "age": 23,
@@ -68073,6 +68419,16 @@
      "team_id": 10272,
      "value": 0
     },
+    "1825729": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Sebastian Lezcano",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1825940": {
      "age": 20,
      "cc": "NED",
@@ -68232,6 +68588,16 @@
      "team": "Angers",
      "team_id": 8121,
      "value": 2055574
+    },
+    "1834280": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Ignacio Peluffo",
+     "pos": "RB",
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
     },
     "1834912": {
      "age": 18,
@@ -69903,6 +70269,16 @@
      "team_id": 6637,
      "value": 0
     },
+    "1922453": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "M\u00e1ximo Leguizam\u00f3n",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1924437": {
      "age": 23,
      "cc": "ESP",
@@ -69912,6 +70288,16 @@
      "team": "New York City FC",
      "team_id": 546238,
      "value": 108770
+    },
+    "1924629": {
+     "age": 18,
+     "cc": "PER",
+     "country": "Peru",
+     "name": "Marco Rivas",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
     },
     "1924630": {
      "age": 19,
@@ -71043,6 +71429,66 @@
      "team_id": 10277,
      "value": 0
     },
+    "1950896": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Nicol\u00e1s Afonso",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1950902": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santino Galesio",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1950903": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Rom\u00e1n Saravia",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1950904": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Brandon Leszczuk",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1950905": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Thiago S\u00e1nchez",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1950906": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Rom\u00e1n Pesolilla",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1950908": {
      "age": 19,
      "cc": "ARG",
@@ -71151,6 +71597,36 @@
      "pos": null,
      "team": "San Lorenzo",
      "team_id": 10083,
+     "value": 0
+    },
+    "1957994": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucian Carracedo",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1957995": {
+     "age": 18,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Bautista Feversani",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1957996": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Benjam\u00edn Figueredo",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
      "value": 0
     },
     "1958005": {
@@ -71523,6 +71999,16 @@
      "team_id": 10089,
      "value": 0
     },
+    "1960405": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Lucas Molas",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
     "1960406": {
      "age": 20,
      "cc": "ARG",
@@ -71592,6 +72078,36 @@
      "team": "Lommel",
      "team_id": 6702,
      "value": 691298
+    },
+    "1966123": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Jordan Andrusisen",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1966128": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Alex Gonz\u00e1lez",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
+    },
+    "1966129": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gast\u00f3n P\u00e9rez",
+     "pos": null,
+     "team": "Tigre",
+     "team_id": 89396,
+     "value": 0
     },
     "1966130": {
      "age": 19,
@@ -74689,17 +75205,17 @@
     "8722": {
      "league": 54,
      "name": "1. FC K\u00f6ln",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "89396": {
      "league": 112,
      "name": "Tigre",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "915807": {
      "league": 130,
      "name": "Nashville SC",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "960720": {
      "league": 130,
