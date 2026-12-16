@@ -15339,7 +15339,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -51092,6 +51092,16 @@
      "team_id": 8455,
      "value": 45300694
     },
+    "1197626": {
+     "age": 23,
+     "cc": "IRL",
+     "country": "Republic of Ireland",
+     "name": "Omotayo Adaramola",
+     "pos": "LB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1027514
+    },
     "1197655": {
      "age": 22,
      "cc": "ENG",
@@ -51642,6 +51652,16 @@
      "team_id": 10205,
      "value": 18108401
     },
+    "1217762": {
+     "age": 22,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Lukas Mondele",
+     "pos": "CM",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1086262
+    },
     "1217886": {
      "age": 23,
      "cc": "HUN",
@@ -51741,6 +51761,16 @@
      "team": "Atl\u00e9tico Tucum\u00e1n",
      "team_id": 161727,
      "value": 0
+    },
+    "1221303": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Daan Dierckx",
+     "pos": "CB",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 1055857
     },
     "1222770": {
      "age": 23,
@@ -52712,6 +52742,16 @@
      "team_id": 9891,
      "value": 6194195
     },
+    "1257080": {
+     "age": 21,
+     "cc": "COD",
+     "country": "Congo DR",
+     "name": "Matthieu Epolo",
+     "pos": "GK",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 12840726
+    },
     "1257135": {
      "age": 23,
      "cc": "PER",
@@ -52731,6 +52771,16 @@
      "team": "Coritiba",
      "team_id": 9767,
      "value": 1675358
+    },
+    "1257304": {
+     "age": 22,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Gustav Mortensen",
+     "pos": "LB",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 2411401
     },
     "1257558": {
      "age": 22,
@@ -53432,6 +53482,16 @@
      "team_id": 8462,
      "value": 5004361
     },
+    "1284404": {
+     "age": 23,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Babatunde Akinsola",
+     "pos": "RW",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1491751
+    },
     "1284429": {
      "age": 23,
      "cc": "ESP",
@@ -53622,6 +53682,16 @@
      "team_id": 8232,
      "value": 9555398
     },
+    "1288332": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Joel Ndala",
+     "pos": "LW",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 2554399
+    },
     "1288450": {
      "age": 22,
      "cc": "ENG",
@@ -53671,6 +53741,16 @@
      "team": "Middlesbrough",
      "team_id": 8549,
      "value": 9076163
+    },
+    "1291293": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Yann Lienard",
+     "pos": "GK",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 435661
     },
     "1291881": {
      "age": 23,
@@ -54572,6 +54652,16 @@
      "team_id": 9790,
      "value": 10236149
     },
+    "1324373": {
+     "age": 23,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Ibrahim Diakit\u00e9",
+     "pos": "CB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1800398
+    },
     "1324871": {
      "age": 21,
      "cc": "SCO",
@@ -54971,6 +55061,16 @@
      "team": "Troyes",
      "team_id": 10242,
      "value": 1902577
+    },
+    "1336018": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Adnane Abid",
+     "pos": "LW",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 6918309
     },
     "1336529": {
      "age": 21,
@@ -56191,6 +56291,16 @@
      "team": "Paderborn",
      "team_id": 8460,
      "value": 5870960
+    },
+    "1362516": {
+     "age": 21,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Santiago Hidalgo",
+     "pos": "AM",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 9321170
     },
     "1362622": {
      "age": 23,
@@ -57482,6 +57592,16 @@
      "team_id": 8611,
      "value": 1665809
     },
+    "1391768": {
+     "age": 23,
+     "cc": "GAM",
+     "country": "Gambia",
+     "name": "Salieu Drammeh",
+     "pos": "RW",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 1986762
+    },
     "1392779": {
      "age": 23,
      "cc": "CMR",
@@ -57501,6 +57621,16 @@
      "team": "Bayer Leverkusen",
      "team_id": 8178,
      "value": 27327130
+    },
+    "1393483": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Steve Ngoura",
+     "pos": "ST",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 5183336
     },
     "1393542": {
      "age": 22,
@@ -61352,6 +61482,16 @@
      "team_id": 6504,
      "value": 9321170
     },
+    "1481910": {
+     "age": 21,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Thomas J\u00f8rgensen",
+     "pos": "CM",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 5520040
+    },
     "1482209": {
      "age": 19,
      "cc": "SRB",
@@ -61512,6 +61652,16 @@
      "team_id": 9772,
      "value": 17074235
     },
+    "1486535": {
+     "age": 20,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Charles Herrmann",
+     "pos": "RW",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1209107
+    },
     "1486537": {
      "age": 20,
      "cc": "GER",
@@ -61541,6 +61691,16 @@
      "team": "VfB Stuttgart",
      "team_id": 10269,
      "value": 54436566
+    },
+    "1487879": {
+     "age": 19,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Mathys Niflore",
+     "pos": "GK",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 5375858
     },
     "1487894": {
      "age": 20,
@@ -61651,6 +61811,16 @@
      "team": "Estudiantes de R\u00edo Cuarto",
      "team_id": 213591,
      "value": 706615
+    },
+    "1494508": {
+     "age": 23,
+     "cc": "CAN",
+     "country": "Canada",
+     "name": "Niko Sigur",
+     "pos": "RB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 2338065
     },
     "1494947": {
      "age": 21,
@@ -62501,6 +62671,16 @@
      "team": "Monza",
      "team_id": 6504,
      "value": 4248613
+    },
+    "1524210": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Guillaume Restes",
+     "pos": "GK",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 19172345
     },
     "1524512": {
      "age": 22,
@@ -63932,6 +64112,16 @@
      "team_id": 9888,
      "value": 19215048
     },
+    "1575238": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Yago Lincoln",
+     "pos": "CB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 582644
+    },
     "1575429": {
      "age": 21,
      "cc": "ENG",
@@ -64221,6 +64411,16 @@
      "team": "Flamengo",
      "team_id": 9770,
      "value": 0
+    },
+    "1581053": {
+     "age": 20,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Mathis Amougou",
+     "pos": "RB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 12015781
     },
     "1581056": {
      "age": 20,
@@ -64782,6 +64982,16 @@
      "team_id": 10003,
      "value": 1039229
     },
+    "1605702": {
+     "age": 21,
+     "cc": "BFA",
+     "country": "Burkina Faso",
+     "name": "Abdoul Ouattara",
+     "pos": "ST",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 501777
+    },
     "1605725": {
      "age": 21,
      "cc": "BEL",
@@ -64901,6 +65111,16 @@
      "team": "Aston Villa",
      "team_id": 10252,
      "value": 22428733
+    },
+    "1607371": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Lucas Michal",
+     "pos": "ST",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 4199165
     },
     "1607377": {
      "age": 22,
@@ -65071,6 +65291,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 3958481
+    },
+    "1609360": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Erick Nunes",
+     "pos": "RB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 800553
     },
     "1609364": {
      "age": 21,
@@ -65352,6 +65582,16 @@
      "team_id": 1427963,
      "value": 699937
     },
+    "1611220": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juli\u00e1n Vignolo",
+     "pos": "RW",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 1960310
+    },
     "1611437": {
      "age": 21,
      "cc": "JPN",
@@ -65371,6 +65611,16 @@
      "team": "Strasbourg",
      "team_id": 9848,
      "value": 1138425
+    },
+    "1612310": {
+     "age": 22,
+     "cc": "GAM",
+     "country": "Gambia",
+     "name": "Abdoulie Manneh",
+     "pos": "LW",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 0
     },
     "1612706": {
      "age": 20,
@@ -66182,6 +66432,16 @@
      "team_id": 161195,
      "value": 460251
     },
+    "1640208": {
+     "age": 21,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Emmanuel Kakou",
+     "pos": "CB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1754229
+    },
     "1640270": {
      "age": 21,
      "cc": "BRA",
@@ -66251,6 +66511,16 @@
      "team": "Lorient",
      "team_id": 8689,
      "value": 17174439
+    },
+    "1640973": {
+     "age": 23,
+     "cc": "ALG",
+     "country": "Algeria",
+     "name": "Rafik Messali",
+     "pos": "RB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 1575573
     },
     "1640985": {
      "age": 21,
@@ -66861,6 +67131,16 @@
      "team": "Gimnasia Mendoza",
      "team_id": 568727,
      "value": 0
+    },
+    "1651103": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Valy Konat\u00e9",
+     "pos": "LB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 4039437
     },
     "1652014": {
      "age": 22,
@@ -67632,6 +67912,16 @@
      "team_id": 10001,
      "value": 541221
     },
+    "1666482": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Christ Tap\u00e9",
+     "pos": "LB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 6078578
+    },
     "1666494": {
      "age": 20,
      "cc": "CIV",
@@ -67892,6 +68182,16 @@
      "team_id": 8682,
      "value": 6107656
     },
+    "1668299": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Isma\u00efl Diallo",
+     "pos": "RB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 1177992
+    },
     "1668442": {
      "age": 19,
      "cc": "USA",
@@ -67921,6 +68221,16 @@
      "team": "Milan",
      "team_id": 8564,
      "value": 2287886
+    },
+    "1669437": {
+     "age": 23,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Rayan Touzghar",
+     "pos": "CM",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 2296434
     },
     "1669504": {
      "age": 23,
@@ -69012,6 +69322,16 @@
      "team_id": 213534,
      "value": 0
     },
+    "1694373": {
+     "age": 20,
+     "cc": "COL",
+     "country": "Colombia",
+     "name": "Royer Caicedo",
+     "pos": "CB",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1997213
+    },
     "1695058": {
      "age": 21,
      "cc": "ARG",
@@ -69071,6 +69391,16 @@
      "team": "ADO Den Haag",
      "team_id": 10217,
      "value": 0
+    },
+    "1695698": {
+     "age": 19,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Krys Kouassi",
+     "pos": "ST",
+     "team": "Cercle Brugge",
+     "team_id": 9984,
+     "value": 1002736
     },
     "1695701": {
      "age": 19,
@@ -69301,6 +69631,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 0
+    },
+    "1700518": {
+     "age": 20,
+     "cc": "CMR",
+     "country": "Cameroon",
+     "name": "Bernard Nguene",
+     "pos": "RW",
+     "team": "Standard Li\u00e8ge",
+     "team_id": 9985,
+     "value": 4615642
     },
     "1700565": {
      "age": 21,
@@ -70041,6 +70381,16 @@
      "team": "Eintracht Frankfurt",
      "team_id": 9810,
      "value": 7095787
+    },
+    "1717493": {
+     "age": 19,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Sion Oppong",
+     "pos": "LW",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 7448278
     },
     "1717656": {
      "age": 20,
@@ -72271,6 +72621,26 @@
      "team": "Willem II",
      "team_id": 8525,
      "value": 415407
+    },
+    "1791727": {
+     "age": 18,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Alexis Vossah",
+     "pos": "DM",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 20314156
+    },
+    "1791729": {
+     "age": 19,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Seny Koumbassa",
+     "pos": "CB",
+     "team": "Toulouse",
+     "team_id": 9941,
+     "value": 8385292
     },
     "1791789": {
      "age": 19,
@@ -81508,17 +81878,17 @@
     "9941": {
      "league": 53,
      "name": "Toulouse",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9984": {
      "league": 40,
      "name": "Cercle Brugge",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9985": {
      "league": 40,
      "name": "Standard Li\u00e8ge",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9986": {
      "league": 40,
