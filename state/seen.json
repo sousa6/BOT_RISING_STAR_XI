@@ -2932,6 +2932,7 @@
   "3505e323a7179b23": "2026-12-12T22:50:32.767782+00:00",
   "3505efd525a134c7": "2026-12-14T13:40:37.518063+00:00",
   "3506e108f50edb4e": "2026-12-15T17:10:26.409692+00:00",
+  "350d687eafc83112": "2026-12-16T01:50:27.864828+00:00",
   "350fa47a41b7c49c": "2026-12-11T10:01:00.038433+00:00",
   "351907d3f895ca08": "2026-12-12T05:50:38.104683+00:00",
   "3519ad61e39c29d5": "2026-12-11T05:20:33.713307+00:00",
@@ -12394,6 +12395,7 @@
   "d95a688d950d86d4": "2026-12-14T17:30:49.697268+00:00",
   "d95c53d1f9434f73": "2026-12-11T18:01:00.195812+00:00",
   "d95e2afe697596d0": "2026-12-11T19:10:33.910743+00:00",
+  "d9621b49df455062": "2026-12-16T01:50:27.864828+00:00",
   "d969ffdbbbec8e25": "2026-12-14T09:00:58.014058+00:00",
   "d96b01f93e5b37e7": "2026-12-12T02:40:37.295715+00:00",
   "d96cf82d7ff3c9d9": "2026-12-15T12:30:39.164010+00:00",
@@ -14239,6 +14241,7 @@
   "f9fdd7eb5a39aa8f": "2026-12-14T21:50:32.535556+00:00",
   "f9ff3ed1fc3a2871": "2026-12-16T01:10:29.907373+00:00",
   "fa07dd01f0f4846f": "2026-12-15T15:50:30.739003+00:00",
+  "fa09e31c03f3c608": "2026-12-16T01:50:27.864828+00:00",
   "fa10f109aab13907": "2026-12-10T17:30:55.716870+00:00",
   "fa1976226096bdf0": "2026-12-13T13:40:33.738348+00:00",
   "fa216399d9d302f9": "2026-12-12T21:40:37.681704+00:00",
@@ -15219,7 +15222,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -48721,6 +48724,16 @@
      "team_id": 6514,
      "value": 1763579
     },
+    "1085674": {
+     "age": 23,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Samuel Dahl",
+     "pos": "LB",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 17413874
+    },
     "1087574": {
      "age": 23,
      "cc": "FIN",
@@ -48730,6 +48743,16 @@
      "team": "Sparta Rotterdam",
      "team_id": 8614,
      "value": 1182538
+    },
+    "1088066": {
+     "age": 23,
+     "cc": "COL",
+     "country": "Colombia",
+     "name": "Jhon Dur\u00e1n",
+     "pos": "ST",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 18191252
     },
     "1089687": {
      "age": 23,
@@ -49580,6 +49603,16 @@
      "team": "Real Sociedad",
      "team_id": 8560,
      "value": 9665735
+    },
+    "1175808": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Matheus Nascimento",
+     "pos": "ST",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 1912076
     },
     "1177306": {
      "age": 23,
@@ -50760,6 +50793,16 @@
      "team": "Preston North End",
      "team_id": 8411,
      "value": 1900260
+    },
+    "1228558": {
+     "age": 22,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Andreas Schjelderup",
+     "pos": "LW",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 39480487
     },
     "1229804": {
      "age": 23,
@@ -52821,6 +52864,16 @@
      "team_id": 109705,
      "value": 1105115
     },
+    "1318686": {
+     "age": 23,
+     "cc": "AUS",
+     "country": "Australia",
+     "name": "Alessandro Circati",
+     "pos": "CB",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 21494148
+    },
     "1319661": {
      "age": 23,
      "cc": "TOG",
@@ -54031,6 +54084,16 @@
      "team_id": 8611,
      "value": 18108401
     },
+    "1353364": {
+     "age": 23,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Anthony Valencia",
+     "pos": "AM",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 1626687
+    },
     "1353457": {
      "age": 23,
      "cc": "BRA",
@@ -54390,6 +54453,16 @@
      "team": "St. Louis City",
      "team_id": 1427963,
      "value": 3440657
+    },
+    "1363660": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Gianluca Prestianni",
+     "pos": "RW",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 46763184
     },
     "1363788": {
      "age": 23,
@@ -58731,6 +58804,16 @@
      "team_id": 161730,
      "value": 498981
     },
+    "1486264": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Claudio Echeverri",
+     "pos": "AM",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 17074235
+    },
     "1486537": {
      "age": 20,
      "cc": "GER",
@@ -60451,6 +60534,16 @@
      "team_id": 7788,
      "value": 650056
     },
+    "1553517": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Dyogo",
+     "pos": "GK",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 373304
+    },
     "1554575": {
      "age": 18,
      "cc": "ITA",
@@ -60490,6 +60583,16 @@
      "team": "Union Berlin",
      "team_id": 8149,
      "value": 766967
+    },
+    "1555059": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Evertton Ara\u00fajo",
+     "pos": "DM",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 17145049
     },
     "1556871": {
      "age": 22,
@@ -61021,6 +61124,16 @@
      "team_id": 8456,
      "value": 42254062
     },
+    "1580960": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Victor",
+     "pos": "CB",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
+    },
     "1581073": {
      "age": 20,
      "cc": "ENG",
@@ -61290,6 +61403,16 @@
      "team": "Liverpool",
      "team_id": 8650,
      "value": 71257391
+    },
+    "1597917": {
+     "age": 20,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Gon\u00e7alo Moreira",
+     "pos": "RW",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 1870710
     },
     "1599289": {
      "age": 22,
@@ -62571,6 +62694,26 @@
      "team_id": 10201,
      "value": 437733
     },
+    "1634626": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Thiago Beltrame",
+     "pos": "GK",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1634629": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Riquelme",
+     "pos": "CM",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 2123297
+    },
     "1634789": {
      "age": 19,
      "cc": "MNE",
@@ -62639,6 +62782,16 @@
      "pos": "AM",
      "team": "Tottenham Hotspur",
      "team_id": 8586,
+     "value": 0
+    },
+    "1636443": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Diego Caito",
+     "pos": "RB",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
      "value": 0
     },
     "1636444": {
@@ -63401,6 +63554,26 @@
      "team_id": 10101,
      "value": 402179
     },
+    "1652392": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Wallace",
+     "pos": "CB",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 4196046
+    },
+    "1652600": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Daniel Sales",
+     "pos": "RB",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
+    },
     "1653420": {
      "age": 23,
      "cc": "ARG",
@@ -63460,6 +63633,16 @@
      "team": "Aston Villa",
      "team_id": 10252,
      "value": 21458605
+    },
+    "1656866": {
+     "age": 19,
+     "cc": "MEX",
+     "country": "Mexico",
+     "name": "Diego Reyes",
+     "pos": null,
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
     },
     "1656933": {
      "age": 18,
@@ -65341,6 +65524,16 @@
      "team_id": 10273,
      "value": 0
     },
+    "1697972": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Tiaguinho",
+     "pos": "DM",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1698688": {
      "age": 21,
      "cc": "NED",
@@ -66531,6 +66724,16 @@
      "team_id": 8517,
      "value": 526706
     },
+    "1732772": {
+     "age": 18,
+     "cc": "TUN",
+     "country": "Tunisia",
+     "name": "Anisse Saidi",
+     "pos": "ST",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 500796
+    },
     "1733292": {
      "age": 20,
      "cc": "BRA",
@@ -66590,6 +66793,16 @@
      "team": "Real Madrid",
      "team_id": 8633,
      "value": 108056538
+    },
+    "1735518": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Joshua",
+     "pos": "LW",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
     },
     "1735836": {
      "age": 20,
@@ -67111,6 +67324,16 @@
      "team_id": 7733,
      "value": 956589
     },
+    "1754229": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bernardo Zortea",
+     "pos": "DM",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1755657": {
      "age": 20,
      "cc": "TUR",
@@ -67241,6 +67464,16 @@
      "team_id": 8314,
      "value": 80000
     },
+    "1760687": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "An\u00edsio Cabral",
+     "pos": "ST",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 0
+    },
     "1761527": {
      "age": 19,
      "cc": "ARG",
@@ -67289,6 +67522,16 @@
      "pos": "GK",
      "team": "San Jose Earthquakes",
      "team_id": 6603,
+     "value": 0
+    },
+    "1763613": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Daniel Banjaqui",
+     "pos": "RB",
+     "team": "Benfica",
+     "team_id": 9772,
      "value": 0
     },
     "1763623": {
@@ -68171,6 +68414,16 @@
      "team_id": 9748,
      "value": 11585734
     },
+    "1793913": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Luis Eduardo",
+     "pos": "CB",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1793991": {
      "age": 20,
      "cc": "BRA",
@@ -68661,6 +68914,16 @@
      "team_id": 1567,
      "value": 0
     },
+    "1801706": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Miguel Figueiredo",
+     "pos": "CM",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 1650641
+    },
     "1803402": {
      "age": 19,
      "cc": "BEL",
@@ -69069,6 +69332,16 @@
      "pos": null,
      "team": "Vasco da Gama",
      "team_id": 10276,
+     "value": 0
+    },
+    "1817871": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel \u00cdndio",
+     "pos": "CB",
+     "team": "Benfica",
+     "team_id": 9772,
      "value": 0
     },
     "1817872": {
@@ -69491,6 +69764,16 @@
      "team_id": 1626,
      "value": 0
     },
+    "1838457": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Douglas Telles",
+     "pos": "RW",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
+    },
     "1838529": {
      "age": 19,
      "cc": "ENG",
@@ -69711,6 +69994,16 @@
      "team_id": 10086,
      "value": 3979883
     },
+    "1843149": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Jos\u00e9 Neto",
+     "pos": "LW",
+     "team": "Benfica",
+     "team_id": 9772,
+     "value": 3035559
+    },
     "1843155": {
      "age": 20,
      "cc": "ARG",
@@ -69891,6 +70184,16 @@
      "team_id": 8525,
      "value": 0
     },
+    "1847357": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Johnny G\u00f3es",
+     "pos": "LB",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
+    },
     "1847386": {
      "age": 22,
      "cc": "ARG",
@@ -69910,6 +70213,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 0
+    },
+    "1847899": {
+     "age": 20,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Joaqu\u00edn Freitas",
+     "pos": "ST",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 5921441
     },
     "1847900": {
      "age": 19,
@@ -69980,6 +70293,16 @@
      "team": "Cagliari",
      "team_id": 8529,
      "value": 2080190
+    },
+    "1863045": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Werneck",
+     "pos": "GK",
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
     },
     "1863048": {
      "age": 19,
@@ -70151,6 +70474,16 @@
      "team_id": 109705,
      "value": 0
     },
+    "1888863": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Roger",
+     "pos": "RW",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1888955": {
      "age": 20,
      "cc": "NED",
@@ -70240,6 +70573,16 @@
      "team": "Atl\u00e9tico-MG",
      "team_id": 10272,
      "value": 6084740
+    },
+    "1895017": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Menegon",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
     },
     "1895145": {
      "age": 18,
@@ -71001,6 +71344,16 @@
      "team_id": 10094,
      "value": 0
     },
+    "1913786": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jeferson Forneck",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1915184": {
      "age": 20,
      "cc": "BRA",
@@ -71199,6 +71552,16 @@
      "pos": "RB",
      "team": "RB Bragantino",
      "team_id": 109705,
+     "value": 0
+    },
+    "1927461": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jheferson",
+     "pos": null,
+     "team": "Flamengo",
+     "team_id": 9770,
      "value": 0
     },
     "1927462": {
@@ -71441,6 +71804,16 @@
      "team_id": 161730,
      "value": 745619
     },
+    "1929749": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro Gabriel",
+     "pos": "LB",
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1929752": {
      "age": 20,
      "cc": "ARG",
@@ -71519,6 +71892,16 @@
      "pos": null,
      "team": "Mirassol",
      "team_id": 163782,
+     "value": 0
+    },
+    "1931786": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Amancio",
+     "pos": null,
+     "team": "Flamengo",
+     "team_id": 9770,
      "value": 0
     },
     "1931804": {
@@ -72481,6 +72864,16 @@
      "team_id": 10082,
      "value": 0
     },
+    "1955175": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vitor Ribeiro",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1957983": {
      "age": 20,
      "cc": "ARG",
@@ -72611,6 +73004,16 @@
      "team_id": 10089,
      "value": 0
     },
+    "1958026": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Iago Menezes",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
     "1958031": {
      "age": 18,
      "cc": "ARG",
@@ -72671,6 +73074,16 @@
      "team_id": 10283,
      "value": 0
     },
+    "1958454": {
+     "age": 19,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Juan Sayago",
+     "pos": null,
+     "team": "Flamengo",
+     "team_id": 9770,
+     "value": 0
+    },
     "1958455": {
      "age": 19,
      "cc": "BRA",
@@ -72719,6 +73132,106 @@
      "pos": null,
      "team": "Palmeiras",
      "team_id": 10283,
+     "value": 0
+    },
+    "1958471": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Victor",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958475": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucca",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958478": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Emanuel Mariano",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958480": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vagner",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958481": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Borne",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958482": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Benjamin",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958483": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Harlley",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958484": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Danillo",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958488": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Fellipe Magalh\u00e3es",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
+     "value": 0
+    },
+    "1958489": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Adrielson",
+     "pos": null,
+     "team": "Gr\u00eamio",
+     "team_id": 9769,
      "value": 0
     },
     "1958498": {
@@ -76242,17 +76755,17 @@
     "9769": {
      "league": 268,
      "name": "Gr\u00eamio",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9770": {
      "league": 268,
      "name": "Flamengo",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9772": {
      "league": 61,
      "name": "Benfica",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9773": {
      "league": 61,
