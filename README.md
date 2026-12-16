@@ -35,6 +35,9 @@ e põe sempre a bandeira, o **NOME (idade, posição)** a negrito, o adversário
   (ex.: um total da época num tweet de jogo) aparecem como aviso nos detalhes.
   Números e superlativos têm de estar nos factos. Se o LLM falhar, recebe os problemas e corrige uma vez;
   se mesmo assim não houver um tweet válido, a notícia não é enviada.
+- **Copy falhado**: as fontes que voltam a oferecer a história (líderes, números da época, listas) só a tentam outra
+  vez passada 1 h, depois 6 h e depois de 24 em 24 h (`src/u23scout/backoff.py`). Uma falha do Telegram não conta:
+  o envio repete-se na execução seguinte.
 - **Bandeiras**: do código ISO do país na Wikidata (Inglaterra/Escócia/País de Gales incluídos) ou, sem Wikidata,
   do código que o LLM leu. Sem código válido, não há bandeira (nunca uma inventada).
 - **Crédito** `[Fonte]`: só a origem dos dados citada no texto (CIES, Opta, um jornalista), nunca a conta ou a
@@ -70,8 +73,8 @@ Quando um jogador **até 24 anos** (`lead_max_age`) é o **1.º isolado** de uma
 
 - **uma estatística**: `🇧🇪⚡ NOME (24) is the player with the MOST SUCCESSFUL DRIBBLES per 90 in the Premier League.`
   + `**4.6** Successful Dribbles per 90.` + `[FotMob]`. A frase é do LLM e é validada: começa por "is the", nomeia a
-  liga e a estatística e não tem números (nada de "U22" ou "in the world": o FotMob compara com todos os jogadores
-  da liga);
+  liga e a estatística e não tem outros números além dos desses nomes ("Ligue 1", "per 90"; nada de "U22" ou "in the
+  world": o FotMob compara com todos os jogadores da liga);
 - **várias**: no estilo das comparações, `🇪🇸📊 NOME (19, RW) vs LaLiga:` + `◉ Assists – 1st (11)` … + remate.
 
 - **FotMob** (`stat_leaders`): a página de estatísticas de cada liga (~48 estatísticas) é lida de 12 em 12 horas.

@@ -312,5 +312,6 @@ class Copywriter:
             if story.talents_for_llm else [],
             "talent_count": len(story.talents) or None,
             "leads": [f"{label}: {value}" for label, value in story.leads],
+            "competition": story.competition if story.leads else None,  # a frase de uma liderança tem de a nomear
             "season_totals": [f"{value} {label}" for label, value in story.season_totals],
         }
