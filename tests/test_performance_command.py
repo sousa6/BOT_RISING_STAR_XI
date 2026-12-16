@@ -74,7 +74,8 @@ class Chat(Notifier):
         self.sent.append(notification)
         return True
 
-    def send_text(self, text):
+    def send_text(self, text, topic=None):
+        assert topic == "performances"
         self.texts.append(text)
         return True
 

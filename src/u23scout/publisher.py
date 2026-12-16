@@ -11,6 +11,7 @@ from .analyst import StoryFacts
 from .copywriter import Copywriter
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
+from .topics import topic_of
 
 log = logging.getLogger(__name__)
 
@@ -47,7 +48,8 @@ class StoryPublisher:
         log.info("A enviar %s (%s, acontecimento %s, %s): %s", story.player_name, result.format,
                  story.event_date or "?", story.item.source, story.item.title[:90])
         return self.notifier.send(Notification(copy=result.text, details=self.details(story),
-                                               photos=self.media.build(story), slug=story.player_name))
+                                               photos=self.media.build(story), slug=story.player_name,
+                                               topic=topic_of(story, result.format)))
 
     @staticmethod
     def details(story: StoryFacts) -> str:

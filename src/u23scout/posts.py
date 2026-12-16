@@ -70,7 +70,8 @@ class PostContext:
         exceptional: Exibição excecional: aceita a frase de abertura e o verbo no lugar de "vs".
         talents: Linhas de uma lista de talentos, pela ordem do post.
         leads: Estatísticas que o jogador lidera (rótulo, valor), pela ordem do post.
-        competition: Competição em que lidera essas estatísticas.
+        competition: Competição em que lidera essas estatísticas ou a que dizem respeito os totais da época.
+        season_totals: Totais da época (rótulo, valor), pela ordem do post.
     """
 
     name: str
@@ -85,6 +86,7 @@ class PostContext:
     talents: tuple[TalentRow, ...] = ()
     leads: tuple[tuple[str, str], ...] = ()
     competition: str | None = None
+    season_totals: tuple[tuple[str, str], ...] = ()
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -625,6 +627,34 @@ class StatLeaderFormat(PostFormat):
         return claim if claim.endswith((".", "!")) else claim + "."
 
 
+class SeasonTotalsFormat(PostFormat):
+    """Totais da época numa liga (jogos, golos, assistências, minutos por G/A), com as linhas escolhidas pelo código.
+
+    Como nos posts de números da conta: uma linha curta por total e o nome no fim. O LLM escolhe o emoji e o remate.
+    """
+
+    key = "season"
+    use_when = "a player's league totals this season; lines chosen by the code (facts.season_totals)."
+    fields = ('{"emoji": "🔥", "closer": "UNREAL NUMBERS", "closer_emoji": "👏"}  (the code adds the lines, the name '
+              'and the league. Optional closer: 1-6 words in CAPS, without numbers)')
+    example = ("15 GAMES.\n12 GOALS.\n11 ASSISTS.\n54 MINUTES PER G/A.\n\n**LAMINE YAMAL (19)** in LaLiga this "
+               "season. 🇪🇸🔥\n\nUNREAL NUMBERS 👏")
+
+    def fits(self, facts: dict) -> bool:
+        """Só para totais escolhidos pelo código."""
+        return bool(facts.get("season_totals"))
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta o tweet com os totais e o remate do LLM."""
+        if not ctx.season_totals or not ctx.competition:
+            raise FormatError("This format needs the season totals and the league.")
+        end = closer(data)
+        body = "\n".join(f"{value} {label}." for label, value in ctx.season_totals)
+        name = f"{ctx.player()} in {ctx.competition} this season. {ctx.flag}{emoji(data, default='🔥')}"
+        text = "\n\n".join(b for b in (body, name, end) if b)
+        return Post(self.key, text, end, card=[CardStat(value, label) for label, value in ctx.season_totals])
+
+
 def _title(label: str) -> str:
     """Rótulo em Title Case, mantendo siglas e "per" ("Expected goals (xG) per 90" → "Expected Goals (xG) per 90")."""
     small = {"per", "in", "of", "on", "and", "+"}
@@ -643,7 +673,7 @@ def allowed_formats(facts: dict) -> list[PostFormat]:
     Uma lista de talentos só pode ser publicada como lista; uma liderança ou uma exibição com as linhas escolhidas
     pelo código, só nesse formato; um ranking, só como ranking.
     """
-    for special in (TalentListFormat(), StatLeaderFormat(), PresetMatchFormat()):
+    for special in (TalentListFormat(), SeasonTotalsFormat(), StatLeaderFormat(), PresetMatchFormat()):
         if special.fits(facts):
             return [special]
     ranking = [f for f in FORMATS if isinstance(f, RankingFormat) and f.fits(facts)]

@@ -110,6 +110,29 @@ novo para o mais velho, com idade, posição e bandeira.
 - Repetições: uma história por jogador, dia e tipo (exibição/recorde, estatísticas, outras notícias). Uma notícia de
   transferência já não impede a exibição do mesmo dia.
 
+## Tópicos do chat
+
+| Tópico | O que recebe |
+|---|---|
+| ⚽ Performances | exibições após os jogos, recordes e respostas ao `/performance` |
+| 📋 Listas Sub-23 | a lista diária de um clube ou seleção |
+| 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias |
+| 🏅 Statistical Stats | líderes de uma estatística («the player with the MOST BIG CHANCES CREATED in the Premier League»), comparações e rankings |
+| 📰 News | transferências, estreias, convocatórias, prémios, lesões, declarações |
+
+Para ligar: ativa os tópicos do bot no **@BotFather**, corre
+`PYTHONPATH=src .venv/bin/python -m u23scout.main --setup-topics` e envia o `state/topics.json` para o GitHub.
+Sem esse ficheiro, ou se um tópico for apagado, as mensagens seguem para o chat geral. Regras em `src/u23scout/topics.py`.
+
+## Season Stats: números da época sub-23 (FotMob)
+
+`15 GAMES.` / `12 GOALS.` / `11 ASSISTS.` / `54 MINUTES PER G/A.` + `NOME (19) in LaLiga this season.`
+
+- Só jogos da liga. Até 23 anos, com 8+ golos e assistências e um a cada 120 minutos ou menos.
+- Até 3 por dia, a partir das 9h UTC; primeiro quem precisa de menos minutos. O mesmo jogador só volta a sair com mais
+  5 golos + assistências (8, 13, 18…) ou noutra época.
+- Configura-se em `season_stats` no `config.yaml`.
+
 ## Comando `/performance` no Telegram
 
 `/performance Lamine Yamal` devolve o copy, as imagens e os detalhes do **último jogo** do jogador, 1 a 3 minutos

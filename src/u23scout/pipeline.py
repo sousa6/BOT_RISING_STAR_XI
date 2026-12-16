@@ -14,6 +14,7 @@ from .media import MediaBuilder
 from .notifier import Notifier
 from .players import PlayerInfo, PlayerLookup, age_on
 from .publisher import StoryPublisher
+from .seasonstats import SeasonStatsSource
 from .sources import NewsCollector
 from .state import SeenStore, same_story, story_key
 from .statleaders import StatLeaderSource
@@ -165,6 +166,8 @@ def story_kind(story: StoryFacts) -> str:
     """Tipo de história para evitar repetições: o mesmo jogador pode ter uma de cada tipo por dia."""
     if story.talents:
         return "talents"
+    if story.season_totals:
+        return "season"
     if story.category in ("performance", "record"):  # um recorde é quase sempre batido no próprio jogo
         return "performance"
     if story.leads or story.category == "stats":
@@ -173,10 +176,10 @@ def story_kind(story: StoryFacts) -> str:
 
 
 def urgency(story: StoryFacts) -> int:
-    """Ordem de envio: 0 exibições do FotMob, 1 notícias, 2 o que pode esperar (líderes, listas de talentos)."""
+    """Ordem de envio: 0 exibições do FotMob, 1 notícias, 2 o que pode esperar (líderes, listas, época)."""
     if is_match_performance(story):
         return 0
-    return 2 if story.leads or story.talents else 1
+    return 2 if story.leads or story.talents or story.season_totals else 1
 
 
 class ScoutPipeline:
@@ -189,7 +192,8 @@ class ScoutPipeline:
                  match_min_score: int = 7, max_extractions: int = 20,
                  talent_source: TalentListSource | None = None,
                  stat_leader_source: StatLeaderSource | None = None,
-                 match_always_rating: float | None = None, max_match_notifications: int = 25) -> None:
+                 match_always_rating: float | None = None, max_match_notifications: int = 25,
+                 season_stats_source: SeasonStatsSource | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
@@ -206,6 +210,7 @@ class ScoutPipeline:
         self.max_extractions = max_extractions
         self.talent_source = talent_source
         self.stat_leader_source = stat_leader_source
+        self.season_stats_source = season_stats_source
         self.match_always_rating = match_always_rating
         self.max_match_notifications = max_match_notifications
 
@@ -231,6 +236,8 @@ class ScoutPipeline:
             candidates += [(s, 0) for s in self.talent_source.collect(now)]
         if self.stat_leader_source:  # lideranças de estatísticas sub-24 por publicar (sem limiar próprio)
             candidates += [(s, 0) for s in self.stat_leader_source.collect(now)]
+        if self.season_stats_source:  # números da época sub-23 (sem limiar próprio)
+            candidates += [(s, 0) for s in self.season_stats_source.collect(now)]
         if self.match_source:  # exibições logo após o jogo; com nota >= match_always_rating saem sempre
             candidates += [(s, self._match_threshold(s)) for s in self.match_source.collect(now)]
         candidates += [(s, self.min_score) for s in self._news_stories(now)]
@@ -248,6 +255,8 @@ class ScoutPipeline:
                     self.talent_source.mark_posted(story, now)
                 if story.leads and self.stat_leader_source:
                     self.stat_leader_source.mark_posted(story, now)
+                if story.season_totals and self.season_stats_source:
+                    self.season_stats_source.mark_posted(story, now)
                 sent += 1
         log.info("Enviadas %d notificações", sent)
         return sent

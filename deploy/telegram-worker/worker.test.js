@@ -68,3 +68,12 @@ test("sem nome explica o uso; com o GitHub a recusar, avisa", async () => {
   assert.equal(calls.length, 0);
   assert.match((await (await send("/performance X")).json()).text, /token/);
 });
+
+test("responde no tópico onde o comando foi escrito", async () => {
+  github();
+  const request = (message) => worker.fetch(new Request("https://w.dev/", {
+    method: "POST", headers: { "X-Telegram-Bot-Api-Secret-Token": "s3cret" }, body: JSON.stringify({ message }),
+  }), ENV).then((response) => response.json());
+  assert.equal((await request({ chat: { id: 42 }, text: "/performance X", message_thread_id: 9 })).message_thread_id, 9);
+  assert.equal("message_thread_id" in (await request({ chat: { id: 42 }, text: "/performance X" })), false);
+});
