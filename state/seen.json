@@ -3693,6 +3693,7 @@
   "427a6aeb9f962400": "2026-12-10T23:30:53.565265+00:00",
   "427e67b7b1ae188a": "2026-12-14T17:30:49.697268+00:00",
   "4283999be137fdd8": "2026-12-09T16:38:53.781578+00:00",
+  "4283c9aefb3e8abc": "2026-12-16T03:30:32.969910+00:00",
   "4284009eba6ff1ca": "2026-12-15T03:50:34.956010+00:00",
   "42842d836a1212ed": "2026-12-12T18:00:58.138924+00:00",
   "42846a6877ba4de3": "2026-12-15T17:00:45.462186+00:00",
@@ -4114,6 +4115,7 @@
   "49d5e906caeeb680": "2026-12-15T16:10:34.370116+00:00",
   "49dddb2aa78761f7": "2026-12-11T16:30:52.771892+00:00",
   "49e00ea9a69da9e8": "2026-12-15T14:00:56.914002+00:00",
+  "49e60f175a4de577": "2026-12-16T03:30:32.969910+00:00",
   "49e91be7a0723cbb": "2026-12-12T13:30:46.351472+00:00",
   "49f106f0c2c9896a": "2026-12-11T04:50:36.856800+00:00",
   "49f112f3b53e9f72": "2026-12-10T22:20:35.664077+00:00",
@@ -6502,6 +6504,7 @@
   "727dee1368c38b07": "2026-12-14T01:00:57.019861+00:00",
   "727e54e1081c73b8": "2026-12-14T09:30:52.186534+00:00",
   "727f8eb0bae20015": "2026-12-10T20:10:33.838182+00:00",
+  "728003a6a6f67889": "2026-12-16T03:30:32.969910+00:00",
   "7296dce420ba723d": "2026-12-11T17:01:03.538139+00:00",
   "729a309666b85c5e": "2026-12-11T23:50:31.379095+00:00",
   "729ac3877a66dc06": "2026-12-11T15:10:39.774537+00:00",
@@ -8135,6 +8138,7 @@
   "8f54b5e1c8d14b1e": "2026-12-14T22:00:55.819620+00:00",
   "8f5a525bc9bf9b26": "2026-12-13T19:00:56.178754+00:00",
   "8f5be98b6de6afa9": "2026-12-14T21:01:01.902565+00:00",
+  "8f5ea94390ac36ce": "2026-12-16T03:30:32.969910+00:00",
   "8f6293ff393e2020": "2026-12-11T11:30:53.695136+00:00",
   "8f6400eff127e0dc": "2026-12-13T15:30:51.202522+00:00",
   "8f65d9b84c5e38b3": "2026-12-15T23:10:34.257359+00:00",
@@ -8565,6 +8569,7 @@
   "9692d189c1a62b88": "2026-12-13T16:01:00.165577+00:00",
   "9697d4a10ad01c55": "2026-12-11T08:00:59.952083+00:00",
   "969a6fbc50edbee5": "2026-12-10T22:00:56.258552+00:00",
+  "969b284ca048c5d5": "2026-12-16T03:30:32.969910+00:00",
   "969b86a5704d23d8": "2026-12-15T23:40:29.046750+00:00",
   "96a224b4a9800352": "2026-12-13T08:01:02.041850+00:00",
   "96a435f7469e680f": "2026-12-14T13:01:02.818133+00:00",
@@ -10090,6 +10095,7 @@
   "b01cfe2134815818": "2026-12-13T11:10:31.213013+00:00",
   "b01fd4c9a33bc9c8": "2026-12-15T16:10:34.370116+00:00",
   "b022643046198379": "2026-12-16T02:40:32.827588+00:00",
+  "b02341eae16d121a": "2026-12-16T03:30:32.969910+00:00",
   "b023ab5e5a174cfa": "2026-12-10T07:07:01.170204+00:00",
   "b030aa59793fe4c6": "2026-12-13T12:10:44.881617+00:00",
   "b0313a82d52e8b08": "2026-12-13T16:10:34.409922+00:00",
@@ -11891,6 +11897,7 @@
   "ced04d13264fed56": "2026-12-15T21:00:42.600963+00:00",
   "ced621358466be15": "2026-12-11T18:31:04.418290+00:00",
   "cedb1e48c5b548b9": "2026-12-14T12:10:42.303219+00:00",
+  "cedc07de6619f160": "2026-12-16T03:30:32.969910+00:00",
   "cee48f9d1db7023e": "2026-12-11T11:20:36.604944+00:00",
   "cee8ad941b8471e4": "2026-12-15T05:00:59.952717+00:00",
   "cef2095b65b46e6b": "2026-12-15T17:50:30.331630+00:00",
@@ -15320,7 +15327,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -49623,6 +49630,16 @@
      "team_id": 8430,
      "value": 1063354
     },
+    "1103196": {
+     "age": 23,
+     "cc": "ROU",
+     "country": "Romania",
+     "name": "Alexandru Borbei",
+     "pos": null,
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 561732
+    },
     "1104053": {
      "age": 23,
      "cc": "FRA",
@@ -52233,6 +52250,16 @@
      "team_id": 6422,
      "value": 1038754
     },
+    "1250568": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Wisdom Amey",
+     "pos": "CB",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 1298175
+    },
     "1250658": {
      "age": 23,
      "cc": "ARG",
@@ -52572,6 +52599,16 @@
      "team": "Le Havre",
      "team_id": 9746,
      "value": 0
+    },
+    "1256534": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Antonio Raimondo",
+     "pos": "ST",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 6194195
     },
     "1257135": {
      "age": 23,
@@ -52993,6 +53030,16 @@
      "team_id": 8686,
      "value": 39793887
     },
+    "1280112": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Sebastiano Desplanches",
+     "pos": "GK",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 786117
+    },
     "1280182": {
      "age": 23,
      "cc": "FRA",
@@ -53313,6 +53360,16 @@
      "team_id": 9773,
      "value": 1787025
     },
+    "1285732": {
+     "age": 23,
+     "cc": "TOG",
+     "country": "Togo",
+     "name": "Sadik Fofana",
+     "pos": "AM",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 1038147
+    },
     "1285774": {
      "age": 23,
      "cc": "NED",
@@ -53452,6 +53509,16 @@
      "team": "Estoril",
      "team_id": 7842,
      "value": 725368
+    },
+    "1289655": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Lorenzo Palmisani",
+     "pos": "GK",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 9321170
     },
     "1290962": {
      "age": 21,
@@ -53952,6 +54019,16 @@
      "team": "Villarreal",
      "team_id": 10205,
      "value": 14899824
+    },
+    "1311977": {
+     "age": 22,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Amar Fatah",
+     "pos": "LW",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 0
     },
     "1312459": {
      "age": 22,
@@ -54533,6 +54610,16 @@
      "team_id": 8529,
      "value": 11296679
     },
+    "1329536": {
+     "age": 22,
+     "cc": "BIH",
+     "country": "Bosnia and Herzegovina",
+     "name": "Eldin Loli\u0107",
+     "pos": null,
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 752831
+    },
     "1329774": {
      "age": 22,
      "cc": "NED",
@@ -54612,6 +54699,16 @@
      "team": "AZ Alkmaar",
      "team_id": 10229,
      "value": 6410280
+    },
+    "1332538": {
+     "age": 22,
+     "cc": "MTN",
+     "country": "Mauritania",
+     "name": "Oumar Ngom",
+     "pos": "DM",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 4756529
     },
     "1333331": {
      "age": 23,
@@ -55112,6 +55209,16 @@
      "team": "Tottenham Hotspur",
      "team_id": 8586,
      "value": 22554822
+    },
+    "1342748": {
+     "age": 23,
+     "cc": "GEO",
+     "country": "Georgia",
+     "name": "Giorgi Kvernadze",
+     "pos": "LW",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 9809141
     },
     "1342754": {
      "age": 22,
@@ -57253,6 +57360,16 @@
      "team_id": 9850,
      "value": 3646322
     },
+    "1395728": {
+     "age": 23,
+     "cc": "ALB",
+     "country": "Albania",
+     "name": "Medon Berisha",
+     "pos": "RW",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 5086524
+    },
     "1395939": {
      "age": 22,
      "cc": "CIV",
@@ -57312,6 +57429,16 @@
      "team": "Racing Santander",
      "team_id": 8696,
      "value": 6381162
+    },
+    "1396091": {
+     "age": 23,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Gabriele Bracaglia",
+     "pos": "LB",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 5245164
     },
     "1396372": {
      "age": 21,
@@ -57562,6 +57689,16 @@
      "team": "Bologna",
      "team_id": 9857,
      "value": 10196109
+    },
+    "1402924": {
+     "age": 22,
+     "cc": "ALB",
+     "country": "Albania",
+     "name": "Luis Hasa",
+     "pos": "CM",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 5290307
     },
     "1403328": {
      "age": 22,
@@ -57913,6 +58050,16 @@
      "team_id": 8674,
      "value": 9197593
     },
+    "1412132": {
+     "age": 21,
+     "cc": "TUR",
+     "country": "Turkiye",
+     "name": "Kenan Y\u0131ld\u0131z",
+     "pos": "LW",
+     "team": "Juventus",
+     "team_id": 9885,
+     "value": 79743700
+    },
     "1412137": {
      "age": 20,
      "cc": "ESP",
@@ -58073,6 +58220,16 @@
      "team_id": 10204,
      "value": 85805363
     },
+    "1414124": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Olaf Gorter",
+     "pos": "CM",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 1089727
+    },
     "1414313": {
      "age": 23,
      "cc": "NED",
@@ -58132,6 +58289,16 @@
      "team": "Queens Park Rangers",
      "team_id": 10172,
      "value": 556749
+    },
+    "1415326": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Gabriele Calvani",
+     "pos": "CB",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 5557268
     },
     "1415484": {
      "age": 22,
@@ -58202,6 +58369,16 @@
      "team": "Union St.Gilloise",
      "team_id": 7978,
      "value": 12571901
+    },
+    "1417101": {
+     "age": 20,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Paco Esteban",
+     "pos": "ST",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 0
     },
     "1417102": {
      "age": 22,
@@ -58762,6 +58939,16 @@
      "team": "Sevilla",
      "team_id": 8302,
      "value": 0
+    },
+    "1429871": {
+     "age": 22,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Ali Demb\u00e9l\u00e9",
+     "pos": "CB",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 1376991
     },
     "1430151": {
      "age": 22,
@@ -59563,6 +59750,16 @@
      "team_id": 10217,
      "value": 1650350
     },
+    "1445163": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Seydou Fini",
+     "pos": "RW",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 5956414
+    },
     "1445408": {
      "age": 22,
      "cc": "NED",
@@ -59782,6 +59979,16 @@
      "team": "Red Bull New York",
      "team_id": 6514,
      "value": 1414434
+    },
+    "1452771": {
+     "age": 21,
+     "cc": "AUS",
+     "country": "Australia",
+     "name": "Sebastian Esposito",
+     "pos": "CB",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 939369
     },
     "1453094": {
      "age": 23,
@@ -61322,6 +61529,16 @@
      "team": "Athletico Paranaense",
      "team_id": 10273,
      "value": 0
+    },
+    "1510384": {
+     "age": 23,
+     "cc": "EGY",
+     "country": "Egypt",
+     "name": "Omar Fayed",
+     "pos": "CB",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 724612
     },
     "1510567": {
      "age": 22,
@@ -63293,6 +63510,16 @@
      "team_id": 9764,
      "value": 0
     },
+    "1574492": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Tiago Gabriel",
+     "pos": "CB",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 19215048
+    },
     "1575429": {
      "age": 21,
      "cc": "ENG",
@@ -63572,6 +63799,16 @@
      "team": "Flamengo",
      "team_id": 9770,
      "value": 0
+    },
+    "1581056": {
+     "age": 20,
+     "cc": "VEN",
+     "country": "Venezuela",
+     "name": "Alejandro Cichero",
+     "pos": "ST",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 336336
     },
     "1581073": {
      "age": 20,
@@ -66923,6 +67160,26 @@
      "team_id": 10094,
      "value": 667875
     },
+    "1666063": {
+     "age": 19,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Hjalte Laerke",
+     "pos": "RW",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 0
+    },
+    "1666206": {
+     "age": 20,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Elijah Scott",
+     "pos": null,
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 684930
+    },
     "1666297": {
      "age": 20,
      "cc": "BRA",
@@ -66982,6 +67239,16 @@
      "team": "AFC Bournemouth",
      "team_id": 8678,
      "value": 29696246
+    },
+    "1667019": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Augusto Owusu",
+     "pos": "CM",
+     "team": "Juventus",
+     "team_id": 9885,
+     "value": 1452706
     },
     "1667547": {
      "age": 20,
@@ -67273,6 +67540,16 @@
      "team_id": 9864,
      "value": 12831594
     },
+    "1669628": {
+     "age": 20,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Jeff Ekhator",
+     "pos": "ST",
+     "team": "Juventus",
+     "team_id": 9885,
+     "value": 22775155
+    },
     "1669629": {
      "age": 18,
      "cc": "ITA",
@@ -67312,6 +67589,16 @@
      "team": "Racing Santander",
      "team_id": 8696,
      "value": 15258711
+    },
+    "1670272": {
+     "age": 21,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Matteo Cichella",
+     "pos": "CM",
+     "team": "Frosinone",
+     "team_id": 9891,
+     "value": 4893665
     },
     "1670276": {
      "age": 22,
@@ -67362,6 +67649,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 440438
+    },
+    "1670578": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Vernon Addo",
+     "pos": "LB",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 872977
     },
     "1670600": {
      "age": 23,
@@ -67882,6 +68179,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 404233
+    },
+    "1684401": {
+     "age": 19,
+     "cc": "BIH",
+     "country": "Bosnia and Herzegovina",
+     "name": "Kerim Alajbegovi\u0107",
+     "pos": "LW",
+     "team": "Juventus",
+     "team_id": 9885,
+     "value": 42379005
     },
     "1684415": {
      "age": 19,
@@ -72163,6 +72470,16 @@
      "team_id": 1567,
      "value": 0
     },
+    "1801097": {
+     "age": 21,
+     "cc": "BIH",
+     "country": "Bosnia and Herzegovina",
+     "name": "Niko Kova\u010d",
+     "pos": "CM",
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 976104
+    },
     "1801531": {
      "age": 21,
      "cc": "BRA",
@@ -73873,6 +74190,16 @@
      "team_id": 6504,
      "value": 2077235
     },
+    "1879688": {
+     "age": 18,
+     "cc": "BUL",
+     "country": "Bulgaria",
+     "name": "Plamen Penev",
+     "pos": null,
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 0
+    },
     "1882691": {
      "age": 18,
      "cc": "FRA",
@@ -74192,6 +74519,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 633506
+    },
+    "1898344": {
+     "age": 21,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Marlon Ubani",
+     "pos": null,
+     "team": "Lecce",
+     "team_id": 9888,
+     "value": 872744
     },
     "1898389": {
      "age": 19,
@@ -80654,17 +80991,17 @@
     "9885": {
      "league": 55,
      "name": "Juventus",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9888": {
      "league": 55,
      "name": "Lecce",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9891": {
      "league": 55,
      "name": "Frosinone",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9902": {
      "league": 47,
