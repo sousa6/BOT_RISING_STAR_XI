@@ -273,6 +273,7 @@ class Copywriter:
             bullets=tuple(story.bullets), exceptional=story.exceptional,
             talents=tuple(TalentRow(t.name, t.age, t.position, flag_emoji(t.nationality_code)) for t in story.talents),
             leads=tuple(story.leads), competition=story.competition, season_totals=tuple(story.season_totals),
+            past_season=story.past_season,
         )
 
     @staticmethod

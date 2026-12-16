@@ -212,6 +212,7 @@ class StoryFacts:
             (1.º lugar) aceita-se um ano a mais (sub-24). None = a idade máxima geral.
         leads: Estatísticas que o jogador lidera (rótulo, valor), já escolhidas pelo código (ver statleaders).
         season_totals: Totais da época numa liga (rótulo, valor), já escolhidos pelo código (ver seasonstats).
+        past_season: Época desses totais ("2025/2026") quando já não é a atual; None = «this season».
     """
 
     item: NewsItem
@@ -252,6 +253,7 @@ class StoryFacts:
     age_limit: int | None = None
     leads: list[tuple[str, str]] = field(default_factory=list)
     season_totals: list[tuple[str, str]] = field(default_factory=list)
+    past_season: str | None = None
 
     @property
     def best_age(self) -> int | None:

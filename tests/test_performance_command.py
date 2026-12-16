@@ -20,9 +20,10 @@ from u23scout.fotmob import (
 )
 from u23scout.llm import LLMError
 from u23scout.notifier import Notifier
-from u23scout.performance_command import ANY_AGE, USAGE, PerformanceCommand, choose
+from u23scout.performance_command import PerformanceCommand
 from u23scout.performances import FotmobStoryFactory
 from u23scout.pipeline import AgeVerifier
+from u23scout.player_command import ANY_AGE, choose
 from u23scout.publisher import StoryPublisher
 from u23scout.snapshot import card_selector
 
@@ -161,7 +162,7 @@ def test_unusable_latest_match_falls_back_and_says_so(latest, reason):
 def test_replies_when_there_is_nothing_to_send():
     for client, query, text in [(FakeClient([]), "Xyz", "Não encontrei nenhum jogador"),
                                 (FakeClient(games=[]), "Lamine Yamal", "Não encontrei um jogo"),
-                                (FakeClient(), "  ", USAGE)]:
+                                (FakeClient(), "  ", "Exemplo: /performance")]:
         cmd, chat = command(client)
         assert cmd.run(query, NOW)
         assert text in chat.texts[0] and chat.sent == []

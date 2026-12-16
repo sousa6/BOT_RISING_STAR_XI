@@ -40,5 +40,7 @@ telegram() {  # método, JSON; o endereço (com o token) vai por stdin para não
 }
 echo "→ A ligar o Telegram ao Worker…"
 telegram setWebhook "{\"url\":\"$WORKER_URL\",\"secret_token\":\"$WEBHOOK_SECRET\",\"allowed_updates\":[\"message\",\"channel_post\"]}"
-telegram setMyCommands '{"commands":[{"command":"performance","description":"Copy do último jogo de um jogador"}]}'
-echo "Pronto. Experimenta no Telegram: /performance Lamine Yamal"
+telegram setMyCommands '{"commands":[
+  {"command":"performance","description":"Copy do último jogo de um jogador"},
+  {"command":"season","description":"Números da época de um jogador na liga"}]}'
+echo "Pronto. Experimenta no Telegram: /performance Lamine Yamal ou /season Lamine Yamal"

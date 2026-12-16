@@ -72,6 +72,7 @@ class PostContext:
         leads: Estatísticas que o jogador lidera (rótulo, valor), pela ordem do post.
         competition: Competição em que lidera essas estatísticas ou a que dizem respeito os totais da época.
         season_totals: Totais da época (rótulo, valor), pela ordem do post.
+        past_season: Época dos totais quando já não é a atual ("2025/2026"); None = «this season».
     """
 
     name: str
@@ -87,6 +88,7 @@ class PostContext:
     leads: tuple[tuple[str, str], ...] = ()
     competition: str | None = None
     season_totals: tuple[tuple[str, str], ...] = ()
+    past_season: str | None = None
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -636,7 +638,7 @@ class SeasonTotalsFormat(PostFormat):
     key = "season"
     use_when = "a player's league totals this season; lines chosen by the code (facts.season_totals)."
     fields = ('{"emoji": "🔥", "closer": "UNREAL NUMBERS", "closer_emoji": "👏"}  (the code adds the lines, the name '
-              'and the league. Optional closer: 1-6 words in CAPS, without numbers)')
+              'and the league. Optional closer: 1-6 words in CAPS, without numbers; null when the totals are modest)')
     example = ("15 GAMES.\n12 GOALS.\n11 ASSISTS.\n54 MINUTES PER G/A.\n\n**LAMINE YAMAL (19)** in LaLiga this "
                "season. 🇪🇸🔥\n\nUNREAL NUMBERS 👏")
 
@@ -650,7 +652,10 @@ class SeasonTotalsFormat(PostFormat):
             raise FormatError("This format needs the season totals and the league.")
         end = closer(data)
         body = "\n".join(f"{value} {label}." for label, value in ctx.season_totals)
-        name = f"{ctx.player()} in {ctx.competition} this season. {ctx.flag}{emoji(data, default='🔥')}"
+        scope = f"{ctx.competition} this season"
+        if ctx.past_season:
+            scope = f"the {ctx.past_season} {ctx.competition} season"
+        name = f"{ctx.player()} in {scope}. {ctx.flag}{emoji(data, default='🔥')}"
         text = "\n\n".join(b for b in (body, name, end) if b)
         return Post(self.key, text, end, card=[CardStat(value, label) for label, value in ctx.season_totals])
 

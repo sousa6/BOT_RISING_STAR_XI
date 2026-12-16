@@ -1,4 +1,4 @@
-"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance JOGADOR]`."""
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance|--season JOGADOR]`."""
 
 from __future__ import annotations
 
@@ -26,11 +26,13 @@ from .matchstats import (
 )
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
-from .performance_command import ANY_AGE, PerformanceCommand
+from .performance_command import PerformanceCommand
 from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
+from .player_command import ANY_AGE
 from .players import ClubLookup, PlayerCache, PlayerLookup
 from .publisher import StoryPublisher
+from .season_command import SeasonCommand
 from .seasonstats import SeasonStatsSettings, SeasonStatsSource
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
@@ -96,9 +98,22 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
 
 def build_performance_command(settings: Settings, dry_run: bool,
                               preview_dir: Path | None = None) -> PerformanceCommand:
-    """Constrói o comando /performance com as mesmas peças das notificações automáticas.
+    """Constrói o comando /performance com as mesmas peças das notificações automáticas."""
+    client, *tools = build_command_tools(settings, dry_run, preview_dir)
+    return PerformanceCommand(client, FotmobStoryFactory(rules=build_standout_rules(settings)), *tools)
 
-    O estado só é lido (idades já conhecidas) e nunca gravado: o comando corre ao lado das execuções automáticas.
+
+def build_season_command(settings: Settings, dry_run: bool, preview_dir: Path | None = None) -> SeasonCommand:
+    """Constrói o comando /season com as mesmas peças das notificações automáticas."""
+    client, *tools = build_command_tools(settings, dry_run, preview_dir)
+    return SeasonCommand(client, season_league_names(settings), *tools)
+
+
+def build_command_tools(settings: Settings, dry_run: bool, preview_dir: Path | None,
+                        ) -> tuple[FotmobClient, AgeVerifier, StoryPublisher, Notifier]:
+    """Peças comuns dos comandos do Telegram (ver PlayerCommand).
+
+    O estado só é lido (idades já conhecidas) e nunca gravado: os comandos correm ao lado das execuções automáticas.
     """
     if not settings.llm_api_key:
         raise SystemExit("Falta LLM_API_KEY")
@@ -107,9 +122,8 @@ def build_performance_command(settings: Settings, dry_run: bool,
     store = SeenStore(settings.state_path, settings.state_retention_days)
     lookup = PlayerLookup(session, cache=PlayerCache(store.meta.setdefault("players", {})),
                           today=datetime.now(UTC).date())
-    return PerformanceCommand(
+    return (
         FotmobClient(session, settings.match_stats.fotmob_interval_seconds),
-        FotmobStoryFactory(rules=build_standout_rules(settings)),
         AgeVerifier(lookup, ANY_AGE),
         StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier),
         notifier,
@@ -264,16 +278,20 @@ def build_stat_leader_source(settings: Settings, session, store: SeenStore) -> S
     return StatLeaderSource(client, store.meta, leader_settings)
 
 
+def season_league_names(settings: Settings) -> dict[int, str]:
+    """Nome de cada liga nos posts com os números da época (id → nome)."""
+    return dict(settings.match_stats.fotmob_leagues + settings.stat_leaders.league_names)
+
+
 def build_season_stats_source(settings: Settings, session, store: SeenStore) -> SeasonStatsSource | None:
     """Cria a fonte dos números da época sub-23 (FotMob), se estiver ligada."""
     cfg = settings.season_stats
     if not cfg.enabled or not cfg.leagues:
         return None
-    names = dict(settings.match_stats.fotmob_leagues + settings.stat_leaders.league_names)
     return SeasonStatsSource(
         FotmobClient(session, settings.match_stats.fotmob_interval_seconds), store.meta,
-        SeasonStatsSettings(leagues=cfg.leagues, league_names=tuple(names.items()), max_age=settings.max_age,
-                            **dict(cfg.options)),
+        SeasonStatsSettings(leagues=cfg.leagues, league_names=tuple(season_league_names(settings).items()),
+                            max_age=settings.max_age, **dict(cfg.options)),
     )
 
 
@@ -290,6 +308,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
     parser.add_argument("--performance", metavar="JOGADOR",
                         help="envia o copy do último jogo deste jogador (nome ou id do FotMob) e sai")
+    parser.add_argument("--season", metavar="JOGADOR",
+                        help="envia os números da época deste jogador (nome ou id do FotMob) e sai")
     parser.add_argument("--setup-topics", action="store_true", help="cria os tópicos do chat do Telegram e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -308,6 +328,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.performance is not None:
         command = build_performance_command(settings, args.dry_run, Path(args.preview_dir))
         return 0 if command.run(args.performance) else 1
+    if args.season is not None:
+        command = build_season_command(settings, args.dry_run, Path(args.preview_dir))
+        return 0 if command.run(args.season) else 1
     try:
         build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
     except LLMError as exc:

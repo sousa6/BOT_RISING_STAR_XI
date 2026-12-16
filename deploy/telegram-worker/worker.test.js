@@ -29,22 +29,30 @@ function send(text, { chat = 42, secret = "s3cret", env = ENV, kind = "message" 
 }
 
 test("lê o nome, o id e o nome do bot", () => {
-  assert.equal(parseCommand("/performance Lamine  Yamal"), "Lamine Yamal");
-  assert.equal(parseCommand("/performance@MeuBot João Neves"), "João Neves");
-  assert.equal(parseCommand("/performance_1467236"), "1467236");
-  assert.equal(parseCommand("/performance_1467236@MeuBot"), "1467236");
-  assert.equal(parseCommand("/performance"), "");
-  for (const other of ["/performances x", "/search x", "olá", undefined]) assert.equal(parseCommand(other), null);
+  for (const name of ["performance", "season"]) {
+    assert.deepEqual(parseCommand(`/${name} Lamine  Yamal`), { name, query: "Lamine Yamal" });
+    assert.deepEqual(parseCommand(`/${name}@MeuBot João Neves`), { name, query: "João Neves" });
+    assert.deepEqual(parseCommand(`/${name}_1467236`), { name, query: "1467236" });
+    assert.deepEqual(parseCommand(`/${name}_1467236@MeuBot`), { name, query: "1467236" });
+    assert.deepEqual(parseCommand(`/${name}`), { name, query: "" });
+  }
+  assert.equal(parseCommand("/Season Pedri").name, "season");
+  const others = ["/performances x", "/seasonx", "/season_x", "/search x", "/constructor x", "olá", "", undefined];
+  for (const other of others) assert.equal(parseCommand(other), null);
 });
 
-test("acorda o workflow com o jogador e confirma no chat", async () => {
-  for (const kind of ["message", "channel_post"]) {
-    const calls = github();
-    const answer = await (await send("/performance Endrick", { kind })).json();
-    assert.equal(calls.length, 1);
-    assert.equal(calls[0].url, "https://api.github.com/repos/o/r/actions/workflows/performance.yml/dispatches");
-    assert.deepEqual(calls[0].body, { ref: "main", inputs: { query: "Endrick" } });
-    assert.equal(answer.method, "sendMessage");
+test("cada comando acorda o seu workflow com o jogador e confirma no chat", async () => {
+  const commands = [["performance", "performance.yml", /último jogo/], ["season", "season.yml", /época/]];
+  for (const [name, workflow, text] of commands) {
+    for (const kind of ["message", "channel_post"]) {
+      const calls = github();
+      const answer = await (await send(`/${name} Endrick`, { kind })).json();
+      assert.equal(calls.length, 1);
+      assert.equal(calls[0].url, `https://api.github.com/repos/o/r/actions/workflows/${workflow}/dispatches`);
+      assert.deepEqual(calls[0].body, { ref: "main", inputs: { query: "Endrick" } });
+      assert.equal(answer.method, "sendMessage");
+      assert.match(answer.text, text);
+    }
   }
 });
 
@@ -64,7 +72,8 @@ test("ignora outros chats e outras mensagens", async () => {
 
 test("sem nome explica o uso; com o GitHub a recusar, avisa", async () => {
   const calls = github(401);
-  assert.match((await (await send("/performance")).json()).text, /Exemplo/);
+  assert.match((await (await send("/performance")).json()).text, /Exemplo: \/performance /);
+  assert.match((await (await send("/season")).json()).text, /Exemplo: \/season /);
   assert.equal(calls.length, 0);
   assert.match((await (await send("/performance X")).json()).text, /token/);
 });
