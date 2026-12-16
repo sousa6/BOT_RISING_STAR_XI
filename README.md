@@ -239,7 +239,8 @@ execução; o resto segue na seguinte.
 
 Na extração, uma notícia com vários jovens fica com o principal (os outros vão para os factos), e um jogador de uma
 equipa ou competição de formação (Sub-17, Sub-19, Sub-20, Sub-21, Youth League) conta como jovem mesmo sem idade na
-Wikidata. Cada notícia descartada fica no log com o motivo dado pelo LLM.
+Wikidata. Uma notícia que não diz a idade do jogador não é descartada por isso: se o LLM o conhece, segue e a Wikidata
+confirma; se não o conhece, só sai com a idade confirmada. Cada notícia descartada fica no log com o motivo dado pelo LLM.
 
 ## Menos notícias e melhores: interesse, repetições e «Não interessa»
 
@@ -265,7 +266,11 @@ YouTube e imagens não são abertos: o texto da publicação já diz o que inter
 aparece a conta e o link da publicação. Configura-se na secção `social` do `config.yaml`.
 
 - **Bluesky**: API pública, sem conta. Pesquisas (`queries`) e contas a seguir (`accounts`). Há pouco futebol
-  lá; pesquisas genéricas ("youngest", "18-year-old") trazem sobretudo ruído e gastam LLM.
+  lá; pesquisas genéricas ("youngest", "18-year-old") trazem sobretudo ruído e gastam LLM. Uma conta da própria empresa
+  que produz os dados leva `credit` (`{account: ..., credit: ...}`), e é esse o crédito do post.
+- **Gradient Sports** (ex-PFF FC): entra pela conta deles no Bluesky, pelas contas e jornalistas que citam os dados e
+  por uma pesquisa de notícias; as estatísticas saem no tópico *Statistical Stats*. São poucas publicações por mês sobre
+  sub-23. As tabelas do site e da app não são lidas: estão protegidas contra programas, e a API é paga.
 - **Reddit**: API oficial, gratuita para uso pessoal. Lê as publicações novas de `subreddits` (por omissão
   r/soccer) e, opcionalmente, pesquisas (`searches`). Precisa de uma app:
   1. Com a tua conta do Reddit, abre <https://www.reddit.com/prefs/apps> → *create another app…*

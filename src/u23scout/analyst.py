@@ -26,7 +26,7 @@ a transfer or contract, a national-team call-up, an award, a debut, a significan
 Also select rankings of young players published by a data source (CIES, Opta, Transfermarkt, etc.).
 Exception to the age limit: a player aged {lead_age} or under also counts when the story is that he LEADS (ranks 1st
 in) a statistic among a peer group (a league, a position, players of an age), e.g. CIES, Opta, WhoScored, Sofascore,
-FotMob or DataMB data.
+FotMob, DataMB or Gradient Sports data.
 Exclude: generic match reports without an individual young player at the centre, managers, veterans,
 opinion listicles, betting, retrospectives/anniversaries of old events, round-ups of past weeks, and items about
 players clearly older than {max_age}. The account posts news of the day: skip items clearly about older events.
@@ -58,17 +58,21 @@ Reply with JSON:
                                        // award, injury, disciplinary case, quotes. Also true for a ranking of young
                                        // players from a data source (see "ranking"). A player in an age-group team or
                                        // competition (U17, U19, U20, U21, Youth League, academy) counts as young even
-                                       // if the text gives no age
+                                       // if the text gives no age. NEVER false just because the text does not say how
+                                       // old he is: judge his age by what you know about him, and if you cannot tell,
+                                       // answer true. False if you know he is older. The code checks his date of birth
  "leads_statistic": bool,              // true only if the main player RANKS 1ST in a statistic among a peer group
                                        // (league, position, age group) according to a data source (CIES, Opta,
-                                       // WhoScored, Sofascore, FotMob, DataMB...). Then a player aged {lead_age} or
-                                       // under also counts as young for is_young_player_story
+                                       // WhoScored, Sofascore, FotMob, DataMB, Gradient Sports...). Then a player
+                                       // aged {lead_age} or under also counts as young for is_young_player_story
  "reject_reason": str|null,            // when is_young_player_story is false: short reason in English
  "player_name": str|null,              // name as commonly known (e.g. "Lamine Yamal"). If several young players
                                        // feature, pick the most prominent (decisive goal/save, transfer target, most
                                        // detail) and mention the others in "facts". In a ranking, the 1st player
  "full_name": str|null,                // first + last name if the text gives it (e.g. "Andreas Schjelderup")
  "age_in_text": int|null,              // only if the text states it
+ "age_basis": "text"|"knowledge"|"unknown", // how you know he is young enough: the text shows it (age, birth
+                                       // year, youth team), you know the player, or you cannot tell
  "age_group": int|null,                // age limit of the youth team/competition he plays for in this story
                                        // (U17 → 17, U19/Youth League → 19, U20 → 20, U21 → 21); null otherwise
  "club": str|null,
@@ -82,6 +86,8 @@ Reply with JSON:
  "related_club": str|null,             // transfer: the club buying/interested; otherwise null
  "credit": str|null,                   // organisation, outlet or journalist the text cites as the ORIGIN of the
                                        // data or news (e.g. "CIES", "Opta", "Fabrizio Romano", "The Athletic").
+                                       // A data provider cited by its @account counts, by its name
+                                       // ("data: @gradientsports.bsky.social" → "Gradient Sports").
                                        // NEVER the account or user who posted/shared it; null if none is cited
  "quotes": [str],                      // player's quotes, translated to English if needed
  "facts": [str],                       // 2-10 short factual points IN ENGLISH, with the numbers from the text;
@@ -127,9 +133,15 @@ def clean_credit(credit: str, item_source: str, text: str) -> str | None:
     """
     name = credit.strip().strip("[]").strip()
     bare = name.lstrip("@").lower()
-    if not bare or _PLATFORMS.search(name) or bare in item_source.lower():
+    account = re.sub(r"[\W_]", "", bare)  # "Gradient Sports" → a conta @gradientsports
+    if not account or _PLATFORMS.search(name) or bare in item_source.lower() or account in _accounts(item_source):
         return None
-    return name if bare in text.lower().replace("@", "") else None
+    return name if bare in text.lower().replace("@", "") or account in _accounts(text) else None
+
+
+def _accounts(text: str) -> set[str]:
+    """Contas mencionadas com @ no texto, sem o domínio nem pontuação ("@Gradient_Sports" → "gradientsports")."""
+    return {handle.replace("_", "").replace("-", "") for handle in re.findall(r"@([\w-]+)", text.lower())}
 
 
 @dataclass(frozen=True)
@@ -392,7 +404,7 @@ class StoryAnalyst:
             competition=_text(data.get("competition")) or None,
             opponent=_text(data.get("opponent")) or None,
             related_club=_text(data.get("related_club")) or None,
-            credit=clean_credit(credit, item.source, f"{item.title}\n{body}") if credit else None,
+            credit=item.credit or (clean_credit(credit, item.source, f"{item.title}\n{body}") if credit else None),
             quotes=[str(q) for q in data.get("quotes") or []][:3],
             ranking=self._ranking(data.get("ranking")),
             ranking_age_limit=data.get("ranking_age_limit") if isinstance(data.get("ranking_age_limit"), int) else None,
@@ -400,6 +412,7 @@ class StoryAnalyst:
             event_date=self.event_date(data),
             image_url=image_url,
             age_limit=self.lead_age if data.get("leads_statistic") is True and self.lead_age > self.max_age else None,
+            requires_verified_age=data.get("age_basis") == "unknown",  # ninguém sabe a idade: só com a Wikidata
         )
 
     def rejection(self, data: dict, item: NewsItem, today: date) -> str | None:

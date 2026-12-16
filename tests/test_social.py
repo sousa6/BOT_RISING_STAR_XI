@@ -281,3 +281,23 @@ def test_pipeline_reads_post_text_and_only_shared_articles(tmp_path, item, fetch
     assert sent_text.startswith(text) and sent_image == image
     if fetched and item.body:
         assert sent_text.endswith("ARTICLE TEXT")
+
+
+def test_data_company_account_credits_its_own_posts_only():
+    class Session:
+        def get(self, url, params=None, **kwargs):
+            other = {**bsky_post(), "uri": "at://did:plc:y/app.bsky.feed.post/9",
+                     "author": {"handle": "fan.bsky.social"}}
+            return FakeResponse({"feed": [{"post": bsky_post()}, {"post": other}]})
+
+    items = BlueskySource(actor="spot.bsky.social", credit="Spot Data").fetch(Session())
+    assert [i.credit for i in items] == ["Spot Data", None]
+    assert [i.credit for i in BlueskySource(actor="spot.bsky.social").fetch(Session())] == [None, None]
+
+
+def test_account_credit_comes_from_the_config():
+    from u23scout.config import SocialConfig
+
+    cfg = SocialConfig.from_dict({"bluesky": {"accounts": ["a.bsky.social", {"account": "b.bsky.social",
+                                                                              "credit": "B Data"}]}})
+    assert cfg.bluesky_accounts == (("a.bsky.social", None), ("b.bsky.social", "B Data"))

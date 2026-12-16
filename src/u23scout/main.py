@@ -242,8 +242,9 @@ def build_social_sources(settings: Settings) -> list[Source]:
     O Bluesky não precisa de credenciais. O Reddit só é ligado com REDDIT_CLIENT_ID e REDDIT_CLIENT_SECRET.
     """
     cfg = settings.social
-    sources: list[Source] = [BlueskySource(query=q, language=cfg.bluesky_language) for q in cfg.bluesky_queries]
-    sources += [BlueskySource(actor=a) for a in cfg.bluesky_accounts]
+    # As contas primeiro: a mesma publicação numa pesquisa viria sem o crédito dos dados.
+    sources: list[Source] = [BlueskySource(actor=a, credit=credit) for a, credit in cfg.bluesky_accounts]
+    sources += [BlueskySource(query=q, language=cfg.bluesky_language) for q in cfg.bluesky_queries]
     if cfg.reddit_subreddits or cfg.reddit_searches:
         if settings.reddit_client_id and settings.reddit_client_secret:
             auth = RedditAuth(settings.reddit_client_id, settings.reddit_client_secret, REDDIT_USER_AGENT)

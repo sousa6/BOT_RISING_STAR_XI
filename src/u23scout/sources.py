@@ -35,6 +35,7 @@ class NewsItem:
         article_url: Página a ler para mais texto e imagem. Por omissão é o link; numa publicação de rede social
             é o link que ela partilha, ou None se não partilha nenhum (o texto já é a notícia).
         image_url: Imagem que veio com a publicação, se houver.
+        credit: Crédito dos dados, quando a fonte é a própria empresa que os produz (ex.: "Gradient Sports").
     """
 
     uid: str
@@ -46,6 +47,7 @@ class NewsItem:
     body: str = ""
     article_url: str | None = ""
     image_url: str | None = None
+    credit: str | None = None
 
     @property
     def page_to_read(self) -> str | None:

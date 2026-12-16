@@ -257,6 +257,10 @@ def test_copywriter_passes_card_numbers_from_the_post_only():
     ("Bluesky @btodd.bsky.social", "Bluesky @btodd.bsky.social", "Will Wright scored another 2", None),
     ("Reddit", "Reddit r/soccer", "posted on reddit", None),
     ("Opta", "Google News", "The teenager was brilliant", None),                          # não citado no texto
+    ("Gradient Sports", "Bluesky @stats.bsky.social", "17 tackles (data: @gradientsports.bsky.social)",
+     "Gradient Sports"),                                                                   # citado pela conta
+    ("Gradient Sports", "Reddit r/soccer", "most dribbles (@Squawka_Live)", None),         # outra conta
+    ("Stat Man", "Bluesky @stat-man.bsky.social", "17 tackles, via @stat-man.bsky.social", None),  # quem publicou
 ])
 def test_clean_credit(credit, source, text, expected):
     assert clean_credit(credit, source, text) == expected
@@ -399,3 +403,39 @@ def test_invented_placeholders_never_reach_the_post(category, fmt, bad, good):
     result = Copywriter(llm, StyleProfile([], ""), "en", 600, "none").write(facts)
     assert "{" not in result.text and result.text and "Unknown placeholders" in llm.prompts[1]
     assert Copywriter(LLM(bad, bad), StyleProfile([], ""), "en", 600, "none").write(facts).text == ""
+
+
+# ---------- idade que o texto não diz ----------
+
+@pytest.mark.parametrize(("basis", "born", "passes"), [
+    ("knowledge", None, True),                # o LLM conhece o jogador: segue como até aqui, com aviso
+    ("unknown", None, False),                    # ninguém sabe a idade: só com a Wikidata
+    ("unknown", date(2007, 1, 1), True),
+    ("unknown", date(1995, 1, 1), False),
+    ("knowledge", date(1995, 1, 1), False),   # a Wikidata desmente o LLM
+    (None, None, True),                       # resposta sem o campo
+])
+def test_age_not_in_the_text_is_left_to_the_verifier(basis, born, passes):
+    item = NewsItem("u", "Will Wright hits ten", "", "", "S", None)
+    facts = StoryAnalyst(FakeLLM(extracted(age_basis=basis)), 23).extract(item, "text", None,
+                                                                        now=datetime(2026, 12, 9, 12, tzinfo=UTC))
+    info = PlayerInfo("Q1", "Will Wright", born, None) if born else None
+
+    class Lookup:
+        def lookup(self, name, club=None):
+            return info
+
+    assert AgeVerifier(Lookup(), 23).apply(facts, date(2026, 12, 9)) is passes
+
+
+def test_prompt_never_rejects_for_a_missing_age():
+    prompts = []
+
+    class LLM:
+        def json(self, system, user, temperature=0.2):
+            prompts.append(system)
+            return {"is_young_player_story": False}
+
+    item = NewsItem("u", "t", "", "", "S", None)
+    StoryAnalyst(LLM(), 23).extract(item, "text", None)
+    assert "NEVER false just because the text does not say how" in prompts[0] and '"age_basis"' in prompts[0]

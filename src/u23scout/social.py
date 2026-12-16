@@ -10,6 +10,7 @@ from __future__ import annotations
 import logging
 import time
 from collections.abc import Callable
+from dataclasses import replace
 from datetime import UTC, datetime
 from urllib.parse import urlparse
 
@@ -172,7 +173,7 @@ class BlueskySource(Source):
     API = "https://api.bsky.app/xrpc"
 
     def __init__(self, query: str | None = None, actor: str | None = None, language: str | None = None,
-                 limit: int = 50) -> None:
+                 limit: int = 50, credit: str | None = None) -> None:
         """Cria a fonte (indica query ou actor).
 
         Args:
@@ -180,6 +181,8 @@ class BlueskySource(Source):
             actor: Conta a seguir (ex.: "jornalista.bsky.social").
             language: Só publicações nesta língua (pesquisa), ex. "en".
             limit: Máximo de publicações por pedido (a API aceita até 100).
+            credit: Nome a creditar nos dados das publicações próprias da conta (só com actor: a conta é da empresa
+                que produz os dados). As que ela republica são de outros e não levam este crédito.
         """
         if bool(query) == bool(actor):
             raise ValueError("BlueskySource precisa de query ou de actor (só um)")
@@ -187,6 +190,7 @@ class BlueskySource(Source):
         self.actor = actor
         self.language = language
         self.limit = limit
+        self.credit = credit
         self.name = f"Bluesky ({query})" if query else f"Bluesky @{actor}"
 
     def fetch(self, session: requests.Session) -> list[NewsItem]:
@@ -207,7 +211,12 @@ class BlueskySource(Source):
             log.warning("%s falhou: %s", self.name, exc)
             return []
         posts = data.get("posts") if self.query else [entry.get("post", {}) for entry in data.get("feed", [])]
-        return [item for post in posts or [] if (item := self.parse(post))]
+        return [self._credited(item) for post in posts or [] if (item := self.parse(post))]
+
+    def _credited(self, item: NewsItem) -> NewsItem:
+        """Junta o crédito da conta às publicações dela."""
+        own = self.credit and item.source == f"Bluesky @{self.actor}"
+        return replace(item, credit=self.credit) if own else item
 
     @staticmethod
     def parse(post: dict) -> NewsItem | None:
