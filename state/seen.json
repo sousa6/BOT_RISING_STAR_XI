@@ -4964,6 +4964,7 @@
   "59293bd50e7a6bca": "2026-12-10T17:30:55.716870+00:00",
   "59380f7fb8b0b568": "2026-12-11T23:40:32.660506+00:00",
   "593df56131114cb1": "2026-12-13T15:01:05.662111+00:00",
+  "5940d0cc6ed0ccbc": "2026-12-16T02:00:45.367113+00:00",
   "5943bfe2afab5bd4": "2026-12-14T14:50:45.179132+00:00",
   "5945da8fe282d6e7": "2026-12-12T00:20:34.542633+00:00",
   "59528e8a760a732e": "2026-12-15T22:40:26.189291+00:00",
@@ -5215,6 +5216,7 @@
   "5d8a4122fae2f24d": "2026-12-10T21:10:32.463301+00:00",
   "5d8cb331e9fde8e7": "2026-12-11T00:20:42.455577+00:00",
   "5d952906ed467a73": "2026-12-11T23:10:30.384178+00:00",
+  "5d9596601b76fea7": "2026-12-16T02:00:45.367113+00:00",
   "5d9d289d9cfd8abc": "2026-12-15T09:40:25.593846+00:00",
   "5d9e857aaaef40e5": "2026-12-13T19:30:49.086058+00:00",
   "5da2064ae6af58a0": "2026-12-12T03:30:43.377518+00:00",
@@ -6961,6 +6963,7 @@
   "7bf333d945602d21": "2026-12-11T20:50:44.152609+00:00",
   "7bf42b2b80d4f251": "2026-12-15T00:20:33.111344+00:00",
   "7bf580ac36fe56bf": "2026-12-15T04:00:55.730119+00:00",
+  "7bfb25fdf9bb2df6": "2026-12-16T02:00:45.367113+00:00",
   "7c02f2e29249586e": "2026-12-13T23:30:41.926326+00:00",
   "7c06b23cf2f30779": "2026-12-13T08:40:34.320865+00:00",
   "7c08a80f74d65097": "2026-12-09T17:23:50.724834+00:00",
@@ -9281,6 +9284,7 @@
   "a345e9b55354e1fe": "2026-12-15T05:00:59.952717+00:00",
   "a345f9228deb2cd1": "2026-12-14T18:01:01.516278+00:00",
   "a34f0dfe94c2fe9d": "2026-12-13T19:00:56.178754+00:00",
+  "a34f12a3c9d4f728": "2026-12-16T02:00:45.367113+00:00",
   "a353ff492dcd63d3": "2026-12-11T08:20:47.243041+00:00",
   "a357ca12f0db07f4": "2026-12-15T02:20:35.864537+00:00",
   "a3583b54809b092b": "2026-12-13T18:20:34.368466+00:00",
@@ -15222,7 +15226,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -51464,6 +51468,16 @@
      "team_id": 8370,
      "value": 2101866
     },
+    "1255210": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Marquinhos",
+     "pos": "RW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 2070820
+    },
     "1255486": {
      "age": 22,
      "cc": "USA",
@@ -52144,6 +52158,16 @@
      "team_id": 10267,
      "value": 26058277
     },
+    "1285291": {
+     "age": 23,
+     "cc": "URU",
+     "country": "Uruguay",
+     "name": "Luciano Rodr\u00edguez",
+     "pos": "ST",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 11440165
+    },
     "1285451": {
      "age": 22,
      "cc": "NED",
@@ -52183,6 +52207,16 @@
      "team": "Millwall",
      "team_id": 10004,
      "value": 1069936
+    },
+    "1285532": {
+     "age": 23,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Vasco Sousa",
+     "pos": "AM",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 1787025
     },
     "1285774": {
      "age": 23,
@@ -52853,6 +52887,16 @@
      "team": "Sassuolo",
      "team_id": 7943,
      "value": 11539002
+    },
+    "1316124": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Matheus Fran\u00e7a",
+     "pos": "RW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 6788619
     },
     "1317192": {
      "age": 23,
@@ -54774,6 +54818,16 @@
      "team_id": 10087,
      "value": 638424
     },
+    "1372179": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Wesley",
+     "pos": "LW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1372218": {
      "age": 23,
      "cc": "ARG",
@@ -54853,6 +54907,16 @@
      "team": "Gil Vicente",
      "team_id": 9764,
      "value": 1981514
+    },
+    "1374499": {
+     "age": 22,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Diogo Spencer",
+     "pos": "RW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1785197
     },
     "1374504": {
      "age": 23,
@@ -55274,6 +55338,16 @@
      "team_id": 9764,
      "value": 520568
     },
+    "1387439": {
+     "age": 23,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Alberto Costa",
+     "pos": "RB",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 21009595
+    },
     "1388036": {
      "age": 22,
      "cc": "BEL",
@@ -55393,6 +55467,16 @@
      "team": "Fortuna Sittard",
      "team_id": 6422,
      "value": 596490
+    },
+    "1389988": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Noah Raveyre",
+     "pos": "GK",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1773349
     },
     "1389991": {
      "age": 21,
@@ -55824,6 +55908,16 @@
      "team_id": 10201,
      "value": 308394
     },
+    "1402324": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Vivaldo Semedo",
+     "pos": "ST",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1402457": {
      "age": 22,
      "cc": "SVN",
@@ -55903,6 +55997,16 @@
      "team": "Charlotte FC",
      "team_id": 1323940,
      "value": 6268520
+    },
+    "1404949": {
+     "age": 20,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Martim Fernandes",
+     "pos": "RB",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 16091079
     },
     "1405022": {
      "age": 22,
@@ -56293,6 +56397,16 @@
      "team": "Getafe",
      "team_id": 8305,
      "value": 1596137
+    },
+    "1414859": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Samuel Aghehowa",
+     "pos": "ST",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 41472543
     },
     "1414866": {
      "age": 20,
@@ -57244,6 +57358,16 @@
      "team_id": 8464,
      "value": 5306659
     },
+    "1436856": {
+     "age": 20,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Victor Froholdt",
+     "pos": "CM",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 64194556
+    },
     "1437025": {
      "age": 22,
      "cc": "ARG",
@@ -57584,6 +57708,16 @@
      "team_id": 8564,
      "value": 24676402
     },
+    "1446701": {
+     "age": 20,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "C\u00e9dric Nuozzi",
+     "pos": "LW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1207672
+    },
     "1447089": {
      "age": 21,
      "cc": "ESP",
@@ -57593,6 +57727,16 @@
      "team": "Sevilla",
      "team_id": 8302,
      "value": 0
+    },
+    "1447414": {
+     "age": 23,
+     "cc": "HON",
+     "country": "Honduras",
+     "name": "Juli\u00e1n Mart\u00ednez",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 715201
     },
     "1447447": {
      "age": 22,
@@ -57953,6 +58097,16 @@
      "team": "DC United",
      "team_id": 6602,
      "value": 0
+    },
+    "1459547": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Ian Luccas",
+     "pos": "CM",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1130090
     },
     "1459564": {
      "age": 23,
@@ -58864,6 +59018,16 @@
      "team_id": 10218,
      "value": 1243643
     },
+    "1487920": {
+     "age": 20,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Bastien Meupiyou",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 9664377
+    },
     "1487935": {
      "age": 20,
      "cc": "FRA",
@@ -58893,6 +59057,16 @@
      "team": "Le Havre",
      "team_id": 9746,
      "value": 917242
+    },
+    "1488554": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jonathan Jesus",
+     "pos": "CB",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 15463037
     },
     "1489449": {
      "age": 21,
@@ -59133,6 +59307,16 @@
      "team": "Hurac\u00e1n",
      "team_id": 10081,
      "value": 0
+    },
+    "1510854": {
+     "age": 22,
+     "cc": "CRO",
+     "country": "Croatia",
+     "name": "Dominik Prpi\u0107",
+     "pos": "CB",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 4016283
     },
     "1510858": {
      "age": 20,
@@ -59703,6 +59887,16 @@
      "team": "Braga",
      "team_id": 10264,
      "value": 0
+    },
+    "1524671": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Francisco Chissumba",
+     "pos": "LW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 5950462
     },
     "1524713": {
      "age": 23,
@@ -60714,6 +60908,16 @@
      "team_id": 1773,
      "value": 7123555
     },
+    "1560063": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Jo\u00e3o Costa",
+     "pos": "RW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1560815": {
      "age": 22,
      "cc": "POR",
@@ -60753,6 +60957,16 @@
      "team": "Sparta Rotterdam",
      "team_id": 8614,
      "value": 1587147
+    },
+    "1562034": {
+     "age": 21,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Steven Baseya",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 928944
     },
     "1562171": {
      "age": 22,
@@ -60984,6 +61198,16 @@
      "team_id": 1218969,
      "value": 413244
     },
+    "1578180": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Rayan Lucas",
+     "pos": "DM",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1255557
+    },
     "1579303": {
      "age": 21,
      "cc": "COL",
@@ -61043,6 +61267,16 @@
      "team": "Freiburg",
      "team_id": 8358,
      "value": 6370840
+    },
+    "1580427": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "William Gomes",
+     "pos": "RW",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 35661994
     },
     "1580522": {
      "age": 22,
@@ -61394,6 +61628,16 @@
      "team_id": 10228,
      "value": 605896
     },
+    "1597253": {
+     "age": 21,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Ikker Julian",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1597668": {
      "age": 18,
      "cc": "ENG",
@@ -61494,6 +61738,16 @@
      "team_id": 8371,
      "value": 4437785
     },
+    "1603224": {
+     "age": 19,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Jo\u00e3o Afonso",
+     "pos": "GK",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 1619336
+    },
     "1603284": {
      "age": 23,
      "cc": "AUS",
@@ -61593,6 +61847,16 @@
      "team": "Athletico Paranaense",
      "team_id": 10273,
      "value": 1895816
+    },
+    "1604179": {
+     "age": 22,
+     "cc": "GAM",
+     "country": "The Gambia",
+     "name": "Yaya Bojang",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1529829
     },
     "1604809": {
      "age": 20,
@@ -62174,6 +62438,16 @@
      "team_id": 10001,
      "value": 4574423
     },
+    "1612706": {
+     "age": 20,
+     "cc": "LIB",
+     "country": "Lebanon",
+     "name": "Samy Jr. Merheg",
+     "pos": "ST",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1764610
+    },
     "1612843": {
      "age": 20,
      "cc": "SUI",
@@ -62574,6 +62848,16 @@
      "team_id": 6603,
      "value": 2407636
     },
+    "1626714": {
+     "age": 20,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "Keny Arroyo",
+     "pos": "RW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 15785156
+    },
     "1626854": {
      "age": 20,
      "cc": "BRA",
@@ -62802,6 +63086,16 @@
      "pos": "CB",
      "team": "Botafogo",
      "team_id": 8517,
+     "value": 0
+    },
+    "1636513": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Souza",
+     "pos": "LB",
+     "team": "FC Porto",
+     "team_id": 9773,
      "value": 0
     },
     "1636736": {
@@ -63294,6 +63588,16 @@
      "team_id": 10087,
      "value": 606660
     },
+    "1646517": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Cardoso Varela",
+     "pos": "RW",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 0
+    },
     "1646520": {
      "age": 19,
      "cc": "ITA",
@@ -63363,6 +63667,16 @@
      "team": "New England Revolution",
      "team_id": 6580,
      "value": 384253
+    },
+    "1647807": {
+     "age": 18,
+     "cc": "POL",
+     "country": "Poland",
+     "name": "Oskar Pietuszewski",
+     "pos": "LW",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 27356386
     },
     "1647815": {
      "age": 20,
@@ -64164,6 +64478,16 @@
      "team_id": 10212,
      "value": 232015
     },
+    "1665982": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Mec",
+     "pos": "AM",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 0
+    },
     "1666057": {
      "age": 20,
      "cc": "ARG",
@@ -64233,6 +64557,16 @@
      "team": "AFC Bournemouth",
      "team_id": 8678,
      "value": 29696246
+    },
+    "1667547": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Mofe Jemide",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
     },
     "1667649": {
      "age": 20,
@@ -64584,6 +64918,16 @@
      "team_id": 1634,
      "value": 0
     },
+    "1670614": {
+     "age": 22,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Isaac James",
+     "pos": "LW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 973179
+    },
     "1671036": {
      "age": 21,
      "cc": "BRA",
@@ -64752,6 +65096,16 @@
      "pos": null,
      "team": "Argentinos Juniors",
      "team_id": 10086,
+     "value": 0
+    },
+    "1680191": {
+     "age": 21,
+     "cc": "COL",
+     "country": "Colombia",
+     "name": "N\u00e9iser Villarreal",
+     "pos": "ST",
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1680328": {
@@ -65394,6 +65748,16 @@
      "team_id": 10081,
      "value": 1296713
     },
+    "1695248": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kenji",
+     "pos": "LW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1695460": {
      "age": 19,
      "cc": "ARG",
@@ -65783,6 +66147,16 @@
      "team": "Moreirense",
      "team_id": 8348,
      "value": 826114
+    },
+    "1707494": {
+     "age": 20,
+     "cc": "CIV",
+     "country": "Ivory Coast",
+     "name": "Davy Gui",
+     "pos": "CM",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1310803
     },
     "1707510": {
      "age": 20,
@@ -66724,6 +67098,16 @@
      "team_id": 8517,
      "value": 526706
     },
+    "1732742": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Ot\u00e1vio",
+     "pos": "GK",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 20254631
+    },
     "1732772": {
      "age": 18,
      "cc": "TUN",
@@ -66733,6 +67117,16 @@
      "team": "Benfica",
      "team_id": 9772,
      "value": 500796
+    },
+    "1733226": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Z\u00e9 Lucas",
+     "pos": "DM",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 12664382
     },
     "1733292": {
      "age": 20,
@@ -67264,6 +67658,16 @@
      "team_id": 213591,
      "value": 0
     },
+    "1752129": {
+     "age": 22,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Rodrigo Pereira",
+     "pos": null,
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1752161": {
      "age": 18,
      "cc": "BEL",
@@ -67454,6 +67858,16 @@
      "team_id": 1567,
      "value": 715687
     },
+    "1759878": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kau\u00e3 Moraes",
+     "pos": "RB",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1760451": {
      "age": 22,
      "cc": "CAN",
@@ -67564,6 +67978,16 @@
      "team_id": 10277,
      "value": 0
     },
+    "1764862": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Nicolas",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1764865": {
      "age": 21,
      "cc": "ARG",
@@ -67572,6 +67996,16 @@
      "pos": null,
      "team": "Uni\u00f3n",
      "team_id": 10096,
+     "value": 0
+    },
+    "1764866": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vitor Lamounier",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1765407": {
@@ -67583,6 +68017,16 @@
      "team": "V\u00e9lez Sarsfield",
      "team_id": 10079,
      "value": 1276033
+    },
+    "1766344": {
+     "age": 18,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Duarte Cunha",
+     "pos": "LW",
+     "team": "FC Porto",
+     "team_id": 9773,
+     "value": 1702752
     },
     "1767542": {
      "age": 17,
@@ -68904,6 +69348,16 @@
      "team_id": 8702,
      "value": 0
     },
+    "1801070": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Toni Tamarit",
+     "pos": "RB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 1068930
+    },
     "1801079": {
      "age": 21,
      "cc": "BRA",
@@ -68912,6 +69366,16 @@
      "pos": "ST",
      "team": "Santa Clara",
      "team_id": 1567,
+     "value": 0
+    },
+    "1801534": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Marcelo",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1801706": {
@@ -69154,6 +69618,16 @@
      "team_id": 6602,
      "value": 0
     },
+    "1813121": {
+     "age": 20,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Zakaria Kassary",
+     "pos": "LW",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1813199": {
      "age": 21,
      "cc": "ARG",
@@ -69294,6 +69768,16 @@
      "team_id": 10276,
      "value": 0
     },
+    "1817035": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucca Giuntini",
+     "pos": null,
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1817272": {
      "age": 20,
      "cc": "ITA",
@@ -69412,6 +69896,16 @@
      "pos": null,
      "team": "Atl\u00e9tico-MG",
      "team_id": 10272,
+     "value": 0
+    },
+    "1819597": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Rhuan Gabriel",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1820280": {
@@ -69884,6 +70378,16 @@
      "team_id": 10205,
      "value": 5819523
     },
+    "1842328": {
+     "age": 19,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "\u00d3scar Torrellas",
+     "pos": "CB",
+     "team": "Alverca",
+     "team_id": 9780,
+     "value": 0
+    },
     "1842381": {
      "age": 19,
      "cc": "ESP",
@@ -69923,6 +70427,16 @@
      "team": "Schalke 04",
      "team_id": 10189,
      "value": 1384714
+    },
+    "1842711": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Rayan Lelis",
+     "pos": "RW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
     },
     "1842716": {
      "age": 19,
@@ -70022,6 +70536,26 @@
      "pos": null,
      "team": "Santa Clara",
      "team_id": 1567,
+     "value": 0
+    },
+    "1843214": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Felipe Morais",
+     "pos": "LW",
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
+    "1843222": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Vitor Hugo",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1843609": {
@@ -70243,6 +70777,16 @@
      "team": "Belgrano",
      "team_id": 10092,
      "value": 577775
+    },
+    "1848717": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pietro",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
     },
     "1853308": {
      "age": 18,
@@ -72564,6 +73108,26 @@
      "team_id": 10077,
      "value": 0
     },
+    "1950747": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alessandro",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
+    "1950752": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Andr\u00e9 Balbino",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1950753": {
      "age": 21,
      "cc": "ARG",
@@ -72584,6 +73148,36 @@
      "team_id": 10080,
      "value": 0
     },
+    "1950763": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Carvalho",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
+    "1950782": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kelvin Coutinho",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
+    "1950783": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Danilo Gimenes",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "1950784": {
      "age": 20,
      "cc": "BRA",
@@ -72592,6 +73186,16 @@
      "pos": null,
      "team": "Vasco da Gama",
      "team_id": 10276,
+     "value": 0
+    },
+    "1950785": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Eduardo Pape",
+     "pos": "CM",
+     "team": "Cruzeiro",
+     "team_id": 9781,
      "value": 0
     },
     "1950786": {
@@ -73832,6 +74436,16 @@
      "pos": null,
      "team": "Willem II",
      "team_id": 8525,
+     "value": 0
+    },
+    "2080970": {
+     "age": 22,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Tiago Octavio",
+     "pos": null,
+     "team": "Alverca",
+     "team_id": 9780,
      "value": 0
     },
     "2087553": {
@@ -75544,6 +76158,16 @@
      "team_id": 10272,
      "value": 0
     },
+    "2464953": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Alves",
+     "pos": null,
+     "team": "Cruzeiro",
+     "team_id": 9781,
+     "value": 0
+    },
     "2470057": {
      "age": 18,
      "cc": "FRA",
@@ -76770,17 +77394,17 @@
     "9773": {
      "league": 61,
      "name": "FC Porto",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9780": {
      "league": 61,
      "name": "Alverca",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9781": {
      "league": 268,
      "name": "Cruzeiro",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9783": {
      "league": 87,
