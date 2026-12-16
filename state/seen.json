@@ -806,6 +806,7 @@
   "0e81e58b63543798": "2026-12-12T07:40:39.138202+00:00",
   "0e826ab23caab419": "2026-12-10T20:20:35.422451+00:00",
   "0e833c5dd8dc4adc": "2026-12-16T00:10:39.737775+00:00",
+  "0e858187e4db17e0": "2026-12-16T03:00:53.141066+00:00",
   "0e87046847c369ff": "2026-12-09T17:23:50.724834+00:00",
   "0e9126f58ecd7fae": "2026-12-10T15:40:35.467707+00:00",
   "0e96f63b7131cd3c": "2026-12-12T20:10:34.968840+00:00",
@@ -990,6 +991,7 @@
   "1176f819ce491dd9": "2026-12-13T16:10:34.409922+00:00",
   "117ade03d80b39af": "2026-12-13T18:30:57.150913+00:00",
   "117feeb25d46e4d8": "2026-12-12T12:50:35.981165+00:00",
+  "1183cfbf8e857147": "2026-12-16T03:00:53.141066+00:00",
   "118578989d8f81c3": "2026-12-12T14:50:43.294206+00:00",
   "118891d49cb710a9": "2026-12-11T22:40:39.525501+00:00",
   "11926c703f4553be": "2026-12-13T10:10:34.548807+00:00",
@@ -4661,6 +4663,7 @@
   "53dfb97a438664c9": "2026-12-14T07:30:49.957030+00:00",
   "53ef6d104d27f6c1": "2026-12-12T02:30:45.135262+00:00",
   "53f35a4adb36a633": "2026-12-11T08:40:46.893674+00:00",
+  "53f92d454d417ac8": "2026-12-16T03:00:53.141066+00:00",
   "54066822fa2a71fb": "2026-12-11T16:00:59.533663+00:00",
   "541324c3976e3906": "2026-12-15T17:20:34.527961+00:00",
   "5415735f4bf2b779": "2026-12-12T13:30:46.351472+00:00",
@@ -10223,6 +10226,7 @@
   "b26b1a7e0aeb1c22": "2026-12-10T07:07:01.170204+00:00",
   "b26b70e0fafb8732": "2026-12-13T08:40:34.320865+00:00",
   "b2736a357a965566": "2026-12-11T18:31:04.418290+00:00",
+  "b27afc80a63bf0d1": "2026-12-16T03:00:53.141066+00:00",
   "b27d059a79e0de85": "2026-12-12T03:10:35.188760+00:00",
   "b280abe511f7ef2e": "2026-12-11T20:20:39.648442+00:00",
   "b280bb5b8346dbd7": "2026-12-15T09:00:42.850381+00:00",
@@ -10783,6 +10787,7 @@
   "bcbe90cac340a0a2": "2026-12-12T17:20:30.918517+00:00",
   "bcc0d33756fa2b82": "2026-12-12T03:30:43.377518+00:00",
   "bcc48374101b7fe6": "2026-12-15T18:10:34.718108+00:00",
+  "bccc8099df547f66": "2026-12-16T03:00:53.141066+00:00",
   "bccede20ac53f0aa": "2026-12-15T06:00:58.656288+00:00",
   "bcd8ea11d915b67b": "2026-12-10T18:20:34.952854+00:00",
   "bcda03b013b27015": "2026-12-10T17:30:55.716870+00:00",
@@ -13143,6 +13148,7 @@
   "e542c6826a000525": "2026-12-13T19:30:49.086058+00:00",
   "e549978ccef1fdb7": "2026-12-14T04:50:34.946316+00:00",
   "e54a29e6c431262c": "2026-12-10T07:07:01.170204+00:00",
+  "e54b2dbadf633443": "2026-12-16T03:00:53.141066+00:00",
   "e5536fce976d7d4a": "2026-12-12T15:10:30.950399+00:00",
   "e553b492a029e1bb": "2026-12-13T19:00:56.178754+00:00",
   "e553ca25ff47f13b": "2026-12-14T17:01:03.242058+00:00",
@@ -13186,6 +13192,7 @@
   "e62d67c41ea00b80": "2026-12-11T18:40:45.839529+00:00",
   "e630b8f6464007a3": "2026-12-10T20:10:33.838182+00:00",
   "e630f65603d86045": "2026-12-14T02:20:31.685293+00:00",
+  "e636d36a0d8344dc": "2026-12-16T03:00:53.141066+00:00",
   "e6371167e12d8997": "2026-12-15T17:40:30.792315+00:00",
   "e637efc22b2a6221": "2026-12-11T11:50:33.462319+00:00",
   "e63d0f059df167a4": "2026-12-11T21:01:00.932084+00:00",
@@ -15296,7 +15303,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -49439,6 +49446,16 @@
      "team_id": 10228,
      "value": 5746290
     },
+    "1081241": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Benjamin Chrisene",
+     "pos": "LB",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 2532996
+    },
     "1082103": {
      "age": 22,
      "cc": "CAN",
@@ -49969,6 +49986,16 @@
      "team_id": 8466,
      "value": 2324478
     },
+    "1132069": {
+     "age": 22,
+     "cc": "AUS",
+     "country": "Australia",
+     "name": "Mohamed Tour\u00e9",
+     "pos": "ST",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 18231292
+    },
     "1132342": {
      "age": 23,
      "cc": "ENG",
@@ -50458,6 +50485,16 @@
      "team": "Angers",
      "team_id": 8121,
      "value": 10236149
+    },
+    "1178332": {
+     "age": 23,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Isma\u00ebl Doukour\u00e9",
+     "pos": "CB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 21054489
     },
     "1178443": {
      "age": 23,
@@ -51899,6 +51936,16 @@
      "team_id": 9829,
      "value": 12685026
     },
+    "1239595": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "D\u00e1rio Essugo",
+     "pos": "CM",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 18888641
+    },
     "1239600": {
      "age": 23,
      "cc": "IRL",
@@ -53029,6 +53076,16 @@
      "team_id": 8348,
      "value": 784464
     },
+    "1283393": {
+     "age": 20,
+     "cc": "POL",
+     "country": "Poland",
+     "name": "Mi\u0142osz Piekutowski",
+     "pos": "GK",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 838599
+    },
     "1283403": {
      "age": 23,
      "cc": "POL",
@@ -53208,6 +53265,16 @@
      "team": "Bayern M\u00fcnchen",
      "team_id": 9823,
      "value": 48048839
+    },
+    "1286796": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jovon Makama",
+     "pos": "ST",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 9873958
     },
     "1287010": {
      "age": 23,
@@ -53498,6 +53565,16 @@
      "team": "Fortuna Sittard",
      "team_id": 6422,
      "value": 697610
+    },
+    "1302715": {
+     "age": 23,
+     "cc": "CIV",
+     "country": "C\u00f4te d'Ivoire",
+     "name": "Martial Godo",
+     "pos": "LW",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 24180391
     },
     "1302813": {
      "age": 23,
@@ -53868,6 +53945,16 @@
      "team": "Barcelona",
      "team_id": 8634,
      "value": 12197527
+    },
+    "1315477": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Omari Kellyman",
+     "pos": "ST",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 6372479
     },
     "1315571": {
      "age": 21,
@@ -54549,6 +54636,16 @@
      "team_id": 10087,
      "value": 764205
     },
+    "1336846": {
+     "age": 23,
+     "cc": "ARG",
+     "country": "Argentina",
+     "name": "Mateo Del Blanco",
+     "pos": "LB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 6475470
+    },
     "1336906": {
      "age": 23,
      "cc": "JPN",
@@ -54778,6 +54875,16 @@
      "team": "San Jose Earthquakes",
      "team_id": 6603,
      "value": 6082814
+    },
+    "1340071": {
+     "age": 22,
+     "cc": "CRC",
+     "country": "Costa Rica",
+     "name": "Jeyland Mitchell",
+     "pos": "CB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 9974380
     },
     "1340223": {
      "age": 22,
@@ -55259,6 +55366,16 @@
      "team_id": 8697,
      "value": 10184869
     },
+    "1353561": {
+     "age": 22,
+     "cc": "CRO",
+     "country": "Croatia",
+     "name": "Ante Crnac",
+     "pos": "RW",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 3518430
+    },
     "1354085": {
      "age": 22,
      "cc": "ECU",
@@ -55309,6 +55426,16 @@
      "team_id": 10204,
      "value": 40840973
     },
+    "1355258": {
+     "age": 21,
+     "cc": "NIR",
+     "country": "Northern Ireland",
+     "name": "Ruairi McConville",
+     "pos": "CB",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 4711341
+    },
     "1355509": {
      "age": 19,
      "cc": "NOR",
@@ -55318,6 +55445,16 @@
      "team": "Lommel",
      "team_id": 6702,
      "value": 13132446
+    },
+    "1355526": {
+     "age": 22,
+     "cc": "POL",
+     "country": "Poland",
+     "name": "Maxi Oyedele",
+     "pos": "DM",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 6387569
     },
     "1355529": {
      "age": 21,
@@ -56119,6 +56256,16 @@
      "team_id": 7841,
      "value": 378136
     },
+    "1375019": {
+     "age": 20,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Oscar Schwartau",
+     "pos": "LW",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 10529756
+    },
     "1375764": {
      "age": 23,
      "cc": "URU",
@@ -56759,6 +56906,16 @@
      "team_id": 6514,
      "value": 428127
     },
+    "1391052": {
+     "age": 21,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Eliezer Mayenda",
+     "pos": "ST",
+     "team": "Rennes",
+     "team_id": 9851,
+     "value": 20042295
+    },
     "1391209": {
      "age": 21,
      "cc": "BRA",
@@ -56929,6 +57086,16 @@
      "team_id": 9823,
      "value": 62872329
     },
+    "1395694": {
+     "age": 22,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Kellen Fisher",
+     "pos": "RB",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 3646322
+    },
     "1395939": {
      "age": 22,
      "cc": "CIV",
@@ -57008,6 +57175,16 @@
      "team": "Sassuolo",
      "team_id": 7943,
      "value": 0
+    },
+    "1396784": {
+     "age": 23,
+     "cc": "JAM",
+     "country": "Jamaica",
+     "name": "Andre Brooks",
+     "pos": "RW",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 11374877
     },
     "1398374": {
      "age": 22,
@@ -57829,6 +58006,16 @@
      "team_id": 10229,
      "value": 20598334
     },
+    "1417802": {
+     "age": 23,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Pape Demba Diop",
+     "pos": "DM",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 11579043
+    },
     "1418044": {
      "age": 23,
      "cc": "ESP",
@@ -57838,6 +58025,16 @@
      "team": "Estoril",
      "team_id": 7842,
      "value": 544332
+    },
+    "1418073": {
+     "age": 20,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Samuel Amo-Ameyaw",
+     "pos": "RW",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 11557217
     },
     "1418122": {
      "age": 21,
@@ -58569,6 +58766,16 @@
      "team_id": 10083,
      "value": 510593
     },
+    "1435441": {
+     "age": 22,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Papa Diallo",
+     "pos": "RW",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 4448002
+    },
     "1435443": {
      "age": 21,
      "cc": "CIV",
@@ -58748,6 +58955,16 @@
      "team": "FC Porto",
      "team_id": 9773,
      "value": 64194556
+    },
+    "1436942": {
+     "age": 20,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Lucas H\u00f8gsberg",
+     "pos": "CB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 22415456
     },
     "1437025": {
      "age": 22,
@@ -59329,6 +59546,16 @@
      "team_id": 6602,
      "value": 313652
     },
+    "1455322": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Lucien Mahovo",
+     "pos": "LB",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 580437
+    },
     "1455479": {
      "age": 22,
      "cc": "ARG",
@@ -59489,6 +59716,16 @@
      "team_id": 9768,
      "value": 15785156
     },
+    "1458868": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Deivid Washington",
+     "pos": "ST",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 6003695
+    },
     "1459257": {
      "age": 23,
      "cc": "BRA",
@@ -59588,6 +59825,16 @@
      "team": "Willem II",
      "team_id": 8525,
      "value": 533328
+    },
+    "1460176": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Jacob Wright",
+     "pos": "DM",
+     "team": "Norwich City",
+     "team_id": 9850,
+     "value": 4423765
     },
     "1460534": {
      "age": 20,
@@ -60288,6 +60535,16 @@
      "team": "Columbus Crew",
      "team_id": 6001,
      "value": 6178845
+    },
+    "1482294": {
+     "age": 21,
+     "cc": "DEN",
+     "country": "Denmark",
+     "name": "Conrad Harder",
+     "pos": "ST",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 19083197
     },
     "1482733": {
      "age": 20,
@@ -62249,6 +62506,16 @@
      "team_id": 7788,
      "value": 650056
     },
+    "1553514": {
+     "age": 21,
+     "cc": "CMR",
+     "country": "Cameroon",
+     "name": "Mahamadou Nagida",
+     "pos": "LB",
+     "team": "Rennes",
+     "team_id": 9851,
+     "value": 13763988
+    },
     "1553517": {
      "age": 22,
      "cc": "BRA",
@@ -62709,6 +62976,16 @@
      "team_id": 10086,
      "value": 973043
     },
+    "1575945": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Oso",
+     "pos": "LB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 0
+    },
     "1576487": {
      "age": 19,
      "cc": "GER",
@@ -62948,6 +63225,16 @@
      "team": "Charlton Athletic",
      "team_id": 8451,
      "value": 1009363
+    },
+    "1581722": {
+     "age": 20,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Abdelhamid A\u00eft Boudlal",
+     "pos": "CB",
+     "team": "Rennes",
+     "team_id": 9851,
+     "value": 21936277
     },
     "1582668": {
      "age": 20,
@@ -63249,6 +63536,16 @@
      "team_id": 9772,
      "value": 1870710
     },
+    "1598170": {
+     "age": 21,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Samir El Mourabet",
+     "pos": "DM",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 25236868
+    },
     "1599289": {
      "age": 22,
      "cc": "NED",
@@ -63398,6 +63695,16 @@
      "team": "Gil Vicente",
      "team_id": 9764,
      "value": 0
+    },
+    "1603755": {
+     "age": 21,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Gessime Yassine",
+     "pos": "RW",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 24776806
     },
     "1603762": {
      "age": 21,
@@ -64038,6 +64345,16 @@
      "team": "Westerlo",
      "team_id": 10001,
      "value": 4574423
+    },
+    "1611469": {
+     "age": 18,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Benjamin Brantlind",
+     "pos": "LW",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 1138425
     },
     "1612706": {
      "age": 20,
@@ -65109,6 +65426,16 @@
      "team_id": 10201,
      "value": 2239195
     },
+    "1643851": {
+     "age": 19,
+     "cc": "GER",
+     "country": "Germany",
+     "name": "Karim Coulibaly",
+     "pos": "CB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 39485923
+    },
     "1644069": {
      "age": 20,
      "cc": "NED",
@@ -65298,6 +65625,16 @@
      "team": "Rosario Central",
      "team_id": 10084,
      "value": 0
+    },
+    "1647186": {
+     "age": 19,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Genesis Antwi",
+     "pos": "RB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 5816876
     },
     "1647191": {
      "age": 20,
@@ -66189,6 +66526,16 @@
      "team_id": 9773,
      "value": 0
     },
+    "1666019": {
+     "age": 21,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Fabio Bald\u00e9",
+     "pos": "LW",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 6882168
+    },
     "1666057": {
      "age": 20,
      "cc": "ARG",
@@ -66748,6 +67095,16 @@
      "team": "Swansea City",
      "team_id": 10003,
      "value": 20938279
+    },
+    "1677224": {
+     "age": 20,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Jacobo Ortega",
+     "pos": "ST",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 10077405
     },
     "1678681": {
      "age": 21,
@@ -67409,6 +67766,16 @@
      "team_id": 10235,
      "value": 2136462
     },
+    "1692872": {
+     "age": 20,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Gon\u00e7alo Oliveira",
+     "pos": "CB",
+     "team": "Rennes",
+     "team_id": 9851,
+     "value": 6085188
+    },
     "1692879": {
      "age": 19,
      "cc": "FRA",
@@ -67788,6 +68155,16 @@
      "team": "Newell's Old Boys",
      "team_id": 10201,
      "value": 5828665
+    },
+    "1701117": {
+     "age": 20,
+     "cc": "POR",
+     "country": "Portugal",
+     "name": "Diogo Sousa",
+     "pos": "DM",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 12705409
     },
     "1701453": {
      "age": 21,
@@ -69829,6 +70206,16 @@
      "team_id": 6603,
      "value": 0
     },
+    "1763597": {
+     "age": 18,
+     "cc": "FRA",
+     "country": "France",
+     "name": "Hermann Diandaga",
+     "pos": "CB",
+     "team": "Strasbourg",
+     "team_id": 9848,
+     "value": 0
+    },
     "1763598": {
      "age": 18,
      "cc": "FRA",
@@ -71317,6 +71704,16 @@
      "pos": "ST",
      "team": "Santa Clara",
      "team_id": 1567,
+     "value": 0
+    },
+    "1801531": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bruno Alves",
+     "pos": "CB",
+     "team": "Norwich City",
+     "team_id": 9850,
      "value": 0
     },
     "1801534": {
@@ -72808,6 +73205,16 @@
      "team": "SC Heerenveen",
      "team_id": 10228,
      "value": 0
+    },
+    "1858591": {
+     "age": 18,
+     "cc": "ECU",
+     "country": "Ecuador",
+     "name": "El\u00edas Legendre",
+     "pos": null,
+     "team": "Rennes",
+     "team_id": 9851,
+     "value": 1887031
     },
     "1860035": {
      "age": 20,
@@ -79585,17 +79992,17 @@
     "9848": {
      "league": 53,
      "name": "Strasbourg",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9850": {
      "league": 48,
      "name": "Norwich City",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9851": {
      "league": 53,
      "name": "Rennes",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9857": {
      "league": 55,
