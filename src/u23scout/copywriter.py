@@ -41,8 +41,9 @@ RULES:
   account's match posts list 6-10 stats). Leave out only figures from another scope (e.g. season totals in a match
   post). Prefer the format that fits the most of the facts' figures.
 - Superlatives (FIRST, YOUNGEST, FASTEST, RECORD, MOST …) only when the facts say exactly that.
-- Never write the player's name, age, nationality flag or the opponent yourself; put {{player}} where the format
-  asks for the name.
+- Never write the player's name, age or nationality flag yourself; put {{player}} where the format asks for the name.
+  It is the only placeholder that exists. The match formats add the opponent; in any other format, write the
+  opponent's real name when the sentence needs it.
 - CAPS on 1-3 key words for emphasis; **bold** only the headline figure or phrase.
 - Everything in {language}: translate quotes and facts that come in other languages.
 - No credit/source lines, no links, no hashtags.
@@ -65,6 +66,7 @@ TWEET_SEPARATOR = "---"
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 _CREDIT_LINE = re.compile(r"^\s*(?:📸\s*)?(?:\[[^\]]*\]|@\w+)\s*$")
 _CLOSER_MAX_WORDS = 4
+_PLACEHOLDER = re.compile(r"\{\w+\}")
 
 
 def apply_credit(text: str, credit: str | None) -> str:
@@ -248,6 +250,9 @@ class Copywriter:
             post = chosen.render(fields, context)
         except FormatError as exc:
             return None, [str(exc)]
+        if unfilled := sorted(set(_PLACEHOLDER.findall(post.text))):  # um tweet com "{opponent}" não pode sair
+            return None, [f"Unknown placeholders: {', '.join(unfilled)}. Only {{player}} exists, and only where the "
+                          "format asks: write the real names from the facts, or rephrase."]
         problems = self.problems(post.written, facts)
         if chosen.lists_all_stats and (missing := missing_stats(post.written, facts)):
             problems.append(f"Stats from the facts left out: {'; '.join(missing)}. {chosen.completeness_hint}")
