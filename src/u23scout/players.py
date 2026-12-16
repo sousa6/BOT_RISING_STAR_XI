@@ -55,7 +55,7 @@ def age_on(birth: date, today: date) -> int:
     return today.year - birth.year - ((today.month, today.day) < (birth.month, birth.day))
 
 
-def _fold(text: str) -> str:
+def fold(text: str) -> str:
     """Minúsculas sem acentos (para comparar nomes: "Pérez" == "perez")."""
     return unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
 
@@ -65,7 +65,7 @@ def club_matches(label: str | None, club: str) -> bool:
     "Borussia Dortmund" ~ "Dortmund"), sem acentos nem maiúsculas e por inclusão em qualquer sentido."""
     if not label:
         return False
-    a, b = _fold(label).strip(), _fold(club).strip()
+    a, b = fold(label).strip(), fold(club).strip()
     return len(min(a, b, key=len)) >= 3 and (a in b or b in a)
 
 
@@ -235,12 +235,12 @@ class PlayerLookup:
             return None
         entities = self._get({"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|labels",
                               "languages": "en"})["entities"]
-        surname = _fold(name.split()[-1]) if name.split() else ""
+        surname = fold(name.split()[-1]) if name.split() else ""
         matches = [info for qid in ids  # mantém a ordem de relevância da pesquisa
-                   if (info := self.parse_entity(qid, entities.get(qid, {}))) and surname in _fold(info.label)]
+                   if (info := self.parse_entity(qid, entities.get(qid, {}))) and surname in fold(info.label)]
         if len({m.birth_date for m in matches}) > 1 and len(name.split()) > 1:  # o nome completo desempata
-            words = _fold(name).split()
-            matches = [m for m in matches if all(w in _fold(m.label).split() for w in words)] or matches
+            words = fold(name).split()
+            matches = [m for m in matches if all(w in fold(m.label).split() for w in words)] or matches
         if len({m.birth_date for m in matches}) <= 1:
             return matches[0] if matches else None
         if club:

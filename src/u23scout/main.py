@@ -1,4 +1,4 @@
-"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--config config.yaml]`."""
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--test-telegram] [--performance JOGADOR]`."""
 
 from __future__ import annotations
 
@@ -26,9 +26,11 @@ from .matchstats import (
 )
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
-from .performances import FotmobMatchSource, StandoutRules, TrackedLeague
+from .performance_command import ANY_AGE, PerformanceCommand
+from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
+from .publisher import StoryPublisher
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
@@ -58,31 +60,21 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     sources: list[Source] = [FeedSource(f.name, f.url) for f in settings.feeds]
     sources += build_news_searches(settings, store.meta)
     sources += build_social_sources(settings)
-    llm = LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
-                    reasoning_effort=settings.llm_reasoning_effort)
-    notifier: Notifier
-    if dry_run:
-        notifier = ConsoleNotifier(preview_dir)
-    else:
-        if not settings.telegram_token or not settings.telegram_chat_id:
-            raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
-        notifier = TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session)
+    notifier = build_notifier(settings, session, dry_run, preview_dir)
     match_source = build_match_source(settings, session, store)
     today = datetime.now(UTC).date()
     player_cache = PlayerCache(store.meta.setdefault("players", {}))
     player_cache.prune(today)
     player_lookup = PlayerLookup(session, cache=player_cache, today=today)
-    snapshot = RatingSnapshot() if settings.match_stats.rating_print else None
+    llm = build_llm(settings)
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days,
                              lead_age=settings.lead_max_age),
         fetcher=ArticleFetcher(session),
         verifier=AgeVerifier(player_lookup, settings.max_age),
-        copywriter=Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language,
-                              settings.max_copy_chars, settings.bold_style),
-        media=MediaBuilder(session, StatCardRenderer(accent=settings.card_accent), ClubLookup(session),
-                           settings.photo_preference, settings.stat_cards, snapshot=snapshot),
+        copywriter=build_copywriter(settings, llm),
+        media=build_media(settings, session),
         notifier=notifier,
         store=store,
         max_item_age_hours=settings.max_item_age_hours,
@@ -97,6 +89,63 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
     )
+
+
+def build_performance_command(settings: Settings, dry_run: bool,
+                              preview_dir: Path | None = None) -> PerformanceCommand:
+    """Constrói o comando /performance com as mesmas peças das notificações automáticas.
+
+    O estado só é lido (idades já conhecidas) e nunca gravado: o comando corre ao lado das execuções automáticas.
+    """
+    if not settings.llm_api_key:
+        raise SystemExit("Falta LLM_API_KEY")
+    session = build_session()
+    notifier = build_notifier(settings, session, dry_run, preview_dir)
+    store = SeenStore(settings.state_path, settings.state_retention_days)
+    lookup = PlayerLookup(session, cache=PlayerCache(store.meta.setdefault("players", {})),
+                          today=datetime.now(UTC).date())
+    return PerformanceCommand(
+        FotmobClient(session, settings.match_stats.fotmob_interval_seconds),
+        FotmobStoryFactory(rules=build_standout_rules(settings)),
+        AgeVerifier(lookup, ANY_AGE),
+        StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier),
+        notifier,
+    )
+
+
+def build_notifier(settings: Settings, session, dry_run: bool, preview_dir: Path | None) -> Notifier:
+    """Canal de envio: consola no modo dry-run, Telegram nos restantes casos."""
+    if dry_run:
+        return ConsoleNotifier(preview_dir)
+    if not settings.telegram_token or not settings.telegram_chat_id:
+        raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
+    return TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session)
+
+
+def build_llm(settings: Settings) -> LLMClient:
+    """Cliente do LLM configurado."""
+    return LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
+                     reasoning_effort=settings.llm_reasoning_effort)
+
+
+def build_copywriter(settings: Settings, llm: LLMClient) -> Copywriter:
+    """Redator do copy, com o estilo da conta."""
+    return Copywriter(llm, StyleProfile.load(settings.style_dir), settings.copy_language, settings.max_copy_chars,
+                      settings.bold_style)
+
+
+def build_media(settings: Settings, session) -> MediaBuilder:
+    """Construtor das imagens (foto, cartão de números e print da nota)."""
+    snapshot = RatingSnapshot() if settings.match_stats.rating_print else None
+    return MediaBuilder(session, StatCardRenderer(accent=settings.card_accent), ClubLookup(session),
+                        settings.photo_preference, settings.stat_cards, snapshot=snapshot)
+
+
+def build_standout_rules(settings: Settings) -> StandoutRules:
+    """Critérios das exibições de destaque."""
+    cfg = settings.match_stats
+    return StandoutRules(settings.max_age, cfg.min_minutes, cfg.min_rating, cfg.exceptional_rating,
+                         cfg.always_post_rating)
 
 
 def build_news_searches(settings: Settings, meta: dict) -> list[Source]:
@@ -143,8 +192,7 @@ def build_match_source(settings: Settings, session, store: SeenStore) -> MatchSo
         return FotmobMatchSource(
             FotmobClient(session, cfg.fotmob_interval_seconds), store.meta,
             [TrackedLeague(league_id, name) for league_id, name in cfg.fotmob_leagues],
-            StandoutRules(settings.max_age, cfg.min_minutes, cfg.min_rating, cfg.exceptional_rating,
-                          cfg.always_post_rating),
+            build_standout_rules(settings),
             check_after_minutes=cfg.check_after_minutes, max_attempts=cfg.max_attempts,
             max_matches_per_run=cfg.max_matches_per_run,
         )
@@ -212,6 +260,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="mostra na consola, não envia nem grava estado")
     parser.add_argument("--preview-dir", default="preview", help="pasta das imagens no modo --dry-run")
     parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
+    parser.add_argument("--performance", metavar="JOGADOR",
+                        help="envia o copy do último jogo deste jogador (nome ou id do FotMob) e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
@@ -223,6 +273,9 @@ def main(argv: list[str] | None = None) -> int:
             "✅ U23 Scout ligado. As notificações vão chegar aqui."
         )
         return 0 if ok else 1
+    if args.performance is not None:
+        command = build_performance_command(settings, args.dry_run, Path(args.preview_dir))
+        return 0 if command.run(args.performance) else 1
     try:
         build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
     except LLMError as exc:

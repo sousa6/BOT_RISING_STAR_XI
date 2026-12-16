@@ -110,6 +110,29 @@ novo para o mais velho, com idade, posição e bandeira.
 - Repetições: uma história por jogador, dia e tipo (exibição/recorde, estatísticas, outras notícias). Uma notícia de
   transferência já não impede a exibição do mesmo dia.
 
+## Comando `/performance` no Telegram
+
+`/performance Lamine Yamal` devolve o copy, as imagens e os detalhes do **último jogo** do jogador, 1 a 3 minutos
+depois. Serve para qualquer idade e qualquer nota, mesmo que a exibição já tenha sido enviada.
+
+- Nome ambíguo («Endrick», «Silva»): o bot mostra os jogadores e os clubes; toca no `/performance_<id>` certo.
+- Um jogo a decorrer ou sem estatísticas é saltado (até 3 jogos) e os detalhes avisam.
+- Só responde ao chat de `TELEGRAM_CHAT_ID`. Os nomes pedidos ficam visíveis em *Actions* se o repositório for público.
+- A pesquisa usa um serviço não oficial do FotMob, que pode mudar sem aviso.
+
+Caminho: Telegram → Cloudflare Worker (`deploy/telegram-worker`) → workflow `performance.yml` → Telegram.
+
+Para instalar (depois de o workflow estar no `main`):
+1. **Token do GitHub**: *fine-grained*, só para este repositório, com *Actions: Read and write* (como no passo 5 da
+   configuração). Quando expirar, o bot avisa no chat: cria outro e repete o passo 3.
+2. `cd deploy/telegram-worker && npx -y -p node@22 -p wrangler@4 wrangler login` (abre a Cloudflare no browser). Numa conta nova, abre antes
+   *Workers & Pages* no painel, para criar o teu endereço `workers.dev`.
+3. `./setup.sh`: publica o Worker, guarda os segredos e liga o bot. Lê o `.env` e pede o token do GitHub.
+
+Com o bot ligado ao Worker, o `getUpdates` deixa de funcionar (só serve para descobrir o chat id).
+Testes do Worker: `cd deploy/telegram-worker && node --test`. Sem Telegram:
+`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"`.
+
 ## Pesquisas de notícias em várias línguas (Bing News + Google News)
 
 As pesquisas estão em `news_search.searches` no `config.yaml`; cada uma corre nas edições indicadas

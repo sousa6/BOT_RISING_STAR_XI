@@ -107,7 +107,8 @@ def launch(pw, error_type: type[Exception]):
 def card_selector(player_id: int) -> str:
     """Ligação do jogador que tem a nota (cartão no campo ou linha dos suplentes); os golos no topo da página também
     ligam ao jogador, mas sem nota."""
-    links = (f'a[href*="player={player_id}#"]', f'a[href*="player={player_id}&"]')
+    links = (f'a[href*="/players/{player_id}/"]',  # formato atual (visto em 16/12/2026); os outros são os anteriores
+             f'a[href*="player={player_id}#"]', f'a[href*="player={player_id}&"]')
     return ", ".join(f'{link}:has([class*="PlayerRatingCSS"]):visible' for link in links)
 
 
