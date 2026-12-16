@@ -9,6 +9,7 @@ from datetime import UTC, date, datetime
 from .analyst import StoryAnalyst, StoryFacts
 from .article import Article, ArticleFetcher
 from .backoff import CopyBackoff
+from .buttons import PostButtons
 from .copywriter import Copywriter
 from .matchstats import MatchSource
 from .media import MediaBuilder
@@ -201,13 +202,13 @@ class ScoutPipeline:
                  stat_leader_source: StatLeaderSource | None = None,
                  match_always_rating: float | None = None, max_match_notifications: int = 25,
                  season_stats_source: SeasonStatsSource | None = None,
-                 repeat_guard: NewsRepeatGuard | None = None) -> None:
+                 repeat_guard: NewsRepeatGuard | None = None, buttons: PostButtons | None = None) -> None:
         """Liga todas as peças. Ver config.yaml para o significado dos parâmetros."""
         self.collector = collector
         self.analyst = analyst
         self.fetcher = fetcher
         self.verifier = verifier
-        self.publisher = StoryPublisher(copywriter, media, notifier)
+        self.publisher = StoryPublisher(copywriter, media, notifier, buttons)
         self.store = store
         self.backoff = CopyBackoff(store.meta)
         self.max_item_age_hours = max_item_age_hours

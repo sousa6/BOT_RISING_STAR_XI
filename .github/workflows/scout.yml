@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}       # chamado pelo cron-job.org e pelo botão "Run workflow"
 
 permissions:
-  contents: write             # para gravar state/seen.json (evita notificações repetidas)
+  contents: write             # para gravar o estado: seen.json (evita repetições) e posts.json (botões das mensagens)
 
 concurrency:
   group: u23-scout
@@ -50,6 +50,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json
+          # Só este workflow escreve estes ficheiros: o rebase nunca dá conflito com o buttons.yml (feedback.json).
+          for file in state/seen.json state/posts.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
           git diff --cached --quiet || git commit -m "chore: atualizar estado [skip ci]"
-          git pull --rebase --autostash && git push
+          for attempt in 1 2 3 4 5 6; do  # outro workflow pode gravar entre o pull e o push
+            if git pull --rebase --autostash && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 2))
+          done
+          exit 1

@@ -9,6 +9,7 @@ import logging
 from enum import Enum
 
 from .analyst import StoryFacts
+from .buttons import PostButtons
 from .copywriter import Copywriter
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
@@ -38,31 +39,41 @@ class PublishResult(Enum):
 class StoryPublisher:
     """Transforma uma história numa notificação e envia-a."""
 
-    def __init__(self, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier) -> None:
+    def __init__(self, copywriter: Copywriter, media: MediaBuilder, notifier: Notifier,
+                 buttons: PostButtons | None = None) -> None:
         """Cria o publicador.
 
         Args:
             copywriter: Redator do copy.
             media: Construtor das imagens.
             notifier: Canal de envio.
+            buttons: Botões de cada mensagem (por omissão, só «Publicar no X»).
         """
         self.copywriter = copywriter
         self.media = media
         self.notifier = notifier
+        self.buttons = buttons or PostButtons()
 
-    def publish(self, story: StoryFacts) -> PublishResult:
-        """Escreve o copy, prepara as imagens e envia a notificação de uma história."""
+    def publish(self, story: StoryFacts, topic: str | None = None) -> PublishResult:
+        """Escreve o copy, prepara as imagens e envia a notificação de uma história.
+
+        Args:
+            story: História a publicar.
+            topic: Assunto para onde segue; por omissão, o da história (ver topics.topic_of).
+        """
         result = self.copywriter.write(story)
         if not result.text:
             log.warning("Copy vazio para %s", story.player_name)
             return PublishResult.NO_COPY
+        topic = topic or topic_of(story, result.format)
+        buttons = self.buttons.keyboard(story, result.text, topic)  # antes dos avisos, que são só deste copy
         story.notes.extend(result.warnings)
         story.card_stats = result.card  # o cartão mostra só números que estão no tweet
         log.info("A enviar %s (%s, acontecimento %s, %s): %s", story.player_name, result.format,
                  story.event_date or "?", story.item.source, story.item.title[:90])
         sent = self.notifier.send(Notification(copy=result.text, details=self.details(story),
                                                photos=self.media.build(story), slug=story.player_name,
-                                               topic=topic_of(story, result.format)))
+                                               topic=topic, buttons=buttons))
         return PublishResult.SENT if sent else PublishResult.NOT_SENT
 
     @staticmethod

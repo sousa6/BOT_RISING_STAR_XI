@@ -159,6 +159,30 @@ Com o bot ligado ao Worker, o `getUpdates` deixa de funcionar (só serve para de
 Testes do Worker: `cd deploy/telegram-worker && node --test`. Sem Telegram:
 `PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"`.
 
+## Botões por baixo de cada história
+
+A mensagem dos detalhes traz três botões (o Telegram não aceita botões em álbuns):
+
+| Botão | O que faz |
+|---|---|
+| **Publicar no X** | abre o X com o copy já escrito (as imagens têm de ser juntas à mão) |
+| **Outra versão** | o LLM escreve outro copy com os mesmos factos e outro remate; chega ao mesmo tópico, com botões |
+| **Não interessa** | regista a história em `state/feedback.json`, para o filtro das notícias aprender; o bot confirma no chat |
+
+- As histórias ficam 3 dias em `state/posts.json`; depois disso, o bot responde que a história expirou.
+- Uma mensagem pode chegar antes de a execução que a enviou gravar o estado. Se tocares logo num botão, a resposta
+  espera por essa gravação (até 18 minutos).
+- As respostas ao `/performance` não têm «Não interessa», e «Outra versão» repete o comando com o id do jogador: se ele
+  jogou entretanto, vem o jogo novo.
+- `state/` está no repositório: se for público, as histórias rejeitadas também são públicas.
+
+Caminho: Telegram → Cloudflare Worker → workflow `buttons.yml` (ou `performance.yml`) → Telegram. Cada ficheiro de
+estado tem um só workflow a escrevê-lo (`seen.json` e `posts.json`: `scout.yml`; `feedback.json`: `buttons.yml`), por isso
+podem gravar ao mesmo tempo sem conflitos.
+
+O Worker só recebe os toques se o webhook incluir `callback_query` em `allowed_updates` (o `setup.sh` já o faz). Num bot
+já instalado é preciso publicar o `worker.js` novo e repetir o `setWebhook`.
+
 ## Pesquisas de notícias em várias línguas (Bing News + Google News)
 
 As pesquisas estão em `news_search.searches` no `config.yaml`; cada uma corre nas edições indicadas
@@ -225,7 +249,8 @@ RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Bing News + Google News (9 ediç
   → LLM escreve o copy → Telegram
 ```
 
-`state/seen.json` guarda o que já foi visto, para nunca repetir notificações.
+`state/seen.json` guarda o que já foi visto, para nunca repetir notificações; `state/posts.json`, as histórias dos
+últimos dias, para os botões.
 
 ## Configuração (≈10 minutos)
 

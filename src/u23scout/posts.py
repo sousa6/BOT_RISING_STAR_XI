@@ -192,8 +192,8 @@ def card_from_lines(lines: list[str]) -> list[CardStat]:
 
 
 def _fold(text: str) -> str:
-    """Minúsculas sem acentos nem pontuação (para comparar citações e nomes)."""
-    text = unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+    """Minúsculas sem acentos, pontuação nem negrito Unicode (para comparar citações, nomes e copies)."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", text).strip()
 
 
@@ -723,6 +723,22 @@ def missing_stats(written: str, facts: dict) -> list[str]:
 def _numbers(text: str) -> set[str]:
     """Números de um texto, normalizados (vírgula decimal → ponto)."""
     return {n.replace(",", ".") for n in re.findall(r"\d+(?:[.,]\d+)?", text)}
+
+
+def repeats(written: str, text: str, copies: list[str]) -> bool:
+    """Indica se um tweet repete um copy já enviado: o texto todo ou a última linha do LLM (remate ou frase).
+
+    Nos formatos com as linhas escolhidas pelo código, o remate é a única parte que muda; sem nada escrito pelo LLM,
+    o tweet sairia igual e conta como repetido. Emojis e negrito não contam na comparação (ver _fold).
+
+    Args:
+        written: Texto escrito pelo LLM.
+        text: Tweet completo.
+        copies: Copies já enviados da mesma história (vazio na primeira versão).
+    """
+    last, whole = _fold(written.strip().rpartition("\n")[2]), _fold(text)
+    sent = [_fold(copy) for copy in copies]
+    return any(not last or whole == copy or f" {last} " in f" {copy} " for copy in sent)
 
 
 def mentions_name(written: str, name: str) -> bool:

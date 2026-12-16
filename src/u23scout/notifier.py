@@ -31,6 +31,7 @@ class Notification:
         photos: Imagens já descarregadas/geradas (JPEG/PNG), pela ordem em que devem aparecer.
         slug: Nome curto para ficheiros de pré-visualização.
         topic: Assunto (ver topics.py); decide o tópico do chat.
+        buttons: Linhas de botões por baixo dos detalhes (ver buttons.py).
     """
 
     copy: str
@@ -38,6 +39,7 @@ class Notification:
     photos: list[bytes] = field(default_factory=list)
     slug: str = "story"
     topic: str | None = None
+    buttons: list[list[dict[str, str]]] = field(default_factory=list)
 
 
 class Notifier(ABC):
@@ -84,6 +86,8 @@ class ConsoleNotifier(Notifier):
                 print(f"IMAGEM: {path}")
         else:
             print(f"IMAGENS: {len(notification.photos)}")
+        for button in (b for row in notification.buttons for b in row):
+            print(f"BOTÃO: {button['text']} → {button.get('url') or button.get('callback_data')}")
         return True
 
 
@@ -91,7 +95,8 @@ class TelegramNotifier(Notifier):
     """Envia para um chat do Telegram através de um bot.
 
     1 imagem → sendPhoto; várias → álbum (sendMediaGroup). O copy vai na legenda da primeira imagem
-    (fácil de copiar) e os detalhes seguem numa mensagem à parte. Sem imagens, envia só texto.
+    (fácil de copiar) e os detalhes seguem numa mensagem à parte, com os botões (um álbum não os aceita). Sem imagens,
+    envia só texto.
     Cada assunto vai para o seu tópico; se o tópico não existir (ou tiver sido apagado), vai para o chat geral.
     """
 
@@ -121,8 +126,11 @@ class TelegramNotifier(Notifier):
             sent = self._call("sendPhoto", {"caption": caption}, {"photo": ("photo.jpg", photos[0])}, topic)
         if not sent or len(notification.copy) > TELEGRAM_CAPTION_LIMIT:
             sent = self.send_text(notification.copy, topic)
-        details_ok = self._call("sendMessage", {"text": notification.details[:TELEGRAM_TEXT_LIMIT],
-                                                "disable_web_page_preview": "true"}, topic=topic)
+        details = {"text": notification.details[:TELEGRAM_TEXT_LIMIT], "disable_web_page_preview": "true"}
+        markup = {"reply_markup": json.dumps({"inline_keyboard": notification.buttons}, ensure_ascii=False)}
+        details_ok = self._call("sendMessage", {**details, **markup} if notification.buttons else details, topic=topic)
+        if not details_ok and notification.buttons:  # botões recusados: a história segue na mesma, sem eles
+            details_ok = self._call("sendMessage", details, topic=topic)
         return sent and details_ok
 
     def send_text(self, text: str, topic: str | None = None) -> bool:
