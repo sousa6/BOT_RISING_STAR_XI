@@ -1520,6 +1520,7 @@
   "1b2d4e9e8dbc2f08": "2026-12-10T17:50:39.748844+00:00",
   "1b2da6d10cc1de42": "2026-12-12T00:50:38.644779+00:00",
   "1b340c3ebb83e112": "2026-12-12T16:40:36.591421+00:00",
+  "1b4b8e1e69090e3b": "2026-12-16T03:50:31.506746+00:00",
   "1b59b10316c8ffae": "2026-12-15T10:10:29.254243+00:00",
   "1b612a273cd023ff": "2026-12-13T10:10:34.548807+00:00",
   "1b61f51691c42df3": "2026-12-15T12:50:26.652468+00:00",
@@ -13140,6 +13141,7 @@
   "e475f8ac611e05bb": "2026-12-11T23:10:30.384178+00:00",
   "e47a2599dc984b8a": "2026-12-12T18:20:35.088269+00:00",
   "e47f5a77dafa8660": "2026-12-14T21:10:41.197698+00:00",
+  "e482a0278ebb7366": "2026-12-16T03:50:31.506746+00:00",
   "e4886acc874edcc3": "2026-12-11T09:00:59.790297+00:00",
   "e4906e0ff420eb9f": "2026-12-14T07:50:44.822294+00:00",
   "e49a4cf631fc7ee6": "2026-12-11T21:50:33.218090+00:00",
@@ -13884,6 +13886,7 @@
   "f1be74049f36709f": "2026-12-13T06:00:56.726385+00:00",
   "f1c949d70c415564": "2026-12-11T21:40:31.745617+00:00",
   "f1cad035fdf9f7be": "2026-12-12T11:01:05.567153+00:00",
+  "f1dd95611c3d39b5": "2026-12-16T03:50:31.506746+00:00",
   "f1df563fef08ed52": "2026-12-10T19:10:34.880926+00:00",
   "f1e049fb48bad409": "2026-12-11T15:50:34.351024+00:00",
   "f1e072801e6dfd14": "2026-12-15T19:20:28.108913+00:00",
@@ -15336,7 +15339,7 @@
    }
   },
   "google_news_cursor": 20,
-  "news_search_cursor": 40,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -49719,6 +49722,16 @@
      "team_id": 8178,
      "value": 58807197
     },
+    "1109046": {
+     "age": 23,
+     "cc": "GUI",
+     "country": "Guinea",
+     "name": "Ilaix Moriba",
+     "pos": "CM",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 19258835
+    },
     "1110613": {
      "age": 23,
      "cc": "ARG",
@@ -50079,6 +50092,16 @@
      "team_id": 9841,
      "value": 7156306
     },
+    "1136099": {
+     "age": 23,
+     "cc": "USA",
+     "country": "USA",
+     "name": "Kevin Paredes",
+     "pos": "LW",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 1540012
+    },
     "1136450": {
      "age": 23,
      "cc": "ENG",
@@ -50168,6 +50191,16 @@
      "team": "Bayern M\u00fcnchen",
      "team_id": 9823,
      "value": 86855695
+    },
+    "1157236": {
+     "age": 22,
+     "cc": "UKR",
+     "country": "Ukraine",
+     "name": "Yehor Yarmoliuk",
+     "pos": "DM",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 44193224
     },
     "1158512": {
      "age": 23,
@@ -51739,6 +51772,16 @@
      "team_id": 915807,
      "value": 3578154
     },
+    "1224719": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Noah Ohio",
+     "pos": "ST",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 631080
+    },
     "1225704": {
      "age": 21,
      "cc": "COD",
@@ -51748,6 +51791,16 @@
      "team": "Lorient",
      "team_id": 8689,
      "value": 2151533
+    },
+    "1226011": {
+     "age": 23,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Kevin Gadellaa",
+     "pos": "GK",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 277798
     },
     "1226147": {
      "age": 23,
@@ -51768,6 +51821,16 @@
      "team": "Elche",
      "team_id": 10268,
      "value": 4119768
+    },
+    "1226783": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Hugo Gonz\u00e1lez",
+     "pos": "RW",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 2311415
     },
     "1226849": {
      "age": 21,
@@ -52889,6 +52952,16 @@
      "team_id": 8455,
      "value": 50862276
     },
+    "1272740": {
+     "age": 22,
+     "cc": "SWE",
+     "country": "Sweden",
+     "name": "Williot Swedberg",
+     "pos": "LW",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 23912526
+    },
     "1273294": {
      "age": 23,
      "cc": "DEN",
@@ -52948,6 +53021,16 @@
      "team": "Excelsior",
      "team_id": 10218,
      "value": 1250318
+    },
+    "1276312": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Antoni Milambo",
+     "pos": "AM",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 21634951
     },
     "1276315": {
      "age": 22,
@@ -53028,6 +53111,16 @@
      "team": "Toronto FC",
      "team_id": 56453,
      "value": 164095
+    },
+    "1276934": {
+     "age": 21,
+     "cc": "NOR",
+     "country": "Norway",
+     "name": "Marius Broholm",
+     "pos": "RW",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 6273087
     },
     "1276988": {
      "age": 21,
@@ -53948,6 +54041,16 @@
      "team": "Atlanta United",
      "team_id": 773958,
      "value": 4221530
+    },
+    "1308414": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Hugo \u00c1lvarez",
+     "pos": "LW",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 10655284
     },
     "1308624": {
      "age": 23,
@@ -55299,6 +55402,16 @@
      "team_id": 8586,
      "value": 22554822
     },
+    "1341538": {
+     "age": 21,
+     "cc": "KOR",
+     "country": "South Korea",
+     "name": "Ji-Soo Kim",
+     "pos": "CB",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 1449392
+    },
     "1342748": {
      "age": 23,
      "cc": "GEO",
@@ -55969,6 +56082,16 @@
      "team_id": 8678,
      "value": 8588454
     },
+    "1359577": {
+     "age": 22,
+     "cc": "IDN",
+     "country": "Indonesia",
+     "name": "Miliano Jonathans",
+     "pos": "RW",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 913219
+    },
     "1359649": {
      "age": 21,
      "cc": "COD",
@@ -55978,6 +56101,16 @@
      "team": "Sunderland",
      "team_id": 8472,
      "value": 51266696
+    },
+    "1359911": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Miguel Rom\u00e1n",
+     "pos": "CM",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 16266490
     },
     "1359953": {
      "age": 20,
@@ -56178,6 +56311,16 @@
      "team": "Lommel",
      "team_id": 6702,
      "value": 440372
+    },
+    "1365253": {
+     "age": 21,
+     "cc": "ENG",
+     "country": "England",
+     "name": "Adrian Blake",
+     "pos": "LW",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 1779792
     },
     "1365254": {
      "age": 22,
@@ -56489,6 +56632,16 @@
      "team_id": 7943,
      "value": 9502739
     },
+    "1370090": {
+     "age": 22,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Sem van Duijn",
+     "pos": "ST",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 1176053
+    },
     "1370583": {
      "age": 21,
      "cc": "NED",
@@ -56718,6 +56871,16 @@
      "team": "Charlton Athletic",
      "team_id": 8451,
      "value": 847881
+    },
+    "1379196": {
+     "age": 20,
+     "cc": "MAR",
+     "country": "Morocco",
+     "name": "Jones El-Abdellaoui",
+     "pos": "RW",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 10934657
     },
     "1380775": {
      "age": 21,
@@ -57869,6 +58032,16 @@
      "team_id": 9866,
      "value": 0
     },
+    "1403694": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "\u00c1ngel Alarc\u00f3n",
+     "pos": "RW",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 6275081
+    },
     "1403695": {
      "age": 22,
      "cc": "ESP",
@@ -58889,6 +59062,16 @@
      "team_id": 9864,
      "value": 684611
     },
+    "1426165": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Oualid Agougil",
+     "pos": "DM",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 537924
+    },
     "1426170": {
      "age": 21,
      "cc": "SEN",
@@ -59068,6 +59251,16 @@
      "team": "Lecce",
      "team_id": 9888,
      "value": 1376991
+    },
+    "1429912": {
+     "age": 22,
+     "cc": "ITA",
+     "country": "Italy",
+     "name": "Michael Kayode",
+     "pos": "RB",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 55649944
     },
     "1430151": {
      "age": 22,
@@ -59338,6 +59531,16 @@
      "team": "San Lorenzo",
      "team_id": 10083,
      "value": 510593
+    },
+    "1435439": {
+     "age": 23,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Javi Rodr\u00edguez",
+     "pos": "CB",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 22138534
     },
     "1435441": {
      "age": 22,
@@ -59869,6 +60072,16 @@
      "team_id": 10217,
      "value": 1650350
     },
+    "1444583": {
+     "age": 20,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Mees Eppink",
+     "pos": "GK",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 347816
+    },
     "1445163": {
      "age": 20,
      "cc": "ITA",
@@ -60058,6 +60271,16 @@
      "team": "KV Mechelen",
      "team_id": 8203,
      "value": 4779648
+    },
+    "1451265": {
+     "age": 21,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Malick Diouf",
+     "pos": "LB",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 36959228
     },
     "1451319": {
      "age": 22,
@@ -61019,6 +61242,16 @@
      "team_id": 6604,
      "value": 743377
     },
+    "1478706": {
+     "age": 21,
+     "cc": "NGA",
+     "country": "Nigeria",
+     "name": "Benjamin Fredrick",
+     "pos": "CB",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 973298
+    },
     "1479742": {
      "age": 19,
      "cc": "FRA",
@@ -61949,6 +62182,16 @@
      "team_id": 10080,
      "value": 6771042
     },
+    "1516030": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Nunes",
+     "pos": "LW",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 12122124
+    },
     "1517849": {
      "age": 20,
      "cc": "BLR",
@@ -62168,6 +62411,16 @@
      "team": "Fortuna Sittard",
      "team_id": 6422,
      "value": 656691
+    },
+    "1522707": {
+     "age": 21,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Per Kloosterboer",
+     "pos": "CB",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 343259
     },
     "1523092": {
      "age": 22,
@@ -63259,6 +63512,16 @@
      "team_id": 9770,
      "value": 17145049
     },
+    "1555492": {
+     "age": 22,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Abdoulaye Faye",
+     "pos": "CB",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 5962259
+    },
     "1556871": {
      "age": 22,
      "cc": "NED",
@@ -63519,6 +63782,16 @@
      "team_id": 163782,
      "value": 1256365
     },
+    "1572340": {
+     "age": 20,
+     "cc": "AUT",
+     "country": "Austria",
+     "name": "Jannik Schuster",
+     "pos": "CB",
+     "team": "Brentford",
+     "team_id": 9937,
+     "value": 27765423
+    },
     "1572671": {
      "age": 20,
      "cc": "MAR",
@@ -63748,6 +64021,16 @@
      "team": "RAAL La Louvi\u00e8re",
      "team_id": 1218969,
      "value": 413244
+    },
+    "1578176": {
+     "age": 22,
+     "cc": "ESP",
+     "country": "Spain",
+     "name": "Yoel Lago",
+     "pos": "CB",
+     "team": "Celta Vigo",
+     "team_id": 9910,
+     "value": 9747746
     },
     "1578180": {
      "age": 21,
@@ -67199,6 +67482,16 @@
      "team_id": 10273,
      "value": 0
     },
+    "1665129": {
+     "age": 23,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Alonzo Engwanda",
+     "pos": "DM",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 10066330
+    },
     "1665196": {
      "age": 21,
      "cc": "SRB",
@@ -68339,6 +68632,16 @@
      "team_id": 10167,
      "value": 1689180
     },
+    "1684420": {
+     "age": 19,
+     "cc": "UKR",
+     "country": "Ukraine",
+     "name": "Artem Stepanov",
+     "pos": "ST",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 13194738
+    },
     "1684584": {
      "age": 18,
      "cc": "KAZ",
@@ -69218,6 +69521,16 @@
      "team": "San Diego FC",
      "team_id": 1701119,
      "value": 1111694
+    },
+    "1708469": {
+     "age": 18,
+     "cc": "NED",
+     "country": "Netherlands",
+     "name": "Jaygo van Ommeren",
+     "pos": "CM",
+     "team": "FC Utrecht",
+     "team_id": 9908,
+     "value": 1037990
     },
     "1708842": {
      "age": 18,
@@ -81180,17 +81493,17 @@
     "9908": {
      "league": 57,
      "name": "FC Utrecht",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9910": {
      "league": 87,
      "name": "Celta Vigo",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9937": {
      "league": 47,
      "name": "Brentford",
-     "refreshed": ""
+     "refreshed": "2026-12-16"
     },
     "9941": {
      "league": 53,
