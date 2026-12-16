@@ -216,6 +216,9 @@ class Settings:
     state_retention_days: int
     season_stats: SeasonStatsConfig = field(default_factory=SeasonStatsConfig)
     topics_path: Path = Path("state/topics.json")
+    min_interest: int = 5
+    repeat_news_days: int = 4
+    feedback_path: Path = Path("state/feedback.json")
     telegram_token: str | None = field(default=None, repr=False)
     telegram_chat_id: str | None = None
     llm_api_key: str | None = field(default=None, repr=False)
@@ -295,6 +298,9 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         stat_leaders=StatLeadersConfig.from_dict(raw.get("stat_leaders")),
         season_stats=SeasonStatsConfig.from_dict(raw.get("season_stats")),
         topics_path=root / raw.get("topics_path", "state/topics.json"),
+        min_interest=int(raw.get("min_interest", 5)),
+        repeat_news_days=int(raw.get("repeat_news_days", 4)),
+        feedback_path=root / raw.get("feedback_path", "state/feedback.json"),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),

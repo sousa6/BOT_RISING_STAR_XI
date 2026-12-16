@@ -176,6 +176,22 @@ Na extração, uma notícia com vários jovens fica com o principal (os outros v
 equipa ou competição de formação (Sub-17, Sub-19, Sub-20, Sub-21, Youth League) conta como jovem mesmo sem idade na
 Wikidata. Cada notícia descartada fica no log com o motivo dado pelo LLM.
 
+## Menos notícias e melhores: interesse, repetições e «Não interessa»
+
+- **Interesse internacional** (`min_interest: 5`): o LLM dá a cada notícia 1-10 pelo interesse para quem segue jovens
+  talentos de todo o mundo (nível dos clubes e da competição, perfil do jogador), na triagem e outra vez depois de ler
+  o artigo, sem chamadas a mais. Abaixo do mínimo é rejeitada, com o valor e o motivo no log. Jovens internacionais,
+  torneios de formação e academias de clubes conhecidos ficam acima do mínimo; amadores e entrevistas de circunstância,
+  abaixo. É independente de `min_score` e não recebe o bónus das competições prioritárias.
+- **A mesma notícia em dias seguidos** (`repeat_news_days: 4`): se o jogador já teve uma notícia enviada nesses dias, o
+  LLM compara os factos das duas (não os títulos) e a repetida não sai. Uma novidade (nova proposta, outro clube, novo
+  recorde, outro jogo) sai. Só há chamada extra nesse caso; se a resposta não servir, a notícia segue. Não se aplica às
+  histórias do FotMob, que têm regras próprias.
+- **«Não interessa»**: as 20 rejeições mais recentes de `state/feedback.json` vão na triagem como exemplos do *tipo* de
+  história a evitar, sem banir o jogador. Sem o ficheiro, ou com ele estragado, nada muda.
+
+Para afinar, procura no log `interesse` (valor dado a cada notícia) e `repete a notícia`.
+
 ## Redes sociais (Reddit e Bluesky)
 
 As publicações entram como notícias: passam pela mesma triagem, extração, verificação da idade e copy.
@@ -199,10 +215,10 @@ aparece a conta e o link da publicação. Configura-se na secção `social` do `
 ```
 RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Bing News + Google News (9 edições/línguas) + Reddit + Bluesky
   → filtra por data e remove duplicados
-  → LLM faz a triagem pelos títulos (barato)
-  → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números)
+  → LLM faz a triagem pelos títulos (barato): jogador jovem e interesse internacional
+  → lê o artigo (texto + og:image) e o LLM extrai os factos (sem inventar números) e confirma o interesse
   → confirma a idade na Wikidata (e vai buscar uma foto livre da Wikimedia como alternativa)
-  → junta a mesma história vinda de vários jornais e fica com a melhor
+  → junta a mesma história vinda de vários jornais e fica com a melhor; não repete a que já saiu nos últimos dias
   → LLM escreve o copy → Telegram
 ```
 
@@ -270,6 +286,8 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
 |---|---|
 | `max_age` | idade máxima (inclusive) |
 | `min_score` | relevância mínima 1-10 (sobe para receber menos, desce para receber mais) |
+| `min_interest` | interesse internacional mínimo 1-10 (sobe para receber menos; 0 desliga) |
+| `repeat_news_days` | dias em que a mesma notícia de um jogador não volta a sair (0 desliga) |
 | `max_notifications_per_run` | limite por execução (a idade só é verificada até haver este número de histórias) |
 | `match_stats.min_request_interval_seconds` | segundos entre pedidos à API-Football (o plano grátis limita por minuto) |
 | `copy_language` / `max_copy_chars` | língua e tamanho do copy |
@@ -291,6 +309,8 @@ PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run         # mostra na c
   paga (ex.: API-Football) — pode ser acrescentada como nova fonte.
 - A mesma história (jogador + tipo + dia) só é notificada uma vez; um segundo feito do mesmo tipo no mesmo dia
   não gera nova notificação.
+- A mesma notícia pode ainda sair duas vezes se dois jornais a derem na **mesma execução** e o LLM lhes der tipos
+  diferentes, ou se a primeira tiver sido uma exibição do FotMob e a notícia do jogo chegar no dia seguinte.
 - A Wikimedia trava os IPs partilhados do GitHub Actions (erro 429).
   Cada execução espera no máximo 60 s no total; depois disso, as pesquisas que faltam falham logo.
   Uma exibição de jogo sem idade confirmada por causa disso não é enviada (e não volta a ser tentada).

@@ -26,11 +26,13 @@ from .matchstats import (
 )
 from .media import MediaBuilder
 from .notifier import ConsoleNotifier, Notifier, TelegramNotifier
+from .owner_feedback import load_rejections
 from .performance_command import ANY_AGE, PerformanceCommand
 from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, TrackedLeague
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
 from .publisher import StoryPublisher
+from .repeats import NewsRepeatGuard
 from .seasonstats import SeasonStatsSettings, SeasonStatsSource
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
@@ -72,7 +74,8 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days,
-                             lead_age=settings.lead_max_age),
+                             lead_age=settings.lead_max_age, min_interest=settings.min_interest,
+                             rejections=load_rejections(settings.feedback_path)),
         fetcher=ArticleFetcher(session),
         verifier=AgeVerifier(player_lookup, settings.max_age),
         copywriter=build_copywriter(settings, llm),
@@ -91,6 +94,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
         season_stats_source=build_season_stats_source(settings, session, store),
+        repeat_guard=NewsRepeatGuard(llm, store.meta, settings.repeat_news_days),
     )
 
 
