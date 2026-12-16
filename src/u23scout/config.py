@@ -131,6 +131,24 @@ class StatLeadersConfig:
 
 
 @dataclass(frozen=True)
+class SeasonStatsConfig:
+    """Números da época sub-23 (secção season_stats do config.yaml); ver seasonstats.SeasonStatsSettings."""
+
+    enabled: bool = False
+    leagues: tuple[int, ...] = ()
+    options: tuple[tuple[str, int], ...] = ()
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> SeasonStatsConfig:
+        """Cria a configuração a partir do YAML (secção ausente = desligado)."""
+        raw = raw or {}
+        names = ("min_contributions", "max_minutes_per_contribution", "step", "posts_per_day", "post_hour_utc",
+                 "refresh_hours", "leagues_per_run", "players_per_run")
+        return cls(enabled=bool(raw.get("enabled", False)), leagues=tuple(int(x) for x in raw.get("leagues") or []),
+                   options=tuple((k, int(raw[k])) for k in names if k in raw))
+
+
+@dataclass(frozen=True)
 class SocialConfig:
     """Redes sociais como fontes (secção social do config.yaml).
 
@@ -196,6 +214,8 @@ class Settings:
     style_dir: Path
     state_path: Path
     state_retention_days: int
+    season_stats: SeasonStatsConfig = field(default_factory=SeasonStatsConfig)
+    topics_path: Path = Path("state/topics.json")
     telegram_token: str | None = field(default=None, repr=False)
     telegram_chat_id: str | None = None
     llm_api_key: str | None = field(default=None, repr=False)
@@ -273,6 +293,8 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         social=SocialConfig.from_dict(raw.get("social")),
         talents=TalentsConfig.from_dict(raw.get("talents")),
         stat_leaders=StatLeadersConfig.from_dict(raw.get("stat_leaders")),
+        season_stats=SeasonStatsConfig.from_dict(raw.get("season_stats")),
+        topics_path=root / raw.get("topics_path", "state/topics.json"),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),
         bold_style=raw.get("bold_style", "sans"),

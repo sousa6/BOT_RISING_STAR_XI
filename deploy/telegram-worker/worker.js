@@ -21,12 +21,15 @@ export function parseCommand(text) {
 
 /**
  * Responde no chat através da própria resposta ao webhook (não precisa do token do bot).
- * @param {number} chatId Chat de destino.
+ * @param {object} message Mensagem recebida: a resposta vai para o mesmo chat e o mesmo tópico.
  * @param {string} text Texto a enviar.
  * @returns {Response}
  */
-function reply(chatId, text) {
-  return Response.json({ method: "sendMessage", chat_id: chatId, text });
+function reply(message, text) {
+  const thread = message.message_thread_id;
+  return Response.json({
+    method: "sendMessage", chat_id: message.chat.id, text, ...(thread ? { message_thread_id: thread } : {}),
+  });
 }
 
 /**
@@ -70,9 +73,9 @@ export default {
     if (!message || String(message.chat.id) !== String(env.TELEGRAM_CHAT_ID)) return new Response("ok");
     const query = parseCommand(message.text);
     if (query === null) return new Response("ok");
-    if (!query) return reply(message.chat.id, USAGE);
+    if (!query) return reply(message, USAGE);
     return (await dispatch(env, query))
-      ? reply(message.chat.id, "🔎 A procurar o último jogo. O copy chega dentro de 1 a 3 minutos.")
-      : reply(message.chat.id, "⚠️ Não consegui acordar o GitHub. O token pode ter expirado.");
+      ? reply(message, "🔎 A procurar o último jogo. O copy chega dentro de 1 a 3 minutos.")
+      : reply(message, "⚠️ Não consegui acordar o GitHub. O token pode ter expirado.");
   },
 };

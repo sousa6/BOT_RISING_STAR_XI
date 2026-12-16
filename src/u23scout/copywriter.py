@@ -272,7 +272,7 @@ class Copywriter:
             ranking=tuple(RankEntry(e.name, flag_emoji(e.nationality_code), e.value) for e in story.ranking),
             bullets=tuple(story.bullets), exceptional=story.exceptional,
             talents=tuple(TalentRow(t.name, t.age, t.position, flag_emoji(t.nationality_code)) for t in story.talents),
-            leads=tuple(story.leads), competition=story.competition,
+            leads=tuple(story.leads), competition=story.competition, season_totals=tuple(story.season_totals),
         )
 
     @staticmethod
@@ -312,4 +312,5 @@ class Copywriter:
             if story.talents_for_llm else [],
             "talent_count": len(story.talents) or None,
             "leads": [f"{label}: {value}" for label, value in story.leads],
+            "season_totals": [f"{value} {label}" for label, value in story.season_totals],
         }

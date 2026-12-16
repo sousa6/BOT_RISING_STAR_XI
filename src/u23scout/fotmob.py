@@ -240,6 +240,18 @@ class RecentMatch:
     away: str
 
 
+@dataclass(frozen=True)
+class RankingRow:
+    """Um jogador no ranking completo de uma estatística de uma liga."""
+
+    player_id: int
+    name: str
+    team: str
+    country_code: str | None
+    value: float
+    minutes: int
+
+
 def absolute(page_url: str) -> str:
     """Endereço completo de uma página do FotMob, sem o fragmento (#id)."""
     path = page_url.split("#", 1)[0]
@@ -439,6 +451,20 @@ def parse_player_search(data: dict) -> list[PlayerRef]:
     return list(found.values())
 
 
+def parse_ranking(data: dict) -> list[RankingRow]:
+    """Linhas do ranking completo de uma estatística (JSON de "fetchAllUrl"), pela ordem do FotMob."""
+    rows = []
+    for block in (data.get("TopLists") or [])[:1]:
+        for entry in block.get("StatList") or []:
+            player_id, value = _int_or_none(entry.get("ParticiantId")), _number(entry.get("StatValue"))  # (sic)
+            if player_id is None or value is None:
+                continue
+            rows.append(RankingRow(player_id, str(entry.get("ParticipantName") or ""),
+                                   str(entry.get("TeamName") or ""), entry.get("ParticipantCountryCode"), value,
+                                   _int_or_none(entry.get("MinutesPlayed")) or 0))
+    return rows
+
+
 def parse_recent_matches(props: dict) -> list[RecentMatch]:
     """Jogos recentes em que o jogador jogou (pageProps da página /players/<id>), do mais novo para o mais antigo."""
     matches = []
@@ -492,11 +518,23 @@ class FotmobClient:
         Raises:
             FotmobError: se a pesquisa falhar ou não devolver JSON.
         """
-        response = self._get(SEARCH_URL, {"term": name, "lang": "en"})
+        return self._json(parse_player_search, SEARCH_URL, {"term": name, "lang": "en"})
+
+    def ranking(self, url: str) -> list[RankingRow]:
+        """Ranking completo de uma estatística de uma liga ("fetchAllUrl" da página de estatísticas).
+
+        Raises:
+            FotmobError: se o pedido falhar ou não devolver JSON.
+        """
+        return self._json(parse_ranking, url)
+
+    def _json(self, parse: Callable[[dict], list], url: str, params: dict | None = None) -> list:
+        """Lê um endereço que devolve JSON simples e interpreta-o."""
+        response = self._get(url, params)
         try:
-            return parse_player_search(response.json())
+            return parse(response.json())
         except (ValueError, AttributeError) as exc:
-            raise FotmobError(f"pesquisa inválida: {exc}") from exc
+            raise FotmobError(f"{url}: JSON inválido: {exc}") from exc
 
     def recent_matches(self, player_id: int) -> list[RecentMatch]:
         """Jogos recentes em que o jogador entrou em campo, do mais novo para o mais antigo."""

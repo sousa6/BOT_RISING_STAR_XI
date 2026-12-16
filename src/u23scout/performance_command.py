@@ -18,6 +18,7 @@ from .performances import FotmobStoryFactory
 from .pipeline import AgeVerifier
 from .players import fold
 from .publisher import StoryPublisher
+from .topics import PERFORMANCES
 
 log = logging.getLogger(__name__)
 
@@ -61,42 +62,46 @@ class PerformanceCommand:
             return self._answer(" ".join(query.split()), now or datetime.now(UTC))
         except FotmobError as exc:
             log.error("FotMob: %s", exc)
-            self.notifier.send_text("⚠️ O FotMob não respondeu como esperado. Tenta outra vez daqui a pouco.")
+            self._reply("⚠️ O FotMob não respondeu como esperado. Tenta outra vez daqui a pouco.")
         except LLMError as exc:
             log.error("LLM: %s", exc)
-            self.notifier.send_text("⚠️ O LLM falhou a escrever o copy. Tenta outra vez daqui a pouco.")
+            self._reply("⚠️ O LLM falhou a escrever o copy. Tenta outra vez daqui a pouco.")
         except Exception:
             log.exception("Erro inesperado no comando")
-            self.notifier.send_text("⚠️ Erro inesperado. Os detalhes estão no log do GitHub Actions.")
+            self._reply("⚠️ Erro inesperado. Os detalhes estão no log do GitHub Actions.")
         return False
+
+    def _reply(self, text: str) -> bool:
+        """Responde em texto no tópico das exibições."""
+        return self.notifier.send_text(text, PERFORMANCES)
 
     def _answer(self, query: str, now: datetime) -> bool:
         """Corpo de run(), sem o tratamento de erros."""
         if not query:
-            return self.notifier.send_text(USAGE)
+            return self._reply(USAGE)
         player_id = int(query) if query.isdecimal() else self._find(query)
         if player_id is None:
             return True  # a resposta (lista ou "não encontrei") já seguiu
         story = self._latest_story(player_id, now)
         if story is None:
-            return self.notifier.send_text("Não encontrei um jogo recente deste jogador com estatísticas no FotMob.")
+            return self._reply("Não encontrei um jogo recente deste jogador com estatísticas no FotMob.")
         if not self.verifier.apply(story, now.date()):
             story.notes.append("⚠️ Idade não confirmada: confirma antes de publicar")
         if self.publisher.publish(story):
             return True
-        self.notifier.send_text(f"⚠️ Não consegui escrever ou enviar o copy de {story.player_name}. Tenta outra vez.")
+        self._reply(f"⚠️ Não consegui escrever ou enviar o copy de {story.player_name}. Tenta outra vez.")
         return False
 
     def _find(self, name: str) -> int | None:
         """Id do jogador com este nome; se não for claro qual é, responde com as opções e devolve None."""
         players = self.client.search_players(name)
         if not players:
-            self.notifier.send_text(f"Não encontrei nenhum jogador chamado «{name}» no FotMob.")
+            self._reply(f"Não encontrei nenhum jogador chamado «{name}» no FotMob.")
             return None
         chosen = choose(players, name)
         if chosen is None:
             lines = [f"{p.name} ({p.team or 'sem clube'})\n/performance_{p.player_id}" for p in players[:MAX_OPTIONS]]
-            self.notifier.send_text("Há vários jogadores com esse nome. Toca no que queres:\n\n" + "\n\n".join(lines))
+            self._reply("Há vários jogadores com esse nome. Toca no que queres:\n\n" + "\n\n".join(lines))
             return None
         return chosen.player_id
 

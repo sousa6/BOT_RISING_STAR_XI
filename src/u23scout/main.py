@@ -31,6 +31,7 @@ from .performances import FotmobMatchSource, FotmobStoryFactory, StandoutRules, 
 from .pipeline import AgeVerifier, CompetitionPriority, ScoutPipeline
 from .players import ClubLookup, PlayerCache, PlayerLookup
 from .publisher import StoryPublisher
+from .seasonstats import SeasonStatsSettings, SeasonStatsSource
 from .snapshot import RatingSnapshot
 from .social import BlueskySource, RedditAuth, RedditSource
 from .sources import SEARCH_ENGINES, FeedSource, NewsCollector, RotatingSources, Source
@@ -38,6 +39,7 @@ from .state import SeenStore
 from .statleaders import StatLeaderSettings, StatLeaderSource
 from .talent_providers import FotmobTalentIndex, TransfermarktTalents
 from .talents import TalentListSource, TalentProvider, TalentSettings
+from .topics import TOPIC_NAMES, load_topics, save_topics
 from .transfermarkt import TransfermarktClient
 
 log = logging.getLogger("u23scout")
@@ -88,6 +90,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
         max_match_notifications=settings.match_stats.max_notifications_per_run,
         talent_source=build_talent_source(settings, session, store, player_lookup),
         stat_leader_source=build_stat_leader_source(settings, session, store),
+        season_stats_source=build_season_stats_source(settings, session, store),
     )
 
 
@@ -119,7 +122,19 @@ def build_notifier(settings: Settings, session, dry_run: bool, preview_dir: Path
         return ConsoleNotifier(preview_dir)
     if not settings.telegram_token or not settings.telegram_chat_id:
         raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")
-    return TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session)
+    return TelegramNotifier(settings.telegram_token, settings.telegram_chat_id, session,
+                            load_topics(settings.topics_path))
+
+
+def setup_topics(settings: Settings) -> None:
+    """Cria no chat os tópicos que ainda não existem e guarda os números em state/topics.json."""
+    notifier = build_notifier(settings, build_session(), dry_run=False, preview_dir=None)
+    topics = load_topics(settings.topics_path)
+    for key, name in TOPIC_NAMES.items():
+        if key not in topics:
+            topics[key] = notifier.create_topic(name)
+            save_topics(settings.topics_path, topics)  # logo a seguir: se o próximo falhar, este não se repete
+            log.info("Tópico criado: %s (%d)", name, topics[key])
 
 
 def build_llm(settings: Settings) -> LLMClient:
@@ -249,6 +264,19 @@ def build_stat_leader_source(settings: Settings, session, store: SeenStore) -> S
     return StatLeaderSource(client, store.meta, leader_settings)
 
 
+def build_season_stats_source(settings: Settings, session, store: SeenStore) -> SeasonStatsSource | None:
+    """Cria a fonte dos números da época sub-23 (FotMob), se estiver ligada."""
+    cfg = settings.season_stats
+    if not cfg.enabled or not cfg.leagues:
+        return None
+    names = dict(settings.match_stats.fotmob_leagues + settings.stat_leaders.league_names)
+    return SeasonStatsSource(
+        FotmobClient(session, settings.match_stats.fotmob_interval_seconds), store.meta,
+        SeasonStatsSettings(leagues=cfg.leagues, league_names=tuple(names.items()), max_age=settings.max_age,
+                            **dict(cfg.options)),
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     """Executa o monitor uma vez.
 
@@ -262,10 +290,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--test-telegram", action="store_true", help="envia uma mensagem de teste e sai")
     parser.add_argument("--performance", metavar="JOGADOR",
                         help="envia o copy do último jogo deste jogador (nome ou id do FotMob) e sai")
+    parser.add_argument("--setup-topics", action="store_true", help="cria os tópicos do chat do Telegram e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
     settings = load_settings(args.config)
+    if args.setup_topics:
+        setup_topics(settings)
+        return 0
     if args.test_telegram:
         if not settings.telegram_token or not settings.telegram_chat_id:
             raise SystemExit("Faltam TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID")

@@ -143,6 +143,20 @@ stat_leaders:
   min_minutes_rate_stats: 450
   players_per_run: 10            # páginas de jogadores lidas por execução (minutos na liga)
 
+# Números da época de jogadores até max_age anos: jogos, golos, assistências e minutos por golo/assistência na liga.
+# Um post por jogador em cada patamar de "step" golos + assistências; primeiro os que precisam de menos minutos.
+season_stats:
+  enabled: true
+  leagues: [47, 48, 87, 55, 54, 53, 61, 57, 40]   # os nomes vêm de match_stats.fotmob_leagues
+  min_contributions: 8               # golos + assistências mínimos
+  max_minutes_per_contribution: 120  # no máximo N minutos por golo/assistência
+  step: 5                            # volta a sair a cada 5 golos + assistências (8, 13, 18…)
+  posts_per_day: 3
+  post_hour_utc: 9
+  refresh_hours: 24                  # cada ranking é relido uma vez por dia
+  leagues_per_run: 2
+  players_per_run: 8                 # páginas de jogadores lidas por execução (idade)
+
 # Limite de notificações por execução (evita spam se houver muitas notícias de uma vez).
 max_notifications_per_run: 8
 
