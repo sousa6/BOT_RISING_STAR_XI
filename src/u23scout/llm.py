@@ -7,6 +7,8 @@ import logging
 
 from openai import OpenAI, OpenAIError
 
+from .health import COUNTERS, LLM_CALLS
+
 log = logging.getLogger(__name__)
 
 
@@ -69,6 +71,7 @@ class LLMClient:
         """
         last_error: Exception | None = None
         for _ in range(self.retries + 1):
+            COUNTERS[LLM_CALLS] += 1
             try:
                 response = self.client.chat.completions.create(
                     model=self.model,

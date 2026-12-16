@@ -271,6 +271,12 @@ social:
 # (og:image: mais recente, mas muitas vezes com texto/marca d'água do jornal). Quando há as duas, vão ambas.
 photo_preference: [wikimedia, article]
 
+# Resumo diário no chat geral: o que saiu na véspera, o que falhou e se há algo para ver.
+health_report:
+  enabled: true
+  hour: 7                        # hora UTC; sai na primeira execução a partir daqui
+  expected_runs_per_day: 144     # de 10 em 10 minutos; com menos de 3/4 disto, o resumo avisa (0 = não verifica)
+
 # Ficheiros de estilo e de estado.
 style_dir: style
 state_path: state/seen.json

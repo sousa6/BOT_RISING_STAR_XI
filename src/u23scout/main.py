@@ -6,6 +6,7 @@ import argparse
 import logging
 import os
 import sys
+from contextlib import AbstractContextManager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from .copywriter import Copywriter, StyleProfile
 from .feedback import FEEDBACK_FILE, FeedbackStore
 from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
+from .health_report import HealthMonitor
 from .http import Throttle, build_session
 from .llm import LLMClient, LLMError
 from .matchstats import (
@@ -161,6 +163,13 @@ def build_button_command(settings: Settings, dry_run: bool, post_id: str,
         notifier,
         StateBranch(settings.state_path.parent, os.environ["GITHUB_REF_NAME"]) if on_github else None,
     )
+
+
+def build_health_monitor(settings: Settings, pipeline: ScoutPipeline, dry_run: bool) -> AbstractContextManager:
+    """Contagem de falhas e resumo diário da execução; no modo dry-run não conta, não envia nem grava."""
+    if dry_run:
+        return nullcontext()
+    return HealthMonitor(pipeline.store, pipeline.publisher.notifier, settings.health_report, settings.secrets)
 
 
 def build_notifier(settings: Settings, session, dry_run: bool, preview_dir: Path | None) -> Notifier:
@@ -373,7 +382,9 @@ def main(argv: list[str] | None = None) -> int:
         command = build_season_command(settings, args.dry_run, Path(args.preview_dir))
         return 0 if command.run(args.season, previous=args.previous_copy) else 1
     try:
-        build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
+        pipeline = build_pipeline(settings, args.dry_run, Path(args.preview_dir))
+        with build_health_monitor(settings, pipeline, args.dry_run):
+            pipeline.run()
     except LLMError as exc:
         log.error("Erro no LLM: %s", exc)
         return 1

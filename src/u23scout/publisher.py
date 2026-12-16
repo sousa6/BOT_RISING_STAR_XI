@@ -11,6 +11,7 @@ from enum import Enum
 from .analyst import StoryFacts
 from .buttons import PostButtons
 from .copywriter import Copywriter
+from .health import COUNTERS, SENT
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
 from .topics import topic_of
@@ -74,6 +75,8 @@ class StoryPublisher:
         sent = self.notifier.send(Notification(copy=result.text, details=self.details(story),
                                                photos=self.media.build(story), slug=story.player_name,
                                                topic=topic, buttons=buttons))
+        if sent:
+            COUNTERS[f"{SENT}{topic}"] += 1
         return PublishResult.SENT if sent else PublishResult.NOT_SENT
 
     @staticmethod
