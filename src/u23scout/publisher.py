@@ -9,6 +9,7 @@ import logging
 
 from .analyst import StoryFacts
 from .copywriter import Copywriter
+from .health import COUNTERS, SENT
 from .media import MediaBuilder
 from .notifier import Notification, Notifier
 from .topics import topic_of
@@ -47,9 +48,12 @@ class StoryPublisher:
         story.card_stats = result.card  # o cartão mostra só números que estão no tweet
         log.info("A enviar %s (%s, acontecimento %s, %s): %s", story.player_name, result.format,
                  story.event_date or "?", story.item.source, story.item.title[:90])
-        return self.notifier.send(Notification(copy=result.text, details=self.details(story),
-                                               photos=self.media.build(story), slug=story.player_name,
-                                               topic=topic_of(story, result.format)))
+        topic = topic_of(story, result.format)
+        sent = self.notifier.send(Notification(copy=result.text, details=self.details(story),
+                                               photos=self.media.build(story), slug=story.player_name, topic=topic))
+        if sent:
+            COUNTERS[f"{SENT}{topic}"] += 1
+        return sent
 
     @staticmethod
     def details(story: StoryFacts) -> str:

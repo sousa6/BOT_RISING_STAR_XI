@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+from contextlib import AbstractContextManager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -14,6 +15,7 @@ from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
 from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
+from .health_report import HealthMonitor
 from .http import Throttle, build_session
 from .llm import LLMClient, LLMError
 from .matchstats import (
@@ -114,6 +116,13 @@ def build_performance_command(settings: Settings, dry_run: bool,
         StoryPublisher(build_copywriter(settings, build_llm(settings)), build_media(settings, session), notifier),
         notifier,
     )
+
+
+def build_health_monitor(settings: Settings, pipeline: ScoutPipeline, dry_run: bool) -> AbstractContextManager:
+    """Contagem de falhas e resumo diário da execução; no modo dry-run não conta, não envia nem grava."""
+    if dry_run:
+        return nullcontext()
+    return HealthMonitor(pipeline.store, pipeline.publisher.notifier, settings.health_report, settings.secrets)
 
 
 def build_notifier(settings: Settings, session, dry_run: bool, preview_dir: Path | None) -> Notifier:
@@ -309,7 +318,9 @@ def main(argv: list[str] | None = None) -> int:
         command = build_performance_command(settings, args.dry_run, Path(args.preview_dir))
         return 0 if command.run(args.performance) else 1
     try:
-        build_pipeline(settings, args.dry_run, Path(args.preview_dir)).run()
+        pipeline = build_pipeline(settings, args.dry_run, Path(args.preview_dir))
+        with build_health_monitor(settings, pipeline, args.dry_run):
+            pipeline.run()
     except LLMError as exc:
         log.error("Erro no LLM: %s", exc)
         return 1

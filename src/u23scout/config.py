@@ -182,6 +182,29 @@ class SocialConfig:
 
 
 @dataclass(frozen=True)
+class HealthReportConfig:
+    """Resumo diário da saúde do bot (secção health_report do config.yaml).
+
+    Attributes:
+        hour: Hora UTC a partir da qual sai o resumo da véspera.
+        expected_runs_per_day: Execuções de um dia normal (0 para não avisar quando há poucas).
+    """
+
+    enabled: bool = False
+    hour: int = 7
+    expected_runs_per_day: int = 144
+
+    @classmethod
+    def from_dict(cls, raw: dict | None) -> HealthReportConfig:
+        """Cria a configuração a partir do YAML (secção ausente = desligado)."""
+        raw = raw or {}
+        config = cls(**{k: raw[k] for k in ("enabled", "hour", "expected_runs_per_day") if k in raw})
+        if config.hour not in range(24):
+            raise ValueError(f"health_report.hour deve ser uma hora de 0 a 23, não {config.hour!r}")
+        return config
+
+
+@dataclass(frozen=True)
 class Settings:
     """Configuração completa de uma execução."""
 
@@ -215,6 +238,7 @@ class Settings:
     state_path: Path
     state_retention_days: int
     season_stats: SeasonStatsConfig = field(default_factory=SeasonStatsConfig)
+    health_report: HealthReportConfig = field(default_factory=HealthReportConfig)
     topics_path: Path = Path("state/topics.json")
     telegram_token: str | None = field(default=None, repr=False)
     telegram_chat_id: str | None = None
@@ -223,6 +247,13 @@ class Settings:
     api_football_key: str | None = field(default=None, repr=False)
     reddit_client_id: str | None = None
     reddit_client_secret: str | None = field(default=None, repr=False)
+
+    @property
+    def secrets(self) -> tuple[str, ...]:
+        """Valores que nunca podem aparecer no estado (o repositório é público) nem numa mensagem."""
+        values = (self.telegram_token, self.telegram_chat_id, self.llm_api_key, self.llm_base_url,
+                  self.api_football_key, self.reddit_client_id, self.reddit_client_secret)
+        return tuple(v for v in values if v)
 
 
 def _load_dotenv(path: Path) -> None:
@@ -294,6 +325,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         talents=TalentsConfig.from_dict(raw.get("talents")),
         stat_leaders=StatLeadersConfig.from_dict(raw.get("stat_leaders")),
         season_stats=SeasonStatsConfig.from_dict(raw.get("season_stats")),
+        health_report=HealthReportConfig.from_dict(raw.get("health_report")),
         topics_path=root / raw.get("topics_path", "state/topics.json"),
         copy_language=raw.get("copy_language", "en"),
         max_copy_chars=int(raw.get("max_copy_chars", 600)),

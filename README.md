@@ -124,6 +124,26 @@ Para ligar: ativa os tópicos do bot no **@BotFather**, corre
 `PYTHONPATH=src .venv/bin/python -m u23scout.main --setup-topics` e envia o `state/topics.json` para o GitHub.
 Sem esse ficheiro, ou se um tópico for apagado, as mensagens seguem para o chat geral. Regras em `src/u23scout/topics.py`.
 
+## Resumo diário: está tudo a funcionar?
+
+Uma mensagem por dia no chat geral, na primeira execução a partir das 7h UTC, sobre o dia anterior (UTC): histórias
+enviadas por tópico, o que falhou e quantas vezes o bot correu e chamou a IA. A primeira linha diz tudo:
+
+- **✅ Tudo normal**: sem falhas, ou só falhas passageiras e recusas de rotina (o Google News recusa pesquisas todos os
+  dias).
+- **⚠️ Há algo para ver**: a mesma falha em várias execuções (5, ou 3 nos textos, prints e envios), um texto ou o print a
+  falhar dois dias seguidos, menos de 3/4 das execuções esperadas, ou um tópico vazio depois de 7 dias seguidos com histórias.
+
+As falhas vêm dos avisos do log (`WARNING`/`ERROR`): um aviso novo aparece sozinho, com a mensagem original. Para o
+mostrar em linguagem corrente, junta uma linha a `FAILURE_KINDS` em `src/u23scout/health_report.py`.
+
+- **Se a mensagem não chegar, o bot está parado** (ou o Telegram recusou-a: nesse caso volta a tentar na execução
+  seguinte). Vê o separador *Actions* do GitHub.
+- O que se pede no chat (`/performance`…) corre à parte e não grava estas contagens. Também não entra uma execução
+  cujo estado não chegou a ser gravado no repositório.
+- Os totais ficam em `state/seen.json` (`meta.health`, 8 dias), sem endereços, tokens nem chaves.
+- Configura-se em `health_report` no `config.yaml` (`enabled`, `hour`, `expected_runs_per_day`).
+
 ## Season Stats: números da época sub-23 (FotMob)
 
 `15 GAMES.` / `12 GOALS.` / `11 ASSISTS.` / `54 MINUTES PER G/A.` + `NOME (19) in LaLiga this season.`
