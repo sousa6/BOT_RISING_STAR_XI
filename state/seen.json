@@ -2566,6 +2566,7 @@
   "27a3a4e53c788bb7": "2026-12-13T04:40:36.554799+00:00",
   "27a55ec96dfdb42f": "2026-12-16T22:00:42.633995+00:00",
   "27a668a68f64b606": "2026-12-15T04:30:52.161860+00:00",
+  "27b3eb03673a74ff": "2026-12-17T03:00:41.255370+00:00",
   "27bab635a4e824b4": "2026-12-14T20:00:54.959195+00:00",
   "27baf0dc23c30091": "2026-12-16T04:20:28.102345+00:00",
   "27c562a1abced8d0": "2026-12-12T10:30:47.219573+00:00",
@@ -3772,6 +3773,7 @@
   "3b2babc12ef7282d": "2026-12-12T23:40:30.540859+00:00",
   "3b2bf297b976c179": "2026-12-10T15:40:35.467707+00:00",
   "3b3294aa1351b1e2": "2026-12-11T15:20:34.577639+00:00",
+  "3b34179852fc1a9b": "2026-12-17T03:00:41.255370+00:00",
   "3b38f2e55149e7fa": "2026-12-13T18:30:57.150913+00:00",
   "3b3bb340efc31900": "2026-12-13T10:00:55.210174+00:00",
   "3b41c2327497ed39": "2026-12-15T15:10:28.651355+00:00",
@@ -12177,6 +12179,7 @@
   "ba8231127ccc57de": "2026-12-16T15:50:28.255010+00:00",
   "ba85d308f45f2faa": "2026-12-15T16:50:28.924576+00:00",
   "ba87b06fbc66891b": "2026-12-13T06:00:56.726385+00:00",
+  "ba8b412a58cb37a2": "2026-12-17T03:00:41.255370+00:00",
   "ba8caefb312105cc": "2026-12-11T18:31:04.418290+00:00",
   "ba95f00e2d094d19": "2026-12-13T18:30:57.150913+00:00",
   "baa607cd21a2b96e": "2026-12-15T22:10:29.765145+00:00",
@@ -17665,10 +17668,10 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 31,
-       "runs": 15,
+       "n": 36,
+       "runs": 16,
        "who": {
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 3,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
@@ -17680,13 +17683,13 @@
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News en-US (\"wonderkid\" football)": 2,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 4,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 5,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
        }
@@ -17715,8 +17718,8 @@
        }
       }
      },
-     "llm": 58,
-     "runs": 18,
+     "llm": 59,
+     "runs": 19,
      "sent": {
       "news": 3,
       "performances": 2
@@ -17725,7 +17728,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 4,
+  "news_search_cursor": 24,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -46322,9 +46325,9 @@
     }
    },
    "checked": {
-    "112": "2026-12-16T14:50:33.236877+00:00",
-    "130": "2026-12-16T14:50:33.236877+00:00",
-    "268": "2026-12-16T14:50:33.236877+00:00",
+    "112": "2026-12-17T03:00:41.255370+00:00",
+    "130": "2026-12-17T03:00:41.255370+00:00",
+    "268": "2026-12-17T03:00:41.255370+00:00",
     "40": "2026-12-17T02:20:31.903518+00:00",
     "47": "2026-12-17T02:20:31.903518+00:00",
     "48": "2026-12-17T02:20:31.903518+00:00",
