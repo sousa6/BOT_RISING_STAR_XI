@@ -2985,6 +2985,7 @@
   "2e5d34ea3ef01094": "2026-12-10T17:30:55.716870+00:00",
   "2e5d535e6a14d540": "2026-12-10T19:10:34.880926+00:00",
   "2e67775f72641317": "2026-12-15T23:50:39.024172+00:00",
+  "2e6a08e496d3a13d": "2026-12-17T00:50:33.437988+00:00",
   "2e6b766dab18a887": "2026-12-12T17:10:35.270058+00:00",
   "2e6eca7e1ebee363": "2026-12-16T19:30:40.700075+00:00",
   "2e6ff91f1f2009e0": "2026-12-14T18:01:01.516278+00:00",
@@ -16328,6 +16329,7 @@
   "fb494919df57292b": "2026-12-16T00:30:51.476829+00:00",
   "fb4a6db4a4b5d876": "2026-12-10T23:30:53.565265+00:00",
   "fb51890314f1e3be": "2026-12-16T10:30:39.244898+00:00",
+  "fb52e5ded30e32de": "2026-12-17T00:50:33.437988+00:00",
   "fb570ac4dc42bbdc": "2026-12-10T17:50:39.748844+00:00",
   "fb573fab2d55af33": "2026-12-14T21:20:37.589540+00:00",
   "fb582dc9b2f59438": "2026-12-15T07:01:02.528459+00:00",
@@ -17551,14 +17553,15 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 5,
-       "runs": 3,
+       "n": 6,
+       "runs": 4,
        "who": {
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
-        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1
+        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1
        }
       },
       "sources||Feed %s falhou: %s": {
@@ -17570,8 +17573,8 @@
        }
       }
      },
-     "llm": 29,
-     "runs": 5,
+     "llm": 30,
+     "runs": 6,
      "sent": {
       "news": 3,
       "performances": 2
@@ -17580,7 +17583,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 54,
+  "news_search_cursor": 12,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
