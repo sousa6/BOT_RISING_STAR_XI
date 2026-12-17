@@ -8438,6 +8438,7 @@
   "8204a158058d1712": "2026-12-17T01:40:31.954669+00:00",
   "82058d6e270ca27e": "2026-12-14T23:10:33.684099+00:00",
   "8205c6cd3c396205": "2026-12-12T22:50:32.767782+00:00",
+  "8209c887bc015e93": "2026-12-17T05:00:44.898631+00:00",
   "820b0659f6647252": "2026-12-17T00:00:41.798733+00:00",
   "820cb3be888374a1": "2026-12-11T23:40:32.660506+00:00",
   "820efbb05c052ac3": "2026-12-11T16:50:33.895598+00:00",
@@ -8795,6 +8796,7 @@
   "8738aa95345aeb8e": "2026-12-11T08:40:46.893674+00:00",
   "873b558283f1b5b2": "2026-12-12T16:48:52.014350+00:00",
   "874890c959bd6e4d": "2026-12-13T19:20:32.007568+00:00",
+  "874c38e3be37f639": "2026-12-17T05:00:44.898631+00:00",
   "874c3b3eb14ebe2d": "2026-12-14T04:20:34.077842+00:00",
   "87600f238aee3e13": "2026-12-11T11:40:35.077856+00:00",
   "876079af4dfdd595": "2026-12-11T22:40:39.525501+00:00",
@@ -12398,6 +12400,7 @@
   "bd19155bdef4ab60": "2026-12-12T13:50:35.611360+00:00",
   "bd1b9ac4e0c4f199": "2026-12-15T08:00:56.943953+00:00",
   "bd1fbd552d59b808": "2026-12-15T09:30:45.627822+00:00",
+  "bd23cfb0e1b9d502": "2026-12-17T05:00:44.898631+00:00",
   "bd246896b78f898d": "2026-12-13T18:50:37.374820+00:00",
   "bd278418c6f60ca1": "2026-12-15T12:40:28.269826+00:00",
   "bd2aa230a6a4df1c": "2026-12-14T17:40:33.505779+00:00",
@@ -17747,31 +17750,31 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 47,
-       "runs": 23,
+       "n": 52,
+       "runs": 24,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 3,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
-        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 2,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News en-GB (\"wonderkid\" football)": 1,
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 2,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 4,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 6,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 3,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 4,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 3,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 3,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
        }
       },
@@ -17799,8 +17802,8 @@
        }
       }
      },
-     "llm": 82,
-     "runs": 30,
+     "llm": 85,
+     "runs": 31,
      "sent": {
       "news": 8,
       "performances": 2
@@ -17809,7 +17812,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 58,
+  "news_search_cursor": 16,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
