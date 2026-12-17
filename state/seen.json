@@ -12011,6 +12011,7 @@
   "b713f3cad670f0f5": "2026-12-14T10:00:58.071917+00:00",
   "b713fb5009786887": "2026-12-10T18:20:34.952854+00:00",
   "b71d1120cf9bc400": "2026-12-12T10:30:47.219573+00:00",
+  "b71fbc6f583aeac8": "2026-12-17T04:20:27.280076+00:00",
   "b7217eb904dd908d": "2026-12-12T14:50:43.294206+00:00",
   "b722e7dd07348449": "2026-12-12T11:40:35.159807+00:00",
   "b72438c45de460ae": "2026-12-15T05:20:42.147700+00:00",
@@ -17772,17 +17773,17 @@
        }
       }
      },
-     "llm": 75,
-     "runs": 26,
+     "llm": 78,
+     "runs": 27,
      "sent": {
-      "news": 7,
+      "news": 8,
       "performances": 2
      }
     }
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 40,
+  "news_search_cursor": 60,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24563,6 +24564,20 @@
     "related_club": "Liverpool",
     "sent": "2026-12-17T04:10:36.029153+00:00",
     "title": "Liverpool transfer news: Lamine Camara transfer door opens but Reds face 'major' hurdle - Sports Mole"
+   },
+   {
+    "category": "debut",
+    "club": "Barcelona",
+    "event_date": "2026-12-16",
+    "facts": [
+     "The headline says Orian Goren was thrilled to make his debut for Hansi Flick\u2019s Barcelona side.",
+     "The headline says everyone dreams of playing for Barcelona."
+    ],
+    "names": [
+     "Orian Goren"
+    ],
+    "sent": "2026-12-17T04:20:27.280076+00:00",
+    "title": "Everyone dreams of playing for Barcelona \u2013 Orian Goren thrilled to make debut for Hansi Flick\u2019s side"
    }
   ],
   "stat_leaders": {
@@ -87303,6 +87318,7 @@
   "news/gonzalez:2026-12-16:manu": "2026-12-16T11:10:26.238645+00:00",
   "news/goren:2026-12-15:orian": "2026-12-15T21:20:31.428156+00:00",
   "news/goren:2026-12-16:orian": "2026-12-16T00:40:36.255266+00:00",
+  "news/goren:2026-12-17:orian": "2026-12-17T04:20:27.280076+00:00",
   "news/gui:2026-12-15:davy": "2026-12-15T17:10:26.409692+00:00",
   "news/guijarro:2026-12-16:hugo": "2026-12-16T12:10:23.797582+00:00",
   "news/guilherme:2026-12-15:arthur": "2026-12-15T22:50:31.539288+00:00",
