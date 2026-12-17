@@ -7971,6 +7971,7 @@
   "7ad6ee377d4d66b3": "2026-12-12T18:50:33.503321+00:00",
   "7ad8bb3a067acf56": "2026-12-14T13:10:34.759695+00:00",
   "7adac7038dc573d2": "2026-12-12T23:40:30.540859+00:00",
+  "7adad6b10d7befa5": "2026-12-17T03:50:27.134212+00:00",
   "7ae1340060faa01e": "2026-12-16T14:30:37.536752+00:00",
   "7ae539b3111cb8f4": "2026-12-14T15:20:36.509464+00:00",
   "7ae5506c9d42feda": "2026-12-12T09:50:30.204199+00:00",
@@ -17753,15 +17754,15 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 4,
-       "runs": 4,
+       "n": 5,
+       "runs": 5,
        "who": {
-        "Record": 4
+        "Record": 5
        }
       }
      },
-     "llm": 70,
-     "runs": 23,
+     "llm": 71,
+     "runs": 24,
      "sent": {
       "news": 6,
       "performances": 2
@@ -17770,7 +17771,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 42,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
