@@ -3399,6 +3399,7 @@
   "34d13035948f1b68": "2026-12-16T02:30:36.915840+00:00",
   "34d1fcb3e305f22d": "2026-12-10T17:30:55.716870+00:00",
   "34d3bc96aea76824": "2026-12-15T15:10:28.651355+00:00",
+  "34d67ad4b0a868a5": "2026-12-17T05:50:31.535910+00:00",
   "34d7e510d539dd54": "2026-12-11T06:50:34.706493+00:00",
   "34dc43d88a3f554a": "2026-12-13T11:00:57.346790+00:00",
   "34dcb83243f2c0e9": "2026-12-16T08:00:47.761569+00:00",
@@ -3891,6 +3892,7 @@
   "3d02455d4e1bdc24": "2026-12-12T13:40:36.923982+00:00",
   "3d1ac867c6e6ec39": "2026-12-10T17:30:55.716870+00:00",
   "3d234e00df3f44b9": "2026-12-15T15:10:28.651355+00:00",
+  "3d241e227c4d0cc2": "2026-12-17T05:50:31.535910+00:00",
   "3d26651e189e60f6": "2026-12-12T23:00:59.865096+00:00",
   "3d2fbb6ac46736af": "2026-12-10T19:40:36.690880+00:00",
   "3d342f8c77c76e20": "2026-12-10T22:10:35.112282+00:00",
@@ -13463,6 +13465,7 @@
   "cc66dda8ead67b8f": "2026-12-14T07:30:49.957030+00:00",
   "cc6fd3d884867a5d": "2026-12-16T20:10:40.984168+00:00",
   "cc702a51347b3075": "2026-12-15T22:40:26.189291+00:00",
+  "cc709477ffd3b8ba": "2026-12-17T05:50:31.535910+00:00",
   "cc7367eb38e032a5": "2026-12-12T18:20:35.088269+00:00",
   "cc74014339ad76d3": "2026-12-13T18:30:57.150913+00:00",
   "cc7a78135385cd41": "2026-12-13T01:20:36.781567+00:00",
@@ -13606,6 +13609,7 @@
   "ce6634cea643dbe2": "2026-12-16T10:50:34.649065+00:00",
   "ce698b56de1bd5c1": "2026-12-16T20:10:40.984168+00:00",
   "ce6aa9ec23ceb5d2": "2026-12-15T07:40:35.205319+00:00",
+  "ce6b65cbca2582f2": "2026-12-17T05:50:31.535910+00:00",
   "ce6bd15be29b7f34": "2026-12-11T14:30:48.946328+00:00",
   "ce6c70a1bd9d4fce": "2026-12-16T17:10:27.857290+00:00",
   "ce71a261982b8cbe": "2026-12-10T16:01:07.063859+00:00",
@@ -14094,6 +14098,7 @@
   "d57e8375c79ac07d": "2026-12-15T16:40:29.122596+00:00",
   "d5864fdf520a60d9": "2026-12-13T15:30:51.202522+00:00",
   "d58687f09b668057": "2026-12-14T07:00:58.802671+00:00",
+  "d58933127b29ea89": "2026-12-17T05:50:31.535910+00:00",
   "d58d4f85bcad87c3": "2026-12-14T12:01:05.911939+00:00",
   "d5916031675d1ad4": "2026-12-15T19:10:28.292191+00:00",
   "d5916bbb5c5ff52d": "2026-12-10T19:01:05.049318+00:00",
@@ -15262,6 +15267,7 @@
   "e759ef63cf6a4996": "2026-12-15T04:40:36.223524+00:00",
   "e75b896150d3c608": "2026-12-14T14:20:38.891871+00:00",
   "e763d72807ab4d7a": "2026-12-12T15:40:31.248337+00:00",
+  "e764beb0bed189b3": "2026-12-17T05:50:31.535910+00:00",
   "e769ef36bd221f8a": "2026-12-16T01:00:41.799542+00:00",
   "e773a5031da1af22": "2026-12-11T14:50:34.185157+00:00",
   "e777e4b296f7f1c1": "2026-12-11T06:30:58.655959+00:00",
@@ -17769,8 +17775,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 56,
-       "runs": 27,
+       "n": 57,
+       "runs": 28,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
@@ -17793,6 +17799,7 @@
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 3,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 3,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
@@ -17822,17 +17829,17 @@
        }
       }
      },
-     "llm": 90,
-     "runs": 35,
+     "llm": 94,
+     "runs": 36,
      "sent": {
-      "news": 8,
+      "news": 9,
       "performances": 2
      }
     }
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24627,6 +24634,23 @@
     ],
     "sent": "2026-12-17T04:20:27.280076+00:00",
     "title": "Everyone dreams of playing for Barcelona \u2013 Orian Goren thrilled to make debut for Hansi Flick\u2019s side"
+   },
+   {
+    "category": "transfer",
+    "club": "Al Nassr",
+    "event_date": "2026-12-17",
+    "facts": [
+     "Al Nassr is preparing Cristiano Ronaldo Jr.'s first professional contract.",
+     "A three-year contract proposal is on the table.",
+     "His salary would be similar to that of other young Al Nassr players, rather than close to \u20ac1 million per year plus bonuses and commercial revenue, as previously reported by Calciomercato.",
+     "The 16-year-old has trained with Al Nassr's first team.",
+     "He has made his debut for Portugal's U17 national team."
+    ],
+    "names": [
+     "Cristiano Ronaldo Jr."
+    ],
+    "sent": "2026-12-17T05:50:31.535910+00:00",
+    "title": "Cristianinho quase profissional"
    }
   ],
   "stat_leaders": {
@@ -87423,6 +87447,7 @@
   "news/riedl:2026-12-16:jan": "2026-12-16T09:40:30.075321+00:00",
   "news/rodriguez:2026-12-15:randall": "2026-12-15T15:50:30.739003+00:00",
   "news/ronaldo:2026-12-16:cristiano": "2026-12-16T15:10:38.770200+00:00",
+  "news/ronaldo:2026-12-17:cristiano": "2026-12-17T05:50:31.535910+00:00",
   "news/rooney:2026-12-16:kai": "2026-12-16T08:10:31.584520+00:00",
   "news/sales:2026-12-16:breno": "2026-12-16T00:20:27.165491+00:00",
   "news/samu:2026-12-15": "2026-12-15T18:40:34.630888+00:00",
