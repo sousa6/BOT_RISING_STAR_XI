@@ -74,6 +74,9 @@ class PostContext:
         competition: Competição em que lidera essas estatísticas ou a que dizem respeito os totais da época.
         season_totals: Totais da época (rótulo, valor), pela ordem do post.
         past_season: Época dos totais quando já não é a atual ("2025/2026"); None = «this season».
+        last_games: Últimos jogos na liga (símbolos, adversário), pela ordem do post.
+        pronoun: Determinante da frase desses jogos ("his", "her" ou "the").
+        club: Clube por que os jogou.
     """
 
     name: str
@@ -90,6 +93,9 @@ class PostContext:
     competition: str | None = None
     season_totals: tuple[tuple[str, str], ...] = ()
     past_season: str | None = None
+    last_games: tuple[tuple[str, str], ...] = ()
+    pronoun: str = "the"
+    club: str | None = None
 
     def player(self, with_position: bool = False) -> str:
         """Nome a negrito com a idade (e a posição) dentro do negrito: **NAME (21, CB)**."""
@@ -684,6 +690,38 @@ class SeasonTotalsFormat(PostFormat):
         return Post(self.key, text, end, card=[CardStat(value, label) for label, value in ctx.season_totals])
 
 
+class LastGamesFormat(PostFormat):
+    """Últimos jogos na liga, uma linha por jogo com um símbolo por golo e assistência, escolhidos pelo código.
+
+    O LLM escolhe só o emoji e o remate.
+    """
+
+    key = "last_games"
+    use_when = "a player's last league games, one line per game; lines chosen by the code (facts.last_games)."
+    fields = ('{"emoji": "🥶", "closer": "ON THE RISE", "closer_emoji": "🚀"}  (the code adds the sentence with the '
+              'name and one line per game: ⚽ goal, 🅰️ assist, 🧤 clean sheet, ❌ none. Optional closer: 1-6 words in '
+              'CAPS, without numbers, true to the form these games show; null when most games are ❌)')
+    example = ("🏴󠁧󠁢󠁥󠁮󠁧󠁿🥶 **MIKEY MOORE (19)** in his last four Bundesliga games for Köln:\n\n⚽ vs Bayern München\n"
+               "🅰️ vs Elversberg\n❌ vs Augsburg\n⚽⚽ vs RB Leipzig\n\nON THE RISE 🚀")
+    _COUNTS = {2: "two ", 3: "three ", 4: "four ", 5: "five "}
+
+    def fits(self, facts: dict) -> bool:
+        """Só para jogos escolhidos pelo código."""
+        return bool(facts.get("last_games"))
+
+    def render(self, data: dict, ctx: PostContext) -> Post:
+        """Monta o tweet com os jogos e o remate do LLM."""
+        if not ctx.last_games or not ctx.competition or not ctx.club:
+            raise FormatError("This format needs the games, the league and the club.")
+        end = closer(data)
+        count = len(ctx.last_games)
+        games = f"{self._COUNTS.get(count, '')}{ctx.competition} game{'s' if count > 1 else ''}"
+        head = (f"{ctx.flag}{emoji(data, default='🔥')} {ctx.player()} in {ctx.pronoun} last {games} "
+                f"for {ctx.club}:")
+        rows = "\n".join(f"{marks} vs {opponent}" for marks, opponent in ctx.last_games)
+        return Post(self.key, "\n\n".join(b for b in (head, rows, end) if b), end)
+
+
 def _title(label: str) -> str:
     """Rótulo em Title Case, mantendo siglas e "per" ("Expected goals (xG) per 90" → "Expected Goals (xG) per 90")."""
     small = {"per", "in", "of", "on", "and", "+"}
@@ -702,7 +740,8 @@ def allowed_formats(facts: dict) -> list[PostFormat]:
     Uma lista de talentos só pode ser publicada como lista; uma liderança ou uma exibição com as linhas escolhidas
     pelo código, só nesse formato; um ranking, só como ranking.
     """
-    for special in (TalentListFormat(), SeasonTotalsFormat(), StatLeaderFormat(), PresetMatchFormat()):
+    for special in (TalentListFormat(), LastGamesFormat(), SeasonTotalsFormat(), StatLeaderFormat(),
+                    PresetMatchFormat()):
         if special.fits(facts):
             return [special]
     ranking = [f for f in FORMATS if isinstance(f, RankingFormat) and f.fits(facts)]

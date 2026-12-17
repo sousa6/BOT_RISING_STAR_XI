@@ -258,7 +258,7 @@ def absolute(page_url: str) -> str:
     return path if path.startswith("http") else f"{BASE_URL}{path}"
 
 
-def _parse_time(value: str | None) -> datetime | None:
+def parse_time(value: str | None) -> datetime | None:
     """Data/hora ISO do FotMob ("2026-12-13T20:00:00.000Z")."""
     if not value:
         return None
@@ -268,7 +268,7 @@ def _parse_time(value: str | None) -> datetime | None:
         return None
 
 
-def _number(value: object) -> float | None:
+def number_or_none(value: object) -> float | None:
     """Converte um valor numérico do JSON (None para ausente ou inválido)."""
     if isinstance(value, bool) or value is None:
         return None
@@ -299,7 +299,7 @@ def parse_fixtures(props: dict) -> list[FixtureRef]:
     fixtures = []
     for entry in ((props.get("fixtures") or {}).get("allMatches") or []):
         status = entry.get("status") or {}
-        kickoff = _parse_time(status.get("utcTime"))
+        kickoff = parse_time(status.get("utcTime"))
         if not kickoff or not entry.get("pageUrl"):
             continue
         fixtures.append(FixtureRef(
@@ -318,10 +318,10 @@ def _stats_of(entry: dict) -> dict[str, StatValue]:
     for section in entry.get("stats") or []:
         for item in (section.get("stats") or {}).values():
             key, stat = item.get("key"), item.get("stat") or {}
-            value = _number(stat.get("value"))
+            value = number_or_none(stat.get("value"))
             if not key or value is None or stat.get("type") == "boolean":
                 continue
-            stats.setdefault(str(key), StatValue(value, _number(stat.get("total"))))
+            stats.setdefault(str(key), StatValue(value, number_or_none(stat.get("total"))))
     return stats
 
 
@@ -357,7 +357,7 @@ def parse_match(props: dict) -> MatchData:
         match_id=str(general["matchId"]), page_url="",
         league=str(general.get("leagueName") or ""), home=home, away=away,
         home_score=_int_or_none(teams[0].get("score")), away_score=_int_or_none(teams[-1].get("score")),
-        kickoff=_parse_time(general.get("matchTimeUTCDate")), finished=bool(general.get("finished")),
+        kickoff=parse_time(general.get("matchTimeUTCDate")), finished=bool(general.get("finished")),
         cancelled=bool(status.get("cancelled")),
     )
     for raw_id, entry in (content.get("playerStats") or {}).items():
@@ -367,7 +367,7 @@ def parse_match(props: dict) -> MatchData:
 
 def _int_or_none(value: object) -> int | None:
     """Inteiro ou None."""
-    number = _number(value)
+    number = number_or_none(value)
     return int(number) if number is not None else None
 
 
@@ -393,7 +393,7 @@ def _performance(player_id: int, entry: dict, lineup: dict[int, tuple[dict, str]
         player_id=player_id, name=str(entry.get("name") or info.get("name") or ""), team=team,
         opponent=match.away if is_home else match.home,
         minutes=int(stats["minutes_played"].value) if "minutes_played" in stats else 0,
-        rating=round(rating.value, 2) if rating else _number(performance.get("rating")),
+        rating=round(rating.value, 2) if rating else number_or_none(performance.get("rating")),
         age=_int_or_none(info.get("age")), country_code=info.get("countryCode"), country=info.get("countryName"),
         position=position, group=group_of(position, usual), shirt=str(info.get("shirtNumber") or "") or None,
         goals=int(stats["goals"].value) if "goals" in stats else events.count("goal"),
@@ -424,8 +424,13 @@ def parse_squad(props: dict, team_id: int) -> list[SquadPlayer]:
     return players
 
 
-def parse_league_teams(props: dict) -> list[tuple[int, str]]:
-    """Equipas de uma liga (id, nome), a partir da classificação da página da liga."""
+def parse_league_teams(props: dict, name_key: str = "name") -> list[tuple[int, str]]:
+    """Equipas de uma liga (id, nome), a partir da classificação da página da liga.
+
+    Args:
+        props: pageProps da página /leagues/<id>/table.
+        name_key: Nome a ler: "name" ("1. FC Köln") ou "shortName" ("Köln").
+    """
     teams: dict[int, str] = {}
     for block in props.get("table") or []:
         data = block.get("data") or {}
@@ -433,7 +438,7 @@ def parse_league_teams(props: dict) -> list[tuple[int, str]]:
         for table in tables:
             for row in table.get("all") or []:
                 if row.get("id") is not None:
-                    teams[int(row["id"])] = str(row.get("name") or "")
+                    teams[int(row["id"])] = str(row.get(name_key) or "")
     return list(teams.items())
 
 
@@ -456,7 +461,7 @@ def parse_ranking(data: dict) -> list[RankingRow]:
     rows = []
     for block in (data.get("TopLists") or [])[:1]:
         for entry in block.get("StatList") or []:
-            player_id, value = _int_or_none(entry.get("ParticiantId")), _number(entry.get("StatValue"))  # (sic)
+            player_id, value = _int_or_none(entry.get("ParticiantId")), number_or_none(entry.get("StatValue"))  # (sic)
             if player_id is None or value is None:
                 continue
             rows.append(RankingRow(player_id, str(entry.get("ParticipantName") or ""),
@@ -469,8 +474,8 @@ def parse_recent_matches(props: dict) -> list[RecentMatch]:
     """Jogos recentes em que o jogador jogou (pageProps da página /players/<id>), do mais novo para o mais antigo."""
     matches = []
     for entry in (props.get("data") or {}).get("recentMatches") or []:
-        kickoff = _parse_time((entry.get("matchDate") or {}).get("utcTime"))
-        if not kickoff or not entry.get("matchPageUrl") or not (_number(entry.get("minutesPlayed")) or 0) > 0:
+        kickoff = parse_time((entry.get("matchDate") or {}).get("utcTime"))
+        if not kickoff or not entry.get("matchPageUrl") or not (number_or_none(entry.get("minutesPlayed")) or 0) > 0:
             continue
         teams = [str(entry.get("teamName") or ""), str(entry.get("opponentTeamName") or "")]
         home, away = teams if entry.get("isHomeTeam") else reversed(teams)
@@ -547,6 +552,10 @@ class FotmobClient:
     def league_teams(self, league_id: int) -> list[tuple[int, str]]:
         """Equipas de uma liga (id, nome)."""
         return parse_league_teams(self.props(f"/leagues/{league_id}/table/x"))
+
+    def league_short_names(self, league_id: int) -> dict[int, str]:
+        """Nome curto de cada equipa de uma liga (id → "Köln")."""
+        return dict(parse_league_teams(self.props(f"/leagues/{league_id}/table/x"), "shortName"))
 
     def match(self, page_url: str) -> MatchData:
         """Jogo com as exibições de todos os jogadores."""

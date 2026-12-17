@@ -42,5 +42,8 @@ echo "→ A ligar o Telegram ao Worker…"
 telegram setWebhook "{\"url\":\"$WORKER_URL\",\"secret_token\":\"$WEBHOOK_SECRET\",\"allowed_updates\":[\"message\",\"channel_post\",\"callback_query\"]}"
 telegram setMyCommands '{"commands":[
   {"command":"performance","description":"Copy do último jogo de um jogador"},
-  {"command":"season","description":"Números da época de um jogador na liga"}]}'
-echo "Pronto. Experimenta no Telegram: /performance Lamine Yamal ou /season Lamine Yamal"
+  {"command":"season","description":"Números da época de um jogador na liga"},
+  {"command":"last3games","description":"Golos e assistências nos últimos 3 jogos na liga"},
+  {"command":"last4games","description":"Golos e assistências nos últimos 4 jogos na liga"},
+  {"command":"last5games","description":"Golos e assistências nos últimos 5 jogos na liga"}]}'
+echo "Pronto. Experimenta no Telegram: /performance Lamine Yamal, /season Lamine Yamal ou /last5games Lamine Yamal"

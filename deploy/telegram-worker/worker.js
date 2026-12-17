@@ -8,13 +8,18 @@
 
 /** Workflow do /season: fica no código para não obrigar a criar uma variável no painel da Cloudflare. */
 const SEASON_WORKFLOW = "season.yml";
-/** Comandos do bot: o workflow que cada um acorda e o que se responde logo no chat. */
+/** Workflow do /last3games, /last4games e /last5games: o número de jogos segue em "games". */
+const LAST_GAMES_WORKFLOW = "last-games.yml";
+/** Comandos do bot: o workflow que cada um acorda, o que se responde logo no chat e outros valores do workflow. */
 const COMMANDS = new Map([
   ["performance", { workflow: (env) => env.GITHUB_WORKFLOW, started: "🔎 A procurar o último jogo." }],
   ["season", { workflow: () => SEASON_WORKFLOW, started: "📊 A ler os números da época." }],
+  ...["3", "4", "5"].map((games) => [`last${games}games`, {
+    workflow: () => LAST_GAMES_WORKFLOW, started: `📅 A ler os últimos ${games} jogos na liga.`, inputs: { games },
+  }]),
 ]);
 /** "/comando nome do jogador" ou "/comando_id", com ou sem "@NomeDoBot". */
-const COMMAND = /^\/([a-z]+)(?:_(\d+))?(?:@\w+)?(?:\s+([\s\S]*))?$/i;
+const COMMAND = /^\/([a-z][a-z0-9]*)(?:_(\d+))?(?:@\w+)?(?:\s+([\s\S]*))?$/i;
 const MAX_QUERY = 80;
 const BUTTONS_WORKFLOW = "buttons.yml";
 const SHARE_URL = "https://x.com/intent/post?";
@@ -41,7 +46,7 @@ export function parseCommand(text) {
  */
 export function parseButton(data) {
   const stored = /^(version|reject):([0-9a-f]{12})$/.exec(data || "");
-  const command = /^([a-z]+):(\d{1,12})$/.exec(data || "");
+  const command = /^([a-z][a-z0-9]*):(\d{1,12})$/.exec(data || "");
   const match = stored || (command && COMMANDS.has(command[1]) ? command : null);
   return match && { action: match[1], id: match[2] };
 }
@@ -70,7 +75,7 @@ async function pressed(callback, env) {
   const previous = copy ? { previous: copy } : {}; // a nova versão tem de ser diferente desta
   const command = COMMANDS.get(button.action); // resposta a um comando: repete-o com o id do jogador
   const accepted = command
-    ? await dispatch(env, command.workflow(env), { query: button.id, ...previous })
+    ? await dispatch(env, command.workflow(env), { query: button.id, ...command.inputs, ...previous })
     : await dispatch(env, BUTTONS_WORKFLOW, { action: button.action, post: button.id, ...previous });
   const text = button.action === "reject"
     ? "👎 A registar. Confirmo no chat daqui a pouco."
@@ -140,8 +145,8 @@ export default {
     if (!command) return new Response("ok");
     const { name, query } = command;
     if (!query) return reply(message, `Escreve o nome do jogador a seguir ao comando. Exemplo: /${name} Lamine Yamal`);
-    const { workflow, started } = COMMANDS.get(name);
-    return (await dispatch(env, workflow(env), { query }))
+    const { workflow, started, inputs } = COMMANDS.get(name);
+    return (await dispatch(env, workflow(env), { query, ...inputs }))
       ? reply(message, `${started} O copy chega dentro de 1 a 3 minutos.`)
       : reply(message, GITHUB_DOWN);
   },
