@@ -709,6 +709,7 @@
   "0af1c3d14c16a57e": "2026-12-15T01:00:55.836627+00:00",
   "0af3979e86cf4310": "2026-12-11T04:30:45.493589+00:00",
   "0b00f14c02dbe92f": "2026-12-13T14:20:44.962626+00:00",
+  "0b03814209599983": "2026-12-17T08:30:46.852151+00:00",
   "0b081e88fd87cfc6": "2026-12-10T17:40:36.064435+00:00",
   "0b0da37c85809598": "2026-12-16T06:50:33.756699+00:00",
   "0b14436699a7fb85": "2026-12-15T13:00:47.237142+00:00",
@@ -3601,6 +3602,7 @@
   "38257e75e09753f7": "2026-12-11T20:10:37.505199+00:00",
   "3827f086d77d2a73": "2026-12-11T22:30:48.986200+00:00",
   "38328e4771231d6e": "2026-12-16T15:30:39.485931+00:00",
+  "383fb99387f872ad": "2026-12-17T08:30:46.852151+00:00",
   "384034be27d715da": "2026-12-16T13:40:32.590781+00:00",
   "3841b5ec238f7c4e": "2026-12-12T12:01:03.383284+00:00",
   "3842567f1a4f6601": "2026-12-13T14:10:38.169181+00:00",
@@ -4499,6 +4501,7 @@
   "45ad70674a562e78": "2026-12-13T13:00:58.929754+00:00",
   "45adfdef73dbf9db": "2026-12-14T01:00:57.019861+00:00",
   "45b147533c45b950": "2026-12-12T22:40:37.388670+00:00",
+  "45b1cf561f5d158a": "2026-12-17T08:30:46.852151+00:00",
   "45b7583580392b0a": "2026-12-12T08:20:34.506657+00:00",
   "45b9f2b0df6737ac": "2026-12-12T18:10:35.864265+00:00",
   "45c1c8bb582fb0b9": "2026-12-11T16:20:33.557975+00:00",
@@ -5205,6 +5208,7 @@
   "51482859650e0341": "2026-12-12T21:10:31.497136+00:00",
   "51555dd44282cce3": "2026-12-13T20:40:38.216203+00:00",
   "5157e66c8056073c": "2026-12-13T18:30:57.150913+00:00",
+  "515ab0dba09a1d2d": "2026-12-17T08:30:46.852151+00:00",
   "515e0eb318243d12": "2026-12-11T18:31:04.418290+00:00",
   "516062685fe4fb51": "2026-12-16T21:40:25.431000+00:00",
   "51606c0f4d0d4056": "2026-12-16T10:30:39.244898+00:00",
@@ -5912,6 +5916,7 @@
   "5bcddec993e59c48": "2026-12-14T00:00:59.200320+00:00",
   "5bd0c0e96c23ab3f": "2026-12-14T13:40:37.518063+00:00",
   "5bd37c812c3d8a68": "2026-12-11T19:10:33.910743+00:00",
+  "5be5efa374749222": "2026-12-17T08:30:46.852151+00:00",
   "5bec5b0a65526f93": "2026-12-11T08:00:59.952083+00:00",
   "5bedc2d8840fbb12": "2026-12-14T22:30:55.792641+00:00",
   "5bee82e691d2c67f": "2026-12-15T23:10:34.257359+00:00",
@@ -8910,6 +8915,7 @@
   "88fae988bcdba365": "2026-12-15T11:00:47.651868+00:00",
   "88ff669815da1677": "2026-12-11T20:50:44.152609+00:00",
   "890422571af31866": "2026-12-13T07:30:56.018226+00:00",
+  "890944e4cd1df098": "2026-12-17T08:30:46.852151+00:00",
   "890a20bdcb55b55f": "2026-12-16T01:30:34.184405+00:00",
   "890e549da6a194df": "2026-12-16T23:10:29.098095+00:00",
   "89169431098c1d0f": "2026-12-16T15:10:38.770200+00:00",
@@ -9995,6 +10001,7 @@
   "9908da4bd46728d9": "2026-12-11T10:10:44.383022+00:00",
   "990adc2907f24356": "2026-12-12T21:10:31.497136+00:00",
   "99124a6e2d9ca258": "2026-12-10T23:30:53.565265+00:00",
+  "991250fb68ea0a30": "2026-12-17T08:30:46.852151+00:00",
   "9919a03fb6c5a0ed": "2026-12-11T20:50:44.152609+00:00",
   "991a36876a84ef6b": "2026-12-11T00:30:52.168223+00:00",
   "991cde43a53fea66": "2026-12-13T16:40:36.605678+00:00",
@@ -10050,6 +10057,7 @@
   "99ad5f4410aef7d0": "2026-12-10T17:30:55.716870+00:00",
   "99ae31999e5f021b": "2026-12-15T19:40:32.101754+00:00",
   "99b337d6fc9b11e7": "2026-12-11T23:40:32.660506+00:00",
+  "99c2f38a6ff6f48d": "2026-12-17T08:30:46.852151+00:00",
   "99c3d42cd7452bc6": "2026-12-12T10:30:47.219573+00:00",
   "99c845cf9fe0c363": "2026-12-10T23:30:53.565265+00:00",
   "99cda8e59f2845b7": "2026-12-16T03:10:28.668907+00:00",
@@ -10430,6 +10438,7 @@
   "9efd9174f2437338": "2026-12-10T17:40:36.064435+00:00",
   "9efe8d709c7fbd4f": "2026-12-15T08:50:24.496939+00:00",
   "9f0632cb1a834383": "2026-12-15T22:10:29.765145+00:00",
+  "9f0d31d7d9c097ec": "2026-12-17T08:30:46.852151+00:00",
   "9f10a7248f9c75db": "2026-12-15T16:40:29.122596+00:00",
   "9f15fbf2e28f7ff0": "2026-12-10T17:10:38.429214+00:00",
   "9f1b53d9ea356098": "2026-12-13T20:00:55.987441+00:00",
@@ -10826,6 +10835,7 @@
   "a4bdb8beffe6121c": "2026-12-14T14:20:38.891871+00:00",
   "a4c158e7f383aaea": "2026-12-13T19:30:49.086058+00:00",
   "a4c4b4dec15d6d22": "2026-12-11T19:10:33.910743+00:00",
+  "a4c4b71041a236a9": "2026-12-17T08:30:46.852151+00:00",
   "a4c555072dceddb3": "2026-12-15T05:10:36.928771+00:00",
   "a4c8ac7b187d97d5": "2026-12-15T12:40:28.269826+00:00",
   "a4cbbf7f93531008": "2026-12-10T15:50:37.960775+00:00",
@@ -14580,6 +14590,7 @@
   "dd73ee1d361c7d9c": "2026-12-10T20:10:33.838182+00:00",
   "dd7a18a6c4280ba8": "2026-12-11T08:50:34.784363+00:00",
   "dd7a7ba124a71ab2": "2026-12-12T07:20:33.782587+00:00",
+  "dd830ed75f4c2b66": "2026-12-17T08:30:46.852151+00:00",
   "dd8509a65cf3145d": "2026-12-17T01:40:31.954669+00:00",
   "dd8b3ede84ddcb35": "2026-12-11T10:50:32.843297+00:00",
   "dd8f81807fa4705f": "2026-12-15T15:00:45.416348+00:00",
@@ -17751,8 +17762,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 85,
-       "runs": 38,
+       "n": 87,
+       "runs": 39,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
@@ -17764,13 +17775,13 @@
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News en-GB (\"wonderkid\" football)": 2,
         "Google News en-GB (\"youngest\" record football)": 1,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
         "Google News en-US (\"wonderkid\" football)": 3,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 5,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 7,
-        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 5,
@@ -17801,17 +17812,17 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 9,
-       "runs": 9,
+       "n": 10,
+       "runs": 10,
        "who": {
-        "Record": 9
+        "Record": 10
        }
       }
      },
-     "llm": 131,
-     "runs": 51,
+     "llm": 135,
+     "runs": 52,
      "sent": {
-      "news": 10,
+      "news": 11,
       "performances": 2
      }
     }
@@ -17819,7 +17830,7 @@
    "reported": "2026-12-16",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24661,6 +24672,24 @@
     ],
     "sent": "2026-12-17T08:10:28.001196+00:00",
     "title": "\u2018My confidence comes from me\u2019: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons"
+   },
+   {
+    "category": "transfer",
+    "club": "Borussia Dortmund",
+    "event_date": "2026-12-17",
+    "facts": [
+     "The 18-year-old centre-back is under contract with Borussia Dortmund until 2028.",
+     "Sky reports that Ritter and Schalke 04 have agreed on a move this winter; the clubs are still negotiating the fee.",
+     "Dortmund is asking for \u20ac500,000, while Schalke's current offer is lower.",
+     "Schalke wants to sign him in January and use him with its senior team.",
+     "He mainly plays for Dortmund's U19 team and is still waiting for his Bundesliga debut."
+    ],
+    "names": [
+     "Romeo Ritter"
+    ],
+    "related_club": "Schalke 04",
+    "sent": "2026-12-17T08:30:46.852151+00:00",
+    "title": "Transfer vor Vollzug: Schalke 04 bedient sich beim BVB"
    }
   ],
   "stat_leaders": {
@@ -87454,6 +87483,7 @@
   "news/quansah:2026-12-15:jarell": "2026-12-15T21:10:37.213504+00:00",
   "news/rabbaj:2026-12-16": "2026-12-16T18:20:29.483216+00:00",
   "news/riedl:2026-12-16:jan": "2026-12-16T09:40:30.075321+00:00",
+  "news/ritter:2026-12-17:romeo": "2026-12-17T08:30:46.852151+00:00",
   "news/rodriguez:2026-12-15:randall": "2026-12-15T15:50:30.739003+00:00",
   "news/ronaldo:2026-12-16:cristiano": "2026-12-16T15:10:38.770200+00:00",
   "news/ronaldo:2026-12-17:cristiano": "2026-12-17T05:50:31.535910+00:00",
