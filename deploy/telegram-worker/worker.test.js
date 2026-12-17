@@ -56,6 +56,21 @@ test("cada comando acorda o seu workflow com o jogador e confirma no chat", asyn
   }
 });
 
+test("/last3games a /last5games acordam o mesmo workflow com o número de jogos, também no botão", async () => {
+  for (const games of ["3", "4", "5"]) {
+    const name = `last${games}games`;
+    assert.deepEqual(parseCommand(`/${name}_1407250@MeuBot`), { name, query: "1407250" });
+    const calls = github();
+    const answer = await (await send(`/${name} Mikey Moore`)).json();
+    await press(`${name}:1407250`);
+    for (const call of calls) assert.ok(call.url.endsWith("/last-games.yml/dispatches"));
+    assert.deepEqual(calls.map((call) => call.body.inputs), [
+      { query: "Mikey Moore", games }, { query: "1407250", games, previous: COPY }]);
+    assert.match(answer.text, new RegExp(`últimos ${games} jogos`));
+  }
+  for (const other of ["/last2games x", "/last6games x", "/lastgames x", "/last_4 x"]) assert.equal(parseCommand(other), null);
+});
+
 test("recusa pedidos sem o segredo, também quando ele não está configurado", async () => {
   const calls = github();
   assert.equal((await send("/performance X", { secret: "errado" })).status, 403);

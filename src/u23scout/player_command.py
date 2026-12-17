@@ -1,4 +1,4 @@
-"""Base dos comandos do Telegram que pedem um jogador (/performance, /season).
+"""Base dos comandos do Telegram que pedem um jogador (/performance, /season, /last4games…).
 
 O Telegram entrega o comando a um Cloudflare Worker (deploy/telegram-worker), que acorda o workflow do comando; este
 corre `python -m u23scout.main --<comando>=<nome ou id>`. Ao contrário das notificações automáticas, não há limite de

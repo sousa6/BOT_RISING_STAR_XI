@@ -23,6 +23,7 @@ e põe sempre a bandeira, o **NOME (idade, posição)** a negrito, o adversário
 | `match` | exibição num jogo, com 3+ números desse jogo | `🇪🇸💥 NOME (21, CB) vs Adversário:` + conquistas em CAPS + **todas** as estatísticas do jogo (até 17 marcadores) + remate |
 | `season` | totais de um período | `2 STARTS.` / `4 GOALS.` … (até 6) + `NOME (20) 🇲🇦🔥` |
 | `comparison` | posição entre os pares em vários indicadores (CIES, Opta) | `🏴📊 NOME (19, CM) vs Premier League Midfielders, per 90` + `◉ Indicador – 1st` / `◎ … – 3rd` |
+| `last_games` | últimos 3, 4 ou 5 jogos na liga, a pedido | `🏴🥶 NOME (19) in his last four Bundesliga games for Köln:` + `⚽⚽ vs Adversário` por jogo + remate |
 | `quote` | declarações do jogador | citações (só as que estão na notícia) + `🇩🇪🗣️ NOME (22)` |
 | `highlight` | um número/recorde que impressiona (CIES, rácios) | frase com o número a negrito + uma linha por cada outro número do mesmo estudo (até 6) + remate opcional |
 | `transfer` | interesse, proposta, contrato | uma frase factual (valor a negrito) |
@@ -117,7 +118,7 @@ novo para o mais velho, com idade, posição e bandeira.
 
 | Tópico | O que recebe |
 |---|---|
-| ⚽ Performances | exibições após os jogos, recordes e respostas ao `/performance` |
+| ⚽ Performances | exibições após os jogos, recordes e respostas ao `/performance` e aos `/last3games`, `/last4games` e `/last5games` |
 | 📋 Listas Sub-23 | a lista diária de um clube ou seleção |
 | 📊 Season Stats | jogos, golos, assistências e minutos por G/A na liga; totais de época vindos de notícias; respostas ao `/season` |
 | 🏅 Statistical Stats | líderes de uma estatística («the player with the MOST BIG CHANCES CREATED in the Premier League»), comparações e rankings |
@@ -180,9 +181,23 @@ minutos por G/A), para qualquer idade e sem mínimos, mesmo que já tenham saíd
 - Se a época já não for a atual, o post diz qual é («in the 2025/2026 LaLiga season») e os detalhes avisam.
 - Sem clube, retirado ou sem jogos na liga: o bot explica no chat.
 
+### Comandos `/last3games`, `/last4games` e `/last5games`
+
+`/last4games Mikey Moore` envia para o tópico ⚽ os últimos 4 jogos do jogador na liga, do mais antigo para o mais
+recente, com um símbolo por golo (⚽) e por assistência (🅰️), ou ❌ sem nenhum. Escolhe-se entre homónimos com
+`/last4games_<id>`. Usa o workflow `last-games.yml`.
+
+- Só contam jogos da liga em que entrou em campo, e só pelo clube atual nessa liga: é o que a frase do post diz.
+- Guarda-redes: 🧤 num jogo completo sem sofrer golos.
+- Com menos jogos do que os pedidos, o post diz o número certo e os detalhes avisam. Um jogo a decorrer não conta.
+- Os nomes das equipas são os curtos do FotMob («Köln», «Man City», mas «Bayern München» e «RB Leipzig»).
+
+### Atualizar um Worker já instalado
+
 Quem já tem o Worker instalado só precisa de colar o novo `worker.js` no painel da Cloudflare: não há variáveis novas.
 Para o comando aparecer no menu do bot, corre o `./setup.sh` ou envia a lista completa ao **@BotFather** (`/setcommands`):
-`performance - Copy do último jogo de um jogador` e `season - Números da época de um jogador na liga`.
+`performance - Copy do último jogo de um jogador`, `season - Números da época de um jogador na liga` e, para N = 3, 4 e 5,
+`lastNgames - Golos e assistências nos últimos N jogos na liga`.
 
 ### Instalar os comandos
 
@@ -195,7 +210,7 @@ Depois de os workflows estarem no `main`:
 
 Com o bot ligado ao Worker, o `getUpdates` deixa de funcionar (só serve para descobrir o chat id).
 Testes do Worker: `cd deploy/telegram-worker && node --test`. Sem Telegram:
-`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"` (ou `--season=`).
+`PYTHONPATH=src .venv/bin/python -m u23scout.main --dry-run --performance="Lamine Yamal"` (ou `--season=`, ou `--last-games=` com `--games=4`).
 
 ## Botões por baixo de cada história
 

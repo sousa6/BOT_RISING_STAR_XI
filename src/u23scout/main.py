@@ -1,4 +1,4 @@
-"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--performance|--season JOGADOR] [--button …]`."""
+"""Ponto de entrada: `python -m u23scout.main [--dry-run] [--performance|--season|--last-games NOME] [--button …]`."""
 
 from __future__ import annotations
 
@@ -21,6 +21,8 @@ from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
 from .health_report import HealthMonitor
 from .http import Throttle, build_session
+from .last_games_command import LastGamesCommand
+from .lastgames import GAME_COUNTS
 from .llm import LLMClient, LLMError
 from .matchstats import (
     ApiFootballClient,
@@ -120,6 +122,13 @@ def build_season_command(settings: Settings, dry_run: bool, preview_dir: Path | 
     """Constrói o comando /season com as mesmas peças das notificações automáticas."""
     client, *tools = build_command_tools(settings, dry_run, preview_dir)
     return SeasonCommand(client, season_league_names(settings), *tools)
+
+
+def build_last_games_command(settings: Settings, dry_run: bool, count: int,
+                             preview_dir: Path | None = None) -> LastGamesCommand:
+    """Constrói o comando /last<count>games com as mesmas peças das notificações automáticas."""
+    client, *tools = build_command_tools(settings, dry_run, preview_dir)
+    return LastGamesCommand(count, client, season_league_names(settings), *tools)
 
 
 def build_command_tools(settings: Settings, dry_run: bool, preview_dir: Path | None,
@@ -358,6 +367,10 @@ def main(argv: list[str] | None = None) -> int:
                         help="copy já enviado: a nova versão tem de ser diferente (com --button ou um comando)")
     parser.add_argument("--season", metavar="JOGADOR",
                         help="envia os números da época deste jogador (nome ou id do FotMob) e sai")
+    parser.add_argument("--last-games", metavar="JOGADOR",
+                        help="envia os últimos jogos deste jogador na liga (nome ou id do FotMob) e sai")
+    parser.add_argument("--games", type=int, choices=GAME_COUNTS, default=max(GAME_COUNTS),
+                        help="número de jogos do --last-games")
     parser.add_argument("--setup-topics", action="store_true", help="cria os tópicos do chat do Telegram e sai")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -382,6 +395,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.season is not None:
         command = build_season_command(settings, args.dry_run, Path(args.preview_dir))
         return 0 if command.run(args.season, previous=args.previous_copy) else 1
+    if args.last_games is not None:
+        command = build_last_games_command(settings, args.dry_run, args.games, Path(args.preview_dir))
+        return 0 if command.run(args.last_games, previous=args.previous_copy) else 1
     try:
         pipeline = build_pipeline(settings, args.dry_run, Path(args.preview_dir))
         with build_health_monitor(settings, pipeline, args.dry_run):
