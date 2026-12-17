@@ -5291,6 +5291,7 @@
   "536fab784253286c": "2026-12-16T21:40:25.431000+00:00",
   "53777100a57addc9": "2026-12-10T18:00:59.122264+00:00",
   "537a308d7af0ceb2": "2026-12-14T18:30:55.654711+00:00",
+  "537ce190e0c40d48": "2026-12-17T01:10:39.256580+00:00",
   "537ee0a4c2f39acb": "2026-12-13T14:20:44.962626+00:00",
   "538a81b4d08423a6": "2026-12-15T09:30:45.627822+00:00",
   "538be81bce346f7c": "2026-12-16T10:10:33.924911+00:00",
@@ -8822,6 +8823,7 @@
   "894901e680293741": "2026-12-11T11:50:33.462319+00:00",
   "894998e13e5b1f7d": "2026-12-11T13:20:35.715941+00:00",
   "894b99f33a76f384": "2026-12-16T17:10:27.857290+00:00",
+  "8955e003b3154e2e": "2026-12-17T01:10:39.256580+00:00",
   "895aaad45e2e9712": "2026-12-16T13:40:32.590781+00:00",
   "895d92fb35bb8362": "2026-12-13T11:20:35.019543+00:00",
   "89611dea71fa490a": "2026-12-14T04:50:34.946316+00:00",
@@ -9970,6 +9972,7 @@
   "9a381048a4a41e5e": "2026-12-14T17:01:03.242058+00:00",
   "9a3c1afe2d376dc9": "2026-12-15T16:50:28.924576+00:00",
   "9a3faf0abf6b920b": "2026-12-15T17:10:26.409692+00:00",
+  "9a4fde5274c0d6a8": "2026-12-17T01:10:39.256580+00:00",
   "9a50c79aa47cf69e": "2026-12-11T18:01:00.195812+00:00",
   "9a510245ff7972ca": "2026-12-13T19:00:56.178754+00:00",
   "9a52ece08eda09b0": "2026-12-15T15:30:37.335779+00:00",
@@ -10575,6 +10578,7 @@
   "a2f9ca9b7b414e60": "2026-12-13T16:10:34.409922+00:00",
   "a300f1da7e4749a0": "2026-12-10T17:40:36.064435+00:00",
   "a303330ab93dfeb3": "2026-12-12T08:30:46.522254+00:00",
+  "a3039dc7351f9029": "2026-12-17T01:10:39.256580+00:00",
   "a304da7a476e75a5": "2026-12-14T20:30:48.419994+00:00",
   "a30b3d9b1b1ca039": "2026-12-10T20:50:31.737958+00:00",
   "a30e95f3f78fc71a": "2026-12-11T15:10:39.774537+00:00",
@@ -11178,6 +11182,7 @@
   "ac83cf76e7204e61": "2026-12-13T18:00:59.357669+00:00",
   "ac83d2242ed04dac": "2026-12-15T21:40:31.132320+00:00",
   "ac9384507ea5e618": "2026-12-16T18:00:44.603576+00:00",
+  "ac9db2c842afca64": "2026-12-17T01:10:39.256580+00:00",
   "aca13e327dbaf63f": "2026-12-11T11:10:46.944866+00:00",
   "acb6604439d58162": "2026-12-15T12:10:27.020678+00:00",
   "acbde5776678443b": "2026-12-11T18:20:35.795898+00:00",
@@ -14320,6 +14325,7 @@
   "dc0e7e1977c0c767": "2026-12-14T23:30:47.542513+00:00",
   "dc13fdf1f7b30797": "2026-12-10T17:30:55.716870+00:00",
   "dc163b335bfa3730": "2026-12-13T18:30:57.150913+00:00",
+  "dc165f4c2574f4d7": "2026-12-17T01:10:39.256580+00:00",
   "dc16af3c4fd0f282": "2026-12-12T20:20:31.625516+00:00",
   "dc17229a7a26832a": "2026-12-10T17:50:39.748844+00:00",
   "dc174e8774da050d": "2026-12-16T14:10:31.354988+00:00",
@@ -15104,6 +15110,7 @@
   "e7d5472e8f356b8c": "2026-12-11T21:01:00.932084+00:00",
   "e7db41a5d9636652": "2026-12-15T18:10:34.718108+00:00",
   "e7dca7946a1dcfd3": "2026-12-14T13:50:43.026910+00:00",
+  "e7e6f5cafc7b6128": "2026-12-17T01:10:39.256580+00:00",
   "e7ef448010b72fc7": "2026-12-13T17:30:53.582322+00:00",
   "e7f513f2d5681517": "2026-12-15T11:00:47.651868+00:00",
   "e7f56d3cefdca7d6": "2026-12-13T13:10:32.285021+00:00",
@@ -17566,11 +17573,13 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 8,
-       "runs": 5,
+       "n": 10,
+       "runs": 6,
        "who": {
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
+        "Google News en-GB (\"youngest\" record football)": 1,
+        "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
@@ -17578,17 +17587,32 @@
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1
        }
       },
+      "sources|503|Feed %s falhou: %s": {
+       "ex": "Feed Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-year-old\" football) falhou: 503 Server Error: Service Unavailable for url: news.google.com",
+       "n": 8,
+       "runs": 1,
+       "who": {
+        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
+        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
+        "Google News en-GB (\"Gradient Sports\" football)": 1,
+        "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
+        "Google News en-GB (\"academy graduate\" debut)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+       }
+      },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 2,
-       "runs": 2,
+       "n": 3,
+       "runs": 3,
        "who": {
-        "Record": 2
+        "Record": 3
        }
       }
      },
-     "llm": 34,
-     "runs": 7,
+     "llm": 35,
+     "runs": 8,
      "sent": {
       "news": 3,
       "performances": 2
@@ -17597,7 +17621,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 32,
+  "news_search_cursor": 52,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
