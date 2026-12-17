@@ -3719,6 +3719,7 @@
   "3a0a6f0ea9882501": "2026-12-10T17:30:55.716870+00:00",
   "3a0d3cbf8e323cb0": "2026-12-14T13:40:37.518063+00:00",
   "3a0e5b9626109a04": "2026-12-14T23:10:33.684099+00:00",
+  "3a17aea8dbf21d87": "2026-12-17T06:30:36.628898+00:00",
   "3a18cbd582ffc670": "2026-12-11T07:30:48.835112+00:00",
   "3a196adbdf0bf0a3": "2026-12-14T14:50:45.179132+00:00",
   "3a1ba8165de3de95": "2026-12-15T23:10:34.257359+00:00",
@@ -6008,6 +6009,7 @@
   "5d0c1eb39b6efa86": "2026-12-15T13:40:30.761875+00:00",
   "5d11f162758d6979": "2026-12-13T21:50:42.779641+00:00",
   "5d177222933bc190": "2026-12-14T13:10:34.759695+00:00",
+  "5d1c5f54623b0b66": "2026-12-17T06:30:36.628898+00:00",
   "5d3580a0580e20b1": "2026-12-10T19:10:34.880926+00:00",
   "5d36299f237b267f": "2026-12-14T18:20:36.502697+00:00",
   "5d3918a7dd0be38e": "2026-12-16T02:40:32.827588+00:00",
@@ -9629,6 +9631,7 @@
   "938512e04085bc4c": "2026-12-14T14:20:38.891871+00:00",
   "938614f8b27677d4": "2026-12-14T10:00:58.071917+00:00",
   "938714de0a283743": "2026-12-15T09:40:25.593846+00:00",
+  "9389f4dc570504e3": "2026-12-17T06:30:36.628898+00:00",
   "938a480b7af165cf": "2026-12-15T02:50:35.360541+00:00",
   "938b74ae298f692f": "2026-12-15T21:40:31.132320+00:00",
   "938e8b5afae4237e": "2026-12-14T05:30:47.597775+00:00",
@@ -11039,6 +11042,7 @@
   "a77ff5203cc65a48": "2026-12-12T19:30:47.973103+00:00",
   "a780404a06a16670": "2026-12-14T20:20:45.712213+00:00",
   "a781ca8e5491e236": "2026-12-11T14:50:34.185157+00:00",
+  "a7822c602fd29534": "2026-12-17T06:30:36.628898+00:00",
   "a7873823b70e7eb3": "2026-12-12T16:48:52.014350+00:00",
   "a78b4c3179e50210": "2026-12-16T14:30:37.536752+00:00",
   "a78bf1504e2db6eb": "2026-12-13T12:40:39.360046+00:00",
@@ -13827,6 +13831,7 @@
   "d113964b83f71c4e": "2026-12-16T23:00:21.061116+00:00",
   "d115e4aa49cae5f3": "2026-12-14T22:30:55.792641+00:00",
   "d11e6ef9976c8b28": "2026-12-11T18:31:04.418290+00:00",
+  "d121efa6c39376c9": "2026-12-17T06:30:36.628898+00:00",
   "d122057f2c26ebbd": "2026-12-14T20:00:54.959195+00:00",
   "d127236458accae1": "2026-12-16T11:30:37.677702+00:00",
   "d12fc244eea16b03": "2026-12-15T11:30:33.113878+00:00",
@@ -14706,6 +14711,7 @@
   "dedadef0060474cd": "2026-12-16T01:40:32.528093+00:00",
   "dedd49672f355cde": "2026-12-13T15:20:36.837384+00:00",
   "dee2d7485bc41f90": "2026-12-11T18:31:04.418290+00:00",
+  "deef382c4d7a5762": "2026-12-17T06:30:36.628898+00:00",
   "defb55599dc2de8d": "2026-12-16T09:00:43.235765+00:00",
   "defcc558e1a9128b": "2026-12-16T19:20:30.853693+00:00",
   "df047ab33cedb2c1": "2026-12-12T23:40:30.540859+00:00",
@@ -17799,14 +17805,14 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde U20\" OR \"Euro U19\" OR \"Euro U21\") falhou: 429 Client Error: Too Many Requests for url: news.goo\u2026",
-       "n": 64,
-       "runs": 30,
+       "n": 69,
+       "runs": 31,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 3,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 3,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 2,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
@@ -17814,7 +17820,7 @@
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
         "Google News en-US (\"wonderkid\" football)": 2,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 5,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 6,
@@ -17822,10 +17828,10 @@
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 5,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 4,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 4,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 5,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 5,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 4,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 5,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
@@ -17854,8 +17860,8 @@
        }
       }
      },
-     "llm": 98,
-     "runs": 39,
+     "llm": 100,
+     "runs": 40,
      "sent": {
       "news": 9,
       "performances": 2
@@ -17864,7 +17870,7 @@
    },
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 52,
+  "news_search_cursor": 10,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
