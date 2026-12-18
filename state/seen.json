@@ -4361,6 +4361,7 @@
   "43bee637d93933c7": "2026-12-13T21:10:33.726190+00:00",
   "43bfe1147cccba36": "2026-12-11T22:01:08.261914+00:00",
   "43c17bed24bd4db7": "2026-12-13T19:30:49.086058+00:00",
+  "43c1f98e4c54f9f6": "2026-12-18T05:30:40.763114+00:00",
   "43c56c7ebc4cda01": "2026-12-11T15:01:03.964368+00:00",
   "43c9e43516545ec3": "2026-12-12T22:30:54.524761+00:00",
   "43ca04c974aefca7": "2026-12-14T16:30:49.587646+00:00",
@@ -5228,6 +5229,7 @@
   "51a13458647ce6ec": "2026-12-13T23:20:35.759038+00:00",
   "51a34523705e0adf": "2026-12-14T08:20:35.656074+00:00",
   "51a404f68a253bb5": "2026-12-13T19:30:49.086058+00:00",
+  "51a5fbafbe461d01": "2026-12-18T05:30:40.763114+00:00",
   "51aaacefca50489b": "2026-12-12T13:00:56.602399+00:00",
   "51abc7cb1abfd10b": "2026-12-16T17:40:31.173522+00:00",
   "51ad42bcebf2f4e0": "2026-12-14T09:20:33.233735+00:00",
@@ -17811,8 +17813,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Euro\" OR \"Under-21 Euro\" OR \"U17 Euro\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 43,
-       "runs": 21,
+       "n": 45,
+       "runs": 22,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
@@ -17828,9 +17830,9 @@
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 4,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
@@ -17849,8 +17851,8 @@
        }
       }
      },
-     "llm": 90,
-     "runs": 34,
+     "llm": 91,
+     "runs": 35,
      "sent": {
       "news": 5,
       "performances": 1,
@@ -17861,7 +17863,7 @@
    "reported": "2026-12-16",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
