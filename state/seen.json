@@ -5327,6 +5327,7 @@
   "535d1d75b25b6a4d": "2026-12-15T14:10:29.103785+00:00",
   "5362494ed5a809f7": "2026-12-15T18:20:34.009085+00:00",
   "5364ea1ee14f5fe7": "2026-12-11T15:50:34.351024+00:00",
+  "536526f1e96e543c": "2026-12-18T06:30:48.300196+00:00",
   "536665473c43e9ec": "2026-12-16T00:20:27.165491+00:00",
   "5369290440ebc96d": "2026-12-15T05:10:36.928771+00:00",
   "536fa5eb1d31f538": "2026-12-11T22:30:48.986200+00:00",
@@ -6374,6 +6375,7 @@
   "6248fc72062af6cc": "2026-12-12T19:20:34.627306+00:00",
   "6249029f421f2bbc": "2026-12-14T23:10:33.684099+00:00",
   "6250918782cb1de4": "2026-12-12T17:10:35.270058+00:00",
+  "625248702d9b2e51": "2026-12-18T06:30:48.300196+00:00",
   "62564d0c54945d2e": "2026-12-12T22:30:54.524761+00:00",
   "6257736eb8252368": "2026-12-13T18:10:33.546974+00:00",
   "625ecfabc0175f4f": "2026-12-17T01:50:34.254712+00:00",
@@ -11601,6 +11603,7 @@
   "b21273e2ff873e59": "2026-12-16T17:50:36.222533+00:00",
   "b21782f8f2d41eec": "2026-12-16T22:40:32.073414+00:00",
   "b21830ede970c139": "2026-12-11T11:30:53.695136+00:00",
+  "b225a092e42fa996": "2026-12-18T06:30:48.300196+00:00",
   "b225eea92b083a1a": "2026-12-16T08:00:47.761569+00:00",
   "b227f7e987f52641": "2026-12-12T12:01:03.383284+00:00",
   "b2283668004c39f5": "2026-12-15T13:40:30.761875+00:00",
@@ -15635,6 +15638,7 @@
   "eff621106f318526": "2026-12-15T19:20:28.108913+00:00",
   "eff9c08f4f9044db": "2026-12-14T03:01:00.929795+00:00",
   "f0081ef385be6dcb": "2026-12-13T00:30:44.710152+00:00",
+  "f0171fc7c6260f50": "2026-12-18T06:30:48.300196+00:00",
   "f0181aea722e20ec": "2026-12-11T13:50:36.614893+00:00",
   "f02c9a363a85afab": "2026-12-16T23:10:29.098095+00:00",
   "f031201724e46ece": "2026-12-14T13:01:02.818133+00:00",
@@ -17793,8 +17797,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Euro\" OR \"Under-21 Euro\" OR \"U17 Euro\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 54,
-       "runs": 26,
+       "n": 55,
+       "runs": 27,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
@@ -17806,7 +17810,7 @@
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News en-GB (\"wonderkid\" football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 3,
@@ -17833,10 +17837,10 @@
        }
       }
      },
-     "llm": 98,
-     "runs": 40,
+     "llm": 102,
+     "runs": 41,
      "sent": {
-      "news": 5,
+      "news": 6,
       "performances": 1,
       "statistical": 1
      }
@@ -17845,7 +17849,7 @@
    "reported": "2026-12-16",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 58,
+  "news_search_cursor": 16,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -26435,6 +26439,24 @@
     "related_club": "Novorizontino",
     "sent": "2026-12-18T04:20:29.549390+00:00",
     "title": "Novorizontino entra na briga por Gui Neg\u00e3o e divide planos do Corinthians"
+   },
+   {
+    "category": "news",
+    "club": "Al Nassr",
+    "competition": "Saudi Super Cup",
+    "event_date": "2026-12-17",
+    "facts": [
+     "Al Nassr reportedly plans to let 16-year-old Ronaldo Jr continue training with the first team after the Saudi Super Cup.",
+     "He was promoted to Al Nassr's U18 team in early December after playing for the U17 side.",
+     "He scored 7 goals in 9 appearances for Al Nassr U17; the period is not specified.",
+     "He made his U18 debut on 8 December, coming on as a substitute in a 2-0 win over Al Taawoun.",
+     "He first trained with Al Nassr's first team on 30 November, and Ange Postecoglou praised his youth-level performances."
+    ],
+    "names": [
+     "Cristiano Ronaldo Jr."
+    ],
+    "sent": "2026-12-18T06:30:48.300196+00:00",
+    "title": "HLV Al Nassr c\u00f3 quy\u1ebft \u0111\u1ecbnh m\u1edbi v\u1ec1 con trai Ronaldo"
    }
   ],
   "stat_leaders": {
@@ -89239,6 +89261,7 @@
   "news/rodriguez:2026-12-15:randall": "2026-12-15T15:50:30.739003+00:00",
   "news/ronaldo:2026-12-16:cristiano": "2026-12-16T15:10:38.770200+00:00",
   "news/ronaldo:2026-12-17:cristiano": "2026-12-17T05:50:31.535910+00:00",
+  "news/ronaldo:2026-12-18:cristiano": "2026-12-18T06:30:48.300196+00:00",
   "news/rooney:2026-12-16:kai": "2026-12-16T08:10:31.584520+00:00",
   "news/ryan:2026-12-18": "2026-12-18T00:50:26.314444+00:00",
   "news/sales:2026-12-16:breno": "2026-12-16T00:20:27.165491+00:00",
