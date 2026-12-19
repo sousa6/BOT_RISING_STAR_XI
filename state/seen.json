@@ -10346,6 +10346,7 @@
   "a1de3c1ae4ad9d1d": "2026-12-18T19:00:48.557564+00:00",
   "a1df55a160cef80b": "2026-12-14T15:10:37.818360+00:00",
   "a1dfa622ac57318a": "2026-12-16T20:10:40.984168+00:00",
+  "a1e011b088b3575b": "2026-12-19T03:40:36.903362+00:00",
   "a1ea0e8b8258c9d9": "2026-12-14T22:20:39.578426+00:00",
   "a1f37823a56349b9": "2026-12-14T22:10:33.087843+00:00",
   "a1f72a8e58127da8": "2026-12-16T23:10:29.098095+00:00",
@@ -12280,6 +12281,7 @@
   "c0e22a34f12b63d4": "2026-12-14T07:30:49.957030+00:00",
   "c0e862ca34c21391": "2026-12-16T20:40:34.381401+00:00",
   "c0e8f9e4c73c765d": "2026-12-18T12:20:35.871836+00:00",
+  "c0e92a3024cab8d2": "2026-12-19T03:40:36.903362+00:00",
   "c0e9a06aa1caa15d": "2026-12-13T04:10:33.831877+00:00",
   "c0efadd196fdbeef": "2026-12-16T18:20:29.483216+00:00",
   "c0f0d96fc328cdb1": "2026-12-15T08:40:39.478033+00:00",
@@ -15387,6 +15389,7 @@
   "f16d5df927a03cd6": "2026-12-18T21:20:34.263325+00:00",
   "f16f87c0cb06026e": "2026-12-16T20:20:41.974897+00:00",
   "f170a791f44ef309": "2026-12-18T19:30:39.950337+00:00",
+  "f171a0e5cf4755d1": "2026-12-19T03:40:36.903362+00:00",
   "f17357024be1ca2c": "2026-12-12T18:10:35.864265+00:00",
   "f179d86a76ea3c81": "2026-12-14T22:00:55.819620+00:00",
   "f17bca43b4bb6faf": "2026-12-15T00:30:51.591790+00:00",
@@ -17738,12 +17741,13 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"youngest\" record football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 31,
-       "runs": 13,
+       "n": 33,
+       "runs": 14,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
+        "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"academy graduate\" debut)": 2,
         "Google News en-GB (\"wonderkid\" football)": 1,
         "Google News en-GB (\"youngest\" record football)": 4,
@@ -17756,7 +17760,7 @@
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
       },
       "sources||Feed %s falhou: %s": {
@@ -17768,10 +17772,10 @@
        }
       }
      },
-     "llm": 52,
-     "runs": 22,
+     "llm": 56,
+     "runs": 23,
      "sent": {
-      "news": 2,
+      "news": 3,
       "statistical": 4
      }
     }
@@ -17779,7 +17783,7 @@
    "reported": "2026-12-17",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -20366,6 +20370,18 @@
      "nationality_code": "EG",
      "nationality_qid": "Q79",
      "qid": "Q134513932"
+    }
+   },
+   "hamzath mohamadou|borussia dortmund": {
+    "at": "2026-12-19",
+    "info": {
+     "birth_date": "2011-01-01",
+     "image_url": null,
+     "label": "Hamzath Mohamadou",
+     "nationality": null,
+     "nationality_code": null,
+     "nationality_qid": null,
+     "qid": "Q139752482"
     }
    },
    "harvey elliott|valencia": {
@@ -27940,6 +27956,24 @@
     "related_club": "Al-Hilal",
     "sent": "2026-12-19T01:40:32.228363+00:00",
     "title": "Mercado do Corinthians para 2027: clube tenta segurar Kaio C\u00e9sar e prioriza atletas sem custo"
+   },
+   {
+    "category": "news",
+    "club": "Borussia Dortmund",
+    "competition": "UEFA Youth League",
+    "event_date": "2026-12-18",
+    "facts": [
+     "The 15-year-old Borussia Dortmund attacker is already playing for the club's U19 team.",
+     "He recently became the second-youngest player to score in UEFA Youth League history.",
+     "Dortmund is considering including him in its senior-team plans in the future; no debut date was given.",
+     "The article says he must turn 16 and earn opportunities to train with the senior squad before a possible professional debut.",
+     "He is compared with Ousmane Demb\u00e9l\u00e9 and is praised for his dribbling, quick changes of direction, speed and technique."
+    ],
+    "names": [
+     "Hamzath Mohamadou"
+    ],
+    "sent": "2026-12-19T03:40:36.903362+00:00",
+    "title": "Borussia Dortmund aposta em joia de 15 anos que j\u00e1 \u00e9 comparada a Ousmane Demb\u00e9l\u00e9"
    }
   ],
   "stat_leaders": {
@@ -91486,6 +91520,7 @@
   "news/missanga:2026-12-15:mo": "2026-12-15T18:40:34.630888+00:00",
   "news/missanga:2026-12-16:mo": "2026-12-16T15:30:39.485931+00:00",
   "news/missanga:2026-12-18:mo": "2026-12-18T14:30:43.538231+00:00",
+  "news/mohamadou:2026-12-19:hamzath": "2026-12-19T03:40:36.903362+00:00",
   "news/monaco:2026-12-17:luca": "2026-12-17T17:10:26.292431+00:00",
   "news/monaco:2026-12-18:luca": "2026-12-18T14:40:27.769911+00:00",
   "news/montoro:2026-12-15": "2026-12-15T16:50:28.924576+00:00",
