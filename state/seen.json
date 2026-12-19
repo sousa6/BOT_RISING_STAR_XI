@@ -2353,6 +2353,7 @@
   "24406cb374397f68": "2026-12-18T11:50:36.519941+00:00",
   "2440e8aec9808e9f": "2026-12-13T12:10:44.881617+00:00",
   "2443bc786a7f1780": "2026-12-15T15:00:45.416348+00:00",
+  "244569492e21cdb6": "2026-12-19T05:00:46.594418+00:00",
   "244670e02ca398ac": "2026-12-15T04:50:36.686095+00:00",
   "244706b470b0e5e8": "2026-12-18T17:00:46.987028+00:00",
   "244f16cfa56c3e47": "2026-12-18T19:00:48.557564+00:00",
@@ -3694,6 +3695,7 @@
   "3ad1b15103949c38": "2026-12-15T11:00:47.651868+00:00",
   "3adb01b0b4844a42": "2026-12-16T21:50:25.840821+00:00",
   "3addab9b9718a547": "2026-12-12T18:10:35.864265+00:00",
+  "3adf1f606325dd68": "2026-12-19T05:00:46.594418+00:00",
   "3ae1badcf667b84e": "2026-12-15T12:20:29.954507+00:00",
   "3ae1db8dcf5df02e": "2026-12-13T21:01:02.516828+00:00",
   "3ae7709d306fb101": "2026-12-12T19:50:32.320273+00:00",
@@ -17719,18 +17721,18 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"youngest\" record football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 45,
-       "runs": 19,
+       "n": 47,
+       "runs": 20,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
-        "Google News en-GB (\"academy graduate\" debut)": 2,
+        "Google News en-GB (\"academy graduate\" debut)": 3,
         "Google News en-GB (\"wonderkid\" football)": 1,
         "Google News en-GB (\"youngest\" record football)": 4,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 3,
         "Google News en-US (\"wonderkid\" football)": 3,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
@@ -17770,8 +17772,8 @@
        }
       }
      },
-     "llm": 66,
-     "runs": 31,
+     "llm": 67,
+     "runs": 32,
      "sent": {
       "news": 3,
       "statistical": 4
@@ -17781,7 +17783,7 @@
    "reported": "2026-12-17",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 28,
+  "news_search_cursor": 48,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
