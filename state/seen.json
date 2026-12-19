@@ -6005,6 +6005,7 @@
   "5efb14f66839bc8b": "2026-12-14T21:50:32.535556+00:00",
   "5f0536d67ae14be3": "2026-12-16T13:50:26.566512+00:00",
   "5f0790c40bd20aed": "2026-12-15T22:10:29.765145+00:00",
+  "5f09b3eda764a987": "2026-12-19T07:30:40.761574+00:00",
   "5f0a5f81372ef677": "2026-12-15T11:10:44.269558+00:00",
   "5f0d7dc4fe98e5fd": "2026-12-16T15:55:02.327491+00:00",
   "5f0ec21081718128": "2026-12-13T19:00:56.178754+00:00",
@@ -8857,6 +8858,7 @@
   "8bc54841523b9a9d": "2026-12-16T17:10:27.857290+00:00",
   "8bcb2dc6a517f018": "2026-12-16T23:10:29.098095+00:00",
   "8bcb6ea8127d3bbc": "2026-12-12T18:20:35.088269+00:00",
+  "8bd15698be85106e": "2026-12-19T07:30:40.761574+00:00",
   "8bd6d181f2c8d6a1": "2026-12-14T22:20:39.578426+00:00",
   "8bdde165ac957551": "2026-12-14T16:40:37.415327+00:00",
   "8be2d2ea6fa4e7e4": "2026-12-15T18:50:31.858172+00:00",
@@ -9205,6 +9207,7 @@
   "912d06d96d62f3e6": "2026-12-17T15:50:32.739978+00:00",
   "91328e7aa1c6c618": "2026-12-15T18:40:34.630888+00:00",
   "913c9151134e9066": "2026-12-13T02:10:34.625760+00:00",
+  "913d401e68758233": "2026-12-19T07:30:40.761574+00:00",
   "913df9713e175e73": "2026-12-14T14:50:45.179132+00:00",
   "913e66290a128bd7": "2026-12-17T20:40:28.819313+00:00",
   "91432bd1abb1c06f": "2026-12-16T22:50:41.709928+00:00",
@@ -10748,6 +10751,7 @@
   "a8a09936d8f667e2": "2026-12-17T19:50:29.799318+00:00",
   "a8a0bdde53acda89": "2026-12-16T17:30:40.370181+00:00",
   "a8a4e2fb517af707": "2026-12-15T16:00:53.105829+00:00",
+  "a8a565dd69c1af7f": "2026-12-19T07:30:40.761574+00:00",
   "a8ab718171506b63": "2026-12-15T02:20:35.864537+00:00",
   "a8ac56410ee60671": "2026-12-17T15:20:37.650558+00:00",
   "a8b53468449c6111": "2026-12-15T14:10:29.103785+00:00",
@@ -12882,6 +12886,7 @@
   "ca31cc8442fb31a2": "2026-12-16T22:31:06.997592+00:00",
   "ca455a3433721285": "2026-12-13T19:10:34.777029+00:00",
   "ca46c4eb3a751d25": "2026-12-18T22:20:34.432589+00:00",
+  "ca523e654c3a5251": "2026-12-19T07:30:40.761574+00:00",
   "ca52db5fe2676f02": "2026-12-17T17:50:27.996542+00:00",
   "ca53537545e3e1f9": "2026-12-12T15:20:35.417217+00:00",
   "ca5a354441dd1ec2": "2026-12-15T09:50:33.193212+00:00",
@@ -14701,6 +14706,7 @@
   "e65b1e513da2a984": "2026-12-12T12:20:45.525831+00:00",
   "e65cbfdb599a3347": "2026-12-19T02:00:40.582685+00:00",
   "e663d8b4adefc54e": "2026-12-13T19:00:56.178754+00:00",
+  "e664e1022a322c61": "2026-12-19T07:30:40.761574+00:00",
   "e669fec12b2521c0": "2026-12-16T12:00:43.188631+00:00",
   "e672d8fff8bc6954": "2026-12-12T13:40:36.923982+00:00",
   "e674ec902b013dec": "2026-12-14T13:50:43.026910+00:00",
@@ -15599,6 +15605,7 @@
   "f512ad1507879693": "2026-12-16T22:10:40.384565+00:00",
   "f513394209549a5b": "2026-12-14T07:00:58.802671+00:00",
   "f516cd5d6994aa00": "2026-12-15T21:30:44.052372+00:00",
+  "f519bae8b2c9c6b4": "2026-12-19T07:30:40.761574+00:00",
   "f51ab83537286360": "2026-12-13T11:10:31.213013+00:00",
   "f529288719d17463": "2026-12-17T05:30:44.122722+00:00",
   "f53221dcc8451377": "2026-12-16T11:00:44.850256+00:00",
@@ -17732,8 +17739,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"youngest\" record football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 59,
-       "runs": 25,
+       "n": 62,
+       "runs": 26,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
@@ -17742,11 +17749,11 @@
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
         "Google News en-GB (\"academy graduate\" debut)": 3,
-        "Google News en-GB (\"wonderkid\" football)": 1,
+        "Google News en-GB (\"wonderkid\" football)": 2,
         "Google News en-GB (\"youngest\" record football)": 4,
         "Google News en-GB (CIES young players OR U23 OR U21)": 2,
-        "Google News en-GB (teenager scores OR assist football)": 4,
-        "Google News en-US (\"wonderkid\" football)": 4,
+        "Google News en-GB (teenager scores OR assist football)": 5,
+        "Google News en-US (\"wonderkid\" football)": 5,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 5,
@@ -17786,8 +17793,8 @@
        }
       }
      },
-     "llm": 92,
-     "runs": 46,
+     "llm": 95,
+     "runs": 47,
      "sent": {
       "news": 4,
       "statistical": 4
@@ -17797,7 +17804,7 @@
    "reported": "2026-12-18",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 18,
+  "news_search_cursor": 38,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -23249,6 +23256,18 @@
      "nationality_code": "BE",
      "nationality_qid": "Q31",
      "qid": "Q116151078"
+    }
+   },
+   "ruud nijstad|": {
+    "at": "2026-12-19",
+    "info": {
+     "birth_date": "2008-01-17",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruud_Nijstad_2025.jpg?width=1080",
+     "label": "Ruud Nijstad",
+     "nationality": "Netherlands",
+     "nationality_code": "NL",
+     "nationality_qid": "Q55",
+     "qid": "Q136294994"
     }
    },
    "ruud nijstad|fc twente": {
