@@ -4956,7 +4956,6 @@
   "4ed07c62503e772a": "2026-12-13T15:30:51.202522+00:00",
   "4ed1f30609dc8789": "2026-12-15T11:00:47.651868+00:00",
   "4edc5a7793b4cadc": "2026-12-18T09:20:32.457924+00:00",
-  "4edded678910b84a": "2026-12-13T03:50:34.946703+00:00",
   "4edeb5eabb8bd9ee": "2026-12-16T15:00:57.967297+00:00",
   "4ee6f072f8e7072e": "2026-12-19T12:20:30.981887+00:00",
   "4eeebbe05c4c22e3": "2026-12-16T11:30:37.677702+00:00",
@@ -5412,7 +5411,6 @@
   "5607ab226e9bb5dd": "2026-12-15T10:30:31.863705+00:00",
   "56098ee7563d5f40": "2026-12-15T17:40:30.792315+00:00",
   "560a1e88782a7239": "2026-12-16T13:00:55.429753+00:00",
-  "560d65df655464c1": "2026-12-13T03:50:34.946703+00:00",
   "560dc904ae445e05": "2026-12-16T14:30:37.536752+00:00",
   "5612183fd760bcba": "2026-12-17T07:40:28.669087+00:00",
   "5617251ec3d1d42b": "2026-12-17T07:20:46.454898+00:00",
@@ -6646,6 +6644,7 @@
   "68f0fc9a1d15b9cb": "2026-12-16T12:30:40.617651+00:00",
   "68f8d9f7e626f6ab": "2026-12-13T12:50:35.146472+00:00",
   "68f952711401ad12": "2026-12-18T10:50:35.912832+00:00",
+  "68fd40a6bc7ead84": "2026-12-20T04:00:40.787632+00:00",
   "68fedc33de863652": "2026-12-14T11:20:35.715821+00:00",
   "6905679c25891fd1": "2026-12-18T12:20:35.871836+00:00",
   "691471c70aec285b": "2026-12-16T14:01:01.084132+00:00",
@@ -10242,7 +10241,6 @@
   "a0630d44c103c947": "2026-12-13T21:40:39.871338+00:00",
   "a066620cb6c2ce4f": "2026-12-15T15:30:37.335779+00:00",
   "a07142999c9e5178": "2026-12-14T14:10:32.154102+00:00",
-  "a071981c88ddd183": "2026-12-13T03:50:34.946703+00:00",
   "a074cfb9f4dc8755": "2026-12-17T21:30:43.353287+00:00",
   "a0783e122165b583": "2026-12-17T22:13:20.632801+00:00",
   "a0862e0091984909": "2026-12-14T23:10:33.684099+00:00",
@@ -17875,23 +17873,26 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\" OR \"classe 2008\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 26,
-       "runs": 13,
+       "n": 32,
+       "runs": 14,
        "who": {
-        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
-        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
+        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
+        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
-        "Google News en-GB (\"academy graduate\" debut)": 1,
+        "Google News en-GB (\"academy graduate\" debut)": 2,
         "Google News en-GB (\"youngest\" record football)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 3,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 3,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
        }
@@ -17922,8 +17923,8 @@
        }
       }
      },
-     "llm": 60,
-     "runs": 24,
+     "llm": 61,
+     "runs": 25,
      "sent": {
       "news": 2,
       "season": 1,
@@ -17934,7 +17935,7 @@
    "reported": "2026-12-18",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 38,
+  "news_search_cursor": 58,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -94020,7 +94021,6 @@
   "mosconi:2026-12-13": "2026-12-13T09:50:40.212283+00:00",
   "munoz:2026-12-13": "2026-12-13T19:10:34.777029+00:00",
   "nagida:2026-12-13": "2026-12-13T18:20:34.368466+00:00",
-  "ndjantou:2026-12-13": "2026-12-13T03:50:34.946703+00:00",
   "ndjantou:2026-12-14": "2026-12-14T08:40:35.891128+00:00",
   "news/adjei:2026-12-15:tyler": "2026-12-15T19:10:28.292191+00:00",
   "news/albini:2026-12-15:matteo": "2026-12-15T15:00:45.416348+00:00",
