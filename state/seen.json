@@ -3227,6 +3227,7 @@
   "324124b313024abc": "2026-12-13T17:50:36.087109+00:00",
   "32489fc42645f309": "2026-12-16T19:20:30.853693+00:00",
   "32500787e56cc183": "2026-12-19T13:20:35.598205+00:00",
+  "32597a8f287eac0e": "2026-12-20T05:00:47.070303+00:00",
   "3262447fb13f0b11": "2026-12-17T19:30:38.410484+00:00",
   "3263a59dd7ee1b5a": "2026-12-17T19:30:38.410484+00:00",
   "32665b38ad1766db": "2026-12-14T15:50:35.537380+00:00",
@@ -5647,6 +5648,7 @@
   "5a0476fb7ff7451d": "2026-12-18T09:20:32.457924+00:00",
   "5a0db44b8fb92799": "2026-12-18T10:20:55.179321+00:00",
   "5a0f73dae9268ec7": "2026-12-14T02:10:42.896225+00:00",
+  "5a16e6e282f98229": "2026-12-20T05:00:47.070303+00:00",
   "5a1a1b0684ea145d": "2026-12-14T22:00:55.819620+00:00",
   "5a1a3ead29780906": "2026-12-13T17:01:03.874574+00:00",
   "5a1a941ce495f954": "2026-12-14T15:50:35.537380+00:00",
@@ -7294,6 +7296,7 @@
   "7316ef4b56d14d81": "2026-12-16T01:40:32.528093+00:00",
   "731932a844d72d52": "2026-12-19T20:10:32.367335+00:00",
   "7322643c0bd89139": "2026-12-18T11:30:36.656596+00:00",
+  "732445e1558a481c": "2026-12-20T05:00:47.070303+00:00",
   "7327645069d7217e": "2026-12-20T03:00:44.972063+00:00",
   "7327c11f1372e823": "2026-12-15T11:00:47.651868+00:00",
   "7329967e6ca034ae": "2026-12-14T13:50:43.026910+00:00",
@@ -9273,6 +9276,7 @@
   "921893596ce93ad3": "2026-12-15T17:10:26.409692+00:00",
   "921b3e057316cbfa": "2026-12-16T12:00:43.188631+00:00",
   "921b5974db1e8bb3": "2026-12-15T17:10:26.409692+00:00",
+  "921e4c4388061571": "2026-12-20T05:00:47.070303+00:00",
   "921ed9bf02224a71": "2026-12-18T10:00:47.106289+00:00",
   "9220d6f9cdca21ec": "2026-12-15T02:10:32.820573+00:00",
   "92228d40645d35ea": "2026-12-16T09:00:43.235765+00:00",
@@ -13454,6 +13458,7 @@
   "d30deb78dc1c5e27": "2026-12-15T14:40:30.294205+00:00",
   "d312de38f0323d61": "2026-12-13T16:30:55.716334+00:00",
   "d3140688dd5f83ba": "2026-12-17T17:10:26.292431+00:00",
+  "d3172c5436ecf5b4": "2026-12-20T05:00:47.070303+00:00",
   "d317bef90be3e7da": "2026-12-18T08:20:32.211600+00:00",
   "d31ac8a7c42cc258": "2026-12-16T14:01:01.084132+00:00",
   "d31bfb9743cfbf54": "2026-12-13T20:30:48.332157+00:00",
@@ -14167,6 +14172,7 @@
   "deb798c2f872c0b2": "2026-12-14T22:20:39.578426+00:00",
   "debadb7fd0383593": "2026-12-15T18:30:37.353195+00:00",
   "debbb317969c5655": "2026-12-16T01:30:34.184405+00:00",
+  "debf9aaf391012c7": "2026-12-20T05:00:47.070303+00:00",
   "dec9b24a3a21434b": "2026-12-14T17:30:49.697268+00:00",
   "decbbe911d156f77": "2026-12-17T23:30:40.764074+00:00",
   "decdd31fe74f740b": "2026-12-13T19:10:34.777029+00:00",
@@ -14570,6 +14576,7 @@
   "e519f914226ba2e1": "2026-12-15T15:30:37.335779+00:00",
   "e52b97ad79c79855": "2026-12-17T23:10:26.870949+00:00",
   "e52ce7486c07326d": "2026-12-19T20:50:33.021353+00:00",
+  "e533eb2617598b72": "2026-12-20T05:00:47.070303+00:00",
   "e53563d4dc32874f": "2026-12-15T19:10:28.292191+00:00",
   "e53fda5e8fdfe660": "2026-12-20T03:20:30.598569+00:00",
   "e5402f39dda5f01e": "2026-12-18T15:50:36.185269+00:00",
@@ -17868,8 +17875,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\" OR \"classe 2008\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 36,
-       "runs": 17,
+       "n": 38,
+       "runs": 18,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
@@ -17877,11 +17884,11 @@
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
         "Google News en-GB (\"academy graduate\" debut)": 2,
         "Google News en-GB (\"youngest\" record football)": 1,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
@@ -17920,10 +17927,10 @@
        }
       }
      },
-     "llm": 70,
-     "runs": 30,
+     "llm": 73,
+     "runs": 31,
      "sent": {
-      "news": 3,
+      "news": 4,
       "season": 1,
       "statistical": 7
      }
@@ -17932,7 +17939,7 @@
    "reported": "2026-12-18",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24322,6 +24329,18 @@
      "qid": "Q108128947"
     }
    },
+   "smilla holmberg|arsenal women": {
+    "at": "2026-12-20",
+    "info": {
+     "birth_date": "2006-10-11",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20250308%2C_Svenska_Cupen%2C_Alings%C3%A5s_-_Hammarby_006_%28Holmberg%29.jpg?width=1080",
+     "label": "Smilla Holmberg",
+     "nationality": "Sweden",
+     "nationality_code": "SE",
+     "nationality_qid": "Q34",
+     "qid": "Q131285800"
+    }
+   },
    "sotoca|lens": {
     "at": "2026-12-12",
     "info": {
@@ -29476,6 +29495,20 @@
     ],
     "sent": "2026-12-20T04:30:41.626575+00:00",
     "title": "Chile y Venezuela se pelan a Gede\u00f3n D\u00edaz, la joya de Colo Colo"
+   },
+   {
+    "category": "transfer",
+    "club": "Arsenal Women",
+    "event_date": "2026-12-20",
+    "facts": [
+     "The headline identifies Smilla Holmberg as an Arsenal Women star.",
+     "The headline reports that she has been added to an already-elite roster; it does not identify the destination."
+    ],
+    "names": [
+     "Smilla Holmberg"
+    ],
+    "sent": "2026-12-20T05:00:47.070303+00:00",
+    "title": "On Football Adds Arsenal Women Star Smilla Holmberg to Already-Elite Roster - Thick Accent"
    }
   ],
   "stat_leaders": {
@@ -94155,6 +94188,7 @@
   "news/he:2026-12-15:tobias": "2026-12-15T17:20:34.527961+00:00",
   "news/henrique:2026-12-15:pedro": "2026-12-15T19:20:28.108913+00:00",
   "news/hidaoui:2026-12-18:ilyas": "2026-12-18T23:50:37.584670+00:00",
+  "news/holmberg:2026-12-20:smilla": "2026-12-20T05:00:47.070303+00:00",
   "news/ilenikhena:2026-12-16:george": "2026-12-16T16:50:34.792175+00:00",
   "news/inturri:2026-12-16:roberto": "2026-12-16T08:40:30.523734+00:00",
   "news/jefte:2026-12-18": "2026-12-18T22:30:51.427963+00:00",
