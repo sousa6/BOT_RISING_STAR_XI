@@ -1886,6 +1886,7 @@
   "1e4200405a8a779a": "2026-12-15T00:30:51.591790+00:00",
   "1e4e97f0ba2ad4f6": "2026-12-14T18:01:01.516278+00:00",
   "1e577f41f2492efa": "2026-12-18T15:50:36.185269+00:00",
+  "1e674092281f9f0c": "2026-12-21T07:30:44.543370+00:00",
   "1e681b18c4e62bd5": "2026-12-19T14:40:35.279769+00:00",
   "1e7614d06c5e3193": "2026-12-19T10:50:34.385505+00:00",
   "1e7715d3d8c82d5e": "2026-12-18T23:00:42.028155+00:00",
@@ -2335,7 +2336,6 @@
   "25c4eb5eb3160734": "2026-12-14T12:50:35.752416+00:00",
   "25cc8ceef77d896c": "2026-12-14T23:40:37.351748+00:00",
   "25d6d73dfc9cd150": "2026-12-14T12:30:52.855832+00:00",
-  "25d707aec51ee5ee": "2026-12-14T07:20:34.975508+00:00",
   "25dde6fb5be24955": "2026-12-16T02:20:31.130514+00:00",
   "25de508b2690e612": "2026-12-15T22:50:31.539288+00:00",
   "25e0151d4979a751": "2026-12-15T01:10:36.477750+00:00",
@@ -3153,7 +3153,6 @@
   "338129c019dc8eb3": "2026-12-19T05:30:41.603161+00:00",
   "338a2a4c85cf4c4a": "2026-12-14T14:10:32.154102+00:00",
   "338b6399f86ae887": "2026-12-15T22:10:29.765145+00:00",
-  "338ce0cb5b819551": "2026-12-14T07:20:34.975508+00:00",
   "33928cb05fde34d9": "2026-12-17T13:10:24.711783+00:00",
   "339c61b0ade3dcfd": "2026-12-18T17:30:59.251589+00:00",
   "33a016aa371ce0fb": "2026-12-18T06:40:35.618434+00:00",
@@ -4356,7 +4355,6 @@
   "48213eb229258f9f": "2026-12-19T16:50:32.958879+00:00",
   "4823986a5f898513": "2026-12-20T20:50:35.024086+00:00",
   "482504389646cf23": "2026-12-15T20:30:36.468194+00:00",
-  "482576bc5ed353b7": "2026-12-14T07:20:34.975508+00:00",
   "482653e62c47930d": "2026-12-17T10:10:30.382754+00:00",
   "482a45ce1fcceefc": "2026-12-17T15:50:32.739978+00:00",
   "482ae40b4954e3e3": "2026-12-19T10:20:33.007383+00:00",
@@ -6666,7 +6664,6 @@
   "6d427c41e1a9f347": "2026-12-15T18:00:41.361987+00:00",
   "6d43cd89bedc1ef0": "2026-12-15T21:40:31.132320+00:00",
   "6d4763b10e86c89c": "2026-12-18T13:50:33.207448+00:00",
-  "6d51937a30f472be": "2026-12-14T07:20:34.975508+00:00",
   "6d54419bc671f478": "2026-12-19T13:30:49.464562+00:00",
   "6d54fd05ebabcf1a": "2026-12-18T13:50:33.207448+00:00",
   "6d5656f51b09b500": "2026-12-14T19:40:34.861749+00:00",
@@ -7487,6 +7484,7 @@
   "7a92245f71b4fd2c": "2026-12-17T21:40:29.047709+00:00",
   "7a9abc4695c232bd": "2026-12-17T04:50:32.759224+00:00",
   "7a9c750fd65e728e": "2026-12-20T22:30:54.761666+00:00",
+  "7a9c8383de6fe0bc": "2026-12-21T07:30:44.543370+00:00",
   "7a9ddc21f830332d": "2026-12-21T05:20:32.241613+00:00",
   "7a9ff6a9f3175ff7": "2026-12-14T19:01:17.572796+00:00",
   "7aa3dc12cfd87df6": "2026-12-20T12:40:40.349806+00:00",
@@ -8895,6 +8893,7 @@
   "92228d40645d35ea": "2026-12-16T09:00:43.235765+00:00",
   "922474cdfbf531ba": "2026-12-15T21:20:31.428156+00:00",
   "9228ac1744f86a5c": "2026-12-14T10:39:17.012070+00:00",
+  "922f710d8afaafa6": "2026-12-21T07:30:44.543370+00:00",
   "923065fefb9a82a8": "2026-12-15T00:10:41.307454+00:00",
   "923d8dbfd75f7123": "2026-12-18T12:00:47.103594+00:00",
   "923d9b769c48b5fe": "2026-12-19T17:10:41.906354+00:00",
@@ -9024,7 +9023,6 @@
   "9409ee0386a72c9f": "2026-12-19T02:10:32.470030+00:00",
   "940e5d4540284815": "2026-12-15T12:10:27.020678+00:00",
   "940f7b98ae90a28f": "2026-12-14T08:40:35.891128+00:00",
-  "9412ef764dcbd7c6": "2026-12-14T07:20:34.975508+00:00",
   "94143682f830c0aa": "2026-12-21T07:20:32.588785+00:00",
   "94144180c64f2d13": "2026-12-14T09:10:34.829290+00:00",
   "94153218659e7864": "2026-12-20T23:00:49.360436+00:00",
@@ -9118,6 +9116,7 @@
   "95716d1d57ca9a02": "2026-12-15T19:10:28.292191+00:00",
   "957404485ec4460d": "2026-12-19T09:50:33.790223+00:00",
   "95773443652c4d0b": "2026-12-14T18:10:42.232193+00:00",
+  "957c2de9deebe5b9": "2026-12-21T07:30:44.543370+00:00",
   "957ce49996a75297": "2026-12-20T16:40:33.708032+00:00",
   "9584a3cfe3495287": "2026-12-15T12:40:28.269826+00:00",
   "9585aabe44e1ba26": "2026-12-18T16:30:41.210769+00:00",
@@ -9768,7 +9767,6 @@
   "9fb0f05ac82a66bf": "2026-12-17T15:30:37.022795+00:00",
   "9fb73c593a50f210": "2026-12-17T23:00:47.174525+00:00",
   "9fb7be1d6b852ae5": "2026-12-17T10:00:46.816505+00:00",
-  "9fb8c0a8ffba9fa3": "2026-12-14T07:20:34.975508+00:00",
   "9fbf963bac98f8c1": "2026-12-16T22:31:06.997592+00:00",
   "9fcccff9fb2a1164": "2026-12-17T17:30:34.842599+00:00",
   "9fcf9c083fcec22c": "2026-12-17T13:20:32.414814+00:00",
@@ -10550,6 +10548,7 @@
   "ad4c61f4f4586e01": "2026-12-17T10:30:41.348532+00:00",
   "ad531d25160645e9": "2026-12-18T12:00:47.103594+00:00",
   "ad55ff322d7de4db": "2026-12-19T17:30:44.778232+00:00",
+  "ad586b2ea83d3189": "2026-12-21T07:30:44.543370+00:00",
   "ad5eb348f0500834": "2026-12-14T08:10:36.954482+00:00",
   "ad610e2d4a424f32": "2026-12-14T13:50:43.026910+00:00",
   "ad61e31b66c8450a": "2026-12-15T21:40:31.132320+00:00",
@@ -10625,6 +10624,7 @@
   "ae964949485f3021": "2026-12-20T20:10:35.000357+00:00",
   "ae984e88d97285af": "2026-12-16T15:10:38.770200+00:00",
   "ae9de3018a0f59b7": "2026-12-16T13:10:31.200691+00:00",
+  "aea29bd313593994": "2026-12-21T07:30:44.543370+00:00",
   "aea87e5640688992": "2026-12-17T21:10:43.567498+00:00",
   "aea9a55dd07baf96": "2026-12-15T06:30:44.325401+00:00",
   "aeaa4cd8f9d8d2ba": "2026-12-19T12:50:31.476418+00:00",
@@ -11095,6 +11095,7 @@
   "b5de2d9452365a58": "2026-12-16T23:30:32.028205+00:00",
   "b5e88580c8293da8": "2026-12-19T06:40:34.232667+00:00",
   "b5ebf2932796033a": "2026-12-15T23:40:29.046750+00:00",
+  "b5f1202f340ce354": "2026-12-21T07:30:44.543370+00:00",
   "b5f48a71f690d1a5": "2026-12-17T23:10:26.870949+00:00",
   "b5f620b6589a0910": "2026-12-16T11:30:37.677702+00:00",
   "b5f8ac3445ffb880": "2026-12-17T12:20:28.100243+00:00",
@@ -12172,6 +12173,7 @@
   "c7edd04c763e4635": "2026-12-15T15:20:32.443088+00:00",
   "c7fd3217554d084a": "2026-12-16T20:10:40.984168+00:00",
   "c7fd492c7ac574f8": "2026-12-14T20:20:45.712213+00:00",
+  "c7ffd36bb6103539": "2026-12-21T07:30:44.543370+00:00",
   "c80be978ac20a231": "2026-12-15T10:30:31.863705+00:00",
   "c80c54ed4f261de1": "2026-12-17T13:20:32.414814+00:00",
   "c80effd7a396d864": "2026-12-17T02:30:43.965670+00:00",
@@ -13144,6 +13146,7 @@
   "d74d0b571a855c29": "2026-12-18T15:10:27.348856+00:00",
   "d75694946724e37d": "2026-12-15T11:30:33.113878+00:00",
   "d75c111049106016": "2026-12-19T18:10:31.551801+00:00",
+  "d75cdf30145decac": "2026-12-21T07:30:44.543370+00:00",
   "d75e37ad53cef529": "2026-12-15T15:30:37.335779+00:00",
   "d7603e6dd683d258": "2026-12-16T22:31:06.997592+00:00",
   "d76149d3c778f544": "2026-12-15T20:40:31.550150+00:00",
@@ -14688,7 +14691,6 @@
   "f17e20965fcdd653": "2026-12-20T12:00:43.092911+00:00",
   "f18e2b38b942629f": "2026-12-15T00:50:40.066879+00:00",
   "f197bb2baa1f0397": "2026-12-20T16:51:15.288392+00:00",
-  "f19d72ea2a603e14": "2026-12-14T07:20:34.975508+00:00",
   "f1a10de61f66a5b6": "2026-12-16T07:50:26.029088+00:00",
   "f1a1eefd72746581": "2026-12-15T17:10:26.409692+00:00",
   "f1a69efff686563f": "2026-12-20T13:00:47.091586+00:00",
@@ -14979,7 +14981,6 @@
   "f63a03148489960b": "2026-12-16T20:10:40.984168+00:00",
   "f63ce81dcf361719": "2026-12-18T08:20:32.211600+00:00",
   "f63dcbba5ad95e0d": "2026-12-17T11:30:45.257733+00:00",
-  "f63de63eb6d2c7ec": "2026-12-14T07:20:34.975508+00:00",
   "f644cf0b5ab0bcba": "2026-12-15T22:50:31.539288+00:00",
   "f646bddd173f61ee": "2026-12-19T18:30:41.518805+00:00",
   "f64f71b4b98724e8": "2026-12-16T21:30:36.817754+00:00",
@@ -15429,6 +15430,7 @@
   "fd282747a61669ce": "2026-12-17T00:10:40.479434+00:00",
   "fd346a2dc055ec60": "2026-12-14T09:30:52.186534+00:00",
   "fd39785d07f2b0f0": "2026-12-17T10:50:30.615964+00:00",
+  "fd3cf06b57078adc": "2026-12-21T07:30:44.543370+00:00",
   "fd4020ab8561aa82": "2026-12-19T09:30:53.639868+00:00",
   "fd402872b9031d5a": "2026-12-15T22:20:46.097915+00:00",
   "fd4886bf602c661e": "2026-12-15T21:40:31.132320+00:00",
@@ -17121,15 +17123,15 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 55,
-       "runs": 28,
+       "n": 57,
+       "runs": 29,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 2,
-        "Google News en-GB (\"Gradient Sports\" football)": 4,
+        "Google News en-GB (\"Gradient Sports\" football)": 5,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 3,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News en-GB (\"academy graduate\" debut)": 2,
@@ -17147,7 +17149,7 @@
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 3,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 3
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 4
        }
       },
       "sources||Feed %s falhou: %s": {
@@ -17159,11 +17161,12 @@
        }
       }
      },
-     "llm": 74,
-     "runs": 46,
+     "llm": 81,
+     "runs": 47,
      "sent": {
       "news": 1,
       "performances": 1,
+      "season": 1,
       "statistical": 7
      }
     }
@@ -17171,7 +17174,7 @@
    "reported": "2026-12-20",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 32,
+  "news_search_cursor": 52,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -22698,6 +22701,18 @@
      "qid": "Q113515004"
     }
    },
+   "mikey moore|1. fc koln": {
+    "at": "2026-12-21",
+    "info": {
+     "birth_date": "2018-12-09",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikey_Moore_with_a_fan.jpg?width=1080",
+     "label": "Mikey Moore",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q119700600"
+    }
+   },
    "mikey moore|fc cologne": {
     "at": "2026-12-16",
     "info": {
@@ -25924,98 +25939,6 @@
    }
   },
   "sent_news": [
-   {
-    "category": "transfer",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Real Madrid scouts are tracking Victor Froholdt.",
-     "Arsenal scouts are tracking Victor Froholdt."
-    ],
-    "names": [
-     "Victor Froholdt"
-    ],
-    "related_club": "Real Madrid and Arsenal",
-    "sent": "2026-12-17T03:10:36.524841+00:00",
-    "title": "Transfer Spotlight: Real Madrid and Arsenal Scouts Tracking Victor Froholdt - Hooligan Soccer"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-16",
-    "facts": [
-     "The headline reports that FC Barcelona are tracking Ibrahima Dione.",
-     "Dione is described as a 17-year-old African prospect.",
-     "The headline describes him as making waves in Senegal."
-    ],
-    "names": [
-     "Ibrahima Dione"
-    ],
-    "related_club": "FC Barcelona",
-    "sent": "2026-12-17T03:30:34.665465+00:00",
-    "title": "El Bar\u00e7a, tras la pista de Ibrahima Dione: la joya africana de 17 a\u00f1os que revoluciona Senegal - Madrid-Barcelona"
-   },
-   {
-    "category": "transfer",
-    "club": "Newcastle Jets",
-    "competition": "Ninja A-League Women",
-    "event_date": "2026-12-16",
-    "facts": [
-     "The Newcastle Jets signed O\u2019Donoghue for the remainder of the 2026/27 Ninja A-League Women season.",
-     "She is 20 years old.",
-     "She joined from Chinese League One club Shanxi Xihua FC.",
-     "She has previously represented Perth Glory and Brisbane Roar."
-    ],
-    "names": [
-     "Sarah O\u2019Donoghue"
-    ],
-    "related_club": "Newcastle Jets",
-    "sent": "2026-12-17T03:40:29.594618+00:00",
-    "title": "Jets strengthen squad with signing of young attacker"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-17",
-    "facts": [
-     "The headline reports that a transfer move to Liverpool may be possible for Lamine Camara.",
-     "Liverpool reportedly face a \u201cmajor\u201d hurdle in pursuing the transfer."
-    ],
-    "names": [
-     "Lamine Camara"
-    ],
-    "related_club": "Liverpool",
-    "sent": "2026-12-17T04:10:36.029153+00:00",
-    "title": "Liverpool transfer news: Lamine Camara transfer door opens but Reds face 'major' hurdle - Sports Mole"
-   },
-   {
-    "category": "debut",
-    "club": "Barcelona",
-    "event_date": "2026-12-16",
-    "facts": [
-     "The headline says Orian Goren was thrilled to make his debut for Hansi Flick\u2019s Barcelona side.",
-     "The headline says everyone dreams of playing for Barcelona."
-    ],
-    "names": [
-     "Orian Goren"
-    ],
-    "sent": "2026-12-17T04:20:27.280076+00:00",
-    "title": "Everyone dreams of playing for Barcelona \u2013 Orian Goren thrilled to make debut for Hansi Flick\u2019s side"
-   },
-   {
-    "category": "transfer",
-    "club": "Al Nassr",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Al Nassr is preparing Cristiano Ronaldo Jr.'s first professional contract.",
-     "A three-year contract proposal is on the table.",
-     "His salary would be similar to that of other young Al Nassr players, rather than close to \u20ac1 million per year plus bonuses and commercial revenue, as previously reported by Calciomercato.",
-     "The 16-year-old has trained with Al Nassr's first team.",
-     "He has made his debut for Portugal's U17 national team."
-    ],
-    "names": [
-     "Cristiano Ronaldo Jr."
-    ],
-    "sent": "2026-12-17T05:50:31.535910+00:00",
-    "title": "Cristianinho quase profissional"
-   },
    {
     "category": "quote",
     "club": "Brighton",
@@ -29705,6 +29628,26 @@
     ],
     "sent": "2026-12-21T01:20:32.475342+00:00",
     "title": "Rangers' Kim Min-su scores in two consecutive matches"
+   },
+   {
+    "category": "quote",
+    "club": "1. FC Koln",
+    "competition": "Bundesliga",
+    "event_date": "2026-12-20",
+    "facts": [
+     "At 18, Moore made 47 appearances for Rangers on loan and recorded 11 goal involvements during that season.",
+     "Now 19, he played in Spurs' opening 3 games of the season and scored and assisted in a Carabao Cup win over Charlton.",
+     "At Cologne, he scored 3 goals and provided 1 assist across his past 5 matches.",
+     "De Zerbi said Moore scored 2 goals in his last game; the opponent is not identified.",
+     "Moore's first goal against RB Leipzig went viral after he beat several defenders and curled the ball into the net."
+    ],
+    "names": [
+     "Mikey Moore"
+    ],
+    "opponent": "RB Leipzig",
+    "related_club": "Bayern Munich",
+    "sent": "2026-12-21T07:30:44.543370+00:00",
+    "title": "Tottenham told wonderkid is going to the very top but De Zerbi has no place for him"
    }
   ],
   "stat_leaders": {
@@ -94885,6 +94828,7 @@
   "news/montoro:2026-12-17:alvaro": "2026-12-17T19:10:25.968750+00:00",
   "news/moore:2026-12-16:mikey": "2026-12-16T07:10:28.662814+00:00",
   "news/moore:2026-12-18:mikey": "2026-12-18T11:20:34.415263+00:00",
+  "news/moore:2026-12-21:mikey": "2026-12-21T07:30:44.543370+00:00",
   "news/mora:2026-12-20:gilberto": "2026-12-20T07:00:45.567135+00:00",
   "news/morais:2026-12-15:felipe": "2026-12-15T15:50:30.739003+00:00",
   "news/moreira:2026-12-15:goncalo": "2026-12-15T16:20:32.556878+00:00",
