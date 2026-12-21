@@ -129,6 +129,7 @@
   "021b5e6e2b5d3f52": "2026-12-16T11:00:44.850256+00:00",
   "021bd2e7043f219b": "2026-12-16T14:10:31.354988+00:00",
   "021c73d7bcfa0abc": "2026-12-18T09:50:36.920483+00:00",
+  "021fd39aadfa1e75": "2026-12-21T20:30:37.763354+00:00",
   "02216633450043f6": "2026-12-16T18:30:37.821049+00:00",
   "02235aa7b9f7f243": "2026-12-17T20:30:36.660125+00:00",
   "0225834802c4c2bd": "2026-12-16T15:00:57.967297+00:00",
@@ -272,6 +273,7 @@
   "04b0e6885c30a4a3": "2026-12-20T03:50:33.611303+00:00",
   "04b4f4b93d3cfcc1": "2026-12-20T13:10:33.909575+00:00",
   "04b6a2ab641c979e": "2026-12-19T09:50:33.790223+00:00",
+  "04c3339715082fd1": "2026-12-21T20:30:37.763354+00:00",
   "04c8c2f7dfaa7468": "2026-12-21T13:20:33.681317+00:00",
   "04cde14f37eee889": "2026-12-19T05:20:46.384047+00:00",
   "04d095e9fa48ec4b": "2026-12-18T21:30:38.666518+00:00",
@@ -364,6 +366,7 @@
   "0627e322e563c345": "2026-12-19T12:10:55.903356+00:00",
   "062aa026380f3d42": "2026-12-20T16:40:33.708032+00:00",
   "062f85cafd58e803": "2026-12-18T10:00:47.106289+00:00",
+  "06314a9c8b0bc03a": "2026-12-21T20:30:37.763354+00:00",
   "0635d27ed7946050": "2026-12-17T00:10:40.479434+00:00",
   "0640687c4c21eccf": "2026-12-16T10:00:45.534898+00:00",
   "0645674fec65c744": "2026-12-18T17:10:38.107047+00:00",
@@ -1477,6 +1480,7 @@
   "18aafaa7daed340f": "2026-12-15T08:30:58.761297+00:00",
   "18aff0d93628e3ef": "2026-12-17T19:00:39.236742+00:00",
   "18b0081b56dca5c4": "2026-12-17T06:20:31.868520+00:00",
+  "18b87164b70f9c2e": "2026-12-21T20:30:37.763354+00:00",
   "18bc646276c81a21": "2026-12-17T10:50:30.615964+00:00",
   "18bedfd17730dbc9": "2026-12-15T12:30:39.164010+00:00",
   "18bf9eaddb32c163": "2026-12-16T14:30:37.536752+00:00",
@@ -1614,6 +1618,7 @@
   "1ab42760366b3b18": "2026-12-20T15:10:43.503764+00:00",
   "1ab4cc3a51230204": "2026-12-15T00:30:51.591790+00:00",
   "1aba77a6bb9effc8": "2026-12-21T15:50:36.133730+00:00",
+  "1abaf6b1f98c67a4": "2026-12-21T20:30:37.763354+00:00",
   "1ac1cec048a1a9a1": "2026-12-16T22:20:29.279112+00:00",
   "1ac6636a9a5e6963": "2026-12-16T01:30:34.184405+00:00",
   "1ac9c1425c020496": "2026-12-17T00:40:32.430572+00:00",
@@ -6360,6 +6365,7 @@
   "6b3f9fac934504c3": "2026-12-18T23:10:26.738187+00:00",
   "6b40c078028c92f5": "2026-12-15T14:10:29.103785+00:00",
   "6b4186e348db28d5": "2026-12-20T01:49:31.501679+00:00",
+  "6b45a5e9dc6f1369": "2026-12-21T20:30:37.763354+00:00",
   "6b4650bf8956a12d": "2026-12-18T23:30:39.807124+00:00",
   "6b4db2dbefba4a21": "2026-12-15T17:20:34.527961+00:00",
   "6b4e7936f55d1066": "2026-12-21T09:40:35.845073+00:00",
@@ -7018,6 +7024,7 @@
   "760d643dd8f45c01": "2026-12-21T16:50:47.938039+00:00",
   "76148d24ed2c4ba6": "2026-12-17T06:40:29.164705+00:00",
   "76162c47a024a9a3": "2026-12-16T18:00:44.603576+00:00",
+  "7617d00978f28820": "2026-12-21T20:30:37.763354+00:00",
   "76199999393d3c12": "2026-12-18T22:40:40.873786+00:00",
   "761bb63c052d0723": "2026-12-16T01:40:32.528093+00:00",
   "7621bb5b42f71879": "2026-12-21T04:50:34.703600+00:00",
@@ -8491,6 +8498,7 @@
   "8edbf11eace1de08": "2026-12-18T08:20:32.211600+00:00",
   "8edd2204be890e3d": "2026-12-21T20:20:48.923663+00:00",
   "8edd3706b779a396": "2026-12-21T10:20:37.663564+00:00",
+  "8edfa39d5f7ebf9d": "2026-12-21T20:30:37.763354+00:00",
   "8edfc9d16838e4a2": "2026-12-17T05:30:44.122722+00:00",
   "8ee9a6fd06740c12": "2026-12-18T12:30:45.316146+00:00",
   "8eea2d9f9afb841f": "2026-12-16T21:30:36.817754+00:00",
@@ -10529,6 +10537,7 @@
   "b1067ca7f8ba2654": "2026-12-21T19:50:35.347071+00:00",
   "b1203778a015e353": "2026-12-19T20:40:34.618250+00:00",
   "b12326dfbab0bdbd": "2026-12-18T09:40:50.557984+00:00",
+  "b12364d09182426a": "2026-12-21T20:30:37.763354+00:00",
   "b124fa24c9e3f16a": "2026-12-21T04:30:41.840839+00:00",
   "b1254f4bd54b7037": "2026-12-19T18:20:38.686854+00:00",
   "b12c6c3f82dd3e92": "2026-12-18T03:40:25.579669+00:00",
@@ -10934,6 +10943,7 @@
   "b766f66040f34e06": "2026-12-15T05:50:33.633194+00:00",
   "b76cb16d68523788": "2026-12-21T07:20:32.588785+00:00",
   "b77147ef148062bf": "2026-12-20T04:30:41.626575+00:00",
+  "b7718b466903df40": "2026-12-21T20:30:37.763354+00:00",
   "b77675249eb54c6a": "2026-12-19T16:50:32.958879+00:00",
   "b77755e2a1621a9f": "2026-12-16T16:00:55.819871+00:00",
   "b777d6d70fad3c6f": "2026-12-20T16:20:35.683747+00:00",
@@ -15962,14 +15972,6 @@
      "match": "Estrela da Amadora v Mar\u00edtimo",
      "page_url": "/matches/maritimo-vs-estrela-da-amadora/7i67e61e#5887709"
     },
-    "5887710": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-19T20:30:00+00:00",
-     "league": "Liga Portugal",
-     "match": "Arouca v Casa Pia AC",
-     "page_url": "/matches/arouca-vs-casa-pia-ac/vllfbf8#5887710"
-    },
     "5887712": {
      "attempts": 0,
      "done": false,
@@ -16374,11 +16376,11 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 153,
-       "runs": 77,
+       "n": 156,
+       "runs": 78,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 7,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 8,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 5,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 5,
@@ -16391,9 +16393,9 @@
         "Google News en-GB (\"youngest\" record football)": 6,
         "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 8,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
         "Google News en-US (\"wonderkid\" football)": 6,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 10,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 4,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 7,
@@ -16435,10 +16437,10 @@
        }
       }
      },
-     "llm": 506,
-     "runs": 125,
+     "llm": 513,
+     "runs": 126,
      "sent": {
-      "news": 38,
+      "news": 39,
       "performances": 3,
       "season": 4,
       "statistical": 7,
@@ -16449,7 +16451,7 @@
    "reported": "2026-12-20",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25548,156 +25550,6 @@
   },
   "sent_news": [
    {
-    "category": "record",
-    "event_date": "2026-12-17",
-    "facts": [
-     "At age 17, Sullivan set two 2026 goals: score in Major League Soccer and earn a national-team call-up.",
-     "He ended 2026 as an award winner and the youngest brace scorer in U.S. history."
-    ],
-    "names": [
-     "Cavan Sullivan"
-    ],
-    "sent": "2026-12-17T19:00:39.236742+00:00",
-    "title": "Cavan Sullivan reveals two 2026 goals he spectacularly surpassed."
-   },
-   {
-    "category": "callup",
-    "club": "S\u00e3o Paulo",
-    "competition": "2027 South American U-20 Championship",
-    "event_date": "2026-12-17",
-    "facts": [
-     "The 19-year-old S\u00e3o Paulo right-back was called up to represent Brazil at the 2027 South American U-20 Championship.",
-     "He was included in three of Brazil U-20 coach Paulo Victor's five call-ups in 2026 and scored against the United States in an October 2-0 win.",
-     "S\u00e3o Paulo finished as Copinha runner-up; Felisberto made eight appearances, scored once and provided one assist.",
-     "He scored a free-kick goal in the Copinha semifinal against Ibrachina.",
-     "Felisberto made his senior debut in May against O'Higgins in the Copa Sudamericana, playing 90 minutes in a 0-0 draw."
-    ],
-    "names": [
-     "Igor Felisberto"
-    ],
-    "sent": "2026-12-17T19:10:25.968750+00:00",
-    "title": "Joia do S\u00e3o Paulo celebra convoca\u00e7\u00e3o para o Sul-Americano Sub-20"
-   },
-   {
-    "category": "transfer",
-    "club": "Rennes",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Mahamadou Nagida has been standing out for Rennes.",
-     "AC Milan reportedly has Nagida near the top of its priorities for the reopening of the transfer market.",
-     "Milan is looking to reinforce the left side of its defence.",
-     "FC Porto is also identified as a club targeting Nagida."
-    ],
-    "names": [
-     "Mahamadou Nagida"
-    ],
-    "related_club": "AC Milan",
-    "sent": "2026-12-17T19:10:25.968750+00:00",
-    "title": "AC Milan, de Amorim, entra na corrida por alvo do FC Porto para a defesa"
-   },
-   {
-    "category": "transfer",
-    "club": "Botafogo",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Montoro and his representatives indicated that he does not intend to stay at Botafogo next season.",
-     "Botafogo is demanding at least \u20ac30 million (R$187 million) to release him; his contract runs through 2030.",
-     "Ajax is described as the leading interested club. It made an initial \u20ac20 million offer in mid-year and later indicated it could raise it to \u20ac25 million (R$155.5 million).",
-     "An unnamed German club approached Botafogo with a \u20ac15 million offer (R$93 million) plus a percentage of a future sale.",
-     "Milan and Barcelona consulted Montoro's representatives about transfer conditions but have not made formal offers."
-    ],
-    "names": [
-     "\u00c1lvaro Montoro"
-    ],
-    "related_club": "Ajax",
-    "sent": "2026-12-17T19:10:25.968750+00:00",
-    "title": "Joia do Botafogo sinaliza sa\u00edda e gigante europeu entra na disputa"
-   },
-   {
-    "category": "callup",
-    "club": "Hellas Verona",
-    "competition": "U-17 World Cup",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Hellas Verona called Casagrande up to the first team.",
-     "The call-up came after the U-17 World Cup."
-    ],
-    "names": [
-     "Casagrande",
-     "Tommaso Casagrande"
-    ],
-    "sent": "2026-12-17T19:20:26.547999+00:00",
-    "title": "Hellas Verona, Casagrande chiamato in prima squadra dopo il Mondiale U17 - Tutto Atalanta"
-   },
-   {
-    "category": "record",
-    "event_date": "2026-12-17",
-    "facts": [
-     "The headline says Lamine Yamal reached a historic milestone.",
-     "It describes him as the most expensive in soccer history."
-    ],
-    "names": [
-     "Lamine Yamal"
-    ],
-    "sent": "2026-12-17T19:30:38.410484+00:00",
-    "title": "Most expensive in soccer history: Lamine Yamal reaches historic milestone - The Jerusalem Post"
-   },
-   {
-    "category": "transfer",
-    "club": "Zag\u0142\u0119bie Lubin",
-    "event_date": "2026-12-17",
-    "facts": [
-     "The article describes Regu\u0142a as a 20-year-old Polish international playing for Zag\u0142\u0119bie Lubin.",
-     "Meczyki reportedly said Regu\u0142a met representatives of Red Bull Salzburg in Wroc\u0142aw two weeks before the article.",
-     "The reported Salzburg deal could include a fixed fee of around \u20ac7 million plus bonuses; the player's agreement is still missing.",
-     "Borussia Dortmund had been interested in Regu\u0142a, and the article says he was close to joining in the summer.",
-     "Lubin's president expects Regu\u0142a could leave in the winter and said there are two attractive sporting and financial options."
-    ],
-    "names": [
-     "Marcel Regu\u0142a"
-    ],
-    "related_club": "Red Bull Salzburg",
-    "sent": "2026-12-17T19:40:36.709340+00:00",
-    "title": "Marcel Regu\u0142a: BVB bekommt im Transferpoker Konkurrenz von RB Salzburg"
-   },
-   {
-    "category": "news",
-    "club": "Aston Villa",
-    "competition": "Premier League",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Alysson is 20 and has appeared in 14 of Aston Villa's 15 Premier League games this season, starting 7.",
-     "He scored 2 goals against Coventry in a recent match.",
-     "Earlier this month, Villa were 3-0 down against Crystal Palace when Alysson came on; the article says his substitution changed the game.",
-     "He joined Aston Villa from Gr\u00eamio in January on a deal until 2031 worth around \u00a310.5 million.",
-     "The article also says Alejandro Garnacho has made 7 appearances for Villa this season, playing 95 minutes."
-    ],
-    "names": [
-     "Alysson"
-    ],
-    "sent": "2026-12-17T20:10:36.951159+00:00",
-    "title": "Alysson 'banging on Unai Emery's door' seeking 'bigger' Aston Villa role"
-   },
-   {
-    "category": "transfer",
-    "club": "RB Leipzig",
-    "competition": "Bundesliga",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Arsenal and RB Leipzig reportedly reached an agreement in principle for Nusa; the transfer is not described as finalized.",
-     "Florian Plettenberg of Sky Sport DE reports Arsenal would need to pay more than \u20ac100 million (\u00a383 million) to sign him in January.",
-     "RB Leipzig managing director Marcel Sch\u00e4fer said the club plans to keep Nusa beyond the winter transfer window.",
-     "Nusa has scored 12 goals in 67 appearances for Leipzig since joining in 2024.",
-     "The article says he has 10 goals and nine assists this season."
-    ],
-    "names": [
-     "Antonio Nusa"
-    ],
-    "related_club": "Arsenal",
-    "sent": "2026-12-17T20:30:36.660125+00:00",
-    "title": "Arsenal agree huge first January signing that could revolutionise their season"
-   },
-   {
     "category": "news",
     "club": "FC Schalke 04",
     "event_date": "2026-12-17",
@@ -29160,6 +29012,21 @@
     "related_club": "Pumas",
     "sent": "2026-12-21T18:50:33.366441+00:00",
     "title": "Pumas y los 2 jugadores de Rayados que tiene en la mira: Iker Fimbres y Omar G\u00e1lvez"
+   },
+   {
+    "category": "news",
+    "club": "Edo Queens",
+    "competition": "U20 World Cup",
+    "event_date": "2026-12-21",
+    "facts": [
+     "Edo Queens declared Adeshina Tumininu AWOL.",
+     "The club's stated reason was her failure to return from the U20 World Cup."
+    ],
+    "names": [
+     "Adeshina Tumininu"
+    ],
+    "sent": "2026-12-21T20:30:37.763354+00:00",
+    "title": "Edo Queens Declare Adeshina Tumininu AWOL Over Failure To Return From U20 World Cup - BSN Sports"
    }
   ],
   "stat_leaders": {
@@ -94424,6 +94291,7 @@
   "news/tiehi:2026-12-16:noha": "2026-12-16T13:50:26.566512+00:00",
   "news/tresoldi:2026-12-16": "2026-12-16T22:40:32.073414+00:00",
   "news/tresoldi:2026-12-21:nicolo": "2026-12-21T11:50:35.060059+00:00",
+  "news/tumininu:2026-12-21:adeshina": "2026-12-21T20:30:37.763354+00:00",
   "news/tunkara:2026-12-16:ebrima": "2026-12-16T18:10:41.861287+00:00",
   "news/tunkara:2026-12-17": "2026-12-17T17:50:27.996542+00:00",
   "news/tunkara:2026-12-18:ebrima": "2026-12-18T19:40:40.805898+00:00",
