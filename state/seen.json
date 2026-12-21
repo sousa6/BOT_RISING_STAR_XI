@@ -6882,6 +6882,7 @@
   "70513da35a0c0e17": "2026-12-15T00:30:51.591790+00:00",
   "70518cf2e5800ab2": "2026-12-16T16:20:25.765837+00:00",
   "705505803ee8c87c": "2026-12-20T20:10:35.000357+00:00",
+  "7056da2a0df1ec46": "2026-12-21T02:00:45.021434+00:00",
   "7060ab88a6e7d043": "2026-12-16T14:30:37.536752+00:00",
   "706353ec0d8e19f8": "2026-12-18T09:10:31.781784+00:00",
   "706367c8a1a87312": "2026-12-15T11:20:31.199999+00:00",
@@ -8475,6 +8476,7 @@
   "8a24579bfae8c3b7": "2026-12-15T22:10:29.765145+00:00",
   "8a25c77d828accaa": "2026-12-16T13:20:32.163824+00:00",
   "8a31b8f2b96d5738": "2026-12-19T00:00:43.915379+00:00",
+  "8a35ec77563daf8f": "2026-12-21T02:00:45.021434+00:00",
   "8a429afb2c3b208c": "2026-12-17T22:13:20.632801+00:00",
   "8a42bb84e1e223b9": "2026-12-15T10:30:31.863705+00:00",
   "8a4bcc81c66074a2": "2026-12-19T08:50:36.033636+00:00",
@@ -13959,6 +13961,7 @@
   "e333ed9d5583aca3": "2026-12-19T13:40:32.741454+00:00",
   "e337cf3adf7b42be": "2026-12-16T18:30:37.821049+00:00",
   "e34602d701cccd32": "2026-12-18T00:20:29.446478+00:00",
+  "e349593cfd296273": "2026-12-21T02:00:45.021434+00:00",
   "e34d1d5bfff75e5c": "2026-12-15T10:30:31.863705+00:00",
   "e35563bb502658f0": "2026-12-16T09:40:30.075321+00:00",
   "e35e70db840a0d1e": "2026-12-16T13:20:32.163824+00:00",
@@ -17210,11 +17213,11 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 13,
-       "runs": 7,
+       "n": 15,
+       "runs": 8,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
-        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
+        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
@@ -17223,7 +17226,7 @@
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
       },
       "sources||Feed %s falhou: %s": {
@@ -17235,8 +17238,8 @@
        }
       }
      },
-     "llm": 29,
-     "runs": 12,
+     "llm": 30,
+     "runs": 13,
      "sent": {
       "news": 1,
       "performances": 1
@@ -17246,7 +17249,7 @@
    "reported": "2026-12-19",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
