@@ -466,6 +466,7 @@
   "07e4e59dbdc17563": "2026-12-18T15:50:36.185269+00:00",
   "07f08437d2e7e81b": "2026-12-21T16:30:40.047440+00:00",
   "07f21859be41df33": "2026-12-18T05:10:32.218120+00:00",
+  "07f6a2c30aaf27eb": "2026-12-22T06:50:34.678479+00:00",
   "08052425fe1fa953": "2026-12-20T20:40:35.007525+00:00",
   "080c0440fee563ec": "2026-12-19T21:00:44.916905+00:00",
   "0814d318ad41290a": "2026-12-17T20:50:26.398652+00:00",
@@ -1469,6 +1470,7 @@
   "18cbeade389f8edf": "2026-12-18T00:10:42.493338+00:00",
   "18cd837608c93f0b": "2026-12-22T03:50:27.731706+00:00",
   "18d1703968c19f38": "2026-12-15T15:10:28.651355+00:00",
+  "18d243fc117a1e3a": "2026-12-22T06:50:34.678479+00:00",
   "18db061f8f7f0023": "2026-12-17T19:40:36.709340+00:00",
   "18dd5bbf07901bec": "2026-12-21T12:00:47.735735+00:00",
   "18debe5dea1fe517": "2026-12-19T22:00:46.021252+00:00",
@@ -2187,6 +2189,7 @@
   "24eeb12f752c457d": "2026-12-18T12:20:35.871836+00:00",
   "24f1e685f4514872": "2026-12-21T22:20:31.813273+00:00",
   "24ff921ced34338d": "2026-12-15T10:10:29.254243+00:00",
+  "2500aab40de72b00": "2026-12-22T06:50:34.678479+00:00",
   "25081b98b7fecf48": "2026-12-16T05:00:47.386544+00:00",
   "250f070c79796580": "2026-12-20T10:00:44.590019+00:00",
   "25134f91b5c854aa": "2026-12-22T00:20:34.304126+00:00",
@@ -8072,6 +8075,7 @@
   "8880ec53c9a755e0": "2026-12-15T22:00:46.161339+00:00",
   "88889a8bf7827bac": "2026-12-22T00:00:46.456510+00:00",
   "889279356675f83f": "2026-12-19T16:50:32.958879+00:00",
+  "88938fad347a916e": "2026-12-22T06:50:34.678479+00:00",
   "88988022c43b15eb": "2026-12-17T16:20:30.388775+00:00",
   "88a143dd823162c5": "2026-12-16T14:10:31.354988+00:00",
   "88a6447a8e251752": "2026-12-20T19:15:11.315954+00:00",
@@ -16266,8 +16270,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 67,
-       "runs": 27,
+       "n": 68,
+       "runs": 28,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 4,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
@@ -16285,7 +16289,7 @@
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 1,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 3,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
@@ -16319,8 +16323,8 @@
        }
       }
      },
-     "llm": 102,
-     "runs": 41,
+     "llm": 103,
+     "runs": 42,
      "sent": {
       "news": 4,
       "season": 1,
@@ -16331,7 +16335,7 @@
    "reported": "2026-12-20",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -72070,7 +72074,7 @@
      "cc": "FRA",
      "country": "France",
      "name": "Th\u00e9rence Koudou",
-     "pos": "LB",
+     "pos": "RB",
      "team": "KV Mechelen",
      "team_id": 8203,
      "value": 4779648
@@ -93888,17 +93892,17 @@
     "8178": {
      "league": 54,
      "name": "Bayer Leverkusen",
-     "refreshed": "2026-12-15"
+     "refreshed": "2026-12-22"
     },
     "8191": {
      "league": 48,
      "name": "Burnley",
-     "refreshed": "2026-12-15"
+     "refreshed": "2026-12-22"
     },
     "8203": {
      "league": 40,
      "name": "KV Mechelen",
-     "refreshed": "2026-12-15"
+     "refreshed": "2026-12-22"
     },
     "8226": {
      "league": 54,
