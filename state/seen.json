@@ -15245,22 +15245,6 @@
      "match": "Genoa v Udinese",
      "page_url": "/matches/udinese-vs-genoa/2xlf1t#5749795"
     },
-    "5749798": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-20T14:00:00+00:00",
-     "league": "Serie A",
-     "match": "Torino v Cagliari",
-     "page_url": "/matches/cagliari-vs-torino/2s2af3#5749798"
-    },
-    "5749799": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-20T14:00:00+00:00",
-     "league": "Serie A",
-     "match": "Venezia v Monza",
-     "page_url": "/matches/monza-vs-venezia/1plx1u#5749799"
-    },
     "5781841": {
      "attempts": 0,
      "done": true,
@@ -15285,14 +15269,6 @@
      "match": "Arsenal v Manchester United",
      "page_url": "/matches/arsenal-vs-manchester-united/3c3mu0#5795566"
     },
-    "5795568": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-20T14:00:00+00:00",
-     "league": "Premier League",
-     "match": "Brighton & Hove Albion v Ipswich Town",
-     "page_url": "/matches/ipswich-town-vs-brighton-hove-albion/3ccoit#5795568"
-    },
     "5795569": {
      "attempts": 1,
      "done": true,
@@ -15300,22 +15276,6 @@
      "league": "Premier League",
      "match": "Chelsea v Aston Villa",
      "page_url": "/matches/chelsea-vs-aston-villa/2w6q11#5795569"
-    },
-    "5795573": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-20T14:00:00+00:00",
-     "league": "Premier League",
-     "match": "Nottingham Forest v Everton",
-     "page_url": "/matches/everton-vs-nottingham-forest/2y0rvk#5795573"
-    },
-    "5795574": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-20T14:00:00+00:00",
-     "league": "Premier League",
-     "match": "Sunderland v Crystal Palace",
-     "page_url": "/matches/sunderland-vs-crystal-palace/2rojsh#5795574"
     },
     "5811841": {
      "attempts": 0,
@@ -15773,16 +15733,16 @@
      "issues": {
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
        "ex": "LLMError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at platform.openai.com",
-       "n": 15,
-       "runs": 15,
+       "n": 16,
+       "runs": 16,
        "who": {
-        "LLMError": 15
+        "LLMError": 16
        }
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 128,
-       "runs": 52,
+       "n": 131,
+       "runs": 53,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 6,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 8,
@@ -15790,7 +15750,7 @@
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 3,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 4,
         "Google News en-GB (\"Gradient Sports\" football)": 3,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 6,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 4,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 7,
@@ -15799,9 +15759,9 @@
         "Google News en-GB (\"youngest\" record football)": 4,
         "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 2,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
         "Google News en-US (\"wonderkid\" football)": 2,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 6,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 7,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 5,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 5,
@@ -15847,8 +15807,8 @@
        }
       }
      },
-     "llm": 260,
-     "runs": 84,
+     "llm": 261,
+     "runs": 85,
      "sent": {
       "news": 18,
       "performances": 2,
@@ -15861,7 +15821,7 @@
    "reported": "2026-12-21",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 54,
+  "news_search_cursor": 12,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
