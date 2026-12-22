@@ -8,6 +8,8 @@ from pathlib import Path
 
 import yaml
 
+from .flex import FlexConfig
+
 
 @dataclass(frozen=True)
 class FeedConfig:
@@ -240,6 +242,7 @@ class Settings:
     state_retention_days: int
     season_stats: SeasonStatsConfig = field(default_factory=SeasonStatsConfig)
     health_report: HealthReportConfig = field(default_factory=HealthReportConfig)
+    llm_flex: FlexConfig = field(default_factory=FlexConfig)
     topics_path: Path = Path("state/topics.json")
     min_interest: int = 5
     repeat_news_days: int = 4
@@ -341,6 +344,7 @@ def load_settings(config_path: str | Path = "config.yaml") -> Settings:
         card_accent=raw.get("card_accent", "#F2C14E"),
         llm_model=_env("LLM_MODEL") or raw.get("llm_model", "gpt-4o-mini"),
         llm_reasoning_effort=_env("LLM_REASONING_EFFORT") or raw.get("llm_reasoning_effort") or None,
+        llm_flex=FlexConfig.from_dict(raw.get("llm_flex")),
         photo_preference=list(raw.get("photo_preference", ["article", "wikimedia"])),
         style_dir=root / raw.get("style_dir", "style"),
         state_path=root / raw.get("state_path", "state/seen.json"),

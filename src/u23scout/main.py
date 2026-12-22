@@ -17,6 +17,7 @@ from .buttons import REJECT, VERSION, CommandButtons, KnownPostButtons, NewPostB
 from .config import Settings, load_settings
 from .copywriter import Copywriter, StyleProfile
 from .feedback import FEEDBACK_FILE, FeedbackStore
+from .flex import FlexTier
 from .fotmob import FotmobClient
 from .graphics import StatCardRenderer
 from .health_report import HealthMonitor
@@ -82,7 +83,7 @@ def build_pipeline(settings: Settings, dry_run: bool, preview_dir: Path | None =
     player_cache = PlayerCache(store.meta.setdefault("players", {}))
     player_cache.prune(today)
     player_lookup = PlayerLookup(session, cache=player_cache, today=today)
-    llm = build_llm(settings)
+    llm = build_llm(settings, background=True)
     return ScoutPipeline(
         collector=NewsCollector(sources, session),
         analyst=StoryAnalyst(llm, settings.max_age, max_event_age_days=settings.max_event_age_days,
@@ -202,10 +203,18 @@ def setup_topics(settings: Settings) -> None:
             log.info("Tópico criado: %s (%d)", name, topics[key])
 
 
-def build_llm(settings: Settings) -> LLMClient:
-    """Cliente do LLM configurado."""
+def build_llm(settings: Settings, background: bool = False) -> LLMClient:
+    """Cliente do LLM configurado.
+
+    Args:
+        settings: Definições carregadas.
+        background: Execução automática, em que ninguém está à espera: pode usar o modo Flex, se estiver ligado. O Flex
+            é da OpenAI: com outro endpoint (LLM_BASE_URL) não se usa.
+    """
+    flex = background and settings.llm_flex.enabled and not settings.llm_base_url
     return LLMClient(settings.llm_api_key, settings.llm_model, settings.llm_base_url,
-                     reasoning_effort=settings.llm_reasoning_effort)
+                     reasoning_effort=settings.llm_reasoning_effort,
+                     flex=FlexTier(settings.llm_flex) if flex else None)
 
 
 def build_copywriter(settings: Settings, llm: LLMClient) -> Copywriter:

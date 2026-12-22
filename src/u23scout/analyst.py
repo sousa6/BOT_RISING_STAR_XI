@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta
 
 from .graphics import CardStat
 from .interest import INTEREST_SCALE, InterestFilter, to_int
-from .llm import LLMClient
+from .llm import LLMClient, llm_stage
 from .owner_feedback import RejectedStory, feedback_prompt
 from .sources import NewsItem
 
@@ -332,7 +332,8 @@ class StoryAnalyst:
             listing = "\n".join(
                 f"{n}. {it.title} — {it.summary[:200]}" for n, it in enumerate(batch, start=1)
             )
-            answer = self.llm.json(system, listing)
+            with llm_stage("triagem"):
+                answer = self.llm.json(system, listing)
             for number, entry in self._triaged(answer.get("relevant"), len(batch)).items():
                 item = batch[number - 1]
                 reason = self.interest.rejection(entry.get("interest"), entry.get("why"))
@@ -376,7 +377,8 @@ class StoryAnalyst:
                                        today=today.isoformat(), interest_scale=INTEREST_SCALE)
         body = article_text or item.summary
         user = f"TITLE: {item.title}\nSOURCE: {item.source}\nPUBLISHED: {item.published or 'unknown'}\n\nTEXT:\n{body}"
-        data = self.llm.json(system, user)
+        with llm_stage("extracao"):
+            data = self.llm.json(system, user)
         name = _text(data.get("player_name"))
         if not data.get("is_young_player_story") or not name:
             log.info("Descartado (%s): %s — %s", item.source,

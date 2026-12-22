@@ -11,7 +11,7 @@ from pathlib import Path
 from .analyst import StoryFacts
 from .flags import flag_emoji
 from .graphics import CardStat
-from .llm import LLMClient
+from .llm import LLMClient, llm_stage
 from .posts import (
     FormatError,
     Post,
@@ -203,12 +203,14 @@ class Copywriter:
         context = self.context(story)
         system = self._system_prompt(formats)
         user = json.dumps(facts, ensure_ascii=False) + self._rewrite_request(story)
-        answer = self.llm.json(system, user, temperature=0.7)
+        with llm_stage("copy"):
+            answer = self.llm.json(system, user, temperature=0.7)
         post, problems = self._build(answer, formats, context, facts, story)
         if problems:
             retry = (f"{user}\n\nYour previous answer:\n{json.dumps(answer, ensure_ascii=False)}\n\n"
                      "Problems to fix:\n- " + "\n- ".join(problems))
-            answer = self.llm.json(system, retry, temperature=0.7)
+            with llm_stage("correcao"):
+                answer = self.llm.json(system, retry, temperature=0.7)
             fixed, fixed_problems = self._build(answer, formats, context, facts, story)
             if fixed is not None or post is None:  # uma correção que nem se monta não substitui um tweet válido
                 post, problems = fixed, fixed_problems

@@ -198,6 +198,16 @@ llm_model: "gpt-6-luna"
 # raciocínio (ex.: gpt-4o-mini). Pode ser sobreposto pela variável LLM_REASONING_EFFORT.
 llm_reasoning_effort: "xhigh"
 
+# Modo Flex da OpenAI: o mesmo modelo a metade do preço, mas mais lento e por vezes sem capacidade. Só nas execuções
+# automáticas (os comandos e botões do Telegram usam sempre o modo normal) e só sem LLM_BASE_URL.
+# Um pedido recusado ou que passe de timeout_seconds é repetido no modo normal. Ao fim de max_seconds_per_run de Flex,
+# o resto da execução segue no modo normal (o GitHub interrompe-a aos 15 minutos).
+# Em 21-22/12/2026, no modo normal: metade dos pedidos até 10 s, o mais lento 113 s; no máximo 281 s por execução.
+llm_flex:
+  enabled: true
+  timeout_seconds: 120
+  max_seconds_per_run: 300
+
 # Feeds RSS diretos. Se algum falhar, é ignorado e fica registado no log.
 feeds:
   - name: BBC Sport
