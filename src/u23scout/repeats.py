@@ -14,7 +14,7 @@ from collections.abc import Iterable
 from datetime import datetime, timedelta
 
 from .analyst import StoryFacts
-from .llm import LLMClient, LLMResponseError
+from .llm import LLMClient, LLMResponseError, llm_stage
 from .players import fold
 from .state import same_story, story_key
 
@@ -96,7 +96,8 @@ class NewsRepeatGuard:
         if not earlier:
             return False
         try:
-            answer = self.llm.json(REPEAT_SYSTEM, self._question(story, earlier))
+            with llm_stage("repetidas"):
+                answer = self.llm.json(REPEAT_SYSTEM, self._question(story, earlier))
         except LLMResponseError as exc:
             log.warning("Comparação com as notícias já enviadas falhou (%s): %s segue", exc, story.player_name)
             return False
