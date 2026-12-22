@@ -16100,10 +16100,10 @@
      "issues": {
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
        "ex": "LLMError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at platform.openai.com",
-       "n": 2,
-       "runs": 2,
+       "n": 3,
+       "runs": 3,
        "who": {
-        "LLMError": 2
+        "LLMError": 3
        }
       },
       "sources|429|Feed %s falhou: %s": {
@@ -16174,8 +16174,8 @@
        }
       }
      },
-     "llm": 247,
-     "runs": 71,
+     "llm": 248,
+     "runs": 72,
      "sent": {
       "news": 18,
       "performances": 2,
@@ -16188,7 +16188,7 @@
    "reported": "2026-12-21",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 42,
+  "news_search_cursor": 0,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
