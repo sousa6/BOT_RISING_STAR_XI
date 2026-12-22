@@ -321,9 +321,9 @@ RSS (BBC, Guardian, ESPN, Sky, Record, Marca) + Bing News + Google News (9 ediç
 Qualquer API compatível com OpenAI. Por omissão usa o modelo `gpt-6-luna` com raciocínio `xhigh`
 (muda em `config.yaml` ou nas variáveis `LLM_MODEL` e `LLM_REASONING_EFFORT`). Para OpenRouter/Groq/etc., define também `LLM_BASE_URL`.
 
-As execuções automáticas usam o modo **Flex** da OpenAI (metade do preço, respostas mais lentas) e passam ao modo
-normal quando ele falha ou demora demais; os comandos e botões do Telegram usam sempre o modo normal. Desliga-se com
-`llm_flex: enabled: false` no `config.yaml`. O log de cada execução mostra o modo, o tempo e os tokens de cada pedido
+As execuções automáticas podem usar o modo **Flex** da OpenAI (metade do preço, respostas mais lentas), que passa ao
+modo normal quando falha ou demora demais; os comandos e botões do Telegram usam sempre o modo normal. Está desligado
+e liga-se com `llm_flex: enabled: true` no `config.yaml`. O log de cada execução mostra o modo, o tempo e os tokens de cada pedido
 (linhas `LLM triagem: modo=flex tempo=… entrada=… saida=…`).
 
 ### 3. Estilo

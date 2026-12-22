@@ -182,15 +182,16 @@ def settings(monkeypatch):
 
 
 def test_automatic_runs_use_flex_and_commands_do_not(settings):
+    settings = replace(settings, llm_flex=FlexConfig(enabled=True))
     assert build_pipeline(settings, dry_run=True).analyst.llm.flex is not None
     _, _, publisher, _ = build_command_tools(settings, dry_run=True, preview_dir=None)
     assert publisher.copywriter.llm.flex is None
 
 
 def test_flex_is_only_for_openai_and_can_be_turned_off(settings):
-    other_api = replace(settings, llm_base_url="https://openrouter.ai/api/v1")
+    other_api = replace(settings, llm_flex=FlexConfig(enabled=True), llm_base_url="https://openrouter.ai/api/v1")
     assert build_llm(other_api, background=True).flex is None
-    turned_off = replace(settings, llm_flex=FlexConfig.from_dict(None))
+    turned_off = replace(settings, llm_flex=FlexConfig.from_dict({"enabled": False}))
     assert build_llm(turned_off, background=True).flex is None
 
 
