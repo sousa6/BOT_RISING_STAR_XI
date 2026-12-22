@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          # O estado mais recente do ramo, e não o commit de quando a execução foi criada: uma execução que ficou em
+          # fila trabalharia com o estado anterior ao da que acabou de correr, e o seu não se conseguiria gravar.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:

@@ -203,8 +203,10 @@ llm_reasoning_effort: "xhigh"
 # Um pedido recusado ou que passe de timeout_seconds é repetido no modo normal. Ao fim de max_seconds_per_run de Flex,
 # o resto da execução segue no modo normal (o GitHub interrompe-a aos 15 minutos).
 # Em 21-22/12/2026, no modo normal: metade dos pedidos até 10 s, o mais lento 113 s; no máximo 281 s por execução.
+# Desligado em 22/12/2026: em 3 execuções à tarde só respondeu a 5 de 84 pedidos, poupou 2% e gastou até 5 minutos à
+# espera em cada uma.
 llm_flex:
-  enabled: true
+  enabled: false
   timeout_seconds: 120
   max_seconds_per_run: 300
 
