@@ -324,6 +324,7 @@
   "05b4b45df3e4cb37": "2026-12-21T14:40:29.531773+00:00",
   "05bc777b086f7207": "2026-12-19T08:30:38.872473+00:00",
   "05c04624fb504000": "2026-12-17T19:40:36.709340+00:00",
+  "05c366a52bcd8a7c": "2026-12-22T23:50:33.291579+00:00",
   "05c6daeae7b25b71": "2026-12-19T15:30:37.958364+00:00",
   "05c9fc74c16818df": "2026-12-18T18:10:32.819640+00:00",
   "05cb86ec9453ac66": "2026-12-17T17:50:27.996542+00:00",
@@ -351,6 +352,8 @@
   "062aa026380f3d42": "2026-12-20T16:40:33.708032+00:00",
   "062f85cafd58e803": "2026-12-18T10:00:47.106289+00:00",
   "06314a9c8b0bc03a": "2026-12-21T20:30:37.763354+00:00",
+  "0631fc8f2acf31c3": "2026-12-22T23:50:33.291579+00:00",
+  "0635c997dccb7b05": "2026-12-22T23:50:33.291579+00:00",
   "0635d27ed7946050": "2026-12-17T00:10:40.479434+00:00",
   "0640687c4c21eccf": "2026-12-16T10:00:45.534898+00:00",
   "0645674fec65c744": "2026-12-18T17:10:38.107047+00:00",
@@ -422,6 +425,7 @@
   "07652a97a0e63b50": "2026-12-20T03:50:33.611303+00:00",
   "0776cb1676239f03": "2026-12-18T23:10:26.738187+00:00",
   "07775d5fc16eb34c": "2026-12-22T04:10:47.371563+00:00",
+  "077eac0751dc1cc8": "2026-12-22T23:50:33.291579+00:00",
   "077ee632006c26b2": "2026-12-18T15:00:55.128834+00:00",
   "077f1f54fad61ce4": "2026-12-22T02:50:28.898334+00:00",
   "0780b480cda5feb9": "2026-12-20T16:40:33.708032+00:00",
@@ -1126,6 +1130,7 @@
   "13f02e9738a0de2a": "2026-12-21T19:40:36.788003+00:00",
   "13f5aaf68365003c": "2026-12-21T04:00:43.884810+00:00",
   "13f640d04f7654d5": "2026-12-21T19:30:39.272282+00:00",
+  "13f8e994f8996f53": "2026-12-22T23:50:33.291579+00:00",
   "13ff7c8790bc5262": "2026-12-22T01:50:35.296098+00:00",
   "14021fc6e2fbbbf5": "2026-12-16T14:30:37.536752+00:00",
   "1402f12c6cc7d457": "2026-12-19T14:30:43.580841+00:00",
@@ -1191,6 +1196,7 @@
   "14f03328049bf144": "2026-12-17T19:40:36.709340+00:00",
   "14f33d56e400ce36": "2026-12-16T06:00:51.923725+00:00",
   "14f821ad17be4cf3": "2026-12-18T09:50:36.920483+00:00",
+  "14fc6e0860d9075b": "2026-12-22T23:50:33.291579+00:00",
   "14fddd9f97a74f01": "2026-12-16T10:20:26.510116+00:00",
   "1506ba4c308deefd": "2026-12-22T08:50:32.914975+00:00",
   "150a157f06f9be18": "2026-12-19T13:00:45.620355+00:00",
@@ -3504,6 +3510,7 @@
   "3eb5b2fb21f7799d": "2026-12-20T07:00:45.567135+00:00",
   "3ec2ba2d6148e362": "2026-12-19T14:30:43.580841+00:00",
   "3ec7c6bdc1a8665e": "2026-12-16T15:00:57.967297+00:00",
+  "3ec91628dc8c514a": "2026-12-22T23:50:33.291579+00:00",
   "3ecefd5632f5bc8c": "2026-12-22T15:50:32.436941+00:00",
   "3ed12725bb4874fb": "2026-12-16T22:20:29.279112+00:00",
   "3ed1a92d0f7a3129": "2026-12-18T17:20:42.401871+00:00",
@@ -4774,6 +4781,7 @@
   "54e3d7e241626248": "2026-12-22T21:50:34.125554+00:00",
   "54e6e7f44e68450c": "2026-12-16T09:10:30.427397+00:00",
   "54e79e5c9d204a0d": "2026-12-18T18:20:31.751523+00:00",
+  "54ed043f14911cb1": "2026-12-22T23:50:33.291579+00:00",
   "54ed076c6529b37b": "2026-12-20T13:23:20.931935+00:00",
   "54ee898dde72c216": "2026-12-16T19:40:43.451594+00:00",
   "54f0946bac0f30fa": "2026-12-19T19:30:36.305493+00:00",
@@ -4832,6 +4840,7 @@
   "55bda7eaa02096a9": "2026-12-18T15:10:27.348856+00:00",
   "55c1bf04895ab4b6": "2026-12-18T16:10:31.164308+00:00",
   "55c41b2ca32732b1": "2026-12-19T19:30:36.305493+00:00",
+  "55ca675ec561c19b": "2026-12-22T23:50:33.291579+00:00",
   "55cd30ea9b0a60be": "2026-12-18T14:50:36.167641+00:00",
   "55ce313f65a409c2": "2026-12-19T19:40:28.477422+00:00",
   "55ce836d6f94628d": "2026-12-18T03:40:25.579669+00:00",
@@ -5671,6 +5680,7 @@
   "6436d9453d6ec7be": "2026-12-21T17:40:32.913112+00:00",
   "6441622f8cddb1d4": "2026-12-16T10:20:26.510116+00:00",
   "6442507a0442a712": "2026-12-16T16:20:25.765837+00:00",
+  "6448110ff84f0e4f": "2026-12-22T23:50:33.291579+00:00",
   "6448275fa34424b3": "2026-12-19T15:50:06.656387+00:00",
   "6450d7daed53b2e8": "2026-12-19T07:50:36.504924+00:00",
   "64520c507f9f6b15": "2026-12-16T16:50:34.792175+00:00",
@@ -7064,6 +7074,7 @@
   "7cbd53cdeda00ec5": "2026-12-19T07:20:34.261246+00:00",
   "7cbed6cdf9a118d5": "2026-12-18T00:40:30.835324+00:00",
   "7cc679ec614430ad": "2026-12-21T11:50:35.060059+00:00",
+  "7cc9d42ef03c5263": "2026-12-22T23:50:33.291579+00:00",
   "7cd122eef4633cee": "2026-12-17T17:30:34.842599+00:00",
   "7cd55fad36105614": "2026-12-18T07:00:44.059134+00:00",
   "7cd872be4ac4c5e1": "2026-12-16T12:30:40.617651+00:00",
@@ -7561,6 +7572,7 @@
   "856cfdcf607f512c": "2026-12-22T19:13:49.062989+00:00",
   "85779c10f3852546": "2026-12-22T18:50:31.072475+00:00",
   "8577ae6eabfb0fd7": "2026-12-16T17:40:31.173522+00:00",
+  "857d4127c368b582": "2026-12-22T23:50:33.291579+00:00",
   "857e15408324c48a": "2026-12-16T22:31:06.997592+00:00",
   "858c9cf9f94e48cc": "2026-12-20T15:40:36.062359+00:00",
   "858d5452db8f8bd0": "2026-12-16T22:50:41.709928+00:00",
@@ -8360,6 +8372,7 @@
   "938349aef109bac9": "2026-12-16T09:10:30.427397+00:00",
   "9389f4dc570504e3": "2026-12-17T06:30:36.628898+00:00",
   "939ca12f5f73b429": "2026-12-17T21:40:29.047709+00:00",
+  "93a1678596250c12": "2026-12-22T23:50:33.291579+00:00",
   "93a19287f557d3a0": "2026-12-16T00:40:36.255266+00:00",
   "93a3814b868c22ab": "2026-12-18T14:50:36.167641+00:00",
   "93a803194f5c8fd9": "2026-12-16T13:10:31.200691+00:00",
@@ -9660,6 +9673,7 @@
   "aafa57e8a18c3c25": "2026-12-19T19:44:40.368607+00:00",
   "ab05fc3051fd6799": "2026-12-18T18:50:57.198244+00:00",
   "ab070595056453bb": "2026-12-16T14:10:31.354988+00:00",
+  "ab0f950425f3ab86": "2026-12-22T23:50:33.291579+00:00",
   "ab1150ddac1ed7f3": "2026-12-22T15:50:32.436941+00:00",
   "ab1946a6b336e24e": "2026-12-16T18:50:27.770888+00:00",
   "ab1e040b93a66f01": "2026-12-17T13:00:48.017913+00:00",
@@ -9671,6 +9685,7 @@
   "ab3319547ed83cc1": "2026-12-16T15:20:26.749408+00:00",
   "ab3d29e03b0c58e3": "2026-12-17T23:40:27.584712+00:00",
   "ab56ea7b7f5644b0": "2026-12-16T20:20:41.974897+00:00",
+  "ab591adf3f13a234": "2026-12-22T23:50:33.291579+00:00",
   "ab5c2cae7b2c53aa": "2026-12-22T16:10:38.076851+00:00",
   "ab6353aad5f44dd6": "2026-12-21T05:20:32.241613+00:00",
   "ab648133aaafb500": "2026-12-17T12:30:46.327369+00:00",
@@ -10000,6 +10015,7 @@
   "b14a834c589e3c9a": "2026-12-20T13:30:43.963785+00:00",
   "b14d16e1191fbc8b": "2026-12-19T20:50:33.021353+00:00",
   "b14d4ce4db62c90e": "2026-12-18T12:40:35.914754+00:00",
+  "b15499c7d4ddfcc0": "2026-12-22T23:50:33.291579+00:00",
   "b157e6289a89982a": "2026-12-20T17:10:36.018654+00:00",
   "b15c49019336dfed": "2026-12-22T19:40:35.956594+00:00",
   "b15e1aeb771562f4": "2026-12-21T18:10:35.943196+00:00",
@@ -11027,6 +11043,7 @@
   "c2d5060ee19c51ab": "2026-12-16T16:40:27.538567+00:00",
   "c2d6d33bc4f57c35": "2026-12-20T13:00:47.091586+00:00",
   "c2d77a6076e23070": "2026-12-22T06:10:29.903122+00:00",
+  "c2d9538e97ff6f8f": "2026-12-22T23:50:33.291579+00:00",
   "c2da77ed240fc6b9": "2026-12-18T18:40:32.574387+00:00",
   "c2e8a42a8fcc8868": "2026-12-18T22:40:40.873786+00:00",
   "c2ed456d0a8807a1": "2026-12-18T19:30:39.950337+00:00",
@@ -11844,6 +11861,7 @@
   "d1679e032b8fed44": "2026-12-20T20:20:36.433915+00:00",
   "d167f7e7ec2a89ca": "2026-12-21T15:10:32.210580+00:00",
   "d178537f9aeb731d": "2026-12-20T16:20:35.683747+00:00",
+  "d17ab426dde8bc5e": "2026-12-22T23:50:33.291579+00:00",
   "d17cef180d1fe016": "2026-12-21T14:30:44.233374+00:00",
   "d17d3b2d48dd4690": "2026-12-21T16:10:31.955925+00:00",
   "d17ee448e5194b58": "2026-12-22T20:50:38.761461+00:00",
@@ -11915,6 +11933,7 @@
   "d26d65e6e9cddd31": "2026-12-17T18:30:43.267443+00:00",
   "d271d224dd8c3f2a": "2026-12-16T16:50:34.792175+00:00",
   "d27ecceeab609418": "2026-12-19T19:44:40.368607+00:00",
+  "d289414cc7ae5a3f": "2026-12-22T23:50:33.291579+00:00",
   "d29070de85c970d1": "2026-12-22T22:10:36.301059+00:00",
   "d29157f42a23e9c7": "2026-12-16T17:50:36.222533+00:00",
   "d291f3a18415af43": "2026-12-17T09:00:47.684594+00:00",
@@ -12760,6 +12779,7 @@
   "e157078e08522852": "2026-12-18T20:30:37.778012+00:00",
   "e160d1b69444eee0": "2026-12-18T15:20:52.632957+00:00",
   "e1674a7fc7772ea7": "2026-12-16T14:01:01.084132+00:00",
+  "e170405f75e98677": "2026-12-22T23:50:33.291579+00:00",
   "e1755eb7d476aba4": "2026-12-18T20:00:49.578338+00:00",
   "e176728dff3e7c48": "2026-12-19T13:50:33.790324+00:00",
   "e17b6d0947835f4e": "2026-12-18T20:40:34.521208+00:00",
@@ -13433,6 +13453,7 @@
   "ede4fbc3babed5eb": "2026-12-21T09:40:35.845073+00:00",
   "edebe09b6298d816": "2026-12-17T21:50:33.848384+00:00",
   "eded774d68a7bac3": "2026-12-17T10:30:41.348532+00:00",
+  "edf1f03d1174bdb2": "2026-12-22T23:50:33.291579+00:00",
   "ee0088a3d6c77514": "2026-12-17T00:10:40.479434+00:00",
   "ee03db5eabec9bad": "2026-12-16T23:00:21.061116+00:00",
   "ee03fbda5b622914": "2026-12-17T14:10:26.429531+00:00",
@@ -14203,6 +14224,7 @@
   "fbad2faa42718472": "2026-12-20T22:20:31.548486+00:00",
   "fbad39de48e4bd95": "2026-12-17T16:20:30.388775+00:00",
   "fbb1b596e4d69a49": "2026-12-19T05:30:41.603161+00:00",
+  "fbb72ace57ce37c6": "2026-12-22T23:50:33.291579+00:00",
   "fbb9f047ff4c50df": "2026-12-16T17:40:31.173522+00:00",
   "fbbcc736178ec8bb": "2026-12-19T08:00:39.681737+00:00",
   "fbbd4d76ec1efd34": "2026-12-16T06:30:33.555152+00:00",
@@ -15357,10 +15379,10 @@
        }
       }
      },
-     "llm": 584,
-     "runs": 142,
+     "llm": 589,
+     "runs": 143,
      "sent": {
-      "news": 46,
+      "news": 47,
       "performances": 6,
       "season": 5,
       "statistical": 3,
@@ -15371,7 +15393,7 @@
    "reported": "2026-12-21",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 36,
+  "news_search_cursor": 56,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -20323,6 +20345,18 @@
      "qid": "Q131740042"
     }
    },
+   "kofi amoako|hamburger sv": {
+    "at": "2026-12-22",
+    "info": {
+     "birth_date": "2005-05-06",
+     "image_url": null,
+     "label": "Kofi Amoako",
+     "nationality": "Germany",
+     "nationality_code": "DE",
+     "nationality_qid": "Q183",
+     "qid": "Q123913081"
+    }
+   },
    "konat\u00e9|estac troyes": {
     "at": "2026-12-12",
     "info": {
@@ -25083,94 +25117,6 @@
   },
   "sent_news": [
    {
-    "category": "callup",
-    "club": "Newcastle",
-    "competition": "Campeonato Sul-Americano Sub-20",
-    "event_date": "2026-12-18",
-    "facts": [
-     "The 18-year-old forward was called up to Brazil's U20 team for the second time.",
-     "He plays in Newcastle's youth setup.",
-     "He was born in Ashington, England, in 2008, to Brazilian parents.",
-     "Newcastle signed him in 2020 after he played for local teams including Berwick Juniors.",
-     "In his first appearance for Brazil U20, he started on the left in a 9-0 win over Peru, scoring 1 goal and providing 1 assist."
-    ],
-    "names": [
-     "Matheos Ferreira"
-    ],
-    "sent": "2026-12-18T22:10:34.909957+00:00",
-    "title": "Nascido na Inglaterra, joia brasileira \u00e9 convocada para sele\u00e7\u00e3o sub-20"
-   },
-   {
-    "category": "news",
-    "club": "Palmeiras",
-    "event_date": "2026-12-18",
-    "facts": [
-     "The Brazilian sports anti-doping tribunal suspended Jeft\u00e9 for two years on Dec. 18, 2026.",
-     "Furosemide was detected in a test taken in August 2026.",
-     "Jeft\u00e9 is 22 and denies using a substance to gain a competitive advantage.",
-     "He made 14 appearances for Palmeiras in 2026.",
-     "He joined Palmeiras from Rangers in August 2025, and his contract runs until 2030."
-    ],
-    "names": [
-     "Jeft\u00e9"
-    ],
-    "sent": "2026-12-18T22:30:51.427963+00:00",
-    "title": "Jogador do Palmeiras suspenso dois anos por testar positivo em exame antidoping"
-   },
-   {
-    "category": "transfer",
-    "club": "Lecce",
-    "event_date": "2026-12-18",
-    "facts": [
-     "Inter watched Tiago Gabriel in Lecce's 5-1 defeat to Inter on 2026-12-18.",
-     "The 21-year-old Portuguese centre-back came on at half-time, when Lecce were already three goals behind.",
-     "Inter were assessing whether to pursue his signing.",
-     "Juventus, Crystal Palace and Everton are also interested; Benfica were interested last summer.",
-     "He renewed his contract through 2030."
-    ],
-    "names": [
-     "Tiago Gabriel"
-    ],
-    "opponent": "Inter",
-    "related_club": "Inter",
-    "sent": "2026-12-18T23:00:42.028155+00:00",
-    "title": "Inter observa Tiago Gabriel ao vivo e junta-se \u00e0 corrida contra rival italiano"
-   },
-   {
-    "category": "transfer",
-    "club": "Rayados",
-    "event_date": "2026-12-18",
-    "facts": [
-     "Rayados youth forward Ad\u00e1n S\u00e1nchez is 17 years old.",
-     "Lazio and Getafe are reportedly interested in S\u00e1nchez.",
-     "The interest report is described as a rumor."
-    ],
-    "names": [
-     "Ad\u00e1n S\u00e1nchez"
-    ],
-    "related_club": "Lazio and Getafe",
-    "sent": "2026-12-18T23:20:31.877067+00:00",
-    "title": "Ad\u00e1n S\u00e1nchez, canterano de Rayados, interesa a Lazio y Getafe: \u00bfse va a Europa?"
-   },
-   {
-    "category": "debut",
-    "club": "Inter",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Bovio made his Inter first-team debut in Lecce-Inter, coming on in the 85th minute wearing number 46.",
-     "Inter were described as winning comfortably; the article does not give the score.",
-     "The article says he was 18 and was born in Vercelli on 4 February 2008.",
-     "He had been at Inter for ten years, according to his quote.",
-     "This season, he joined Inter U23 and made his professional debut in Serie C."
-    ],
-    "names": [
-     "Leonardo Bovio"
-    ],
-    "opponent": "Lecce",
-    "sent": "2026-12-18T23:20:31.877067+00:00",
-    "title": "LaprimavoltadiBovio:\"Unsogno:impararedaquesticampioni\u00e8unafortuna\""
-   },
-   {
     "category": "transfer",
     "event_date": "2026-12-18",
     "facts": [
@@ -28431,6 +28377,24 @@
     "related_club": "Club Bruges",
     "sent": "2026-12-22T22:00:54.599621+00:00",
     "title": "Le Club Bruges n\u00e9gocie pour Ibrahima Kont\u00e9"
+   },
+   {
+    "category": "transfer",
+    "club": "Hamburger SV",
+    "event_date": "2026-12-22",
+    "facts": [
+     "Dynamo Dresden are planning to reunite with Amoako in the January transfer market, according to Kicker.",
+     "Hamburger SV signed him from Dresden in the summer for \u20ac2 million after activating his release clause.",
+     "He has made five Bundesliga appearances for HSV.",
+     "Amoako represents Germany at U21 level and plays as a defensive midfielder.",
+     "He has not made HSV's matchday squad since being substituted on and off in the 4-0 Nordderby defeat to Werder Bremen."
+    ],
+    "names": [
+     "Kofi Amoako"
+    ],
+    "related_club": "Dynamo Dresden",
+    "sent": "2026-12-22T23:50:33.291579+00:00",
+    "title": "Dynamo Dresden plot to re-sign Amoako after difficult HSV spell"
    }
   ],
   "stat_leaders": {
@@ -94010,6 +93974,7 @@
   "news/alysson:2026-12-17": "2026-12-17T20:10:36.951159+00:00",
   "news/amarandei:2026-12-18:stefan": "2026-12-18T13:40:36.511995+00:00",
   "news/amass:2026-12-22:harry": "2026-12-22T17:20:29.810353+00:00",
+  "news/amoako:2026-12-22:kofi": "2026-12-22T23:50:33.291579+00:00",
   "news/andrada:2026-12-16:tobias": "2026-12-16T09:40:30.075321+00:00",
   "news/andrada:2026-12-18:tobias": "2026-12-18T12:00:47.103594+00:00",
   "news/andre:2026-12-17": "2026-12-17T15:30:37.022795+00:00",
