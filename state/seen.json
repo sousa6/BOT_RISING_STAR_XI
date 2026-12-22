@@ -2140,6 +2140,7 @@
   "23d96694df5cddc2": "2026-12-17T02:40:25.855497+00:00",
   "23daba5c92b6b79a": "2026-12-19T17:00:44.611547+00:00",
   "23ea2faea28608a7": "2026-12-18T13:40:36.511995+00:00",
+  "23eacbb0a1acabd8": "2026-12-22T00:00:46.456510+00:00",
   "23ed0c00237645d0": "2026-12-17T04:10:36.029153+00:00",
   "23edf6706a75c948": "2026-12-16T14:30:37.536752+00:00",
   "2406b6485529c788": "2026-12-15T08:30:58.761297+00:00",
@@ -3718,6 +3719,7 @@
   "3fb667d29baafa5e": "2026-12-15T00:00:56.194653+00:00",
   "3fb7aa2e696eb963": "2026-12-21T18:40:32.594121+00:00",
   "3fb949327bae8b3b": "2026-12-19T11:20:32.215184+00:00",
+  "3fba4501c8369cc9": "2026-12-22T00:00:46.456510+00:00",
   "3fbb02aea322501e": "2026-12-20T01:40:33.805989+00:00",
   "3fbb305c93d7217e": "2026-12-17T21:20:30.404667+00:00",
   "3fbd3ab78ef7e0e3": "2026-12-16T09:30:38.241231+00:00",
@@ -3768,6 +3770,7 @@
   "406a401fa7bf21df": "2026-12-15T09:30:45.627822+00:00",
   "406dd052fb5be3e4": "2026-12-20T07:50:33.807036+00:00",
   "40773347ef0b2b81": "2026-12-20T23:40:33.757314+00:00",
+  "407f561faca177f4": "2026-12-22T00:00:46.456510+00:00",
   "40814d22fc2d6722": "2026-12-15T18:40:34.630888+00:00",
   "40896bcc3bf328ec": "2026-12-17T15:30:37.022795+00:00",
   "40911c1ddf44c0e0": "2026-12-21T01:50:37.238106+00:00",
@@ -4290,6 +4293,7 @@
   "491a4293f3bd685a": "2026-12-16T03:40:24.316900+00:00",
   "491c0f32320fb708": "2026-12-20T17:30:42.585697+00:00",
   "491ca28a9cf225a4": "2026-12-16T16:50:34.792175+00:00",
+  "491d1749431d9644": "2026-12-22T00:00:46.456510+00:00",
   "491d2173068488b7": "2026-12-20T14:00:46.013459+00:00",
   "49238fa66c2274c7": "2026-12-19T22:50:52.959281+00:00",
   "4929e57fd009107f": "2026-12-17T16:40:32.467643+00:00",
@@ -5122,6 +5126,7 @@
   "5751d967377ce549": "2026-12-16T19:20:30.853693+00:00",
   "5753202964082cee": "2026-12-16T23:00:21.061116+00:00",
   "5753dd99ad43f36a": "2026-12-17T11:50:28.635560+00:00",
+  "5758570a6f618bc1": "2026-12-22T00:00:46.456510+00:00",
   "575e7cb4e12c34ab": "2026-12-15T11:00:47.651868+00:00",
   "575ee0502d528a0d": "2026-12-15T23:10:34.257359+00:00",
   "57606dc00f01d863": "2026-12-18T08:50:32.920880+00:00",
@@ -5608,6 +5613,7 @@
   "5edc719188647097": "2026-12-15T09:40:25.593846+00:00",
   "5edf4844f9a4df43": "2026-12-16T13:50:26.566512+00:00",
   "5ee2b88d838508a3": "2026-12-20T23:50:34.007135+00:00",
+  "5ee715cb6fafe7cc": "2026-12-22T00:00:46.456510+00:00",
   "5ee76ebdb58f8a1d": "2026-12-18T20:30:37.778012+00:00",
   "5eecd80fa5bec2c3": "2026-12-19T19:30:36.305493+00:00",
   "5eed66981e057adf": "2026-12-20T15:40:36.062359+00:00",
@@ -5893,6 +5899,7 @@
   "632f7c9edb51715f": "2026-12-19T19:30:36.305493+00:00",
   "63307df8b28fd34e": "2026-12-16T15:55:02.327491+00:00",
   "63321f3f5e641469": "2026-12-18T14:20:30.012396+00:00",
+  "633243e2077664fb": "2026-12-22T00:00:46.456510+00:00",
   "6333c1746cf6fd63": "2026-12-20T12:30:40.640067+00:00",
   "633919241a8c6283": "2026-12-17T14:40:25.894585+00:00",
   "6339d4c17f75f1ee": "2026-12-21T05:50:36.172744+00:00",
@@ -5966,6 +5973,7 @@
   "647c4ceb32503959": "2026-12-19T22:30:38.101060+00:00",
   "647d62ea55790a07": "2026-12-15T21:50:46.662254+00:00",
   "648051bc7c7ebe5c": "2026-12-17T18:40:38.520090+00:00",
+  "6480bf398615603d": "2026-12-22T00:00:46.456510+00:00",
   "6485df673912d785": "2026-12-18T19:20:34.649511+00:00",
   "648732138bd9de8a": "2026-12-17T14:30:38.063798+00:00",
   "648ceb93c54fa611": "2026-12-20T19:40:34.273708+00:00",
@@ -6455,6 +6463,7 @@
   "6caf6146cb926761": "2026-12-17T15:20:37.650558+00:00",
   "6cb26e1f4dad19b8": "2026-12-15T10:30:31.863705+00:00",
   "6cb396595e4b5ff9": "2026-12-15T23:40:29.046750+00:00",
+  "6cb7a133afe9bfc4": "2026-12-22T00:00:46.456510+00:00",
   "6cb7cafa0092b68a": "2026-12-15T21:40:31.132320+00:00",
   "6cba7f971a661306": "2026-12-16T02:10:31.864147+00:00",
   "6cbe14f7ccb3aeb3": "2026-12-16T10:00:45.534898+00:00",
@@ -6627,6 +6636,7 @@
   "6f9a5d19951cd5e7": "2026-12-18T17:50:34.438622+00:00",
   "6f9e63ec850f9f47": "2026-12-18T23:20:31.877067+00:00",
   "6fad84c80a2ea132": "2026-12-20T15:10:43.503764+00:00",
+  "6fae4f8c239c5022": "2026-12-22T00:00:46.456510+00:00",
   "6fb2211ff4bffcc6": "2026-12-16T16:00:55.819871+00:00",
   "6fb5c8701c13313c": "2026-12-19T17:00:44.611547+00:00",
   "6fb6b3f2c3d9c6fe": "2026-12-17T16:10:31.429324+00:00",
@@ -8105,6 +8115,7 @@
   "887c80f085f53dbb": "2026-12-16T10:00:45.534898+00:00",
   "887c9960d6929576": "2026-12-15T06:10:40.175994+00:00",
   "8880ec53c9a755e0": "2026-12-15T22:00:46.161339+00:00",
+  "88889a8bf7827bac": "2026-12-22T00:00:46.456510+00:00",
   "889279356675f83f": "2026-12-19T16:50:32.958879+00:00",
   "88988022c43b15eb": "2026-12-17T16:20:30.388775+00:00",
   "88a143dd823162c5": "2026-12-16T14:10:31.354988+00:00",
@@ -9944,6 +9955,7 @@
   "a6b65cf43fc430b9": "2026-12-18T00:50:26.314444+00:00",
   "a6b97d9350255bc6": "2026-12-17T16:50:29.549533+00:00",
   "a6c19fb49336b31f": "2026-12-20T10:40:33.885544+00:00",
+  "a6c1f1127e56db67": "2026-12-22T00:00:46.456510+00:00",
   "a6c30cec9bf74ca3": "2026-12-20T15:50:35.801246+00:00",
   "a6c807f9d602b6d1": "2026-12-16T09:00:43.235765+00:00",
   "a6c9152577fc0142": "2026-12-17T18:00:43.371918+00:00",
@@ -12093,6 +12105,7 @@
   "cb901975f293fcf3": "2026-12-20T13:30:43.963785+00:00",
   "cb90dd28cfc545fc": "2026-12-18T02:00:43.535096+00:00",
   "cb91dfe7fe78c01b": "2026-12-15T18:40:34.630888+00:00",
+  "cb9a6bea268c7ffa": "2026-12-22T00:00:46.456510+00:00",
   "cb9bef8093f79809": "2026-12-19T09:40:31.697561+00:00",
   "cb9cde8c4d834450": "2026-12-18T16:50:54.659920+00:00",
   "cba371ce74edbea2": "2026-12-19T20:50:33.021353+00:00",
@@ -13732,6 +13745,7 @@
   "e6d49bc0f88e0946": "2026-12-15T12:40:28.269826+00:00",
   "e6d663da05de31f8": "2026-12-20T00:30:40.081681+00:00",
   "e6d6b4bc2054791e": "2026-12-21T20:40:35.314958+00:00",
+  "e6da2ffb6ab9c1e5": "2026-12-22T00:00:46.456510+00:00",
   "e6dcfe6871a5dd07": "2026-12-15T02:30:47.325207+00:00",
   "e6e1d0310c8b48fe": "2026-12-15T20:40:31.550150+00:00",
   "e6e2445bf573d1a4": "2026-12-15T08:40:39.478033+00:00",
@@ -14530,6 +14544,7 @@
   "f5468e48fe95a413": "2026-12-19T15:50:06.656387+00:00",
   "f548577caa43d745": "2026-12-15T15:40:27.934771+00:00",
   "f548935d1696b2d1": "2026-12-19T09:30:53.639868+00:00",
+  "f54c19262817273f": "2026-12-22T00:00:46.456510+00:00",
   "f54f4d2bdcdf2dab": "2026-12-17T21:10:43.567498+00:00",
   "f5519e076c6ce7a0": "2026-12-21T06:10:29.834626+00:00",
   "f55510c29c7bc8b7": "2026-12-18T00:40:30.835324+00:00",
@@ -15934,6 +15949,14 @@
      "match": "Estrela da Amadora v Mar\u00edtimo",
      "page_url": "/matches/maritimo-vs-estrela-da-amadora/7i67e61e#5887709"
     },
+    "5887711": {
+     "attempts": 0,
+     "done": false,
+     "kickoff": "2026-12-22T18:45:00+00:00",
+     "league": "Liga Portugal",
+     "match": "Braga v Acad\u00e9mico Viseu",
+     "page_url": "/matches/academico-viseu-vs-braga/1789id#5887711"
+    },
     "5887712": {
      "attempts": 2,
      "done": true,
@@ -15965,6 +15988,14 @@
      "league": "Liga Portugal",
      "match": "Santa Clara v Vit\u00f3ria de Guimar\u00e3es",
      "page_url": "/matches/santa-clara-vs-vitoria-de-guimaraes/qdf0q#5887715"
+    },
+    "5887716": {
+     "attempts": 0,
+     "done": false,
+     "kickoff": "2026-12-22T20:45:00+00:00",
+     "league": "Liga Portugal",
+     "match": "Sporting CP v Estoril",
+     "page_url": "/matches/estoril-vs-sporting-cp/2kbscf#5887716"
     },
     "6839075": {
      "attempts": 0,
@@ -16056,31 +16087,31 @@
     }
    },
    "schedule": {
-    "10216": "2026-12-21",
-    "114": "2026-12-21",
-    "132": "2026-12-21",
-    "133": "2026-12-21",
-    "134": "2026-12-21",
-    "138": "2026-12-21",
-    "141": "2026-12-21",
-    "149": "2026-12-21",
-    "186": "2026-12-21",
-    "187": "2026-12-21",
-    "209": "2026-12-21",
-    "235": "2026-12-21",
-    "40": "2026-12-21",
-    "42": "2026-12-21",
-    "45": "2026-12-21",
-    "47": "2026-12-21",
-    "48": "2026-12-21",
-    "53": "2026-12-21",
-    "54": "2026-12-21",
-    "55": "2026-12-21",
-    "57": "2026-12-21",
-    "61": "2026-12-21",
-    "73": "2026-12-21",
-    "87": "2026-12-21",
-    "9741": "2026-12-21"
+    "10216": "2026-12-22",
+    "114": "2026-12-22",
+    "132": "2026-12-22",
+    "133": "2026-12-22",
+    "134": "2026-12-22",
+    "138": "2026-12-22",
+    "141": "2026-12-22",
+    "149": "2026-12-22",
+    "186": "2026-12-22",
+    "187": "2026-12-22",
+    "209": "2026-12-22",
+    "235": "2026-12-22",
+    "40": "2026-12-22",
+    "42": "2026-12-22",
+    "45": "2026-12-22",
+    "47": "2026-12-22",
+    "48": "2026-12-22",
+    "53": "2026-12-22",
+    "54": "2026-12-22",
+    "55": "2026-12-22",
+    "57": "2026-12-22",
+    "61": "2026-12-22",
+    "73": "2026-12-22",
+    "87": "2026-12-22",
+    "9741": "2026-12-22"
    }
   },
   "google_news_cursor": 20,
@@ -16118,102 +16149,6 @@
      }
     },
     "2026-12-19": {
-     "issues": {
-      "copywriter||Sem tweet v\u00e1lido para %s: %s": {
-       "ex": "Sem tweet v\u00e1lido para Rayan Cherki: \"stats\" needs 2-12 items, got 1.",
-       "n": 1,
-       "runs": 1,
-       "who": {
-        "Rayan Cherki": 1
-       }
-      },
-      "http||Wikimedia pediu para abrandar (%d) e o tempo de espera da execu\u00e7\u00e3o acabou": {
-       "ex": "Wikimedia pediu para abrandar (429) e o tempo de espera da execu\u00e7\u00e3o acabou",
-       "n": 4,
-       "runs": 2,
-       "who": {}
-      },
-      "notifier||Telegram %s devolveu %s: %s": {
-       "ex": "Telegram sendPhoto devolveu 429: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 17\",\"parameters\":{\"retry_after\":17}}",
-       "n": 8,
-       "runs": 1,
-       "who": {
-        "sendMessage": 1,
-        "sendPhoto": 1
-       }
-      },
-      "publisher||Copy vazio para %s": {
-       "ex": "Copy vazio para Rayan Cherki",
-       "n": 1,
-       "runs": 1,
-       "who": {
-        "Rayan Cherki": 1
-       }
-      },
-      "sources|429|Feed %s falhou: %s": {
-       "ex": "Feed Google News en-GB (\"youngest\" record football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 201,
-       "runs": 84,
-       "who": {
-        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 9,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 10,
-        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 4,
-        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 4,
-        "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 4,
-        "Google News en-GB (\"Gradient Sports\" football)": 4,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
-        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 5,
-        "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 4,
-        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News en-GB (\"academy graduate\" debut)": 7,
-        "Google News en-GB (\"wonderkid\" football)": 3,
-        "Google News en-GB (\"youngest\" record football)": 5,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 4,
-        "Google News en-GB (teenager scores OR assist football)": 9,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
-        "Google News en-US (\"wonderkid\" football)": 8,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 11,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 5,
-        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 7,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 11,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 7,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 9,
-        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 7,
-        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 11,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 7,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 8,
-        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 7,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 8,
-        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 8,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 7
-       }
-      },
-      "sources|503|Feed %s falhou: %s": {
-       "ex": "Feed Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-17\" OR \"Mundial Sub-20\") falhou: 503 Server Error: Service Unavailable for url: news.google.com",
-       "n": 10,
-       "runs": 1,
-       "who": {
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
-        "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
-        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
-        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
-        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
-       }
-      },
-      "sources||Feed %s falhou: %s": {
-       "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 19,
-       "runs": 19,
-       "who": {
-        "Record": 19
-       }
-      }
-     },
      "llm": 579,
      "runs": 147,
      "sent": {
@@ -16409,12 +16344,32 @@
       "statistical": 7,
       "talents": 1
      }
+    },
+    "2026-12-22": {
+     "issues": {
+      "sources|429|Feed %s falhou: %s": {
+       "ex": "Feed Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
+       "n": 4,
+       "runs": 1,
+       "who": {
+        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+       }
+      }
+     },
+     "llm": 12,
+     "runs": 1,
+     "sent": {
+      "news": 1
+     }
     }
    },
    "reported": "2026-12-20",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 48,
+  "news_search_cursor": 6,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -18569,6 +18524,18 @@
      "nationality_code": "FR",
      "nationality_qid": "Q142",
      "qid": "Q137999711"
+    }
+   },
+   "emanuele rao|pisa": {
+    "at": "2026-12-22",
+    "info": {
+     "birth_date": "2006-01-01",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuele_Rao.jpg?width=1080",
+     "label": "Emanuele Rao",
+     "nationality": null,
+     "nationality_code": null,
+     "nationality_qid": null,
+     "qid": "Q135435074"
     }
    },
    "emanuele rao|pisa (on loan from napoli)": {
@@ -22565,6 +22532,18 @@
      "qid": "Q116053269"
     }
    },
+   "noe uwimana|inter miami": {
+    "at": "2026-12-22",
+    "info": {
+     "birth_date": "2005-02-19",
+     "image_url": null,
+     "label": "Noe Uwimana",
+     "nationality": "Rwanda",
+     "nationality_code": "RW",
+     "nationality_qid": "Q1037",
+     "qid": "Q134721805"
+    }
+   },
    "norman bassette|westerlo": {
     "at": "2026-12-20",
     "info": {
@@ -25596,54 +25575,6 @@
    }
   },
   "sent_news": [
-   {
-    "category": "transfer",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Manchester United and Manchester City are reported to be ready to compete with Chelsea for Souleymane Faye.",
-     "The headline names Chelsea, Manchester United and Manchester City as interested clubs."
-    ],
-    "names": [
-     "Souleymane Faye"
-    ],
-    "related_club": "Manchester United, Manchester City and Chelsea",
-    "sent": "2026-12-17T23:30:40.764074+00:00",
-    "title": "Manchester United et Manchester City pr\u00eats \u00e0 concurrencer Chelsea pour Souleymane Faye - Tribuna.com"
-   },
-   {
-    "category": "callup",
-    "club": "Fluminense",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Fluminense academy product Riquelme was called up to Brazil's U20 squad.",
-     "The squad is for a competition in Colombia."
-    ],
-    "names": [
-     "Riquelme"
-    ],
-    "sent": "2026-12-17T23:50:27.816940+00:00",
-    "title": "Joia do Fluminense, Riquelme \u00e9 convocado para a Sele\u00e7\u00e3o Brasileira Sub-20"
-   },
-   {
-    "category": "transfer",
-    "club": "Real Madrid",
-    "competition": "Copa del Rey",
-    "event_date": "2026-12-17",
-    "facts": [
-     "Endrick said after the match that he wants to leave Real Madrid and get more playing time.",
-     "He hopes to leave in January or even late December.",
-     "He started against \u00c1vila in the Copa del Rey and did not score.",
-     "Real Madrid beat \u00c1vila 3-1 and advanced to the round of 16.",
-     "AC Milan was reportedly willing to present an \u20ac80 million offer for Endrick."
-    ],
-    "names": [
-     "Endrick"
-    ],
-    "opponent": "\u00c1vila",
-    "related_club": "AC Milan",
-    "sent": "2026-12-18T00:00:40.476138+00:00",
-    "title": "Endrick larga a 'bomba': \u00abQuero sair do Real Madrid!\u00bb"
-   },
    {
     "category": "callup",
     "club": "Red Bull Bragantino",
@@ -29088,6 +29019,23 @@
     "related_club": "Napoli",
     "sent": "2026-12-21T23:30:38.640322+00:00",
     "title": "Romano: \"Rao torna a Napoli a gennaio, decisione di Allegri e Manna\""
+   },
+   {
+    "category": "news",
+    "club": "Inter Miami",
+    "competition": "MLS SuperDraft",
+    "event_date": "2026-12-21",
+    "facts": [
+     "Inter Miami selected Noe Uwimana in the first round of the MLS SuperDraft.",
+     "The article describes Uwimana as a young talent.",
+     "Uwimana is described as a Rwanda international.",
+     "He plays as a right-back."
+    ],
+    "names": [
+     "Noe Uwimana"
+    ],
+    "sent": "2026-12-22T00:00:46.456510+00:00",
+    "title": "El Inter Miami elige a un seleccionado de Ruanda en la primera ronda del SuperDraft de la MLS"
    }
   ],
   "stat_leaders": {
@@ -29519,7 +29467,7 @@
     },
     "1035643": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "AM"
     },
     "1036108": {
@@ -29534,7 +29482,7 @@
     },
     "1036401": {
      "age": 23,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "1037813": {
@@ -30209,7 +30157,7 @@
     },
     "1077903": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "GK"
     },
     "1077905": {
@@ -30314,7 +30262,7 @@
     },
     "1079554": {
      "age": 25,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1079557": {
@@ -30714,7 +30662,7 @@
     },
     "1103837": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "1104053": {
@@ -31189,7 +31137,7 @@
     },
     "1124533": {
      "age": 24,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RB"
     },
     "1124825": {
@@ -32264,7 +32212,7 @@
     },
     "1186444": {
      "age": 24,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1186529": {
@@ -33419,7 +33367,7 @@
     },
     "1233931": {
      "age": 24,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LB"
     },
     "1234634": {
@@ -33469,7 +33417,7 @@
     },
     "1237425": {
      "age": 24,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1237455": {
@@ -34194,7 +34142,7 @@
     },
     "1280225": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "1280355": {
@@ -35089,7 +35037,7 @@
     },
     "1327149": {
      "age": 20,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "DM"
     },
     "1327214": {
@@ -35364,7 +35312,7 @@
     },
     "1337282": {
      "age": 23,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "DM"
     },
     "1337884": {
@@ -35624,7 +35572,7 @@
     },
     "1346860": {
      "age": 21,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RW"
     },
     "1346870": {
@@ -35949,7 +35897,7 @@
     },
     "1359970": {
      "age": 22,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LW"
     },
     "1360352": {
@@ -36444,7 +36392,7 @@
     },
     "1386551": {
      "age": 23,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1386766": {
@@ -36584,7 +36532,7 @@
     },
     "1391052": {
      "age": 21,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "1391209": {
@@ -36814,7 +36762,7 @@
     },
     "1402624": {
      "age": 21,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "GK"
     },
     "1402924": {
@@ -38339,7 +38287,7 @@
     },
     "1506480": {
      "age": 21,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1506829": {
@@ -38984,7 +38932,7 @@
     },
     "1553514": {
      "age": 21,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LB"
     },
     "1553517": {
@@ -39359,7 +39307,7 @@
     },
     "1581722": {
      "age": 20,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "158234": {
@@ -40034,7 +39982,7 @@
     },
     "163670": {
      "age": 37,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LW"
     },
     "1637274": {
@@ -41124,7 +41072,7 @@
     },
     "1692872": {
      "age": 20,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "1692879": {
@@ -42889,7 +42837,7 @@
     },
     "1834912": {
      "age": 18,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LW"
     },
     "1836083": {
@@ -43119,7 +43067,7 @@
     },
     "1858591": {
      "age": 18,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": null
     },
     "1860035": {
@@ -43164,7 +43112,7 @@
     },
     "1874113": {
      "age": 18,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "AM"
     },
     "1874164": {
@@ -45414,7 +45362,7 @@
     },
     "279714": {
      "age": 32,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "GK"
     },
     "280484": {
@@ -45439,7 +45387,7 @@
     },
     "281012": {
      "age": 34,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LB"
     },
     "281762": {
@@ -45539,7 +45487,7 @@
     },
     "294859": {
      "age": 33,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "295062": {
@@ -45724,7 +45672,7 @@
     },
     "317062": {
      "age": 33,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "DM"
     },
     "317156": {
@@ -46114,7 +46062,7 @@
     },
     "402419": {
      "age": 31,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RB"
     },
     "402830": {
@@ -47389,7 +47337,7 @@
     },
     "562719": {
      "age": 32,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CM"
     },
     "562724": {
@@ -48054,7 +48002,7 @@
     },
     "625422": {
      "age": 29,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "GK"
     },
     "626667": {
@@ -48534,7 +48482,7 @@
     },
     "665164": {
      "age": 29,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "665170": {
@@ -48819,7 +48767,7 @@
     },
     "693171": {
      "age": 28,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RW"
     },
     "693599": {
@@ -49569,7 +49517,7 @@
     },
     "765466": {
      "age": 27,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CM"
     },
     "765998": {
@@ -49699,7 +49647,7 @@
     },
     "770321": {
      "age": 28,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CM"
     },
     "770328": {
@@ -49709,7 +49657,7 @@
     },
     "770340": {
      "age": 28,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LW"
     },
     "770402": {
@@ -49734,7 +49682,7 @@
     },
     "772104": {
      "age": 29,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "772168": {
@@ -49769,7 +49717,7 @@
     },
     "774947": {
      "age": 28,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "AM"
     },
     "775539": {
@@ -50089,7 +50037,7 @@
     },
     "794244": {
      "age": 27,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "794253": {
@@ -50254,7 +50202,7 @@
     },
     "805767": {
      "age": 28,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RW"
     },
     "806552": {
@@ -50324,7 +50272,7 @@
     },
     "813055": {
      "age": 29,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LW"
     },
     "813428": {
@@ -51364,7 +51312,7 @@
     },
     "873556": {
      "age": 27,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "LB"
     },
     "873559": {
@@ -51484,7 +51432,7 @@
     },
     "881640": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "CB"
     },
     "881735": {
@@ -51689,7 +51637,7 @@
     },
     "892816": {
      "age": 26,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RB"
     },
     "894803": {
@@ -52069,7 +52017,7 @@
     },
     "924446": {
      "age": 25,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "RB"
     },
     "924454": {
@@ -53159,7 +53107,7 @@
     },
     "972120": {
      "age": 30,
-     "on": "2026-12-21",
+     "on": "2026-12-22",
      "pos": "ST"
     },
     "972200": {
@@ -60694,18 +60642,18 @@
    },
    "last_post": "2026-12-21",
    "leagues": {
-    "112": "2026-12-15",
-    "130": "2026-12-15",
-    "268": "2026-12-15",
-    "40": "2026-12-15",
-    "47": "2026-12-15",
-    "48": "2026-12-15",
-    "53": "2026-12-15",
-    "54": "2026-12-15",
-    "55": "2026-12-15",
-    "57": "2026-12-15",
-    "61": "2026-12-15",
-    "87": "2026-12-15"
+    "112": "2026-12-22",
+    "130": "2026-12-22",
+    "268": "2026-12-22",
+    "40": "2026-12-22",
+    "47": "2026-12-22",
+    "48": "2026-12-22",
+    "53": "2026-12-22",
+    "54": "2026-12-22",
+    "55": "2026-12-22",
+    "57": "2026-12-22",
+    "61": "2026-12-22",
+    "87": "2026-12-22"
    },
    "players": {
     "1000428": {
@@ -61167,6 +61115,16 @@
      "team": "Wolverhampton Wanderers",
      "team_id": 8602,
      "value": 382425
+    },
+    "1111496": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Patryck",
+     "pos": "LB",
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 656251
     },
     "1111613": {
      "age": 23,
@@ -67988,6 +67946,16 @@
      "team_id": 8464,
      "value": 7529983
     },
+    "1366061": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Marcos Paulo",
+     "pos": "CB",
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 957680
+    },
     "1366206": {
      "age": 21,
      "cc": "USA",
@@ -69927,6 +69895,16 @@
      "team": "Sporting Charleroi",
      "team_id": 9986,
      "value": 2230191
+    },
+    "1406628": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Douglas Mendes",
+     "pos": "CB",
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 903403
     },
     "1406645": {
      "age": 21,
@@ -77968,6 +77946,16 @@
      "team_id": 10201,
      "value": 437733
     },
+    "1634625": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jardiel",
+     "pos": null,
+     "team": "Novorizontino",
+     "team_id": 581838,
+     "value": 478471
+    },
     "1634626": {
      "age": 23,
      "cc": "BRA",
@@ -78017,6 +78005,16 @@
      "team": "Boca Juniors",
      "team_id": 10077,
      "value": 11935705
+    },
+    "1634999": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel \u00c1tila",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
     },
     "1635399": {
      "age": 23,
@@ -78348,6 +78346,16 @@
      "team_id": 8406,
      "value": 27738188
     },
+    "1641075": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Mateus Schaffer",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
     "1641227": {
      "age": 21,
      "cc": "USA",
@@ -78377,6 +78385,16 @@
      "team": "Vasco da Gama",
      "team_id": 10276,
      "value": 0
+    },
+    "1641851": {
+     "age": 23,
+     "cc": "SEN",
+     "country": "Senegal",
+     "name": "Iba Ly",
+     "pos": "CM",
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 346019
     },
     "1642125": {
      "age": 20,
@@ -79027,6 +79045,16 @@
      "team": "Club Atl\u00e9tico Platense",
      "team_id": 10089,
      "value": 575490
+    },
+    "1653507": {
+     "age": 23,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Enzo",
+     "pos": "DM",
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 258583
     },
     "1653548": {
      "age": 21,
@@ -79747,6 +79775,16 @@
      "team": "Fiorentina",
      "team_id": 8535,
      "value": 30424288
+    },
+    "1666514": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Davi G\u00f3es",
+     "pos": "CM",
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 308317
     },
     "1666617": {
      "age": 19,
@@ -81167,6 +81205,16 @@
      "team": "Parma",
      "team_id": 10167,
      "value": 15230770
+    },
+    "1693772": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Higor",
+     "pos": "LB",
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 1119005
     },
     "1694198": {
      "age": 19,
@@ -82908,6 +82956,16 @@
      "team_id": 10272,
      "value": 0
     },
+    "1737573": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Wesley",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1737697": {
      "age": 22,
      "cc": "NED",
@@ -83478,6 +83536,16 @@
      "team_id": 6422,
      "value": 0
     },
+    "1755928": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Maykon Jesus",
+     "pos": "LB",
+     "team": "Novorizontino",
+     "team_id": 581838,
+     "value": 0
+    },
     "1756464": {
      "age": 22,
      "cc": "ARG",
@@ -83486,6 +83554,16 @@
      "pos": "CM",
      "team": "Estudiantes de R\u00edo Cuarto",
      "team_id": 213591,
+     "value": 0
+    },
+    "1756471": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Scapin",
+     "pos": null,
+     "team": "Novorizontino",
+     "team_id": 581838,
      "value": 0
     },
     "1756869": {
@@ -83567,6 +83645,16 @@
      "team": "Santa Clara",
      "team_id": 1567,
      "value": 715687
+    },
+    "1759840": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Tavinho",
+     "pos": "RW",
+     "team": "Novorizontino",
+     "team_id": 581838,
+     "value": 0
     },
     "1759878": {
      "age": 20,
@@ -84398,6 +84486,16 @@
      "team_id": 8451,
      "value": 830866
     },
+    "1787213": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Ray",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
     "1787357": {
      "age": 21,
      "cc": "SEN",
@@ -84507,6 +84605,16 @@
      "team": "Hurac\u00e1n",
      "team_id": 10081,
      "value": 1932338
+    },
+    "1790208": {
+     "age": 22,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Z\u00e9 Henrique",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
     },
     "1790209": {
      "age": 18,
@@ -85198,6 +85306,16 @@
      "team_id": 10081,
      "value": 534019
     },
+    "1800649": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Bernardo",
+     "pos": "CB",
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
     "1800650": {
      "age": 19,
      "cc": "BRA",
@@ -85708,6 +85826,16 @@
      "team_id": 10276,
      "value": 0
     },
+    "1816833": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Rodrigo",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1816838": {
      "age": 21,
      "cc": "BRA",
@@ -86037,6 +86165,16 @@
      "team": "Sunderland",
      "team_id": 8472,
      "value": 1139896
+    },
+    "1829463": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kerlon",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
     },
     "1829857": {
      "age": 18,
@@ -86798,6 +86936,16 @@
      "team_id": 9781,
      "value": 0
     },
+    "1850296": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucas Soares",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1853308": {
      "age": 18,
      "cc": "NED",
@@ -86816,6 +86964,16 @@
      "pos": null,
      "team": "Internacional",
      "team_id": 8702,
+     "value": 0
+    },
+    "1855633": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Guilherme Vieira",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
      "value": 0
     },
     "1858582": {
@@ -87037,6 +87195,16 @@
      "team": "FC Dallas",
      "team_id": 6399,
      "value": 0
+    },
+    "1888822": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Diego Galo",
+     "pos": "LW",
+     "team": "Novorizontino",
+     "team_id": 581838,
+     "value": 838164
     },
     "1888847": {
      "age": 21,
@@ -88588,6 +88756,16 @@
      "team_id": 10277,
      "value": 0
     },
+    "1933436": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kaynan",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
     "1933452": {
      "age": 18,
      "cc": "BRA",
@@ -88687,6 +88865,56 @@
      "team": "Columbus Crew",
      "team_id": 6001,
      "value": 166238
+    },
+    "1935524": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Pedro",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1935527": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Dias",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1935528": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Alex",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1935529": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Carl\u00e3o",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1935530": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gustavo Puskas",
+     "pos": "ST",
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
     },
     "1937456": {
      "age": 19,
@@ -88798,6 +89026,26 @@
      "team_id": 10283,
      "value": 0
     },
+    "1938866": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucas Paulino",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1938867": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Samuel Lucas",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1939268": {
      "age": 20,
      "cc": "ARG",
@@ -88806,6 +89054,36 @@
      "pos": "CB",
      "team": "Sarmiento",
      "team_id": 202757,
+     "value": 0
+    },
+    "1940593": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Carlinhos",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1941654": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Nicolas Begliardi",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1941670": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Yarlei",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
      "value": 0
     },
     "1941675": {
@@ -88828,6 +89106,46 @@
      "team_id": 197693,
      "value": 0
     },
+    "1943135": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Borges",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1943136": {
+     "age": 21,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Luiz Eduardo",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1943649": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jackson",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1943689": {
+     "age": 16,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Samuel Frota Nunes",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1944499": {
      "age": 21,
      "cc": "ARG",
@@ -88846,6 +89164,46 @@
      "pos": null,
      "team": "Independiente",
      "team_id": 10078,
+     "value": 0
+    },
+    "1944571": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Joaquim",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1944573": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Kaua",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1944584": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Nathan",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1944610": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Luiz Eduardo",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
      "value": 0
     },
     "1944617": {
@@ -88878,6 +89236,26 @@
      "team_id": 1626,
      "value": 0
     },
+    "1944691": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Sasso",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1944692": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Schroeder",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
     "1944712": {
      "age": 18,
      "cc": "BRA",
@@ -88906,6 +89284,26 @@
      "pos": null,
      "team": "Chapecoense",
      "team_id": 197693,
+     "value": 0
+    },
+    "1945380": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Gabriel Delfino",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1945381": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Leozao",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
      "value": 0
     },
     "1945386": {
@@ -88966,6 +89364,16 @@
      "pos": null,
      "team": "Chapecoense",
      "team_id": 197693,
+     "value": 0
+    },
+    "1945443": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Miguel",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
      "value": 0
     },
     "1945592": {
@@ -90358,6 +90766,56 @@
      "team_id": 1626,
      "value": 0
     },
+    "1966204": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro Bispo",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1966205": {
+     "age": 16,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Davi Frota",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1966207": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Jo\u00e3o Gabriel",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1966208": {
+     "age": 17,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Matheus Jo\u00e3o",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
+    "1967834": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Reidiney",
+     "pos": "RW",
+     "team": "Novorizontino",
+     "team_id": 581838,
+     "value": 1716402
+    },
     "1967839": {
      "age": 20,
      "cc": "BRA",
@@ -90366,6 +90824,26 @@
      "pos": null,
      "team": "Chapecoense",
      "team_id": 197693,
+     "value": 0
+    },
+    "1967840": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "L\u00e9o Agliardi",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1967841": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Lucca Amaro",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
      "value": 0
     },
     "1975572": {
@@ -90468,6 +90946,16 @@
      "team_id": 9988,
      "value": 3371910
     },
+    "1994278": {
+     "age": 19,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Warley",
+     "pos": null,
+     "team": "Vila Nova",
+     "team_id": 109706,
+     "value": 0
+    },
     "1994304": {
      "age": 20,
      "cc": "BRA",
@@ -90506,6 +90994,26 @@
      "pos": null,
      "team": "Remo",
      "team_id": 1626,
+     "value": 0
+    },
+    "1994634": {
+     "age": 18,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Henzo Felipe",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
+     "value": 0
+    },
+    "1994636": {
+     "age": 20,
+     "cc": "BRA",
+     "country": "Brazil",
+     "name": "Pedro",
+     "pos": null,
+     "team": "Juventude",
+     "team_id": 10274,
      "value": 0
     },
     "1997436": {
@@ -92968,6 +93476,11 @@
      "name": "Athletico Paranaense",
      "refreshed": "2026-12-15"
     },
+    "10274": {
+     "league": 268,
+     "name": "Juventude",
+     "refreshed": "2026-12-22"
+    },
     "10276": {
      "league": 268,
      "name": "Vasco da Gama",
@@ -92992,6 +93505,11 @@
      "league": 268,
      "name": "RB Bragantino",
      "refreshed": "2026-12-15"
+    },
+    "109706": {
+     "league": 268,
+     "name": "Vila Nova",
+     "refreshed": "2026-12-22"
     },
     "1218886": {
      "league": 130,
@@ -93162,6 +93680,11 @@
      "league": 112,
      "name": "Gimnasia Mendoza",
      "refreshed": "2026-12-15"
+    },
+    "581838": {
+     "league": 268,
+     "name": "Novorizontino",
+     "refreshed": "2026-12-22"
     },
     "6001": {
      "league": 130,
@@ -93342,6 +93865,11 @@
      "league": 130,
      "name": "Houston Dynamo FC",
      "refreshed": "2026-12-15"
+    },
+    "8287": {
+     "league": 268,
+     "name": "Fortaleza",
+     "refreshed": ""
     },
     "8302": {
      "league": 87,
@@ -94356,6 +94884,7 @@
   "news/tunkara:2026-12-16:ebrima": "2026-12-16T18:10:41.861287+00:00",
   "news/tunkara:2026-12-17": "2026-12-17T17:50:27.996542+00:00",
   "news/tunkara:2026-12-18:ebrima": "2026-12-18T19:40:40.805898+00:00",
+  "news/uwimana:2026-12-22:noe": "2026-12-22T00:00:46.456510+00:00",
   "news/varali:2026-12-18": "2026-12-18T19:20:34.649511+00:00",
   "news/varela:2026-12-15:gustavo": "2026-12-15T18:20:34.009085+00:00",
   "news/varela:2026-12-16:gustavo": "2026-12-16T08:40:30.523734+00:00",
