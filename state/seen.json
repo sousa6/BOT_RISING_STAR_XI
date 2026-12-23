@@ -15158,7 +15158,7 @@
       }
      },
      "llm": 67,
-     "runs": 31,
+     "runs": 32,
      "sent": {
       "news": 3,
       "performances": 1
@@ -15168,7 +15168,7 @@
    "reported": "2026-12-21",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 56,
+  "news_search_cursor": 14,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
