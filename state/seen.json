@@ -1336,6 +1336,7 @@
   "1772b637c76783c0": "2026-12-22T10:50:35.304129+00:00",
   "1779f609b18ad5c1": "2026-12-16T23:00:21.061116+00:00",
   "1796508c3dd6ab0f": "2026-12-17T09:50:30.336018+00:00",
+  "179bd2dff0d2bf58": "2026-12-23T04:10:30.770929+00:00",
   "179ccf8ddfc89bc3": "2026-12-20T15:10:43.503764+00:00",
   "179d63c1ff05cdb3": "2026-12-17T09:20:32.520046+00:00",
   "17a03b30632b7ae5": "2026-12-16T18:30:37.821049+00:00",
@@ -2497,6 +2498,7 @@
   "2c6c84ce844c6746": "2026-12-23T03:40:35.011454+00:00",
   "2c6ddc2278a63d1f": "2026-12-21T00:20:37.224821+00:00",
   "2c7160b8b0edac0a": "2026-12-16T20:50:26.625711+00:00",
+  "2c7694e81744a87d": "2026-12-23T04:10:30.770929+00:00",
   "2c7ba79ffe79730b": "2026-12-17T09:20:32.520046+00:00",
   "2c806d4c7fbb9033": "2026-12-17T00:30:32.714193+00:00",
   "2c821bb3dd776175": "2026-12-20T03:50:33.611303+00:00",
@@ -5340,6 +5342,7 @@
   "5f6e447f08890cd6": "2026-12-21T13:40:54.692860+00:00",
   "5f70389e80f3bf35": "2026-12-21T12:20:35.119860+00:00",
   "5f7394c979bb1ea3": "2026-12-21T21:10:58.912725+00:00",
+  "5f755c8a399baf07": "2026-12-23T04:10:30.770929+00:00",
   "5f7eeaae25825416": "2026-12-18T17:00:46.987028+00:00",
   "5f7f91adc66dff17": "2026-12-16T15:50:28.255010+00:00",
   "5f89be8888607bae": "2026-12-18T12:50:37.541292+00:00",
@@ -7073,6 +7076,7 @@
   "7e04db44ca51d0f1": "2026-12-19T21:10:48.184845+00:00",
   "7e07b7da9e304865": "2026-12-21T11:30:37.547395+00:00",
   "7e181d038988705b": "2026-12-16T14:30:37.536752+00:00",
+  "7e197c39f057e149": "2026-12-23T04:10:30.770929+00:00",
   "7e1ae2688aa37afe": "2026-12-17T10:50:30.615964+00:00",
   "7e2e392483eb3a1e": "2026-12-20T11:10:34.831447+00:00",
   "7e32ee2309b53b7d": "2026-12-17T13:20:32.414814+00:00",
@@ -8165,6 +8169,7 @@
   "9146748576b0ec66": "2026-12-17T17:00:47.060266+00:00",
   "914754185025f829": "2026-12-16T14:30:37.536752+00:00",
   "9159e30d3b82dc9d": "2026-12-22T11:20:38.279055+00:00",
+  "916947301e315eb8": "2026-12-23T04:10:30.770929+00:00",
   "917656391474d6fd": "2026-12-18T19:30:39.950337+00:00",
   "917929923fc06178": "2026-12-23T00:10:38.121216+00:00",
   "917f54e1f2e25e62": "2026-12-19T18:00:39.679455+00:00",
@@ -8616,6 +8621,7 @@
   "9966609d3fbbc9a8": "2026-12-16T11:10:26.238645+00:00",
   "9966f8bc12669b37": "2026-12-18T06:40:35.618434+00:00",
   "99672a195348e006": "2026-12-16T15:00:57.967297+00:00",
+  "9973c913c01fd5d5": "2026-12-23T04:10:30.770929+00:00",
   "997d285a3a2a6341": "2026-12-16T21:00:52.431007+00:00",
   "997fd637af4aef68": "2026-12-18T19:40:40.805898+00:00",
   "9985f2a2fce64213": "2026-12-16T14:30:37.536752+00:00",
@@ -9288,6 +9294,7 @@
   "a5ac758a0c37c9e4": "2026-12-17T22:40:48.875613+00:00",
   "a5b16a97357f322c": "2026-12-19T03:30:44.132917+00:00",
   "a5bff16b4e2afd48": "2026-12-16T17:20:26.532080+00:00",
+  "a5c2ce8671dba804": "2026-12-23T04:10:30.770929+00:00",
   "a5c3321b1e0180cb": "2026-12-22T15:50:32.436941+00:00",
   "a5cb24fe399b0e2e": "2026-12-20T07:00:45.567135+00:00",
   "a5ccac3f96605b48": "2026-12-22T11:20:38.279055+00:00",
@@ -15129,8 +15136,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 50,
-       "runs": 18,
+       "n": 51,
+       "runs": 19,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
@@ -15139,7 +15146,7 @@
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News en-GB (\"wonderkid\" football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
-        "Google News en-GB (teenager scores OR assist football)": 1,
+        "Google News en-GB (teenager scores OR assist football)": 2,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 5,
@@ -15166,17 +15173,18 @@
        }
       }
      },
-     "llm": 58,
-     "runs": 26,
+     "llm": 62,
+     "runs": 27,
      "sent": {
-      "news": 3
+      "news": 3,
+      "performances": 1
      }
     }
    },
    "reported": "2026-12-21",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 18,
+  "news_search_cursor": 38,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24912,57 +24920,6 @@
   },
   "sent_news": [
    {
-    "category": "transfer",
-    "event_date": "2026-12-18",
-    "facts": [
-     "Tottenham are targeting Eli Junior Kroupi.",
-     "The headline says Tottenham would need to sign another striker if they target Kroupi."
-    ],
-    "names": [
-     "Eli Junior Kroupi"
-    ],
-    "related_club": "Tottenham",
-    "sent": "2026-12-19T00:30:36.389392+00:00",
-    "title": "Targeting Eli Junior Kroupi means Tottenham have to sign another striker - LiveScore"
-   },
-   {
-    "category": "transfer",
-    "club": "Corinthians",
-    "event_date": "2026-12-18",
-    "facts": [
-     "The 22-year-old is on loan to Corinthians from Al-Hilal and is one of four players Clarence Seedorf wants the club to retain for 2027.",
-     "In 2026, he scored 10 goals and recorded 13 direct goal involvements in 39 matches.",
-     "Corinthians missed the 31 October deadline to exercise an option to buy 50% of his economic rights for \u20ac6 million, reported as about R$36.9 million.",
-     "The article says Ajax, Zenit, Club Brugge, Sevilla and Rennes are competing for him, according to the player's entourage.",
-     "Corinthians is negotiating with his representatives and Al-Hilal; the article says Kaio C\u00e9sar has expressed a desire to stay."
-    ],
-    "names": [
-     "Kaio C\u00e9sar",
-     "Kaio C\u00e9sar Andrade Lima"
-    ],
-    "related_club": "Al-Hilal",
-    "sent": "2026-12-19T01:40:32.228363+00:00",
-    "title": "Mercado do Corinthians para 2027: clube tenta segurar Kaio C\u00e9sar e prioriza atletas sem custo"
-   },
-   {
-    "category": "news",
-    "club": "Borussia Dortmund",
-    "competition": "UEFA Youth League",
-    "event_date": "2026-12-18",
-    "facts": [
-     "The 15-year-old Borussia Dortmund attacker is already playing for the club's U19 team.",
-     "He recently became the second-youngest player to score in UEFA Youth League history.",
-     "Dortmund is considering including him in its senior-team plans in the future; no debut date was given.",
-     "The article says he must turn 16 and earn opportunities to train with the senior squad before a possible professional debut.",
-     "He is compared with Ousmane Demb\u00e9l\u00e9 and is praised for his dribbling, quick changes of direction, speed and technique."
-    ],
-    "names": [
-     "Hamzath Mohamadou"
-    ],
-    "sent": "2026-12-19T03:40:36.903362+00:00",
-    "title": "Borussia Dortmund aposta em joia de 15 anos que j\u00e1 \u00e9 comparada a Ousmane Demb\u00e9l\u00e9"
-   },
-   {
     "category": "news",
     "club": "Barcelona",
     "competition": "La Liga",
@@ -28224,6 +28181,22 @@
     "related_club": "Juventus",
     "sent": "2026-12-23T00:23:18.940150+00:00",
     "title": "Tutti pazzi per il fratello di Kvaratskhelia, anche la Juventus lo segue"
+   },
+   {
+    "category": "performance",
+    "club": "Sporting",
+    "event_date": "2026-12-22",
+    "facts": [
+     "Luis Guilherme scored and assisted in Sporting's 3-1 win over Estoril on 22 December 2026.",
+     "Across his previous five matches, he recorded four goals and four assists.",
+     "The article identifies him as a 20-year-old Brazilian winger."
+    ],
+    "names": [
+     "Luis Guilherme"
+    ],
+    "opponent": "Estoril",
+    "sent": "2026-12-23T04:10:30.770929+00:00",
+    "title": "Zalazar e Luis Guilherme partem a loi\u00e7a toda"
    }
   ],
   "stat_leaders": {
@@ -79210,7 +79183,7 @@
      "cc": "CIV",
      "country": "C\u00f4te d'Ivoire",
      "name": "Hyllarion Goore",
-     "pos": "ST",
+     "pos": "RW",
      "team": "Gent",
      "team_id": 9991,
      "value": 6028464
@@ -92655,6 +92628,16 @@
      "team_id": 7788,
      "value": 0
     },
+    "2509793": {
+     "age": 18,
+     "cc": "BEL",
+     "country": "Belgium",
+     "name": "Matice Vandegaer",
+     "pos": null,
+     "team": "St.Truiden",
+     "team_id": 9997,
+     "value": 0
+    },
     "2511419": {
      "age": 16,
      "cc": "KVX",
@@ -94009,12 +93992,12 @@
     "9991": {
      "league": 40,
      "name": "Gent",
-     "refreshed": "2026-12-16"
+     "refreshed": "2026-12-23"
     },
     "9997": {
      "league": 40,
      "name": "St.Truiden",
-     "refreshed": "2026-12-16"
+     "refreshed": "2026-12-23"
     }
    }
   },
@@ -94445,6 +94428,7 @@
   "performance/gruda:2026-12-19:brajan": "2026-12-19T19:30:36.305493+00:00",
   "performance/guilherme:2026-12-16:luis": "2026-12-16T22:40:32.073414+00:00",
   "performance/guilherme:2026-12-22:luis": "2026-12-22T23:00:47.838376+00:00",
+  "performance/guilherme:2026-12-23:luis": "2026-12-23T04:10:30.770929+00:00",
   "performance/guler:2026-12-20:arda": "2026-12-20T22:00:58.528506+00:00",
   "performance/hall:2026-12-19:lewis": "2026-12-19T14:30:43.580841+00:00",
   "performance/hedl:2026-12-19:tobias": "2026-12-19T19:20:31.827646+00:00",
