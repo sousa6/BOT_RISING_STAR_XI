@@ -1305,6 +1305,7 @@
   "17d0f99214f8a9de": "2026-12-18T16:20:35.345895+00:00",
   "17d33c558349a77d": "2026-12-17T23:10:26.870949+00:00",
   "17d440fb25c641e0": "2026-12-18T23:20:31.877067+00:00",
+  "17d80275763f3f6d": "2026-12-24T06:30:43.411086+00:00",
   "17da3fb625ee7ea0": "2026-12-20T18:50:34.441447+00:00",
   "17e33156af6fceeb": "2026-12-23T12:50:35.298372+00:00",
   "17f08e278091dc48": "2026-12-17T08:50:28.328910+00:00",
@@ -1358,7 +1359,6 @@
   "18a73a0df7e65be4": "2026-12-22T17:50:31.437634+00:00",
   "18ad6bdef382450a": "2026-12-23T13:20:32.196765+00:00",
   "18aff0d93628e3ef": "2026-12-17T19:00:39.236742+00:00",
-  "18b0081b56dca5c4": "2026-12-17T06:20:31.868520+00:00",
   "18b87164b70f9c2e": "2026-12-21T20:30:37.763354+00:00",
   "18bc646276c81a21": "2026-12-17T10:50:30.615964+00:00",
   "18bfac299a80a570": "2026-12-19T19:00:47.275257+00:00",
@@ -1549,6 +1549,7 @@
   "1ba4a6b78a9fd8e6": "2026-12-18T12:30:45.316146+00:00",
   "1ba6920d3520fbf9": "2026-12-20T16:51:15.288392+00:00",
   "1bab8e2eaa6f6155": "2026-12-21T17:10:35.518379+00:00",
+  "1bad623d8e393dc7": "2026-12-24T06:30:43.411086+00:00",
   "1bb26f508b743df8": "2026-12-22T09:20:39.703478+00:00",
   "1bc0ef8c5b751f26": "2026-12-18T08:20:32.211600+00:00",
   "1bcff53d34bfd2e1": "2026-12-17T20:40:28.819313+00:00",
@@ -3172,7 +3173,6 @@
   "3a032e186a3a7bbf": "2026-12-20T06:00:41.478528+00:00",
   "3a08a1145fca0ddf": "2026-12-17T17:30:34.842599+00:00",
   "3a116ae00ff32c34": "2026-12-17T16:30:37.019692+00:00",
-  "3a17aea8dbf21d87": "2026-12-17T06:30:36.628898+00:00",
   "3a1e1d559d62dc42": "2026-12-19T06:10:34.177901+00:00",
   "3a2991c45a5fa43e": "2026-12-20T21:30:40.267835+00:00",
   "3a29f0ebebfb1ad6": "2026-12-20T20:10:35.000357+00:00",
@@ -3949,6 +3949,7 @@
   "48a6ea101355c5af": "2026-12-19T10:30:37.233517+00:00",
   "48ac3020deb50b03": "2026-12-23T00:10:38.121216+00:00",
   "48b559ba9944fab0": "2026-12-21T23:30:38.640322+00:00",
+  "48b6ac280c743f9a": "2026-12-24T06:30:43.411086+00:00",
   "48bb4d38fb5f4986": "2026-12-20T00:00:47.845264+00:00",
   "48c1e1da14af44a0": "2026-12-17T11:50:28.635560+00:00",
   "48dd027d21eb844e": "2026-12-20T19:10:53.404375+00:00",
@@ -4521,7 +4522,6 @@
   "52a38033f8de433f": "2026-12-20T15:00:44.184756+00:00",
   "52a8a4b20268416e": "2026-12-23T21:10:35.008510+00:00",
   "52a91b9f4fee519f": "2026-12-21T16:10:31.955925+00:00",
-  "52af49b447b40a97": "2026-12-17T06:20:31.868520+00:00",
   "52af9ecdd9c50ec2": "2026-12-19T20:20:32.169913+00:00",
   "52afb00b2406a360": "2026-12-21T23:00:53.846720+00:00",
   "52b1f1710f7b6f2b": "2026-12-21T16:00:43.503891+00:00",
@@ -5087,7 +5087,6 @@
   "5d12014a60601072": "2026-12-22T16:20:31.497293+00:00",
   "5d124435d667c202": "2026-12-18T21:10:59.359986+00:00",
   "5d188da6533f8f19": "2026-12-21T18:30:47.854883+00:00",
-  "5d1c5f54623b0b66": "2026-12-17T06:30:36.628898+00:00",
   "5d1c5fcb1e772bcd": "2026-12-22T09:10:32.639438+00:00",
   "5d2ae43986a0e363": "2026-12-23T12:30:44.746653+00:00",
   "5d2bac0262a74a26": "2026-12-19T01:00:44.197489+00:00",
@@ -5574,7 +5573,6 @@
   "65d4f3f3d71564f7": "2026-12-22T09:00:50.208950+00:00",
   "65d946ba53271ccf": "2026-12-18T09:10:31.781784+00:00",
   "65e2831f33d249f4": "2026-12-23T12:50:35.298372+00:00",
-  "65e77c2f3cc11a9a": "2026-12-17T06:20:31.868520+00:00",
   "65ec4d87ed0fc9db": "2026-12-23T17:20:38.468706+00:00",
   "65f03b83fa8d6a25": "2026-12-20T15:50:35.801246+00:00",
   "65f5ca5ee2622db7": "2026-12-19T13:10:31.180182+00:00",
@@ -6261,7 +6259,6 @@
   "72304f510d10ba00": "2026-12-20T17:10:36.018654+00:00",
   "724a82b814bc4999": "2026-12-20T21:50:35.548811+00:00",
   "724aafd16fb983c6": "2026-12-23T12:50:35.298372+00:00",
-  "7259e5c596a52210": "2026-12-17T06:20:31.868520+00:00",
   "725b0aab45b7a13e": "2026-12-19T18:30:41.518805+00:00",
   "725e737478b2f019": "2026-12-23T13:50:33.214646+00:00",
   "725ee4513d355449": "2026-12-23T10:10:33.072089+00:00",
@@ -6817,6 +6814,7 @@
   "7c1e6e7bbd3a5f58": "2026-12-21T21:50:35.464066+00:00",
   "7c1f6330944fbe48": "2026-12-23T17:00:49.624196+00:00",
   "7c24f70866c35364": "2026-12-20T14:00:46.013459+00:00",
+  "7c33f3ed30b06720": "2026-12-24T06:30:43.411086+00:00",
   "7c3a5cd60360e30f": "2026-12-24T04:00:47.207397+00:00",
   "7c3a70593c730afc": "2026-12-21T21:30:43.896013+00:00",
   "7c3d141974f8bcf1": "2026-12-20T10:30:44.873088+00:00",
@@ -7972,7 +7970,6 @@
   "9093f99594e8f65b": "2026-12-17T13:20:32.414814+00:00",
   "909550ac5f397b40": "2026-12-19T08:20:32.187801+00:00",
   "9099132a31d1460d": "2026-12-18T17:20:42.401871+00:00",
-  "90a68754ad58a1bb": "2026-12-17T06:20:31.868520+00:00",
   "90aaa5f961c6eb8f": "2026-12-19T09:40:31.697561+00:00",
   "90aab9f0bfbd30ac": "2026-12-23T19:50:34.553365+00:00",
   "90ad2a7a227063dd": "2026-12-23T19:50:34.553365+00:00",
@@ -8129,7 +8126,6 @@
   "937da37eb9b9c87a": "2026-12-17T18:30:43.267443+00:00",
   "938245003b306fed": "2026-12-21T15:30:43.161131+00:00",
   "9385acf22a116a3e": "2026-12-23T02:31:05.676373+00:00",
-  "9389f4dc570504e3": "2026-12-17T06:30:36.628898+00:00",
   "938a1253490962a0": "2026-12-23T12:50:35.298372+00:00",
   "938a372bd2dc1b23": "2026-12-23T10:30:59.119640+00:00",
   "938b7b0693f8987d": "2026-12-23T13:30:40.034735+00:00",
@@ -9191,7 +9187,6 @@
   "a77487be958b5c1b": "2026-12-21T23:00:53.846720+00:00",
   "a774a07b12249bf9": "2026-12-23T13:10:50.332329+00:00",
   "a777c7d3009032b3": "2026-12-20T07:00:45.567135+00:00",
-  "a7822c602fd29534": "2026-12-17T06:30:36.628898+00:00",
   "a782aefe7bd8ea50": "2026-12-22T18:30:38.425504+00:00",
   "a78dfae7382ad757": "2026-12-21T21:50:35.464066+00:00",
   "a78fb608f27874a4": "2026-12-20T05:20:32.781633+00:00",
@@ -9587,6 +9582,7 @@
   "af01c5355621386c": "2026-12-17T07:40:28.669087+00:00",
   "af079055bb1178b4": "2026-12-17T07:50:58.521536+00:00",
   "af0a821eda5813ce": "2026-12-22T15:50:32.436941+00:00",
+  "af0c05b8eeb6c478": "2026-12-24T06:30:43.411086+00:00",
   "af0e25a2a4de124b": "2026-12-21T14:00:47.441033+00:00",
   "af0f2796124e9c26": "2026-12-18T09:30:35.641101+00:00",
   "af102c0b9901cde8": "2026-12-18T11:50:36.519941+00:00",
@@ -10091,6 +10087,7 @@
   "b8319e12ec5fc1bb": "2026-12-18T05:10:32.218120+00:00",
   "b83a6761592dd2a6": "2026-12-19T20:10:32.367335+00:00",
   "b8454ac202d86a98": "2026-12-22T09:40:50.548493+00:00",
+  "b850472ecaab16af": "2026-12-24T06:30:43.411086+00:00",
   "b85741efd1ce397a": "2026-12-17T22:40:48.875613+00:00",
   "b8576a96e3842229": "2026-12-17T17:40:28.133158+00:00",
   "b858fccf96b1a499": "2026-12-17T20:30:36.660125+00:00",
@@ -11473,7 +11470,6 @@
   "d11505742ca25813": "2026-12-17T23:10:26.870949+00:00",
   "d115f7cbf21866e8": "2026-12-18T20:30:37.778012+00:00",
   "d11e52a7761e75f1": "2026-12-22T22:00:54.599621+00:00",
-  "d121efa6c39376c9": "2026-12-17T06:30:36.628898+00:00",
   "d122e37d644dfc5b": "2026-12-19T20:20:32.169913+00:00",
   "d128aa862e3399fb": "2026-12-19T11:20:32.215184+00:00",
   "d1291a1ee8868765": "2026-12-22T23:30:39.830366+00:00",
@@ -11960,7 +11956,6 @@
   "d9f004ddf0bd1c25": "2026-12-20T07:50:33.807036+00:00",
   "d9f3efda05f36dcf": "2026-12-22T20:00:56.213071+00:00",
   "d9f446e444b59057": "2026-12-17T13:30:34.121282+00:00",
-  "d9f8eb6ff2dc22e7": "2026-12-17T06:20:31.868520+00:00",
   "d9f9812ac528dd12": "2026-12-18T11:50:36.519941+00:00",
   "d9fdf6fd13983a29": "2026-12-18T16:50:54.659920+00:00",
   "d9ff1d4cb262bf07": "2026-12-18T20:50:49.988356+00:00",
@@ -12212,7 +12207,6 @@
   "dedc830aeed75b60": "2026-12-19T06:10:34.177901+00:00",
   "dede17916391b0c8": "2026-12-18T17:50:34.438622+00:00",
   "dee6fb4d6b1b045a": "2026-12-19T16:10:32.657520+00:00",
-  "deef382c4d7a5762": "2026-12-17T06:30:36.628898+00:00",
   "def1f359b10e54c7": "2026-12-19T08:10:46.277603+00:00",
   "def765a76fe728ae": "2026-12-18T00:10:42.493338+00:00",
   "def798de5d6b7aa2": "2026-12-22T19:40:35.956594+00:00",
@@ -13080,6 +13074,7 @@
   "ef21fb707ffaaea5": "2026-12-20T00:20:37.438873+00:00",
   "ef2228315fd54836": "2026-12-17T12:20:28.100243+00:00",
   "ef271dd46656c5e5": "2026-12-18T02:30:35.935193+00:00",
+  "ef29d550533ed93e": "2026-12-24T06:30:43.411086+00:00",
   "ef2e99bff02cc620": "2026-12-20T21:00:42.244634+00:00",
   "ef3127c8c3e42cbb": "2026-12-18T11:50:36.519941+00:00",
   "ef31f2cb4b58c1e7": "2026-12-20T06:50:36.830791+00:00",
@@ -14824,8 +14819,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR \"Europeu Sub-19\" OR \"Europeu Sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 55,
-       "runs": 25,
+       "n": 56,
+       "runs": 26,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
@@ -14836,7 +14831,7 @@
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News en-GB (\"academy graduate\" debut)": 1,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 3,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 5,
@@ -14863,17 +14858,17 @@
        }
       }
      },
-     "llm": 88,
-     "runs": 40,
+     "llm": 92,
+     "runs": 41,
      "sent": {
-      "news": 3
+      "news": 4
      }
     }
    },
    "reported": "2026-12-22",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25153,127 +25148,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Flamengo",
-    "event_date": "2026-12-19",
-    "facts": [
-     "Flamengo rejected N\u00e1utico's approach and does not plan to negotiate Daniel Sales before the Campeonato Carioca.",
-     "Sales is 20 and is expected to be assessed by Flamengo's coaching staff during the state championship.",
-     "In the 2025 Copa Libertadores Sub-20 campaign, he scored 2 goals and made 2 assists in 5 matches.",
-     "He scored the winning goal in a single semifinal match against Danubio, a 1-0 win.",
-     "In 2026, Porto sought a loan with an option to buy; the deal was not completed after Sales suffered a muscle injury."
-    ],
-    "names": [
-     "Daniel Sales"
-    ],
-    "related_club": "N\u00e1utico",
-    "sent": "2026-12-20T01:30:46.930639+00:00",
-    "title": "Flamengo barra pedido do N\u00e1utico por joia da base"
-   },
-   {
-    "category": "transfer",
-    "club": "Real Madrid",
-    "event_date": "2026-12-19",
-    "facts": [
-     "Real Madrid ended negotiations over Endrick's departure on December 19 and he agreed to stay at least until the end of the European season.",
-     "Milan was the main interested club and offered \u20ac80 million (about R$500 million), including a buyback clause for Real Madrid.",
-     "Real Madrid rejected Milan's offer and also ruled out a new loan.",
-     "Endrick had said he wanted to leave in January to seek more playing time.",
-     "This season, he has made 10 appearances and played 260 minutes."
-    ],
-    "names": [
-     "Endrick"
-    ],
-    "related_club": "Milan",
-    "sent": "2026-12-20T02:01:08.081026+00:00",
-    "title": "Volta ao Palmeiras? Real Madrid bate o martelo e define futuro de Endrick"
-   },
-   {
-    "category": "stats",
-    "club": "Borussia Dortmund",
-    "competition": "UEFA Youth League",
-    "event_date": "2026-12-20",
-    "facts": [
-     "Recorded 7 goals and 3 assists in 20 appearances this season.",
-     "Scored 4 goals in the UEFA Youth League this season; these are included in his 7-goal total.",
-     "Has not made his first-team debut.",
-     "Has trained with Dortmund's senior squad."
-    ],
-    "names": [
-     "Hoy"
-    ],
-    "sent": "2026-12-20T03:30:43.022562+00:00",
-    "title": "Hoy has recorded seven goals and three assists in 20 appearances this season, including four goals in the UEFA Youth League."
-   },
-   {
-    "category": "callup",
-    "club": "Colo Colo",
-    "competition": "South American U-20 Championship",
-    "event_date": "2026-12-19",
-    "facts": [
-     "D\u00edaz was included in Chile's 34-player list for a preparation camp.",
-     "The camp is scheduled for December 21\u201329, 2026, at the Juan Pinto Dur\u00e1n sports complex.",
-     "Chile is preparing for the South American U-20 Championship, scheduled for January 2027 in Colombia.",
-     "On December 19, Venezuela's national team posted photos and videos of D\u00edaz visiting its facilities.",
-     "His Colo Colo contract is stated to run through 2030."
-    ],
-    "names": [
-     "Gede\u00f3n D\u00edaz"
-    ],
-    "sent": "2026-12-20T04:30:41.626575+00:00",
-    "title": "Chile y Venezuela se pelan a Gede\u00f3n D\u00edaz, la joya de Colo Colo"
-   },
-   {
-    "category": "transfer",
-    "club": "Arsenal Women",
-    "event_date": "2026-12-20",
-    "facts": [
-     "The headline identifies Smilla Holmberg as an Arsenal Women star.",
-     "The headline reports that she has been added to an already-elite roster; it does not identify the destination."
-    ],
-    "names": [
-     "Smilla Holmberg"
-    ],
-    "sent": "2026-12-20T05:00:47.070303+00:00",
-    "title": "On Football Adds Arsenal Women Star Smilla Holmberg to Already-Elite Roster - Thick Accent"
-   },
-   {
-    "category": "transfer",
-    "club": "Alverca",
-    "event_date": "2026-12-20",
-    "facts": [
-     "The 20-year-old Ivorian midfielder is attracting interest from several English clubs.",
-     "Several English clubs have expressed willingness to pursue his signing.",
-     "He could leave Alverca in January.",
-     "His release clause is \u20ac10 million.",
-     "He has made 15 appearances in the 2026/27 season."
-    ],
-    "names": [
-     "Davy Gui"
-    ],
-    "sent": "2026-12-20T05:20:32.781633+00:00",
-    "title": "Davy Gui com interessados em Inglaterra"
-   },
-   {
-    "category": "transfer",
-    "club": "Sporting",
-    "event_date": "2026-12-20",
-    "facts": [
-     "Sporting is prioritising a renewal to keep Fresneda until 2031.",
-     "Renewal talks stalled in recent weeks after a change in Sporting's coaching staff.",
-     "Paulo Fonseca has approved accelerating the renewal process.",
-     "Interest from Arsenal and Barcelona is complicating negotiations.",
-     "Sporting may need to offer more to close the deal."
-    ],
-    "names": [
-     "Fresneda",
-     "Iv\u00e1n Fresneda"
-    ],
-    "related_club": "Arsenal and Barcelona",
-    "sent": "2026-12-20T06:20:34.191656+00:00",
-    "title": "Sporting vai at\u00e9 ao limite para segurar Fresneda face \u00e0 cobi\u00e7a dos tubar\u00f5es"
-   },
-   {
-    "category": "transfer",
     "event_date": "2026-12-20",
     "facts": [
      "RB Leipzig admit they are tracking Mexican wonderkid Gilberto Mora.",
@@ -28983,6 +28857,23 @@
     "related_club": "Brighton and Celtic",
     "sent": "2026-12-24T01:21:44.538935+00:00",
     "title": "En Europa lo siguen: Gede\u00f3n D\u00edaz despierta inter\u00e9s en Inglaterra y Escocia"
+   },
+   {
+    "category": "transfer",
+    "club": "Benfica",
+    "event_date": "2026-12-23",
+    "facts": [
+     "Benfica extended Prestianni's contract by two years, through 2031.",
+     "He signed the extension on Wednesday, December 23, 2026.",
+     "The 20-year-old Argentine winger has scored 15 goals and provided 8 assists from the left wing this season.",
+     "He joined Benfica from V\u00e9lez Sarsfield in 2024.",
+     "His performances have earned him places in recent Argentina senior-team squads selected by Lionel Scaloni."
+    ],
+    "names": [
+     "Gianluca Prestianni"
+    ],
+    "sent": "2026-12-24T06:30:43.411086+00:00",
+    "title": "\u00a1Atado hasta 2031! El Benfica renueva al delantero argentino Gianluca Prestianni tras su gran temporada"
    }
   ],
   "stat_leaders": {
@@ -95067,6 +94958,7 @@
   "news/prates:2026-12-18:kaua": "2026-12-18T15:40:34.235204+00:00",
   "news/prates:2026-12-22:kaua": "2026-12-22T18:20:31.297296+00:00",
   "news/prestianni:2026-12-23:gianluca": "2026-12-23T14:30:41.726945+00:00",
+  "news/prestianni:2026-12-24:gianluca": "2026-12-24T06:30:43.411086+00:00",
   "news/prpic:2026-12-22:dominik": "2026-12-22T16:10:38.076851+00:00",
   "news/rabbaj:2026-12-17:ibrahim": "2026-12-17T12:30:46.327369+00:00",
   "news/raimondo:2026-12-22": "2026-12-22T08:50:32.914975+00:00",
