@@ -2351,6 +2351,7 @@
   "2a5eba881432b4e8": "2026-12-23T20:20:34.647396+00:00",
   "2a63b4bdc6fb3ff6": "2026-12-19T09:10:36.355977+00:00",
   "2a6834f187d7fa1c": "2026-12-17T16:00:41.604749+00:00",
+  "2a6accdd52576f88": "2026-12-24T01:21:44.538935+00:00",
   "2a6b44cda3fe2898": "2026-12-20T01:40:33.805989+00:00",
   "2a6c0c2a21296455": "2026-12-17T09:10:28.129139+00:00",
   "2a7568dcfb9b1dfb": "2026-12-19T21:50:32.130586+00:00",
@@ -8633,6 +8634,7 @@
   "9c24df525ead8638": "2026-12-23T09:00:46.792711+00:00",
   "9c2682a80128fd21": "2026-12-20T12:30:40.640067+00:00",
   "9c2697b4122fb32b": "2026-12-21T15:30:43.161131+00:00",
+  "9c2ad865f71bacdc": "2026-12-24T01:21:44.538935+00:00",
   "9c2ce1b79d03ae5e": "2026-12-19T22:20:30.908859+00:00",
   "9c34ebba5291e3b1": "2026-12-18T18:20:31.751523+00:00",
   "9c36d4de960469cc": "2026-12-19T15:50:06.656387+00:00",
@@ -10920,6 +10922,7 @@
   "c5ea6ac0f28dc507": "2026-12-19T20:50:33.021353+00:00",
   "c5edd50cd88373b5": "2026-12-19T19:40:28.477422+00:00",
   "c5efe21751d6e70d": "2026-12-19T19:00:47.275257+00:00",
+  "c5f132d1d36d5dba": "2026-12-24T01:21:44.538935+00:00",
   "c5f58bfaae1bde95": "2026-12-18T16:10:31.164308+00:00",
   "c601a17d714d5e08": "2026-12-17T07:40:28.669087+00:00",
   "c60d9d5e9f4a5ecc": "2026-12-18T18:01:10.697044+00:00",
@@ -12593,6 +12596,7 @@
   "e4d324f454bad5eb": "2026-12-22T19:10:31.784259+00:00",
   "e4d820624aeb3cfe": "2026-12-21T02:50:35.109313+00:00",
   "e4d912083c546c93": "2026-12-17T13:50:50.197050+00:00",
+  "e4e42029b15d9d67": "2026-12-24T01:21:44.538935+00:00",
   "e4e5198fabae67e7": "2026-12-23T20:00:49.799814+00:00",
   "e4e5c32e37fc2de9": "2026-12-17T09:00:47.684594+00:00",
   "e4e75ba6ba6d13c1": "2026-12-21T22:01:02.456971+00:00",
@@ -14888,9 +14892,10 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR \"Europeu Sub-19\" OR \"Europeu Sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 14,
-       "runs": 6,
+       "n": 15,
+       "runs": 7,
        "who": {
+        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
         "Google News en-GB (\"academy graduate\" debut)": 1,
@@ -14906,17 +14911,17 @@
        }
       }
      },
-     "llm": 31,
-     "runs": 9,
+     "llm": 35,
+     "runs": 10,
      "sent": {
-      "news": 2
+      "news": 3
      }
     }
    },
    "reported": "2026-12-22",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -28996,6 +29001,24 @@
     "related_club": "Bahia, Cruzeiro and Vasco",
     "sent": "2026-12-24T01:00:43.478438+00:00",
     "title": "Bahia, Cruzeiro e Vasco querem Pedro Lima, mas lateral prioriza o S\u00e3o Paulo - ogol.com.br"
+   },
+   {
+    "category": "transfer",
+    "club": "Colo Colo",
+    "event_date": "2026-12-23",
+    "facts": [
+     "The 18-year-old Colo Colo attacker is reportedly being monitored by Brighton and Celtic for a possible future move.",
+     "He was called up to Venezuela's U20 national team.",
+     "D\u00edaz signed his first professional contract with Colo Colo in October, running until 2030.",
+     "He made his debut on September 22 in the Copa Chile against Audax Italiano.",
+     "The article says he became a regular starter for Colo Colo."
+    ],
+    "names": [
+     "Gede\u00f3n D\u00edaz"
+    ],
+    "related_club": "Brighton and Celtic",
+    "sent": "2026-12-24T01:21:44.538935+00:00",
+    "title": "En Europa lo siguen: Gede\u00f3n D\u00edaz despierta inter\u00e9s en Inglaterra y Escocia"
    }
   ],
   "stat_leaders": {
@@ -94895,6 +94918,7 @@
   "news/diaz:2026-12-19:dani": "2026-12-19T19:50:29.602369+00:00",
   "news/diaz:2026-12-19:gedeon": "2026-12-19T21:00:44.916905+00:00",
   "news/diaz:2026-12-20:gedeon": "2026-12-20T04:30:41.626575+00:00",
+  "news/diaz:2026-12-24:gedeon": "2026-12-24T01:21:44.538935+00:00",
   "news/dieng:2026-12-22:cheikh": "2026-12-22T10:01:03.898231+00:00",
   "news/dieng:2026-12-23:cheikh": "2026-12-23T08:30:44.055656+00:00",
   "news/diomande:2026-12-17:yan": "2026-12-17T13:50:50.197050+00:00",
