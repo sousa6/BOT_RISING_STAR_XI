@@ -2182,7 +2182,6 @@
   "27ab8b9aa17c57f9": "2026-12-17T17:00:47.060266+00:00",
   "27ae6a7140aca070": "2026-12-19T23:40:35.723817+00:00",
   "27b20e09cdfeff85": "2026-12-19T18:30:41.518805+00:00",
-  "27b3eb03673a74ff": "2026-12-17T03:00:41.255370+00:00",
   "27b71687c32e2654": "2026-12-23T05:40:35.751724+00:00",
   "27b7e2dc5c217eb4": "2026-12-23T12:00:47.564068+00:00",
   "27b8e589f1977fed": "2026-12-20T20:50:35.024086+00:00",
@@ -3052,6 +3051,7 @@
   "377289f961c59d45": "2026-12-22T20:20:36.850448+00:00",
   "377bd3d63efe681a": "2026-12-21T23:10:30.139803+00:00",
   "3786edb11b5babb3": "2026-12-19T21:20:33.758905+00:00",
+  "378c752e8ae51c36": "2026-12-24T03:00:43.553352+00:00",
   "37957479b7abb250": "2026-12-21T01:50:37.238106+00:00",
   "3798b76d9c943d13": "2026-12-23T10:40:35.684142+00:00",
   "379a1a75de2b95a3": "2026-12-21T18:10:35.943196+00:00",
@@ -3225,7 +3225,6 @@
   "3b2c06f35f6259c2": "2026-12-18T05:40:26.468457+00:00",
   "3b2fac05a24281f5": "2026-12-20T05:30:58.113995+00:00",
   "3b3334435d6548a2": "2026-12-22T02:00:53.667761+00:00",
-  "3b34179852fc1a9b": "2026-12-17T03:00:41.255370+00:00",
   "3b357f8984e1481a": "2026-12-18T07:30:40.166400+00:00",
   "3b46a265b7b530b6": "2026-12-19T17:20:34.723667+00:00",
   "3b4a161de9978d34": "2026-12-21T10:00:51.757775+00:00",
@@ -10241,7 +10240,6 @@
   "ba7d28fcdeeb5cb9": "2026-12-21T19:20:30.284117+00:00",
   "ba7e1d7e3bbbde51": "2026-12-23T17:30:40.055053+00:00",
   "ba851b34fe3ecd42": "2026-12-18T06:10:33.089013+00:00",
-  "ba8b412a58cb37a2": "2026-12-17T03:00:41.255370+00:00",
   "ba8d2c4eefc27c7a": "2026-12-23T11:20:35.843973+00:00",
   "ba90ba82f433fdad": "2026-12-17T17:40:28.133158+00:00",
   "ba93da3cc0dfce8d": "2026-12-20T20:20:36.433915+00:00",
@@ -14842,10 +14840,10 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR \"Europeu Sub-19\" OR \"Europeu Sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 27,
-       "runs": 12,
+       "n": 32,
+       "runs": 13,
        "who": {
-        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
+        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
@@ -14853,17 +14851,18 @@
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 2,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
-        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
       },
       "sources||Feed %s falhou: %s": {
@@ -14875,8 +14874,8 @@
        }
       }
      },
-     "llm": 53,
-     "runs": 19,
+     "llm": 54,
+     "runs": 20,
      "sent": {
       "news": 3
      }
@@ -14885,7 +14884,7 @@
    "reported": "2026-12-22",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 48,
+  "news_search_cursor": 6,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
