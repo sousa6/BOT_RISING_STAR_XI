@@ -3462,6 +3462,7 @@
   "3fc753c8dc6ec07c": "2026-12-18T03:40:25.579669+00:00",
   "3fcfa9d1b9e710ab": "2026-12-18T22:01:08.240781+00:00",
   "3fd1b5830a5d90f6": "2026-12-17T14:00:44.306076+00:00",
+  "3fd1bf5f75da748c": "2026-12-24T04:00:47.207397+00:00",
   "3fd6cb3ce3c6882a": "2026-12-21T18:50:33.366441+00:00",
   "3fd7b6527610979e": "2026-12-19T15:00:43.529113+00:00",
   "3fd84db4fcaeaf7c": "2026-12-19T06:20:32.942136+00:00",
@@ -5255,7 +5256,6 @@
   "5fee05c1afa85da6": "2026-12-23T13:50:33.214646+00:00",
   "5ff50c32febcfe47": "2026-12-17T04:50:32.759224+00:00",
   "5ff5b848baaaccb5": "2026-12-17T17:30:34.842599+00:00",
-  "5ff6e2d7305b2d87": "2026-12-17T04:00:46.244264+00:00",
   "5ff7582c538d7668": "2026-12-21T21:50:35.464066+00:00",
   "5ffa4d62d3e611fd": "2026-12-20T17:00:48.826084+00:00",
   "6001439717dd730d": "2026-12-23T10:30:59.119640+00:00",
@@ -6167,7 +6167,6 @@
   "7079ba87050a3767": "2026-12-17T20:10:36.951159+00:00",
   "707ef78a66d572b4": "2026-12-19T05:30:41.603161+00:00",
   "7088c00535fc839c": "2026-12-20T18:50:34.441447+00:00",
-  "708e245f583486f5": "2026-12-17T04:00:46.244264+00:00",
   "70943aa5db101062": "2026-12-18T16:20:35.345895+00:00",
   "70979427819fac8c": "2026-12-23T22:00:42.638020+00:00",
   "7099d8996672f41a": "2026-12-17T15:50:32.739978+00:00",
@@ -6818,6 +6817,7 @@
   "7c1e6e7bbd3a5f58": "2026-12-21T21:50:35.464066+00:00",
   "7c1f6330944fbe48": "2026-12-23T17:00:49.624196+00:00",
   "7c24f70866c35364": "2026-12-20T14:00:46.013459+00:00",
+  "7c3a5cd60360e30f": "2026-12-24T04:00:47.207397+00:00",
   "7c3a70593c730afc": "2026-12-21T21:30:43.896013+00:00",
   "7c3d141974f8bcf1": "2026-12-20T10:30:44.873088+00:00",
   "7c444376518621dc": "2026-12-21T15:01:06.019846+00:00",
@@ -7009,6 +7009,7 @@
   "7febe8aaca3eed1b": "2026-12-21T21:00:51.378890+00:00",
   "7ff25cabd38a05f9": "2026-12-21T22:20:31.813273+00:00",
   "7ff35dba49c6afd2": "2026-12-22T18:10:43.700395+00:00",
+  "7ff91153d3bf417f": "2026-12-24T04:00:47.207397+00:00",
   "7ffd8874195dd052": "2026-12-21T01:50:37.238106+00:00",
   "7ffda52907a8635d": "2026-12-19T18:50:33.202160+00:00",
   "80070ec3bdf90216": "2026-12-20T13:40:33.988622+00:00",
@@ -14830,8 +14831,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR \"Europeu Sub-19\" OR \"Europeu Sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 37,
-       "runs": 16,
+       "n": 39,
+       "runs": 17,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 4,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
@@ -14847,10 +14848,11 @@
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 1,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 2,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
@@ -14865,8 +14867,8 @@
        }
       }
      },
-     "llm": 63,
-     "runs": 25,
+     "llm": 64,
+     "runs": 26,
      "sent": {
       "news": 3
      }
@@ -14875,7 +14877,7 @@
    "reported": "2026-12-22",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
