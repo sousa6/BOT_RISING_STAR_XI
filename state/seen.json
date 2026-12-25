@@ -696,6 +696,7 @@
   "0e174cfe38efee2e": "2026-12-18T20:30:37.778012+00:00",
   "0e2662ed7eaec590": "2026-12-19T11:20:32.215184+00:00",
   "0e2b38cb94eb53d1": "2026-12-23T00:40:37.195605+00:00",
+  "0e2da1340a7f0dc2": "2026-12-25T09:00:43.311860+00:00",
   "0e32a7f9d4bda9fb": "2026-12-19T08:50:36.033636+00:00",
   "0e33c1f414edec31": "2026-12-23T07:40:37.856851+00:00",
   "0e34e7c3a9d6f5c0": "2026-12-22T18:10:43.700395+00:00",
@@ -3222,6 +3223,7 @@
   "3e701f6f1fa15ba4": "2026-12-24T11:40:48.014891+00:00",
   "3e738f44d6a3405e": "2026-12-24T17:40:34.098571+00:00",
   "3e76cf726e028ce7": "2026-12-19T23:10:35.654414+00:00",
+  "3e79088b15b3b547": "2026-12-25T09:00:43.311860+00:00",
   "3e83377fae6a2bf5": "2026-12-23T09:40:33.099960+00:00",
   "3e84adddf3248aec": "2026-12-22T21:40:35.424961+00:00",
   "3e860cadf4b55364": "2026-12-20T07:10:33.193837+00:00",
@@ -3480,6 +3482,7 @@
   "4376e9389c6c2a4b": "2026-12-23T23:20:36.654365+00:00",
   "4378665f19766762": "2026-12-21T22:01:02.456971+00:00",
   "4379ce718b8d5a79": "2026-12-18T17:20:42.401871+00:00",
+  "43923553784a4fee": "2026-12-25T09:00:43.311860+00:00",
   "43924511fd9a1306": "2026-12-20T08:40:29.036204+00:00",
   "439330d7927f9f6e": "2026-12-23T17:50:32.366772+00:00",
   "439904ba893ea5ba": "2026-12-21T22:40:32.211838+00:00",
@@ -3574,6 +3577,7 @@
   "4530cd7435e602f9": "2026-12-20T15:10:43.503764+00:00",
   "453160dc0d081782": "2026-12-24T17:10:34.364386+00:00",
   "4535b85a0d02f79b": "2026-12-20T19:02:02.857249+00:00",
+  "453a04f9952091d0": "2026-12-25T09:00:43.311860+00:00",
   "4540a044f84405b3": "2026-12-20T13:30:43.963785+00:00",
   "4543ffba1bf2217f": "2026-12-22T18:00:46.986999+00:00",
   "4546e19ae0c39657": "2026-12-20T18:10:33.374002+00:00",
@@ -6910,6 +6914,7 @@
   "8439476e2e784d7a": "2026-12-21T07:10:51.423758+00:00",
   "843b46b27e5feb02": "2026-12-19T17:00:44.611547+00:00",
   "8449e74d767a6625": "2026-12-19T11:50:44.521622+00:00",
+  "844a888644c74533": "2026-12-25T09:00:43.311860+00:00",
   "844fd7276aa49fe6": "2026-12-24T21:30:42.846456+00:00",
   "845133e504280b5f": "2026-12-19T17:20:34.723667+00:00",
   "8452ab63dcd859b2": "2026-12-23T22:40:33.980701+00:00",
@@ -7780,6 +7785,7 @@
   "944102184fceeaf6": "2026-12-23T21:50:47.826640+00:00",
   "944e6e70d01f22bb": "2026-12-23T22:40:33.980701+00:00",
   "9454d230217b0daa": "2026-12-22T18:40:33.145835+00:00",
+  "9457275a9ed9e827": "2026-12-25T09:00:43.311860+00:00",
   "946accf62e305934": "2026-12-21T11:20:35.290343+00:00",
   "946c898b0689730a": "2026-12-20T18:10:33.374002+00:00",
   "94717cd7467bc2db": "2026-12-18T09:30:35.641101+00:00",
@@ -8486,6 +8492,7 @@
   "a27e38fcdfc0df8c": "2026-12-23T17:50:32.366772+00:00",
   "a284697da8f65b60": "2026-12-20T18:50:34.441447+00:00",
   "a28b8f0ffc2c7f11": "2026-12-23T10:30:59.119640+00:00",
+  "a28bb8776cfe4a3e": "2026-12-25T09:00:43.311860+00:00",
   "a29107404659cf04": "2026-12-23T17:50:32.366772+00:00",
   "a29535cb0b301a31": "2026-12-23T19:40:33.005695+00:00",
   "a29583bd5521bb0a": "2026-12-21T03:30:38.755069+00:00",
@@ -9256,6 +9263,7 @@
   "b18d953f3c6e91b0": "2026-12-19T16:20:39.443390+00:00",
   "b195daf03281ce0e": "2026-12-18T12:40:35.914754+00:00",
   "b19abbf97d3ebbad": "2026-12-24T05:50:50.703584+00:00",
+  "b19ebdea84858b34": "2026-12-25T09:00:43.311860+00:00",
   "b19fa94300ce8142": "2026-12-20T16:40:33.708032+00:00",
   "b19fea47490a06a9": "2026-12-18T13:40:36.511995+00:00",
   "b1a308fc17ee826c": "2026-12-19T16:20:39.443390+00:00",
@@ -14046,11 +14054,11 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 95,
-       "runs": 40,
+       "n": 100,
+       "runs": 41,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 4,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 6,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 4,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 7,
@@ -14066,18 +14074,18 @@
         "Google News en-GB (teenager scores OR assist football)": 2,
         "Google News en-US (\"wonderkid\" football)": 4,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 4,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 5,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 6,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 5,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 4,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 3,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 5,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 3,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
-        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 6,
+        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 4
        }
       },
@@ -14101,15 +14109,15 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 12,
-       "runs": 12,
+       "n": 13,
+       "runs": 13,
        "who": {
-        "Record": 12
+        "Record": 13
        }
       }
      },
-     "llm": 121,
-     "runs": 55,
+     "llm": 124,
+     "runs": 56,
      "sent": {
       "news": 3,
       "performances": 1
@@ -14119,7 +14127,7 @@
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 8,
+  "news_search_cursor": 28,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24193,6 +24201,7 @@
      "ga": 10,
      "min": 831,
      "name": "Samed Ba\u017edar",
+     "posted": 0,
      "team": "St.Truiden"
     },
     "40|1292100": {
@@ -24270,6 +24279,7 @@
      "ga": 8,
      "min": 668,
      "name": "Alysson Edward",
+     "posted": 0,
      "team": "Aston Villa"
     },
     "47|737066": {
@@ -24305,6 +24315,7 @@
      "ga": 16,
      "min": 1365,
      "name": "Will Lankshear",
+     "posted": 1,
      "team": "Middlesbrough"
     },
     "48|302241": {
@@ -24410,6 +24421,7 @@
      "ga": 13,
      "min": 1041,
      "name": "Antonio Nusa",
+     "posted": 1,
      "team": "RB Leipzig"
     },
     "54|1447050": {
@@ -24501,6 +24513,7 @@
      "ga": 11,
      "min": 887,
      "name": "Francesco Pio Esposito",
+     "posted": 0,
      "team": "Internazionale"
     },
     "55|1585676": {
@@ -24634,6 +24647,7 @@
      "ga": 18,
      "min": 1510,
      "name": "Thom van Bergen",
+     "posted": 2,
      "team": "FC Groningen"
     },
     "57|1434603": {
@@ -24760,6 +24774,7 @@
      "ga": 16,
      "min": 1074,
      "name": "Ferm\u00edn L\u00f3pez",
+     "posted": 1,
      "team": "Barcelona"
     },
     "87|1467236": {
@@ -24767,6 +24782,7 @@
      "ga": 23,
      "min": 1237,
      "name": "Lamine Yamal",
+     "posted": 3,
      "team": "Barcelona"
     },
     "87|150565": {
@@ -24882,27 +24898,27 @@
    },
    "skipped": {
     "40|1282622": "2026-12-24",
-    "40|1284492": "2026-12-24",
+    "40|1284492": "2026-12-25",
     "40|1334552": "2026-12-24",
     "40|1471333": "2026-12-24",
     "47|1520063": "2026-12-24",
-    "47|1656860": "2026-12-24",
-    "48|1417094": "2026-12-24",
+    "47|1656860": "2026-12-25",
+    "48|1417094": "2026-12-25",
     "53|1213430": "2026-12-24",
-    "54|1248482": "2026-12-24",
+    "54|1248482": "2026-12-25",
     "54|1447050": "2026-12-24",
     "54|1613676": "2026-12-24",
     "55|1256534": "2026-12-24",
-    "55|1367618": "2026-12-24",
+    "55|1367618": "2026-12-25",
     "55|1585676": "2026-12-24",
     "57|1036401": "2026-12-24",
     "57|1353293": "2026-12-24",
     "57|1382019": "2026-12-24",
-    "57|1412105": "2026-12-24",
+    "57|1412105": "2026-12-25",
     "87|1253890": "2026-12-24",
     "87|1403695": "2026-12-24",
-    "87|1404415": "2026-12-24",
-    "87|1467236": "2026-12-24",
+    "87|1404415": "2026-12-25",
+    "87|1467236": "2026-12-25",
     "87|1640985": "2026-12-24"
    }
   },
