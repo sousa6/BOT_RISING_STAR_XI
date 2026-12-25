@@ -5351,6 +5351,7 @@
   "657b5dbad30277bf": "2026-12-21T22:20:31.813273+00:00",
   "657fff1f6daa1ab0": "2026-12-24T07:50:36.220367+00:00",
   "658a410f027fda6c": "2026-12-21T21:30:43.896013+00:00",
+  "658c1e2be85ac4a2": "2026-12-25T03:00:44.954962+00:00",
   "65937145e339af5c": "2026-12-22T18:50:31.072475+00:00",
   "6599802064a12ad4": "2026-12-20T18:10:33.374002+00:00",
   "6599daff32347ffc": "2026-12-24T19:20:32.057742+00:00",
@@ -6658,6 +6659,7 @@
   "7e855fcc94e2c57d": "2026-12-22T16:00:48.199232+00:00",
   "7e898dbad3e08fcb": "2026-12-22T16:20:31.497293+00:00",
   "7e8dda2938321706": "2026-12-23T10:40:35.684142+00:00",
+  "7e95cbf93b0aea56": "2026-12-25T03:00:44.954962+00:00",
   "7e99acf7fa293421": "2026-12-25T01:50:34.199462+00:00",
   "7e9a4c90425bc9f2": "2026-12-21T23:50:37.310466+00:00",
   "7e9ae6944fa6caf7": "2026-12-22T10:50:35.304129+00:00",
@@ -6847,6 +6849,7 @@
   "81e439ae4ac2d7e4": "2026-12-19T01:10:32.235992+00:00",
   "81f3f7cef5d7cda4": "2026-12-21T16:40:48.394109+00:00",
   "81f58a0d3b40a5e1": "2026-12-18T23:00:42.028155+00:00",
+  "81fa2d5d80d7a737": "2026-12-25T03:00:44.954962+00:00",
   "81fa730f7db8c10a": "2026-12-18T23:20:31.877067+00:00",
   "81fc3f48f7f3f2b6": "2026-12-21T18:40:32.594121+00:00",
   "8200438d3baee825": "2026-12-24T08:50:39.434007+00:00",
@@ -10342,6 +10345,7 @@
   "c40bf48a881d3a16": "2026-12-18T20:30:37.778012+00:00",
   "c41ee835207e4700": "2026-12-23T03:10:50.609348+00:00",
   "c4259ab634dacf9e": "2026-12-22T10:40:38.373814+00:00",
+  "c42c9b01ac5bc8f6": "2026-12-25T03:00:44.954962+00:00",
   "c43123ccbcd8f374": "2026-12-21T03:10:51.010431+00:00",
   "c43571925aee20ea": "2026-12-19T01:10:32.235992+00:00",
   "c436a69a3f1bb540": "2026-12-20T11:00:44.132977+00:00",
@@ -14180,16 +14184,17 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 25,
-       "runs": 13,
+       "n": 30,
+       "runs": 14,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
-        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 2,
+        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
-        "Google News en-GB (\"Gradient Sports\" football)": 1,
+        "Google News en-GB (\"Gradient Sports\" football)": 2,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
-        "Google News en-GB (\"youngest\" record football)": 3,
+        "Google News en-GB (\"youngest\" record football)": 4,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-US (\"wonderkid\" football)": 2,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 3,
@@ -14197,6 +14202,7 @@
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
@@ -14229,8 +14235,8 @@
        }
       }
      },
-     "llm": 46,
-     "runs": 19,
+     "llm": 47,
+     "runs": 20,
      "sent": {
       "news": 1,
       "performances": 1
@@ -14240,7 +14246,7 @@
    "reported": "2026-12-23",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 32,
+  "news_search_cursor": 52,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
