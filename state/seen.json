@@ -431,6 +431,7 @@
   "09006239927741dd": "2026-12-23T11:10:45.621685+00:00",
   "09056a55dc06b5d1": "2026-12-24T21:40:35.182776+00:00",
   "090791b4e1dc352d": "2026-12-25T19:00:50.895818+00:00",
+  "090a48caa6c3e377": "2026-12-25T20:00:44.881122+00:00",
   "090e4a6eae045178": "2026-12-19T04:10:48.764060+00:00",
   "09131bac4cbb2802": "2026-12-22T20:40:35.715303+00:00",
   "0916e1a766dde7e2": "2026-12-21T09:00:45.149851+00:00",
@@ -675,6 +676,7 @@
   "0e672a0483f1958f": "2026-12-18T20:50:49.988356+00:00",
   "0e6aa8289d5b9343": "2026-12-23T07:50:34.872962+00:00",
   "0e6b40ef17acbae9": "2026-12-22T01:40:33.662350+00:00",
+  "0e745a3113b0d760": "2026-12-25T20:00:44.881122+00:00",
   "0e7a3329ddd41736": "2026-12-23T15:50:35.094737+00:00",
   "0e7f3d78c2f14cc6": "2026-12-19T23:00:45.626298+00:00",
   "0e86c019e680860d": "2026-12-19T22:20:30.908859+00:00",
@@ -886,6 +888,7 @@
   "128cb228aa5c4ec7": "2026-12-21T20:40:35.314958+00:00",
   "128ddafec90f57c9": "2026-12-22T10:10:38.757552+00:00",
   "129c8679af1eac6e": "2026-12-19T12:20:30.981887+00:00",
+  "12a5c5a549a57e10": "2026-12-25T20:00:44.881122+00:00",
   "12a978c27f8b2578": "2026-12-19T22:00:46.021252+00:00",
   "12aa6c15492b5bef": "2026-12-19T16:30:37.351701+00:00",
   "12b146f8073daaad": "2026-12-19T15:10:35.969925+00:00",
@@ -1283,6 +1286,7 @@
   "1a4ff689d8c9483d": "2026-12-23T07:40:37.856851+00:00",
   "1a53fcb57e775a37": "2026-12-20T16:00:48.153474+00:00",
   "1a544810464613ff": "2026-12-23T10:10:33.072089+00:00",
+  "1a54a4dcc3b43194": "2026-12-25T20:00:44.881122+00:00",
   "1a5525db8696bed3": "2026-12-24T12:30:44.737815+00:00",
   "1a5810d41ad8d5cf": "2026-12-25T13:00:44.716868+00:00",
   "1a5ca9929f22a9d5": "2026-12-21T14:40:29.531773+00:00",
@@ -5054,6 +5058,7 @@
   "653b046d17df09c4": "2026-12-19T21:10:48.184845+00:00",
   "653c030bceac27f7": "2026-12-21T23:50:37.310466+00:00",
   "653e84190bfc3b68": "2026-12-23T06:20:36.879258+00:00",
+  "6546905d67fd509f": "2026-12-25T20:00:44.881122+00:00",
   "654c2f07548863c9": "2026-12-22T08:00:50.164753+00:00",
   "654f62a43e5c4e0e": "2026-12-19T12:40:33.883120+00:00",
   "654f702b082b9dd9": "2026-12-25T09:50:34.299087+00:00",
@@ -10410,6 +10415,7 @@
   "cfd01a0296e60e3c": "2026-12-20T18:50:34.441447+00:00",
   "cfd9782fa8228d2b": "2026-12-23T14:00:43.783650+00:00",
   "cfdb55bae7a8d1f9": "2026-12-22T17:08:42.200918+00:00",
+  "cfe6294f71099341": "2026-12-25T20:00:44.881122+00:00",
   "cfe64af399cc2062": "2026-12-21T17:40:32.913112+00:00",
   "cfeda0df8d3f855c": "2026-12-23T19:10:33.457143+00:00",
   "cfefb3a8285e3d53": "2026-12-22T07:30:36.981572+00:00",
@@ -13522,8 +13528,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 194,
-       "runs": 83,
+       "n": 200,
+       "runs": 84,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 3,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
@@ -13534,7 +13540,7 @@
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 3,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 4,
-        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 4,
+        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 5,
         "Google News en-GB (\"academy graduate\" debut)": 3,
         "Google News en-GB (\"wonderkid\" football)": 6,
         "Google News en-GB (\"youngest\" record football)": 10,
@@ -13542,18 +13548,18 @@
         "Google News en-GB (teenager scores OR assist football)": 3,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 5,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 8,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 10,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 9,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 11,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 7,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 8,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 9,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 9,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 10,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 12,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 6,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 6,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 5,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 5,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 7,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 8,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 13,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 8
        }
@@ -13585,10 +13591,10 @@
        }
       }
      },
-     "llm": 442,
-     "runs": 123,
+     "llm": 445,
+     "runs": 124,
      "sent": {
-      "news": 31,
+      "news": 32,
       "performances": 1,
       "season": 4,
       "statistical": 3,
@@ -13599,7 +13605,7 @@
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 4,
+  "news_search_cursor": 24,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -28369,6 +28375,25 @@
     "related_club": "Leeds United",
     "sent": "2026-12-25T19:40:31.580718+00:00",
     "title": "Leeds United And A \u00a333m January Question: Is This The Spark Calvert-Lewin Needs?"
+   },
+   {
+    "category": "transfer",
+    "club": "Amus College FC",
+    "competition": "U-17 World Cup",
+    "event_date": "2026-12-25",
+    "facts": [
+     "Africafoot reports that Chelsea scouts have contacted Henry Muhoozi's family.",
+     "Chelsea wants to offer him a contract and follow his development until he reaches adulthood.",
+     "The 15-year-old recently took part in the U-17 World Cup in Qatar.",
+     "He plays as a defensive midfielder for Amus College FC.",
+     "The article gives his height as 1.70 m."
+    ],
+    "names": [
+     "Henry Muhoozi"
+    ],
+    "related_club": "Chelsea",
+    "sent": "2026-12-25T20:00:44.881122+00:00",
+    "title": "Chelsea sous le charme de Henry Muhoozi"
    }
   ],
   "stat_leaders": {
@@ -94393,6 +94418,7 @@
   "news/mosquera:2026-12-21:cristhian": "2026-12-21T22:20:31.813273+00:00",
   "news/mosquera:2026-12-25:cristhian": "2026-12-25T13:50:33.907325+00:00",
   "news/mouelle:2026-12-22:jason": "2026-12-22T11:20:38.279055+00:00",
+  "news/muhoozi:2026-12-25:henry": "2026-12-25T20:00:44.881122+00:00",
   "news/musiala:2026-12-24:jamal": "2026-12-24T16:40:45.312053+00:00",
   "news/musuayi:2026-12-25:yanis": "2026-12-25T11:30:46.887197+00:00",
   "news/nagida:2026-12-22:mahamadou": "2026-12-22T16:20:31.497293+00:00",
