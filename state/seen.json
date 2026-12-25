@@ -1532,6 +1532,7 @@
   "1da5049813de00e0": "2026-12-23T23:10:33.666485+00:00",
   "1dac4b8927c01444": "2026-12-23T19:50:34.553365+00:00",
   "1db22e48189e3ab4": "2026-12-20T14:10:32.279514+00:00",
+  "1db2c2df20fbf4a5": "2026-12-25T08:40:34.307879+00:00",
   "1db3ca2e221eb82f": "2026-12-21T16:00:43.503891+00:00",
   "1db5ced310b1bff1": "2026-12-24T07:40:33.987832+00:00",
   "1dbe4e0ce253316d": "2026-12-24T21:40:35.182776+00:00",
@@ -2141,6 +2142,7 @@
   "2901202eab78f169": "2026-12-23T12:20:34.523112+00:00",
   "2901a6200c7e160d": "2026-12-24T08:20:35.422156+00:00",
   "29061f9ca0a6b217": "2026-12-23T20:30:45.508506+00:00",
+  "290b064a7708cc57": "2026-12-25T08:40:34.307879+00:00",
   "291a90b5165bbe6d": "2026-12-18T11:30:36.656596+00:00",
   "29203344af2cd532": "2026-12-23T16:01:14.531794+00:00",
   "292633399492cd36": "2026-12-19T20:20:32.169913+00:00",
@@ -3858,7 +3860,6 @@
   "4aa6f763d2f26e48": "2026-12-19T12:10:55.903356+00:00",
   "4aaf36b2652abd44": "2026-12-25T02:26:04.092920+00:00",
   "4ab214c609aab19b": "2026-12-18T21:30:38.666518+00:00",
-  "4ab274fcaaa0069b": "2026-12-18T08:30:41.838197+00:00",
   "4ab410a5acc46e2c": "2026-12-19T15:50:06.656387+00:00",
   "4ab628913386a382": "2026-12-24T13:30:58.772431+00:00",
   "4aba455b054d3183": "2026-12-18T16:40:36.006218+00:00",
@@ -4009,7 +4010,6 @@
   "4d1a7e6c7a99d713": "2026-12-22T23:00:47.838376+00:00",
   "4d1f8cecab6a4831": "2026-12-20T01:40:33.805989+00:00",
   "4d25510ba36ef806": "2026-12-20T19:15:11.315954+00:00",
-  "4d2dd046c17fcd88": "2026-12-18T08:30:41.838197+00:00",
   "4d2e7bc1f3bdf106": "2026-12-22T16:00:48.199232+00:00",
   "4d369bc7c62b5ac3": "2026-12-23T15:50:35.094737+00:00",
   "4d43c213cda5d486": "2026-12-21T23:10:30.139803+00:00",
@@ -4522,6 +4522,7 @@
   "5624a688aad60c0a": "2026-12-20T13:10:33.909575+00:00",
   "5635bed89b0345e3": "2026-12-23T15:50:35.094737+00:00",
   "56374a8ecad69dad": "2026-12-25T00:20:39.703772+00:00",
+  "563a8514def1aed9": "2026-12-25T08:40:34.307879+00:00",
   "5640d1ab29510f26": "2026-12-18T16:50:54.659920+00:00",
   "5642bc408a65eff6": "2026-12-18T13:30:43.381226+00:00",
   "56469576592a56cf": "2026-12-22T02:00:53.667761+00:00",
@@ -4642,6 +4643,7 @@
   "58e339af837d8e75": "2026-12-21T10:30:42.071370+00:00",
   "58e3f44c7ce2a8a1": "2026-12-22T09:40:50.548493+00:00",
   "58e47664e716ff06": "2026-12-20T17:20:34.832589+00:00",
+  "58e896f4ee74dee5": "2026-12-25T08:40:34.307879+00:00",
   "58ea3db86724054f": "2026-12-20T05:40:33.142993+00:00",
   "58ecc615f012be00": "2026-12-20T19:50:32.999642+00:00",
   "58f69ed4e6efd74a": "2026-12-21T18:00:48.532625+00:00",
@@ -5424,7 +5426,6 @@
   "67a55bff378e0010": "2026-12-21T19:20:30.284117+00:00",
   "67a8c4590a460123": "2026-12-19T14:30:43.580841+00:00",
   "67b822fb6e7b6832": "2026-12-18T23:30:39.807124+00:00",
-  "67bb9101dee5092e": "2026-12-18T08:30:41.838197+00:00",
   "67be1a853578319f": "2026-12-23T08:30:44.055656+00:00",
   "67c1902c07a77852": "2026-12-18T15:30:41.547817+00:00",
   "67c9bc3936746db7": "2026-12-18T22:10:34.909957+00:00",
@@ -5739,7 +5740,6 @@
   "6dbb8bbc4f5fc9c1": "2026-12-20T18:50:34.441447+00:00",
   "6dbb950cb8a60cc1": "2026-12-19T10:10:32.989964+00:00",
   "6dd1e822a179defb": "2026-12-20T09:30:34.797604+00:00",
-  "6dd94d6e8d965f96": "2026-12-18T08:30:41.838197+00:00",
   "6ddcaa040b627f67": "2026-12-24T21:10:34.037719+00:00",
   "6ddf396bf5b65db3": "2026-12-20T14:50:32.502123+00:00",
   "6de4ef1ed306f092": "2026-12-18T21:30:38.666518+00:00",
@@ -6083,6 +6083,7 @@
   "7466a2ddfdc956ee": "2026-12-19T14:30:43.580841+00:00",
   "7467cef94d59260a": "2026-12-23T23:20:36.654365+00:00",
   "746f5b21de969e70": "2026-12-24T04:40:35.217646+00:00",
+  "7476a7a6c39de4ee": "2026-12-25T08:40:34.307879+00:00",
   "74779ad8b181e0b1": "2026-12-21T21:50:35.464066+00:00",
   "7480a8cd9aacb628": "2026-12-18T15:30:41.547817+00:00",
   "748237770aba1b8d": "2026-12-18T10:50:35.912832+00:00",
@@ -7981,6 +7982,7 @@
   "9801f116f007ce31": "2026-12-22T03:30:39.142365+00:00",
   "9804b35203a2c84f": "2026-12-24T10:20:36.101640+00:00",
   "98053bff1d1ed13d": "2026-12-20T11:20:46.762523+00:00",
+  "9805d23126b61941": "2026-12-25T08:40:34.307879+00:00",
   "980635da423f7319": "2026-12-21T15:10:32.210580+00:00",
   "980928f478dfa4c4": "2026-12-19T02:00:40.582685+00:00",
   "980efa8412618fad": "2026-12-24T17:20:33.979044+00:00",
@@ -8116,7 +8118,6 @@
   "9adbd0a5690d4b0a": "2026-12-18T15:50:36.185269+00:00",
   "9adea30355298566": "2026-12-19T14:01:00.282989+00:00",
   "9ae2f57dca586bab": "2026-12-23T11:00:46.186772+00:00",
-  "9aeb447216dccb19": "2026-12-18T08:30:41.838197+00:00",
   "9af0f0be23c80f15": "2026-12-19T23:30:41.937127+00:00",
   "9af852df7ef7af70": "2026-12-20T11:50:30.493363+00:00",
   "9af97d2649b3d62d": "2026-12-24T12:50:32.522479+00:00",
@@ -8314,7 +8315,6 @@
   "9e8034ee4629ee5d": "2026-12-24T16:30:43.861117+00:00",
   "9e81c5ac636fb0c6": "2026-12-19T21:20:33.758905+00:00",
   "9e8a768dd8c02139": "2026-12-21T21:10:58.912725+00:00",
-  "9e8f22e16be2c4ac": "2026-12-18T08:30:41.838197+00:00",
   "9e9616a959a1cc6c": "2026-12-19T01:30:41.078808+00:00",
   "9ea2157c47661542": "2026-12-19T17:20:34.723667+00:00",
   "9eacb2b516ef26e8": "2026-12-23T11:20:35.843973+00:00",
@@ -8333,6 +8333,7 @@
   "9f02ded4e4f63bfd": "2026-12-22T10:20:32.830126+00:00",
   "9f039db3696ed725": "2026-12-21T14:10:36.528007+00:00",
   "9f0419ca2ad94f55": "2026-12-20T19:02:02.857249+00:00",
+  "9f0be38388910ad8": "2026-12-25T08:40:34.307879+00:00",
   "9f0d165e89c5022c": "2026-12-21T13:50:32.381363+00:00",
   "9f0fde846f5bc0de": "2026-12-24T15:00:49.934741+00:00",
   "9f109cf93f1830a5": "2026-12-24T22:50:32.757354+00:00",
@@ -10668,6 +10669,7 @@
   "cc2b1a93672448f4": "2026-12-18T17:00:46.987028+00:00",
   "cc3560ffb4e18695": "2026-12-22T16:49:12.402090+00:00",
   "cc3ad5a45e51f854": "2026-12-19T11:50:44.521622+00:00",
+  "cc3be726f83a15bc": "2026-12-25T08:40:34.307879+00:00",
   "cc4c8bf4291fdd98": "2026-12-18T22:50:36.042967+00:00",
   "cc4cf503b6f8b13c": "2026-12-18T17:20:42.401871+00:00",
   "cc4d18e922b9669f": "2026-12-24T00:00:45.726343+00:00",
@@ -11093,7 +11095,6 @@
   "d4b1518aa1676042": "2026-12-21T20:40:35.314958+00:00",
   "d4b32d8d6a8791fa": "2026-12-24T17:20:33.979044+00:00",
   "d4bbd51575338d32": "2026-12-19T23:10:35.654414+00:00",
-  "d4c252e9275e666f": "2026-12-18T08:30:41.838197+00:00",
   "d4ca3c6e728e7b8a": "2026-12-23T18:30:45.855701+00:00",
   "d4ce5b55d2ce4b0f": "2026-12-21T20:10:33.978909+00:00",
   "d4d2d5209d06f3a0": "2026-12-20T14:50:32.502123+00:00",
@@ -11135,7 +11136,6 @@
   "d5783260f5bbcfdc": "2026-12-22T09:30:53.526738+00:00",
   "d57e7bf626d60d16": "2026-12-18T11:10:56.252536+00:00",
   "d58dd60aabaf332c": "2026-12-18T19:00:48.557564+00:00",
-  "d592d44924af167b": "2026-12-18T08:30:41.838197+00:00",
   "d5939bef2e98cbed": "2026-12-22T18:10:43.700395+00:00",
   "d599abcffad2c7a4": "2026-12-21T13:30:44.879319+00:00",
   "d5afa65fa282da5c": "2026-12-20T11:50:30.493363+00:00",
@@ -12736,6 +12736,7 @@
   "f51d269d1b7dab09": "2026-12-20T20:20:36.433915+00:00",
   "f51feab6096aa85b": "2026-12-21T22:50:33.378120+00:00",
   "f523d34531508f0f": "2026-12-19T10:10:32.989964+00:00",
+  "f523ff061cda02d0": "2026-12-25T08:40:34.307879+00:00",
   "f524c47dc68d19a4": "2026-12-22T19:40:35.956594+00:00",
   "f5298d0beaaa4141": "2026-12-24T20:40:39.951055+00:00",
   "f52a26221d7cef9b": "2026-12-23T09:40:33.099960+00:00",
@@ -14130,10 +14131,10 @@
        }
       }
      },
-     "llm": 106,
-     "runs": 53,
+     "llm": 114,
+     "runs": 54,
      "sent": {
-      "news": 1,
+      "news": 2,
       "performances": 1
      }
     }
@@ -14141,7 +14142,7 @@
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 30,
+  "news_search_cursor": 50,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24930,94 +24931,6 @@
   },
   "sent_news": [
    {
-    "category": "performance",
-    "club": "Rangers",
-    "event_date": "2026-12-20",
-    "facts": [
-     "Kim Min-su is 20 years old and plays for Rangers.",
-     "He scored in two consecutive official matches.",
-     "His team won the match described."
-    ],
-    "names": [
-     "Kim Min-su"
-    ],
-    "sent": "2026-12-21T01:20:32.475342+00:00",
-    "title": "Rangers' Kim Min-su scores in two consecutive matches"
-   },
-   {
-    "category": "quote",
-    "club": "1. FC Koln",
-    "competition": "Bundesliga",
-    "event_date": "2026-12-20",
-    "facts": [
-     "At 18, Moore made 47 appearances for Rangers on loan and recorded 11 goal involvements during that season.",
-     "Now 19, he played in Spurs' opening 3 games of the season and scored and assisted in a Carabao Cup win over Charlton.",
-     "At Cologne, he scored 3 goals and provided 1 assist across his past 5 matches.",
-     "De Zerbi said Moore scored 2 goals in his last game; the opponent is not identified.",
-     "Moore's first goal against RB Leipzig went viral after he beat several defenders and curled the ball into the net."
-    ],
-    "names": [
-     "Mikey Moore"
-    ],
-    "opponent": "RB Leipzig",
-    "related_club": "Bayern Munich",
-    "sent": "2026-12-21T07:30:44.543370+00:00",
-    "title": "Tottenham told wonderkid is going to the very top but De Zerbi has no place for him"
-   },
-   {
-    "category": "transfer",
-    "club": "Lens",
-    "event_date": "2026-12-20",
-    "facts": [
-     "Milan's transfer strategy changed after Gila's injury.",
-     "A Lens centre-back is described as being at the front of Milan's queue.",
-     "Milan are also looking at Lecce's Tiago Gabriel."
-    ],
-    "names": [
-     "Ganiou",
-     "Isma\u00eblo Ganiou"
-    ],
-    "related_club": "Milan",
-    "sent": "2026-12-21T08:01:05.579112+00:00",
-    "title": "Milan take cover in defence: the Ganiou idea emerges"
-   },
-   {
-    "category": "transfer",
-    "club": "Willem II",
-    "competition": "Eredivisie",
-    "event_date": "2026-12-20",
-    "facts": [
-     "Manchester United are considering ending Obi's season-long loan at Willem II early when the January transfer window opens.",
-     "He has played 62 league minutes across six substitute appearances in Dutch football this season.",
-     "He was an unused substitute in Willem II's previous four matches.",
-     "United may arrange another loan or consider a permanent sale.",
-     "Hammarby is cited as a possible destination if United recall him."
-    ],
-    "names": [
-     "Chido Obi"
-    ],
-    "related_club": "Hammarby",
-    "sent": "2026-12-21T08:20:32.368071+00:00",
-    "title": "Struggling Man Utd wonderkid Chido Obi set for January AXE after disastrous spell as Mauricio Pochettino weighs up transfer options"
-   },
-   {
-    "category": "transfer",
-    "club": "AZ Alkmaar",
-    "event_date": "2026-12-21",
-    "facts": [
-     "The report says Aston Villa are set to battle for Kovacs.",
-     "Juventus, Benfica, Sporting and Borussia Dortmund are also named as interested clubs.",
-     "The text identifies Kovacs as a 19-year-old Hungary and AZ Alkmaar forward.",
-     "The transfer gossip is attributed to Calciomercato."
-    ],
-    "names": [
-     "Bendeguz Kovacs"
-    ],
-    "related_club": "Aston Villa",
-    "sent": "2026-12-21T08:30:39.206079+00:00",
-    "title": "Gossip: Villa in battle for AZ Alkmaar forward Kovacs"
-   },
-   {
     "category": "award",
     "competition": "LaLiga",
     "event_date": "2026-12-21",
@@ -28816,6 +28729,20 @@
     "related_club": "Palmeiras",
     "sent": "2026-12-25T00:50:44.245832+00:00",
     "title": "Palmeiras passe \u00e0 l\u2019action pour recruter Ibrahima Dione"
+   },
+   {
+    "category": "transfer",
+    "event_date": "2026-12-25",
+    "facts": [
+     "Chelsea have stepped up their interest in Kenan Y\u0131ld\u0131z.",
+     "Arsenal have also stepped up their interest in him."
+    ],
+    "names": [
+     "Kenan Y\u0131ld\u0131z"
+    ],
+    "related_club": "Chelsea and Arsenal",
+    "sent": "2026-12-25T08:40:34.307879+00:00",
+    "title": "Chelsea and Arsenal Step Up Interest in Star Kenan Y\u0131ld\u0131z - turkish football"
    }
   ],
   "stat_leaders": {
@@ -94946,6 +94873,7 @@
   "news/yamal:2026-12-18:lamine": "2026-12-18T18:01:10.697044+00:00",
   "news/yamal:2026-12-21:lamine": "2026-12-21T09:00:45.149851+00:00",
   "news/yildiz:2026-12-24:kenan": "2026-12-24T20:50:49.331324+00:00",
+  "news/yldz:2026-12-25:kenan": "2026-12-25T08:40:34.307879+00:00",
   "news/yoganathan:2026-12-23:vimal": "2026-12-23T17:20:38.468706+00:00",
   "news/zabiri:2026-12-24:yasser": "2026-12-24T20:40:39.951055+00:00",
   "news/zabiri:2026-12-24:yassir": "2026-12-24T12:20:33.724249+00:00",
