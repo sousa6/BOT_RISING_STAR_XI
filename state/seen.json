@@ -3898,6 +3898,7 @@
   "4ad87d2d35428202": "2026-12-20T01:00:39.323429+00:00",
   "4ae911ae0ad437eb": "2026-12-22T18:20:31.297296+00:00",
   "4aebeaf801da9bff": "2026-12-20T02:20:34.280813+00:00",
+  "4af07f20663e2a50": "2026-12-25T05:20:33.813715+00:00",
   "4af1cc6edf80f9f5": "2026-12-21T08:40:34.665434+00:00",
   "4af768bbe178df63": "2026-12-23T09:40:33.099960+00:00",
   "4b031d2fb4d2a678": "2026-12-24T19:10:53.183945+00:00",
@@ -14137,8 +14138,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 52,
-       "runs": 24,
+       "n": 54,
+       "runs": 25,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 4,
@@ -14153,11 +14154,12 @@
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"wonderkid\" football)": 2,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 4,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
@@ -14186,15 +14188,15 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 8,
-       "runs": 8,
+       "n": 9,
+       "runs": 9,
        "who": {
-        "Record": 8
+        "Record": 9
        }
       }
      },
-     "llm": 68,
-     "runs": 33,
+     "llm": 69,
+     "runs": 34,
      "sent": {
       "news": 1,
       "performances": 1
@@ -14204,7 +14206,7 @@
    "reported": "2026-12-23",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 2,
+  "news_search_cursor": 22,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
