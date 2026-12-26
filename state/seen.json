@@ -7312,6 +7312,7 @@
   "941ae86373330a34": "2026-12-21T17:10:35.518379+00:00",
   "942168c6db8d4a4b": "2026-12-22T00:50:36.110346+00:00",
   "942200d1e55b897d": "2026-12-21T20:20:48.923663+00:00",
+  "94220afe0c8a517a": "2026-12-26T03:20:33.665399+00:00",
   "942384243df414a5": "2026-12-20T02:30:41.522344+00:00",
   "9436421febb94a07": "2026-12-23T00:10:38.121216+00:00",
   "94389dcd4af5a892": "2026-12-24T09:50:30.601207+00:00",
@@ -13477,8 +13478,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR \"Europeo sub-19\" OR \"Europeo sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 18,
-       "runs": 7,
+       "n": 20,
+       "runs": 8,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
@@ -13489,7 +13490,8 @@
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 3,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 3,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
        }
       },
@@ -13519,8 +13521,8 @@
        }
       }
      },
-     "llm": 47,
-     "runs": 21,
+     "llm": 48,
+     "runs": 22,
      "sent": {
       "news": 4
      }
@@ -13529,7 +13531,7 @@
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 56,
+  "news_search_cursor": 14,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
