@@ -6550,6 +6550,7 @@
   "84e41e9d9b53ac71": "2026-12-22T21:50:34.125554+00:00",
   "84e65e59260bbafe": "2026-12-21T16:20:48.050758+00:00",
   "84e8ef7e360e1873": "2026-12-20T15:40:36.062359+00:00",
+  "84e939ea4de86cb8": "2026-12-26T00:20:34.520144+00:00",
   "84efe42bf439580a": "2026-12-20T14:40:32.443466+00:00",
   "84f1cf229b060c5d": "2026-12-23T21:40:31.768225+00:00",
   "84f32c29c8bac31e": "2026-12-22T10:20:32.830126+00:00",
@@ -7759,6 +7760,7 @@
   "9d1a0eed24b2f967": "2026-12-22T07:40:47.447598+00:00",
   "9d1c7b58605d603c": "2026-12-22T17:12:57.481028+00:00",
   "9d2178859bd249a4": "2026-12-20T03:20:30.598569+00:00",
+  "9d22bbb07a576281": "2026-12-26T00:20:34.520144+00:00",
   "9d27df7ff29f269c": "2026-12-23T18:10:35.648958+00:00",
   "9d38226e9b6e2f5b": "2026-12-20T06:20:34.191656+00:00",
   "9d3895352dc10b0d": "2026-12-25T15:20:34.727345+00:00",
@@ -10942,6 +10944,7 @@
   "ddbfcd1590e896f9": "2026-12-25T15:50:33.417801+00:00",
   "ddc62252ac4b70df": "2026-12-24T11:10:42.832516+00:00",
   "ddce4d28a377b42d": "2026-12-19T19:50:29.602369+00:00",
+  "ddcfd3b55c866aff": "2026-12-26T00:20:34.520144+00:00",
   "ddd084980a540669": "2026-12-20T18:20:37.503345+00:00",
   "dddff9426b44d094": "2026-12-21T06:20:33.547051+00:00",
   "dde5ce67c3800a80": "2026-12-20T21:30:40.267835+00:00",
@@ -13521,15 +13524,17 @@
     },
     "2026-12-26": {
      "issues": {},
-     "llm": 3,
-     "runs": 2,
-     "sent": {}
+     "llm": 7,
+     "runs": 3,
+     "sent": {
+      "news": 1
+     }
     }
    },
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 48,
+  "news_search_cursor": 6,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24624,58 +24629,6 @@
   },
   "sent_news": [
    {
-    "category": "transfer",
-    "club": "Hull City (on loan from Roma)",
-    "competition": "Serie A",
-    "event_date": "2026-12-21",
-    "facts": [
-     "The 19-year-old French striker is owned by Roma and is on loan at Hull City.",
-     "His Hull City loan spell is expected to end early.",
-     "He has made 5 Premier League appearances for Hull City, totaling 50 minutes during the loan spell.",
-     "Roma are seeking a new loan destination for January to give him more playing time.",
-     "Udinese have considered him, while Parma and Cagliari are also named as possible destinations."
-    ],
-    "names": [
-     "Robinio Vaz"
-    ],
-    "related_club": "Udinese, Parma and Cagliari",
-    "sent": "2026-12-21T23:00:53.846720+00:00",
-    "title": "Calciomercato Roma, Vaz verso il ritorno in Italia. Spuntano tre possibili destinazioni in Serie A"
-   },
-   {
-    "category": "transfer",
-    "club": "Pisa (on loan from Napoli)",
-    "event_date": "2026-12-21",
-    "facts": [
-     "Fabrizio Romano announced on X that Emanuele Rao's loan at Pisa is being interrupted.",
-     "Rao is expected to return to Napoli in January.",
-     "The headline attributes the decision to Allegri and Manna."
-    ],
-    "names": [
-     "Emanuele Rao"
-    ],
-    "related_club": "Napoli",
-    "sent": "2026-12-21T23:30:38.640322+00:00",
-    "title": "Romano: \"Rao torna a Napoli a gennaio, decisione di Allegri e Manna\""
-   },
-   {
-    "category": "news",
-    "club": "Inter Miami",
-    "competition": "MLS SuperDraft",
-    "event_date": "2026-12-21",
-    "facts": [
-     "Inter Miami selected Noe Uwimana in the first round of the MLS SuperDraft.",
-     "The article describes Uwimana as a young talent.",
-     "Uwimana is described as a Rwanda international.",
-     "He plays as a right-back."
-    ],
-    "names": [
-     "Noe Uwimana"
-    ],
-    "sent": "2026-12-22T00:00:46.456510+00:00",
-    "title": "El Inter Miami elige a un seleccionado de Ruanda en la primera ronda del SuperDraft de la MLS"
-   },
-   {
     "category": "performance",
     "club": "Estrela da Amadora",
     "competition": "Liga Betclic",
@@ -28493,6 +28446,24 @@
     "opponent": "Lazio",
     "sent": "2026-12-25T22:40:45.353237+00:00",
     "title": "Italian media: Diego Moreira's brace against Lazio sets two Milan records - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "club": "Fiorentina",
+    "competition": "Serie A",
+    "event_date": "2026-12-25",
+    "facts": [
+     "Real Madrid reportedly does not plan to recall Mastantuono early during the January transfer window.",
+     "The 19-year-old Argentine attacking midfielder is on loan at Fiorentina until the end of the European season.",
+     "Mastantuono's dissatisfaction reportedly followed limited recent playing time; he started on the bench against Bologna.",
+     "Fiorentina were 17th with 12 points after 16 rounds of the league season."
+    ],
+    "names": [
+     "Franco Mastantuono"
+    ],
+    "related_club": "Real Madrid",
+    "sent": "2026-12-26T00:20:34.520144+00:00",
+    "title": "Real Madrid descarta retorno de Mastantuono em janeiro"
    }
   ],
   "stat_leaders": {
@@ -94497,6 +94468,7 @@
   "news/mastantuono:2026-12-20:franco": "2026-12-20T08:00:44.410793+00:00",
   "news/mastantuono:2026-12-23:franco": "2026-12-23T13:01:00.582324+00:00",
   "news/mastantuono:2026-12-24:franco": "2026-12-24T08:40:34.582851+00:00",
+  "news/mastantuono:2026-12-26:franco": "2026-12-26T00:20:34.520144+00:00",
   "news/matanovic:2026-12-24:igor": "2026-12-24T09:40:37.356858+00:00",
   "news/matondo:2026-12-19:rudy": "2026-12-19T17:00:44.611547+00:00",
   "news/matondo:2026-12-20:rudy": "2026-12-20T14:22:36.736716+00:00",
