@@ -533,6 +533,7 @@
   "0b8c225987055279": "2026-12-26T18:10:30.388592+00:00",
   "0b8dc95cadaea241": "2026-12-23T20:35:31.539082+00:00",
   "0b96e972fbd0ce4d": "2026-12-21T19:10:31.609373+00:00",
+  "0b9a02c6c16fb38c": "2026-12-26T22:10:39.034901+00:00",
   "0bb23454854736f9": "2026-12-22T06:00:47.475606+00:00",
   "0bb589c32a44ab22": "2026-12-25T22:30:51.973766+00:00",
   "0bb9849c9f74888d": "2026-12-23T14:40:35.504010+00:00",
@@ -1405,6 +1406,7 @@
   "1db5ced310b1bff1": "2026-12-24T07:40:33.987832+00:00",
   "1dbe4e0ce253316d": "2026-12-24T21:40:35.182776+00:00",
   "1dbeadc21585ad39": "2026-12-25T18:10:36.790060+00:00",
+  "1dc84c3dc0d83da8": "2026-12-26T22:10:39.034901+00:00",
   "1dc93d9e86d3a6d5": "2026-12-22T16:20:31.497293+00:00",
   "1dcd767f351472ac": "2026-12-21T00:10:39.664252+00:00",
   "1dd2530104f6c7cb": "2026-12-21T14:40:29.531773+00:00",
@@ -2552,6 +2554,7 @@
   "3414e77d07b77d43": "2026-12-21T11:40:32.349149+00:00",
   "341d1283d57fd984": "2026-12-26T20:46:38.041593+00:00",
   "341f92eb90f3886e": "2026-12-20T22:40:34.964085+00:00",
+  "341fb576f01c6923": "2026-12-26T22:10:39.034901+00:00",
   "3427bdb170fb3726": "2026-12-22T05:30:39.107888+00:00",
   "3427f19847694a7d": "2026-12-23T16:10:31.238734+00:00",
   "3429d85f7b29f59f": "2026-12-22T15:50:32.436941+00:00",
@@ -3430,6 +3433,7 @@
   "4631aa34735c1aee": "2026-12-24T17:20:33.979044+00:00",
   "463591406b9aba07": "2026-12-22T00:40:27.848648+00:00",
   "4648b42b4f38bdbe": "2026-12-26T18:20:37.920522+00:00",
+  "46491f060cce7952": "2026-12-26T22:10:39.034901+00:00",
   "46492896cec0bccc": "2026-12-26T18:20:37.920522+00:00",
   "464a4e0f3abf98ef": "2026-12-26T11:10:44.895950+00:00",
   "464b988452a750b5": "2026-12-23T20:00:49.799814+00:00",
@@ -4949,6 +4953,7 @@
   "6577b9ba3754dff0": "2026-12-26T17:50:35.024752+00:00",
   "657b5dbad30277bf": "2026-12-21T22:20:31.813273+00:00",
   "657fff1f6daa1ab0": "2026-12-24T07:50:36.220367+00:00",
+  "658760ca5f9de3c9": "2026-12-26T22:10:39.034901+00:00",
   "658a410f027fda6c": "2026-12-21T21:30:43.896013+00:00",
   "658c1e2be85ac4a2": "2026-12-25T03:00:44.954962+00:00",
   "6591a73556aacb7e": "2026-12-25T18:30:43.238331+00:00",
@@ -4979,6 +4984,7 @@
   "6618addcc085693b": "2026-12-23T11:10:45.621685+00:00",
   "662004392ac1e452": "2026-12-26T18:50:35.537572+00:00",
   "6624e5c4319418cf": "2026-12-23T16:10:31.238734+00:00",
+  "6629e90f485bd511": "2026-12-26T22:10:39.034901+00:00",
   "6635bd536d019015": "2026-12-23T02:10:36.683097+00:00",
   "664310d4c9d1f60d": "2026-12-26T07:40:34.364257+00:00",
   "6648637d629e423f": "2026-12-24T13:50:34.550157+00:00",
@@ -5922,6 +5928,7 @@
   "7a0a87b0cc16c013": "2026-12-25T15:20:34.727345+00:00",
   "7a1a3aa8f2444c98": "2026-12-24T19:30:39.709420+00:00",
   "7a1b8ef696332078": "2026-12-21T19:20:30.284117+00:00",
+  "7a1b8ff349623cc4": "2026-12-26T22:10:39.034901+00:00",
   "7a298c6ec67877e6": "2026-12-21T09:00:45.149851+00:00",
   "7a29c889e3991479": "2026-12-21T06:10:29.834626+00:00",
   "7a2c9d491dd3f0ee": "2026-12-21T12:10:36.434377+00:00",
@@ -5998,6 +6005,7 @@
   "7b807bf49a992af7": "2026-12-24T00:10:34.382772+00:00",
   "7b964f5deb4d6a2b": "2026-12-24T10:00:58.180162+00:00",
   "7b9941c32c561719": "2026-12-20T10:30:44.873088+00:00",
+  "7bae179004652955": "2026-12-26T22:10:39.034901+00:00",
   "7bae91886b36cf38": "2026-12-24T16:40:45.312053+00:00",
   "7bbcee5cbf45aa7d": "2026-12-20T03:30:43.022562+00:00",
   "7bc06518f5f05590": "2026-12-22T08:40:31.169629+00:00",
@@ -6093,6 +6101,7 @@
   "7d624d25d116ad49": "2026-12-26T17:40:36.071256+00:00",
   "7d67e7ae39157bbf": "2026-12-20T17:30:42.585697+00:00",
   "7d69d889335c2139": "2026-12-22T15:50:32.436941+00:00",
+  "7d6a59cae05f41a5": "2026-12-26T22:10:39.034901+00:00",
   "7d6bb3b271604998": "2026-12-24T08:00:49.624736+00:00",
   "7d6bc85b764d0f0e": "2026-12-22T11:10:51.166438+00:00",
   "7d72230669869b87": "2026-12-20T12:20:50.800360+00:00",
@@ -6260,6 +6269,7 @@
   "80b5e2ef59159f44": "2026-12-24T11:20:36.671506+00:00",
   "80b6cfbf2a50945e": "2026-12-22T19:13:49.062989+00:00",
   "80c418d51fe8eea3": "2026-12-26T14:40:35.493493+00:00",
+  "80d134615a5b6042": "2026-12-26T22:10:39.034901+00:00",
   "80d724b30b114ff8": "2026-12-23T11:20:35.843973+00:00",
   "80d9fc0d9cf7e9eb": "2026-12-23T11:20:35.843973+00:00",
   "80da53eb74621ad9": "2026-12-25T21:50:34.532140+00:00",
@@ -6550,6 +6560,7 @@
   "8699e19c2b7405ce": "2026-12-22T17:40:34.645564+00:00",
   "86a08c6523f1dc85": "2026-12-26T09:50:33.562151+00:00",
   "86ab2518823ae646": "2026-12-26T15:20:36.283404+00:00",
+  "86abbe6dffd7fe34": "2026-12-26T22:10:39.034901+00:00",
   "86b09f7f28836f83": "2026-12-26T10:10:38.901854+00:00",
   "86b8ce0042a90ee0": "2026-12-20T19:40:34.273708+00:00",
   "86c46324febfb2a5": "2026-12-26T10:40:34.668594+00:00",
@@ -8532,6 +8543,7 @@
   "aed78e1478255f3f": "2026-12-25T16:40:32.109757+00:00",
   "aee78c1fe467a28c": "2026-12-20T14:50:32.502123+00:00",
   "aef1267b1709d4f8": "2026-12-23T12:20:34.523112+00:00",
+  "af02684d842742e1": "2026-12-26T22:10:39.034901+00:00",
   "af08029602f22239": "2026-12-24T15:00:49.934741+00:00",
   "af0a821eda5813ce": "2026-12-22T15:50:32.436941+00:00",
   "af0c05b8eeb6c478": "2026-12-24T06:30:43.411086+00:00",
@@ -10259,7 +10271,6 @@
   "d2d6e217719b9b9f": "2026-12-20T11:20:46.762523+00:00",
   "d2d75ebac8bc113a": "2026-12-23T15:30:42.332299+00:00",
   "d2e4485f86aa57d0": "2026-12-20T15:50:35.801246+00:00",
-  "d2e78eb051d13fbb": "2026-12-19T22:10:31.729165+00:00",
   "d2edfab7fb27f3d8": "2026-12-22T18:30:38.425504+00:00",
   "d2f3e547b65cda59": "2026-12-23T21:40:31.768225+00:00",
   "d2f46778aa877054": "2026-12-21T14:40:29.531773+00:00",
@@ -10966,6 +10977,7 @@
   "e1b9420abe02a5ff": "2026-12-25T10:50:34.945327+00:00",
   "e1b97b303d5af132": "2026-12-21T23:20:33.953371+00:00",
   "e1bdb466b628f13e": "2026-12-25T14:20:33.903716+00:00",
+  "e1bdd7b518326900": "2026-12-26T22:10:39.034901+00:00",
   "e1c1c4519a289985": "2026-12-19T23:20:34.202091+00:00",
   "e1c310b9caa5f8a0": "2026-12-23T14:20:40.853024+00:00",
   "e1ccb156a5a5ff8e": "2026-12-21T15:40:33.811083+00:00",
@@ -12137,6 +12149,7 @@
   "fa989963eea3e56d": "2026-12-23T07:10:54.444457+00:00",
   "faa286ae44365e0c": "2026-12-21T15:20:56.592262+00:00",
   "faa8c0eb248caedc": "2026-12-26T12:50:36.519947+00:00",
+  "faaa12fa65b8757f": "2026-12-26T22:10:39.034901+00:00",
   "fab26a80e58db16d": "2026-12-25T17:50:42.681476+00:00",
   "fab3e6717faf97a5": "2026-12-22T03:20:35.123732+00:00",
   "fac11c2386bf8b92": "2026-12-20T10:40:33.885544+00:00",
@@ -13343,8 +13356,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR \"Europeo sub-19\" OR \"Europeo sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 197,
-       "runs": 76,
+       "n": 199,
+       "runs": 77,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 14,
@@ -13362,14 +13375,14 @@
         "Google News en-GB (CIES young players OR U23 OR U21)": 3,
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 6,
-        "Google News en-US (\"wonderkid\" football)": 4,
+        "Google News en-US (\"wonderkid\" football)": 5,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 14,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 6,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 11,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 8,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 15,
-        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 6,
+        "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 12,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 16,
@@ -13414,10 +13427,10 @@
        }
       }
      },
-     "llm": 569,
-     "runs": 137,
+     "llm": 574,
+     "runs": 138,
      "sent": {
-      "news": 57,
+      "news": 58,
       "performances": 24,
       "season": 6,
       "statistical": 5,
@@ -13428,7 +13441,7 @@
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 20,
+  "news_search_cursor": 40,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25087,40 +25100,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Feyenoord",
-    "event_date": "2026-12-22",
-    "facts": [
-     "Arsenal are interested in signing Feyenoord full-back Givairo Read.",
-     "Caught Offside reports that Manchester City are also interested in Read.",
-     "The article says competition from Manchester City could make a deal more difficult for Arsenal."
-    ],
-    "names": [
-     "Givairo Read"
-    ],
-    "related_club": "Arsenal",
-    "sent": "2026-12-22T21:40:35.424961+00:00",
-    "title": "Arsenal wants Dutch defender but the transfer battle is fierce"
-   },
-   {
-    "category": "transfer",
-    "club": "Gambinos Stars Africa",
-    "event_date": "2026-12-22",
-    "facts": [
-     "Africafoot reported on 22 December 2026 that Club Bruges is interested in Kont\u00e9 and has contacted his entourage.",
-     "A source close to the player said Kont\u00e9 is also interested in Club Bruges' project.",
-     "The source said rumours linking him with Barcelona and Liverpool are unfounded.",
-     "Kont\u00e9 plays for Gambinos Stars Africa, an academy affiliated with the Red&Gold network, a partnership between Bayern Munich and Los Angeles FC.",
-     "He represented Senegal at the U17 World Cup in Qatar, where Senegal finished third behind Spain and Italy."
-    ],
-    "names": [
-     "Ibrahima Kont\u00e9"
-    ],
-    "related_club": "Club Bruges",
-    "sent": "2026-12-22T22:00:54.599621+00:00",
-    "title": "Le Club Bruges n\u00e9gocie pour Ibrahima Kont\u00e9"
-   },
-   {
-    "category": "transfer",
     "club": "Hamburger SV",
     "event_date": "2026-12-22",
     "facts": [
@@ -29175,6 +29154,24 @@
     "opponent": "HLM",
     "sent": "2026-12-26T21:30:38.540441+00:00",
     "title": "Emile Niaga Sadio arrache le nul \u00e0 Essamaye face \u00e0 HLM \u00e0 la 90e+2"
+   },
+   {
+    "category": "transfer",
+    "club": "Union Saint-Gilloise",
+    "event_date": "2026-12-26",
+    "facts": [
+     "Besiktas have reportedly made 21-year-old Senegalese central defender Massire Sylla a transfer target.",
+     "Transfer Cephesi reports that Besiktas representatives have travelled to Belgium on several occasions to watch Sylla.",
+     "Galatasaray and Fenerbahce are also reported to be interested, while AC Milan is monitoring his situation.",
+     "Africafoot reported that Everton and Brighton are following Sylla's progress.",
+     "The reported interest remains at the scouting stage; no transfer agreement has been reported."
+    ],
+    "names": [
+     "Massire Sylla"
+    ],
+    "related_club": "Besiktas",
+    "sent": "2026-12-26T22:10:39.034901+00:00",
+    "title": "Besiktas step up scouting of Union Saint-Gilloise defender Massire Sylla"
    }
   ],
   "stat_leaders": {
@@ -95421,6 +95418,7 @@
   "news/sullivan:2026-12-24:cavan": "2026-12-24T11:00:52.256157+00:00",
   "news/sullivan:2026-12-26:cavan": "2026-12-26T20:10:33.604937+00:00",
   "news/sylla:2026-12-21:massire": "2026-12-21T14:20:35.074161+00:00",
+  "news/sylla:2026-12-26:massire": "2026-12-26T22:10:39.034901+00:00",
   "news/taccolini:2026-12-26:pedro": "2026-12-26T17:20:34.403996+00:00",
   "news/tornike:2026-12-23": "2026-12-23T00:23:18.940150+00:00",
   "news/toroc:2026-12-23:andrei": "2026-12-23T22:00:42.638020+00:00",
