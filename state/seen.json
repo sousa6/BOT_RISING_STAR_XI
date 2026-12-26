@@ -647,6 +647,7 @@
   "0def033d47c8f876": "2026-12-20T17:20:34.832589+00:00",
   "0df2bb2f8d50ac26": "2026-12-23T23:00:49.582162+00:00",
   "0df514b230f3e387": "2026-12-26T00:10:40.350980+00:00",
+  "0df636e89f9a471a": "2026-12-26T07:40:34.364257+00:00",
   "0e018b66b009e8e3": "2026-12-21T04:40:33.849960+00:00",
   "0e0a3a12d1bfab02": "2026-12-23T17:20:38.468706+00:00",
   "0e0b005874b3fe25": "2026-12-23T08:00:48.475385+00:00",
@@ -1424,6 +1425,7 @@
   "1d61f5284378e248": "2026-12-23T19:50:34.553365+00:00",
   "1d627f44ba846ffc": "2026-12-19T20:30:39.341141+00:00",
   "1d66f3c880ddd6d5": "2026-12-25T02:50:55.732665+00:00",
+  "1d79c629c26d839a": "2026-12-26T07:40:34.364257+00:00",
   "1d7e3cdcd2ef6421": "2026-12-23T17:30:40.055053+00:00",
   "1d82a58d98946df6": "2026-12-23T16:10:31.238734+00:00",
   "1d8e0a7770086cea": "2026-12-22T15:50:32.436941+00:00",
@@ -2598,6 +2600,7 @@
   "343584a02b83bad6": "2026-12-25T09:40:31.788410+00:00",
   "3437a279d52384e3": "2026-12-22T07:00:57.192369+00:00",
   "34446dbff560a450": "2026-12-25T21:10:36.479922+00:00",
+  "34462a9065edc91e": "2026-12-26T07:40:34.364257+00:00",
   "345640a3d3a05b84": "2026-12-25T14:40:35.228849+00:00",
   "34564fc4a02b1993": "2026-12-22T10:10:38.757552+00:00",
   "345f84af16382232": "2026-12-19T23:40:35.723817+00:00",
@@ -5032,6 +5035,7 @@
   "6626ba607bd77b87": "2026-12-19T20:40:34.618250+00:00",
   "66345280f96516ce": "2026-12-19T12:10:55.903356+00:00",
   "6635bd536d019015": "2026-12-23T02:10:36.683097+00:00",
+  "664310d4c9d1f60d": "2026-12-26T07:40:34.364257+00:00",
   "6648637d629e423f": "2026-12-24T13:50:34.550157+00:00",
   "66507c7f69a4527b": "2026-12-22T02:20:42.395092+00:00",
   "66536554fa397e62": "2026-12-26T05:20:30.829695+00:00",
@@ -9024,6 +9028,7 @@
   "b72670d6ce589347": "2026-12-24T19:30:39.709420+00:00",
   "b73a8c1001b9e44c": "2026-12-19T15:10:35.969925+00:00",
   "b73d4aa516d18362": "2026-12-23T04:30:46.896960+00:00",
+  "b73f6d3ce2a2b208": "2026-12-26T07:40:34.364257+00:00",
   "b7489f63f68a5835": "2026-12-19T17:20:34.723667+00:00",
   "b74a35aa1b0fad6f": "2026-12-21T10:00:51.757775+00:00",
   "b7524bebdd7c579a": "2026-12-23T14:54:15.243517+00:00",
@@ -11097,6 +11102,7 @@
   "e1e2bafaaf0cfe0f": "2026-12-23T10:20:33.499270+00:00",
   "e1e78cd00153a297": "2026-12-24T07:20:39.061323+00:00",
   "e1ee89a04b5accfb": "2026-12-23T10:40:35.684142+00:00",
+  "e1f82291b3652258": "2026-12-26T07:40:34.364257+00:00",
   "e2025c2db4b00856": "2026-12-22T08:30:42.198484+00:00",
   "e20365586dc7977e": "2026-12-19T19:44:40.368607+00:00",
   "e2073c8593698922": "2026-12-21T14:10:36.528007+00:00",
@@ -11911,6 +11917,7 @@
   "f320b3ff4d415f69": "2026-12-22T16:20:31.497293+00:00",
   "f32ab0f56ae5658f": "2026-12-21T23:30:38.640322+00:00",
   "f32c425a47e2c22d": "2026-12-20T00:50:31.528306+00:00",
+  "f32d4072e813feb7": "2026-12-26T07:40:34.364257+00:00",
   "f330ca13a5b29a8e": "2026-12-25T13:40:33.183383+00:00",
   "f3341659525342b2": "2026-12-24T04:20:34.801476+00:00",
   "f336d2d063026b62": "2026-12-22T05:20:31.616894+00:00",
@@ -12502,6 +12509,7 @@
   "ff2dc044cac8b92c": "2026-12-19T20:10:32.367335+00:00",
   "ff34d8b16e3f781a": "2026-12-24T10:30:45.657930+00:00",
   "ff3554faa056272f": "2026-12-24T14:30:48.207129+00:00",
+  "ff3970b8eece66b6": "2026-12-26T07:40:34.364257+00:00",
   "ff3ab15542319a3e": "2026-12-21T23:10:30.139803+00:00",
   "ff3b246d50a205b2": "2026-12-23T08:50:34.761506+00:00",
   "ff3da90808075f99": "2026-12-25T11:50:40.282320+00:00",
@@ -13520,17 +13528,17 @@
        }
       }
      },
-     "llm": 99,
-     "runs": 47,
+     "llm": 102,
+     "runs": 48,
      "sent": {
-      "news": 6
+      "news": 7
      }
     }
    },
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 18,
+  "news_search_cursor": 38,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -20186,6 +20194,18 @@
      "qid": "Q113586419"
     }
    },
+   "martin baturina|como": {
+    "at": "2026-12-26",
+    "info": {
+     "birth_date": "2003-02-16",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_Baturina_Croatia_v_Portugal_2_July_2026-148.jpg?width=1080",
+     "label": "Martin Baturina",
+     "nationality": "Croatia",
+     "nationality_code": "HR",
+     "nationality_qid": "Q224",
+     "qid": "Q107446975"
+    }
+   },
    "massire sylla|union saint-gilloise": {
     "at": "2026-12-21",
     "info": {
@@ -24649,23 +24669,6 @@
   },
   "sent_news": [
    {
-    "category": "record",
-    "club": "Monza",
-    "competition": "Serie A",
-    "event_date": "2026-12-21",
-    "facts": [
-     "Varela scored again for Monza in the latest Serie A matchday; the article does not name the opponent or give the match date.",
-     "He had scored 13 goals in 15 Serie A appearances this season.",
-     "The article describes him as the U23 player with the most goals across the five major leagues.",
-     "The headline claims that an achievement like this had not been seen in Italy for 68 years, but does not specify exactly what it refers to."
-    ],
-    "names": [
-     "Gustavo Varela"
-    ],
-    "sent": "2026-12-22T07:10:30.479332+00:00",
-    "title": "Gustavo Varela \u00e9 uma m\u00e1quina: h\u00e1 68 anos que n\u00e3o se via nada assim em It\u00e1lia"
-   },
-   {
     "category": "transfer",
     "club": "Frosinone",
     "event_date": "2026-12-22",
@@ -28497,6 +28500,25 @@
     ],
     "sent": "2026-12-26T06:40:29.949244+00:00",
     "title": "Kashima Antlers' 17-year-old defender Anthony Motosuna wins December J1 Young Player of the Month - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "club": "Como",
+    "competition": "Serie A",
+    "event_date": "2026-12-25",
+    "facts": [
+     "Como have softened their stance on a January sale, with an asking price of roughly \u20ac80m (\u00a366.9m).",
+     "Manchester United have reopened discussions and see Baturina as a potential long-term successor to Bruno Fernandes; no deal is agreed.",
+     "Chelsea have made enquiries, while Bayern Munich are monitoring him.",
+     "Como paid Dinamo Zagreb \u20ac25m (\u00a320.9m) in 2025; Baturina is under contract until June 2030.",
+     "In his debut campaign in Italy, he recorded 8 goals and 4 assists in 1,835 minutes; Como reached the Champions League."
+    ],
+    "names": [
+     "Martin Baturina"
+    ],
+    "related_club": "Manchester United",
+    "sent": "2026-12-26T07:40:34.364257+00:00",
+    "title": "Bruno's heir on the move! Como make U-turn on \u00a366.9m Man Utd target Martin Baturina"
    }
   ],
   "stat_leaders": {
@@ -94335,6 +94357,7 @@
   "news/baroni:2026-12-23:giovanni": "2026-12-23T11:00:46.186772+00:00",
   "news/baroni:2026-12-24:giovanni": "2026-12-24T12:20:33.724249+00:00",
   "news/baroni:2026-12-25:giovanni": "2026-12-25T14:00:45.908922+00:00",
+  "news/baturina:2026-12-26:martin": "2026-12-26T07:40:34.364257+00:00",
   "news/baum:2026-12-22:elias": "2026-12-22T19:13:49.062989+00:00",
   "news/bele:2026-12-19:erick": "2026-12-19T19:00:47.275257+00:00",
   "news/bellingham:2026-12-22:jude": "2026-12-22T15:50:32.436941+00:00",
