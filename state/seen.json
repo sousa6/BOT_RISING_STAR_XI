@@ -1152,6 +1152,7 @@
   "182c405d4ae1bab7": "2026-12-21T19:40:36.788003+00:00",
   "1831be7c2c1b023b": "2026-12-21T18:10:35.943196+00:00",
   "1839f776fefaf83d": "2026-12-25T09:50:34.299087+00:00",
+  "183e72c2670c5934": "2026-12-26T02:30:40.180982+00:00",
   "1848efc858c493e7": "2026-12-22T16:10:38.076851+00:00",
   "184d90c096ea5099": "2026-12-22T04:30:39.877349+00:00",
   "1851910780488a7e": "2026-12-20T11:10:34.831447+00:00",
@@ -5116,6 +5117,7 @@
   "67e1b8334b128afc": "2026-12-24T17:10:34.364386+00:00",
   "67e31183a62f64b9": "2026-12-21T15:10:32.210580+00:00",
   "67e818beb6d7ec90": "2026-12-20T21:20:41.513190+00:00",
+  "67ea790ed7b1d177": "2026-12-26T02:30:40.180982+00:00",
   "67eaafb7034e6e34": "2026-12-22T15:50:32.436941+00:00",
   "67f508fc285b73a6": "2026-12-25T23:50:41.360261+00:00",
   "67fa217d2f0fb37b": "2026-12-20T09:10:33.926316+00:00",
@@ -5757,6 +5759,7 @@
   "750c1087727264dc": "2026-12-23T03:40:35.011454+00:00",
   "750fbfbc69f1555f": "2026-12-19T16:20:39.443390+00:00",
   "7514b7af7d5686cc": "2026-12-20T15:20:37.970411+00:00",
+  "751cda16764f4be1": "2026-12-26T02:30:40.180982+00:00",
   "752241bb6a0eb93d": "2026-12-24T10:50:38.978801+00:00",
   "752840055d369137": "2026-12-24T21:01:01.722226+00:00",
   "75296408b1404342": "2026-12-20T19:10:53.404375+00:00",
@@ -12070,6 +12073,7 @@
   "f6ae4c9c1722d766": "2026-12-24T19:10:53.183945+00:00",
   "f6b4cd6634bd208b": "2026-12-22T16:20:31.497293+00:00",
   "f6bc6ac898c9d2dd": "2026-12-25T13:50:33.907325+00:00",
+  "f6c84c1a5a859b74": "2026-12-26T02:30:40.180982+00:00",
   "f6d26e5e5108a631": "2026-12-21T23:20:33.953371+00:00",
   "f6dd40da0746d10f": "2026-12-20T15:20:37.970411+00:00",
   "f6e45039bbba4121": "2026-12-23T12:50:35.298372+00:00",
@@ -12194,6 +12198,7 @@
   "f95c5fa4c0895e25": "2026-12-21T11:40:32.349149+00:00",
   "f95ecef1f9e6b15d": "2026-12-25T10:30:39.838249+00:00",
   "f968e6ce1026add4": "2026-12-20T18:20:37.503345+00:00",
+  "f96faf5c4dd32595": "2026-12-26T02:30:40.180982+00:00",
   "f975ea7c28cd6bcb": "2026-12-21T18:50:33.366441+00:00",
   "f977035e0fd23c1f": "2026-12-24T16:50:38.244273+00:00",
   "f9798f596d859b4b": "2026-12-25T14:50:39.221097+00:00",
@@ -13469,15 +13474,16 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR \"Europeo sub-19\" OR \"Europeo sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 8,
-       "runs": 3,
+       "n": 12,
+       "runs": 4,
        "who": {
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 3,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2
        }
       },
       "sources|503|Feed %s falhou: %s": {
@@ -13506,17 +13512,17 @@
        }
       }
      },
-     "llm": 35,
-     "runs": 15,
+     "llm": 38,
+     "runs": 16,
      "sent": {
-      "news": 2
+      "news": 3
      }
     }
    },
    "reported": "2026-12-24",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 60,
+  "news_search_cursor": 18,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -28442,6 +28448,20 @@
     "related_club": "Botafogo",
     "sent": "2026-12-26T02:20:45.169230+00:00",
     "title": "Botafogo contrata jovem promessa uruguaia Mateo Peralta"
+   },
+   {
+    "category": "transfer",
+    "competition": "U-17 World Cup",
+    "event_date": "2026-12-25",
+    "facts": [
+     "Nkeng Etam\u00e9 is reportedly a target of several clubs.",
+     "The reported interest follows the U-17 World Cup."
+    ],
+    "names": [
+     "Nkeng Etam\u00e9"
+    ],
+    "sent": "2026-12-26T02:30:40.180982+00:00",
+    "title": "Nkeng Etam\u00e9, objetivo de varios clubes tras el Mundial sub-17 - jadwallive.com"
    }
   ],
   "stat_leaders": {
@@ -94354,6 +94374,7 @@
   "news/endrick:2026-12-24": "2026-12-24T19:30:39.709420+00:00",
   "news/espindola:2026-12-23:santiago": "2026-12-23T11:10:45.621685+00:00",
   "news/essugo:2026-12-22:dario": "2026-12-22T11:20:38.279055+00:00",
+  "news/etame:2026-12-26:nkeng": "2026-12-26T02:30:40.180982+00:00",
   "news/fabiano:2026-12-22": "2026-12-22T15:50:32.436941+00:00",
   "news/fasanya:2026-12-23:andrew": "2026-12-23T14:50:34.843958+00:00",
   "news/faye:2026-12-22:souleymane": "2026-12-22T10:30:51.331428+00:00",
