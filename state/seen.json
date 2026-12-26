@@ -187,6 +187,7 @@
   "03cf66457e5b5f45": "2026-12-26T01:40:31.310708+00:00",
   "03e09611a357f7bb": "2026-12-21T21:30:43.896013+00:00",
   "03e1c3761ea3b181": "2026-12-21T20:40:35.314958+00:00",
+  "03e54a2e3b0540a4": "2026-12-26T21:30:38.540441+00:00",
   "03ed6ff6c1b824d7": "2026-12-23T12:50:35.298372+00:00",
   "03f1f293fd5977bd": "2026-12-24T13:40:34.363986+00:00",
   "03f3a3844e92e404": "2026-12-21T20:20:48.923663+00:00",
@@ -405,6 +406,7 @@
   "08b4bc27266c956e": "2026-12-25T18:20:38.188240+00:00",
   "08e019f74b22d1de": "2026-12-20T05:40:33.142993+00:00",
   "08e168c295d2c291": "2026-12-19T22:20:30.908859+00:00",
+  "08f1d00819655ac5": "2026-12-26T21:30:38.540441+00:00",
   "08f3606b68ca962f": "2026-12-20T08:30:42.022122+00:00",
   "08fb0b0b30e524a1": "2026-12-26T02:10:36.038895+00:00",
   "08fd5204d808bff4": "2026-12-22T17:12:57.481028+00:00",
@@ -826,6 +828,7 @@
   "11cf05cbd4a03d16": "2026-12-25T16:20:36.394250+00:00",
   "11def025bf92e7e6": "2026-12-24T16:50:38.244273+00:00",
   "11e162141507818c": "2026-12-22T16:20:31.497293+00:00",
+  "11e3ca49a853800d": "2026-12-26T21:30:38.540441+00:00",
   "11e82d51fe791cb0": "2026-12-23T20:50:50.827411+00:00",
   "11f19ceb82a859b6": "2026-12-26T00:10:40.350980+00:00",
   "11f508c55a50e837": "2026-12-23T05:20:34.032208+00:00",
@@ -1481,6 +1484,7 @@
   "1f45379dc6904ecf": "2026-12-20T03:50:33.611303+00:00",
   "1f4e6a2e620871cb": "2026-12-24T03:40:53.236963+00:00",
   "1f4f1efc8d41d527": "2026-12-25T20:20:35.523656+00:00",
+  "1f5a7062ec6a3e0a": "2026-12-26T21:30:38.540441+00:00",
   "1f5b942af4065d3e": "2026-12-23T10:10:33.072089+00:00",
   "1f5be95ecfc0a191": "2026-12-21T16:40:48.394109+00:00",
   "1f60d7faf4fbcca5": "2026-12-20T23:50:34.007135+00:00",
@@ -4346,6 +4350,7 @@
   "58e47664e716ff06": "2026-12-20T17:20:34.832589+00:00",
   "58e896f4ee74dee5": "2026-12-25T08:40:34.307879+00:00",
   "58ea3db86724054f": "2026-12-20T05:40:33.142993+00:00",
+  "58eb1d92fbcb4ea4": "2026-12-26T21:30:38.540441+00:00",
   "58ecc615f012be00": "2026-12-20T19:50:32.999642+00:00",
   "58f69ed4e6efd74a": "2026-12-21T18:00:48.532625+00:00",
   "58f9a11155469c7d": "2026-12-23T04:40:34.323526+00:00",
@@ -4650,6 +4655,7 @@
   "5f755c8a399baf07": "2026-12-23T04:10:30.770929+00:00",
   "5f7981313138a590": "2026-12-24T12:40:33.837985+00:00",
   "5f7b68692b22f1a2": "2026-12-26T17:40:36.071256+00:00",
+  "5f85323fa4198da9": "2026-12-26T21:30:38.540441+00:00",
   "5f89ddffcbc6c8bc": "2026-12-25T20:30:40.692540+00:00",
   "5f8c4e173a505dc5": "2026-12-26T18:10:30.388592+00:00",
   "5f9187551c1f247b": "2026-12-26T14:20:35.658352+00:00",
@@ -5330,6 +5336,7 @@
   "6d8a579321344762": "2026-12-19T22:00:46.021252+00:00",
   "6d8de268509b657b": "2026-12-24T07:30:41.313696+00:00",
   "6d901e8e80c9298d": "2026-12-24T21:50:34.327263+00:00",
+  "6d993899ed13d3b6": "2026-12-26T21:30:38.540441+00:00",
   "6da0a9c6536adb77": "2026-12-23T13:40:38.772828+00:00",
   "6da2cc64df9a92da": "2026-12-20T17:20:34.832589+00:00",
   "6dadbb25611e5bc7": "2026-12-23T08:20:31.675148+00:00",
@@ -5381,6 +5388,7 @@
   "6e80d7b5b11efb28": "2026-12-26T19:50:36.545399+00:00",
   "6e86f85184a3d8fe": "2026-12-26T05:10:42.129108+00:00",
   "6e896d143267dc2c": "2026-12-23T02:10:36.683097+00:00",
+  "6e89f795bcb17fbf": "2026-12-26T21:30:38.540441+00:00",
   "6e8f3862ce777f28": "2026-12-20T17:30:42.585697+00:00",
   "6e917b15666c0735": "2026-12-24T13:00:46.613202+00:00",
   "6e970f2a68690be8": "2026-12-23T10:10:33.072089+00:00",
@@ -5522,6 +5530,7 @@
   "71687885a3bdc97e": "2026-12-20T22:30:54.761666+00:00",
   "716c7362ba27c7b1": "2026-12-20T16:40:33.708032+00:00",
   "7170b5a64f7bbf0e": "2026-12-21T16:10:31.955925+00:00",
+  "71714857acaffac8": "2026-12-26T21:30:38.540441+00:00",
   "71722b081fff43d9": "2026-12-25T19:20:52.646598+00:00",
   "717aed6072352977": "2026-12-26T14:20:35.658352+00:00",
   "717c0b012a4f5510": "2026-12-21T08:10:35.351190+00:00",
@@ -8875,6 +8884,7 @@
   "b6122825035d2ce5": "2026-12-20T17:20:34.832589+00:00",
   "b613fdfaed6226c7": "2026-12-19T23:00:45.626298+00:00",
   "b619e5aad0059c00": "2026-12-21T15:01:06.019846+00:00",
+  "b61b7a25d6a614fa": "2026-12-26T21:30:38.540441+00:00",
   "b62141afa5ebbf52": "2026-12-25T15:20:34.727345+00:00",
   "b62294c927d443b5": "2026-12-21T22:10:30.139780+00:00",
   "b625f5258271ae7d": "2026-12-22T08:00:50.164753+00:00",
@@ -9452,6 +9462,7 @@
   "c167d6211e76547d": "2026-12-23T03:10:50.609348+00:00",
   "c168713f1dec9c87": "2026-12-24T22:50:32.757354+00:00",
   "c16b502cb2c4c017": "2026-12-21T09:10:36.818332+00:00",
+  "c16e74552dcd06bc": "2026-12-26T21:30:38.540441+00:00",
   "c1707f592ac6e4f5": "2026-12-21T19:00:45.405420+00:00",
   "c173a92ffc8725f2": "2026-12-21T13:40:54.692860+00:00",
   "c174c9397539e6cc": "2026-12-26T14:50:37.413578+00:00",
@@ -10457,6 +10468,7 @@
   "d73ab18cb946c968": "2026-12-22T17:40:34.645564+00:00",
   "d73dccb9e1b16c1b": "2026-12-26T17:50:35.024752+00:00",
   "d741a460cb426681": "2026-12-23T21:20:37.142754+00:00",
+  "d744996c077c3e38": "2026-12-26T21:30:38.540441+00:00",
   "d748b4a237724b03": "2026-12-26T20:46:38.041593+00:00",
   "d749230b935e4a0a": "2026-12-21T17:00:44.848255+00:00",
   "d7528a93a6585200": "2026-12-22T15:50:32.436941+00:00",
@@ -11541,6 +11553,7 @@
   "ede009c9c711f153": "2026-12-20T15:40:36.062359+00:00",
   "ede466da2bdcba21": "2026-12-21T06:00:45.365520+00:00",
   "ede4fbc3babed5eb": "2026-12-21T09:40:35.845073+00:00",
+  "ede6055f2f328bf8": "2026-12-26T21:30:38.540441+00:00",
   "edf1f03d1174bdb2": "2026-12-22T23:50:33.291579+00:00",
   "edf2b6d9a3c64814": "2026-12-23T06:30:36.982562+00:00",
   "edfdb40f5d850c27": "2026-12-23T08:00:48.475385+00:00",
@@ -13335,11 +13348,11 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR \"Europeo sub-19\" OR \"Europeo sub-21\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 188,
-       "runs": 73,
+       "n": 191,
+       "runs": 74,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 12,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 13,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 2,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 2,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 5,
@@ -13347,7 +13360,7 @@
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 4,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 1,
-        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 6,
+        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News en-GB (\"academy graduate\" debut)": 3,
         "Google News en-GB (\"wonderkid\" football)": 3,
         "Google News en-GB (\"youngest\" record football)": 3,
@@ -13356,7 +13369,7 @@
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 6,
         "Google News en-US (\"wonderkid\" football)": 4,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 14,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 6,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 6,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 10,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 8,
@@ -13406,11 +13419,11 @@
        }
       }
      },
-     "llm": 540,
-     "runs": 133,
+     "llm": 551,
+     "runs": 134,
      "sent": {
       "news": 57,
-      "performances": 20,
+      "performances": 21,
       "season": 6,
       "statistical": 5,
       "talents": 1
@@ -13420,7 +13433,7 @@
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 2,
+  "news_search_cursor": 22,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16307,6 +16320,18 @@
      "nationality_code": null,
      "nationality_qid": null,
      "qid": "Q135435074"
+    }
+   },
+   "emile niaga sadio|essamaye fc": {
+    "at": "2026-12-26",
+    "info": {
+     "birth_date": "2010-09-02",
+     "image_url": null,
+     "label": "\u00c9mile Niaga Sadio",
+     "nationality": "Senegal",
+     "nationality_code": "SN",
+     "nationality_qid": "Q1041",
+     "qid": "Q141416610"
     }
    },
    "emre \u00fcn\u00fcvar|jong ajax": {
@@ -25031,21 +25056,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "AIK",
-    "event_date": "2026-12-22",
-    "facts": [
-     "Filling is an AIK attacker born in 2008.",
-     "RB Leipzig has joined the competition for the highly regarded prospect."
-    ],
-    "names": [
-     "Kevin Boubacar Filling"
-    ],
-    "related_club": "RB Leipzig",
-    "sent": "2026-12-22T21:20:38.734197+00:00",
-    "title": "Attenta Inter, aumenta la concorrenza per Filling: il Lipsia piomba sul talento dell'AIK"
-   },
-   {
-    "category": "transfer",
     "club": "Feyenoord",
     "event_date": "2026-12-22",
     "facts": [
@@ -29116,6 +29126,24 @@
     ],
     "sent": "2026-12-26T21:20:33.939590+00:00",
     "title": "Do Benfica para Alcochete: le\u00f5es lapidam talento para o p\u00f3s-Maxi Ara\u00fajo"
+   },
+   {
+    "category": "performance",
+    "club": "Essamaye FC",
+    "competition": "Ligue 1",
+    "event_date": "2026-12-26",
+    "facts": [
+     "In the match, Sadio scored a 90+2-minute equalizer as Essamaye drew 1-1 with HLM in the 11th round.",
+     "It was his first goal for Essamaye's senior team.",
+     "He had returned to competition after the U17 World Cup in Qatar, where Senegal won bronze.",
+     "The point took Essamaye to 14 points and provisionally 10th after the round."
+    ],
+    "names": [
+     "Emile Niaga Sadio"
+    ],
+    "opponent": "HLM",
+    "sent": "2026-12-26T21:30:38.540441+00:00",
+    "title": "Emile Niaga Sadio arrache le nul \u00e0 Essamaye face \u00e0 HLM \u00e0 la 90e+2"
    }
   ],
   "stat_leaders": {
@@ -95487,6 +95515,7 @@
   "performance/pugno:2026-12-26:diego": "2026-12-26T11:20:35.960230+00:00",
   "performance/rjaster:2026-12-20:sondre": "2026-12-20T15:40:36.062359+00:00",
   "performance/sadiki:2026-12-26:noah": "2026-12-26T17:00:40.919954+00:00",
+  "performance/sadio:2026-12-26:emile": "2026-12-26T21:30:38.540441+00:00",
   "performance/saito:2026-12-20:shunsuke": "2026-12-20T20:10:35.000357+00:00",
   "performance/samu:2026-12-21": "2026-12-21T22:10:30.139780+00:00",
   "performance/sane:2026-12-20:sadibou": "2026-12-20T18:40:28.288496+00:00",
