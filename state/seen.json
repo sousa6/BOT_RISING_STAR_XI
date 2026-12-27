@@ -1123,6 +1123,7 @@
   "185ae687143dabee": "2026-12-25T22:00:43.622223+00:00",
   "1868ee9770b11595": "2026-12-20T21:00:42.244634+00:00",
   "186f0cece85fccbb": "2026-12-24T07:50:36.220367+00:00",
+  "187d69ab3a4d65d3": "2026-12-27T12:20:34.952254+00:00",
   "187eee8f02d4dbab": "2026-12-23T00:00:46.978656+00:00",
   "187f8670bb03d98f": "2026-12-24T19:20:32.057742+00:00",
   "188a0074ad2caf33": "2026-12-23T22:50:38.682067+00:00",
@@ -1739,6 +1740,7 @@
   "250f74674a31a28e": "2026-12-26T17:10:33.705000+00:00",
   "25134f91b5c854aa": "2026-12-22T00:20:34.304126+00:00",
   "25148ae2f16c2c74": "2026-12-23T23:10:33.666485+00:00",
+  "2515b91af8ec75d6": "2026-12-27T12:20:34.952254+00:00",
   "251625349f6bbe24": "2026-12-20T20:10:35.000357+00:00",
   "251a7a5a79a50609": "2026-12-24T23:30:53.567940+00:00",
   "251e3bddefab7274": "2026-12-22T23:00:47.838376+00:00",
@@ -1833,6 +1835,7 @@
   "26de2342c9232ced": "2026-12-22T16:00:48.199232+00:00",
   "26ec89faa104eedb": "2026-12-24T17:01:00.440718+00:00",
   "26f3e78cdc4a9703": "2026-12-20T16:20:35.683747+00:00",
+  "26f8977bed5a732e": "2026-12-27T12:20:34.952254+00:00",
   "26ffc34ef0c431be": "2026-12-21T12:40:52.647110+00:00",
   "2706194b3ab465fb": "2026-12-23T11:40:37.750124+00:00",
   "2706da10816607ce": "2026-12-25T21:50:34.532140+00:00",
@@ -2072,7 +2075,6 @@
   "2b84eb0f3d37cebc": "2026-12-22T20:30:38.797097+00:00",
   "2b88c555d0db8895": "2026-12-20T20:10:35.000357+00:00",
   "2b8d9026b8c46ad7": "2026-12-21T16:30:40.047440+00:00",
-  "2b92ccc376f3557b": "2026-12-20T12:10:39.338352+00:00",
   "2b942dcbc5ac1dd4": "2026-12-21T08:20:32.368071+00:00",
   "2ba1a65e0778135f": "2026-12-24T14:50:32.594793+00:00",
   "2ba8bb6cbe7c4cda": "2026-12-22T17:30:45.644318+00:00",
@@ -2454,7 +2456,6 @@
   "333f5650e8bff005": "2026-12-22T01:30:43.869224+00:00",
   "33420928bc542bf9": "2026-12-22T04:50:48.363741+00:00",
   "334209fd99f49367": "2026-12-26T17:40:36.071256+00:00",
-  "33429fa8d05f53a3": "2026-12-20T12:10:39.338352+00:00",
   "3343a9ccdedd1e0f": "2026-12-23T18:40:36.582097+00:00",
   "335248479e390cc4": "2026-12-26T19:40:34.525876+00:00",
   "3354eff9c90db0f4": "2026-12-25T17:38:28.787157+00:00",
@@ -2583,7 +2584,6 @@
   "353ce8789f6e6482": "2026-12-20T14:00:46.013459+00:00",
   "3542027d7cb5ec51": "2026-12-22T15:50:32.436941+00:00",
   "3543070e8b9a40cd": "2026-12-26T05:40:35.750678+00:00",
-  "35433d8da5b6cedd": "2026-12-20T12:10:39.338352+00:00",
   "3547008d5424c16f": "2026-12-20T19:50:32.999642+00:00",
   "354973513b03e6bc": "2026-12-20T23:00:49.360436+00:00",
   "354ba9856f326f47": "2026-12-20T21:20:41.513190+00:00",
@@ -3522,6 +3522,7 @@
   "498ccd5cbe87e194": "2026-12-24T22:30:37.886602+00:00",
   "498f847f758bf0d7": "2026-12-23T01:10:34.547288+00:00",
   "49918fe77579ef8f": "2026-12-23T18:50:37.846258+00:00",
+  "499743b0ca1c5a96": "2026-12-27T12:20:34.952254+00:00",
   "49a0314cae3a349e": "2026-12-22T17:30:45.644318+00:00",
   "49a2b9910d47a04b": "2026-12-22T04:10:47.371563+00:00",
   "49aec722b22ded10": "2026-12-24T17:40:34.098571+00:00",
@@ -3550,6 +3551,7 @@
   "4a270924c0cf740a": "2026-12-25T14:40:35.228849+00:00",
   "4a2a03e626657aa4": "2026-12-22T11:20:38.279055+00:00",
   "4a2a51974b130299": "2026-12-24T03:40:53.236963+00:00",
+  "4a2db03f4ba2e817": "2026-12-27T12:20:34.952254+00:00",
   "4a345b4f1f70239f": "2026-12-23T11:10:45.621685+00:00",
   "4a39d5fb5900d30d": "2026-12-25T15:00:40.897114+00:00",
   "4a3cf74e8a050a49": "2026-12-23T07:06:31.920808+00:00",
@@ -3740,6 +3742,7 @@
   "4dfd12a7fd5080b6": "2026-12-22T15:50:32.436941+00:00",
   "4e02627b951784cd": "2026-12-23T17:00:49.624196+00:00",
   "4e07d0ecb9ca90bc": "2026-12-24T07:40:33.987832+00:00",
+  "4e145503a03b684d": "2026-12-27T12:20:34.952254+00:00",
   "4e158cf71e3d257e": "2026-12-21T19:20:30.284117+00:00",
   "4e1f90e38e7dd3a7": "2026-12-22T18:40:33.145835+00:00",
   "4e262a86a58ebd63": "2026-12-22T16:10:38.076851+00:00",
@@ -3766,7 +3769,6 @@
   "4ea0e4cd6b840115": "2026-12-26T20:50:40.536754+00:00",
   "4ea7dab44c94c5c4": "2026-12-23T16:50:54.519069+00:00",
   "4eab31404d6ed3c9": "2026-12-22T00:50:36.110346+00:00",
-  "4eb3fe0f00da8066": "2026-12-20T12:10:39.338352+00:00",
   "4eb84c0fcb1cce0c": "2026-12-23T11:00:46.186772+00:00",
   "4ebf60ac9dd92e06": "2026-12-23T18:30:45.855701+00:00",
   "4ec66ce913eb4960": "2026-12-26T12:50:36.519947+00:00",
@@ -4836,6 +4838,7 @@
   "64eab2ddb9eb3dd6": "2026-12-25T12:00:46.417564+00:00",
   "64ef0368b3df9ec4": "2026-12-21T16:00:43.503891+00:00",
   "64efae90bdc2aca9": "2026-12-25T16:50:42.309449+00:00",
+  "64f740ee97cf806b": "2026-12-27T12:20:34.952254+00:00",
   "64fce4876db4cad2": "2026-12-25T01:30:39.003810+00:00",
   "64fde0f6a74d2229": "2026-12-24T18:40:35.674853+00:00",
   "650272ca0023e1e1": "2026-12-21T08:50:41.131156+00:00",
@@ -6218,6 +6221,7 @@
   "817cefc4aa9fc83e": "2026-12-25T15:40:37.939467+00:00",
   "817d2b749acc1d52": "2026-12-26T16:50:32.266621+00:00",
   "818f624308813fc1": "2026-12-20T17:00:48.826084+00:00",
+  "819c38f83e49d0fa": "2026-12-27T12:20:34.952254+00:00",
   "81a385806a550fe0": "2026-12-21T14:50:33.741554+00:00",
   "81ab43226a3e0f35": "2026-12-24T11:30:51.826411+00:00",
   "81b1091e2bcd8d98": "2026-12-21T12:40:52.647110+00:00",
@@ -6225,6 +6229,7 @@
   "81b90b3be5a94182": "2026-12-20T17:20:34.832589+00:00",
   "81c0eb794cbc7907": "2026-12-27T09:30:42.653858+00:00",
   "81cbe1f27f4fdcfc": "2026-12-21T19:50:35.347071+00:00",
+  "81de9a10dff4dfe7": "2026-12-27T12:20:34.952254+00:00",
   "81dedf25b5f08d10": "2026-12-25T08:30:37.939828+00:00",
   "81df99977e592998": "2026-12-26T15:00:44.309837+00:00",
   "81e0e17c4768f3ae": "2026-12-24T10:20:36.101640+00:00",
@@ -7292,6 +7297,7 @@
   "9793d7ab51d02488": "2026-12-22T17:08:42.200918+00:00",
   "97981b8beb7268e6": "2026-12-20T13:30:43.963785+00:00",
   "979c7ab576c23f72": "2026-12-26T01:40:31.310708+00:00",
+  "979e054f314fb208": "2026-12-27T12:20:34.952254+00:00",
   "97a4cdc363fef4cf": "2026-12-26T14:10:33.130266+00:00",
   "97a7b0a15374c696": "2026-12-23T01:00:44.902665+00:00",
   "97a929187fe77a7b": "2026-12-22T03:50:27.731706+00:00",
@@ -7631,6 +7637,7 @@
   "9f1fcf14d7a3be7c": "2026-12-22T19:30:44.793328+00:00",
   "9f236b79eb5c2678": "2026-12-22T16:10:38.076851+00:00",
   "9f3fc3da4b755847": "2026-12-23T13:01:00.582324+00:00",
+  "9f55d4732842a52c": "2026-12-27T12:20:34.952254+00:00",
   "9f59caf67f28a2d9": "2026-12-20T23:10:50.356247+00:00",
   "9f5bee8c51bfd4ce": "2026-12-21T10:00:51.757775+00:00",
   "9f5def06d2bd61c5": "2026-12-25T21:40:34.211287+00:00",
@@ -8019,6 +8026,7 @@
   "a71f6ffbc479b249": "2026-12-25T10:00:48.091176+00:00",
   "a721f55d044db461": "2026-12-20T18:40:28.288496+00:00",
   "a7224bc960c9a810": "2026-12-23T19:40:33.005695+00:00",
+  "a7243bc5845e0108": "2026-12-27T12:20:34.952254+00:00",
   "a72a707ec9e55747": "2026-12-23T13:40:38.772828+00:00",
   "a72deaf47c601bd7": "2026-12-21T19:10:31.609373+00:00",
   "a7321157ab4f616f": "2026-12-23T01:40:43.860391+00:00",
@@ -8064,6 +8072,7 @@
   "a7ce332091c2d5be": "2026-12-23T22:30:45.676933+00:00",
   "a7d223dc6de095ec": "2026-12-26T16:00:48.506371+00:00",
   "a7d346fa5e1d1961": "2026-12-24T17:50:32.018202+00:00",
+  "a7d3924e2b297278": "2026-12-27T12:20:34.952254+00:00",
   "a7db56671805b14c": "2026-12-26T17:40:36.071256+00:00",
   "a7e63b8d3aba5bb7": "2026-12-20T18:20:37.503345+00:00",
   "a7e786887b40f39f": "2026-12-24T19:00:49.537446+00:00",
@@ -8213,6 +8222,7 @@
   "aaf5391b2d92e14b": "2026-12-22T01:40:33.662350+00:00",
   "aafa3f2b963d1794": "2026-12-26T17:10:33.705000+00:00",
   "ab03d608f8d3b1ec": "2026-12-27T09:40:34.770026+00:00",
+  "ab0556712c287046": "2026-12-27T12:20:34.952254+00:00",
   "ab0bac58971640a5": "2026-12-23T18:20:32.959647+00:00",
   "ab0f950425f3ab86": "2026-12-22T23:50:33.291579+00:00",
   "ab11148cbcbd7bed": "2026-12-26T20:30:37.430164+00:00",
@@ -9140,6 +9150,7 @@
   "bd6122a5227bbb5a": "2026-12-23T19:30:55.836336+00:00",
   "bd62e7f44700e02b": "2026-12-23T14:40:35.504010+00:00",
   "bd68dfd31f201429": "2026-12-23T12:30:44.746653+00:00",
+  "bd73257086ef92b1": "2026-12-27T12:20:34.952254+00:00",
   "bd77619da58a822d": "2026-12-26T18:30:40.429649+00:00",
   "bd7c5241e6bf6557": "2026-12-23T01:10:34.547288+00:00",
   "bd8fe0e3b38985e7": "2026-12-20T17:50:31.966406+00:00",
@@ -11090,11 +11101,13 @@
   "e7b8992ee8352498": "2026-12-21T10:40:31.962922+00:00",
   "e7bbcb301ae36e8b": "2026-12-22T17:08:42.200918+00:00",
   "e7bd910b784082dd": "2026-12-21T19:30:39.272282+00:00",
+  "e7c10b57e7ebd53f": "2026-12-27T12:20:34.952254+00:00",
   "e7c562de3d4dd60c": "2026-12-24T16:10:41.019327+00:00",
   "e7cfcbbb5b91a720": "2026-12-23T00:10:38.121216+00:00",
   "e7dc849f8dfc2b37": "2026-12-27T02:00:46.704369+00:00",
   "e7e4cd3eae3dd652": "2026-12-20T18:20:37.503345+00:00",
   "e7e6fb44a4784674": "2026-12-24T10:50:38.978801+00:00",
+  "e7e9dea716a0e736": "2026-12-27T12:20:34.952254+00:00",
   "e800d7d120e84ee9": "2026-12-25T21:20:33.598681+00:00",
   "e80aedbb35367284": "2026-12-25T21:50:34.532140+00:00",
   "e80fb619b07e1623": "2026-12-22T05:30:39.107888+00:00",
@@ -11327,6 +11340,7 @@
   "ecdefd0b023db25e": "2026-12-23T11:10:45.621685+00:00",
   "ece03ba5774b4926": "2026-12-27T05:00:45.441928+00:00",
   "ecf244f97efee620": "2026-12-26T11:10:44.895950+00:00",
+  "ecf38848a5f199ad": "2026-12-27T12:20:34.952254+00:00",
   "ecf41f123f17d502": "2026-12-20T15:20:37.970411+00:00",
   "ed0403f0d76644c7": "2026-12-23T06:10:58.885857+00:00",
   "ed135a1b5e66de44": "2026-12-22T15:50:32.436941+00:00",
@@ -12016,6 +12030,7 @@
   "fbab886dab42b299": "2026-12-22T18:00:46.986999+00:00",
   "fbad2faa42718472": "2026-12-20T22:20:31.548486+00:00",
   "fbb72ace57ce37c6": "2026-12-22T23:50:33.291579+00:00",
+  "fbc3b65ae9c71a9a": "2026-12-27T12:20:34.952254+00:00",
   "fbc603de91800165": "2026-12-27T02:20:33.896211+00:00",
   "fbc6a45f219ddd52": "2026-12-23T20:10:35.945862+00:00",
   "fbc7817d76ddfc81": "2026-12-23T18:40:36.582097+00:00",
@@ -12225,6 +12240,7 @@
   "fff39032a79da2c7": "2026-12-26T14:00:47.520809+00:00",
   "fff40ef426625bd8": "2026-12-24T14:00:49.334900+00:00",
   "fff6328498e8afdc": "2026-12-22T11:10:51.166438+00:00",
+  "fff821de36a7c335": "2026-12-27T12:20:34.952254+00:00",
   "fffbd53089784276": "2026-12-26T19:20:33.990244+00:00"
  },
  "meta": {
@@ -12241,10 +12257,6 @@
    "a57be7a00f812186": {
     "count": 1,
     "until": "2026-12-22T20:20:35.464770+00:00"
-   },
-   "b4403c86268e45c7": {
-    "count": 1,
-    "until": "2026-12-20T11:30:44.873088+00:00"
    },
    "c8b12b4c90a9bec7": {
     "count": 1,
@@ -13284,10 +13296,10 @@
        }
       }
      },
-     "llm": 271,
-     "runs": 76,
+     "llm": 278,
+     "runs": 77,
      "sent": {
-      "news": 13,
+      "news": 14,
       "performances": 4,
       "season": 4,
       "statistical": 5,
@@ -13298,7 +13310,7 @@
    "reported": "2026-12-26",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 24,
+  "news_search_cursor": 44,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -15275,6 +15287,18 @@
      "nationality_code": "ES",
      "nationality_qid": "Q29",
      "qid": "Q136481124"
+    }
+   },
+   "christian kofane|": {
+    "at": "2026-12-27",
+    "info": {
+     "birth_date": "2006-07-26",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian-Kofane-2025.jpg?width=1080",
+     "label": "Christian Kofane",
+     "nationality": "Cameroon",
+     "nationality_code": "CM",
+     "nationality_qid": "Q1009",
+     "qid": "Q131740042"
     }
    },
    "christian kofane|bayer leverkusen": {
@@ -25283,105 +25307,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "AS Monaco",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Biereth is 23 and plays as a forward for AS Monaco.",
-     "He has scored 2 goals in 6 games so far this season.",
-     "Both of his goals this season came against Gornik Zabrze in the UEFA Conference League.",
-     "He has not scored since August and has frequently been left out of Monaco's matchday squad.",
-     "Sky Sports Germany reports that Hamburg, Schalke 04 and FC K\u00f6ln are interested in him."
-    ],
-    "names": [
-     "Mika Biereth"
-    ],
-    "related_club": "Hamburg, Schalke 04 and FC K\u00f6ln",
-    "sent": "2026-12-23T11:20:35.843973+00:00",
-    "title": "Three German clubs in for Monaco\u2019s Mika Biereth"
-   },
-   {
-    "category": "news",
-    "club": "Barcelona",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Hansi Flick and sporting director Deco plan to have Ebrima Tunkara involved with Barcelona's first team.",
-     "The stated aim is to support Tunkara's development."
-    ],
-    "names": [
-     "Ebrima Tunkara"
-    ],
-    "sent": "2026-12-23T11:30:45.422556+00:00",
-    "title": "Flick quiere tener cerca a Ebrima Tunkara"
-   },
-   {
-    "category": "transfer",
-    "club": "TSG Hoffenheim",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Sky reports that several German clubs are interested in signing Hoffenheim striker Max Moerstedt.",
-     "The interested clubs named are Union Berlin, 1. FC K\u00f6ln, Borussia M\u00f6nchengladbach, Hertha BSC, VfL Wolfsburg and Hannover 96.",
-     "Moerstedt is contracted to Hoffenheim until summer 2030.",
-     "This season, he has made 10 appearances in all competitions, with no starts, scoring 3 goals and providing 1 assist.",
-     "He has played 2 matches for Germany's U21 team and scored 1 goal."
-    ],
-    "names": [
-     "Max Moerstedt"
-    ],
-    "related_club": "Hertha BSC",
-    "sent": "2026-12-23T12:00:47.564068+00:00",
-    "title": "DFB-Talent Max Moerstedt: St\u00fcrmer wohl von Hertha BSC umworben"
-   },
-   {
-    "category": "transfer",
-    "club": "SM Caen",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Dia signed his first professional contract with SM Caen at age 17.",
-     "The contract takes effect on 1 July 2027.",
-     "He joined Caen in 2024 after being born and developed at Aubervilliers.",
-     "He has made a few appearances this season in Ligue 3 and the Coupe de France; no exact number is given.",
-     "He played in the U17 World Cup with France, whose run ended in the semi-finals."
-    ],
-    "names": [
-     "Idrissa Dia"
-    ],
-    "sent": "2026-12-23T12:10:34.496154+00:00",
-    "title": "Football. Idrissa Dia, grande promesse du SM Caen, signe professionnel \u00e0 17 ans"
-   },
-   {
-    "category": "transfer",
-    "club": "Bournemouth",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Sky Sports reports that Arsenal are pursuing Bournemouth midfielder Alex Scott.",
-     "Arsenal are reportedly willing to make midfield changes to improve their chances of signing him in January.",
-     "Chelsea are considered to have the strongest chance of signing the England midfielder.",
-     "Scott is reportedly valued in the \u00a390m bracket.",
-     "Arsenal could sell at least one midfielder to generate funds for a move."
-    ],
-    "names": [
-     "Alex Scott"
-    ],
-    "related_club": "Arsenal",
-    "sent": "2026-12-23T12:20:34.523112+00:00",
-    "title": "Arsenal devise major sacrifice to beat Chelsea to \u00a390m Alex Scott transfer"
-   },
-   {
-    "category": "transfer",
-    "club": "Barcelona",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Barcelona extended Marc Bernal's contract until 2031.",
-     "The report describes him as a La Masia midfielder."
-    ],
-    "names": [
-     "Marc Bernal"
-    ],
-    "sent": "2026-12-23T12:20:34.523112+00:00",
-    "title": "Barcelona extend Marc Bernal's contract until 2031 as La Masia midfielder earns long-term trust - KarloBag.eu"
-   },
-   {
-    "category": "transfer",
     "club": "Monaco",
     "event_date": "2026-12-23",
     "facts": [
@@ -29351,6 +29276,20 @@
     ],
     "sent": "2026-12-27T11:20:33.729372+00:00",
     "title": "Italian media: Juventus 17yo talent Destiny Elimoghale was called up by Spalletti - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "event_date": "2026-12-27",
+    "facts": [
+     "Keith Wyness discussed how Everton could beat Arsenal to a deal for Christian Kofane.",
+     "Football Insider published the report on 27 December 2026."
+    ],
+    "names": [
+     "Christian Kofane"
+    ],
+    "related_club": "Everton and Arsenal",
+    "sent": "2026-12-27T12:20:34.952254+00:00",
+    "title": "Keith Wyness reveals how Everton can beat Arsenal to Christian Kofane deal - Football Insider"
    }
   ],
   "stat_leaders": {
@@ -95476,7 +95415,6 @@
   "news/caicedo:2026-12-24:josue": "2026-12-24T09:20:43.055744+00:00",
   "news/camara:2026-12-23:lamine": "2026-12-23T12:30:44.746653+00:00",
   "news/camara:2026-12-26:lamine": "2026-12-26T10:50:33.491945+00:00",
-  "news/camarda:2026-12-20:francesco": "2026-12-20T12:10:39.338352+00:00",
   "news/camarda:2026-12-21:francesco": "2026-12-21T14:20:35.074161+00:00",
   "news/camarda:2026-12-25:francesco": "2026-12-25T17:20:32.706071+00:00",
   "news/camberos:2026-12-24:hugo": "2026-12-24T22:40:32.831343+00:00",
@@ -95601,6 +95539,7 @@
   "news/khannouss:2026-12-25:bilal": "2026-12-25T19:40:31.580718+00:00",
   "news/kislyak:2026-12-25:matvey": "2026-12-25T16:10:47.496890+00:00",
   "news/kofane:2026-12-21": "2026-12-21T21:50:35.464066+00:00",
+  "news/kofane:2026-12-27:christian": "2026-12-27T12:20:34.952254+00:00",
   "news/koita:2026-12-26:djigui": "2026-12-26T19:40:34.525876+00:00",
   "news/konadu:2026-12-25:don": "2026-12-25T19:20:52.646598+00:00",
   "news/kone:2026-12-21:abdoul": "2026-12-21T11:10:33.608609+00:00",
