@@ -1961,6 +1961,7 @@
   "2901a6200c7e160d": "2026-12-24T08:20:35.422156+00:00",
   "29061f9ca0a6b217": "2026-12-23T20:30:45.508506+00:00",
   "290b064a7708cc57": "2026-12-25T08:40:34.307879+00:00",
+  "291fe674eecda88b": "2026-12-27T04:30:41.329893+00:00",
   "29203344af2cd532": "2026-12-23T16:01:14.531794+00:00",
   "292988dbf5324554": "2026-12-22T09:40:50.548493+00:00",
   "292a8069984bd0a5": "2026-12-23T18:10:35.648958+00:00",
@@ -5640,6 +5641,7 @@
   "74fb866c58f43e27": "2026-12-24T15:50:39.981974+00:00",
   "7500c133d6540d2a": "2026-12-21T00:50:32.122810+00:00",
   "7502a1019e1a2a44": "2026-12-21T04:00:43.884810+00:00",
+  "75030abb1d5036ec": "2026-12-27T04:30:41.329893+00:00",
   "750c1087727264dc": "2026-12-23T03:40:35.011454+00:00",
   "7514b7af7d5686cc": "2026-12-20T15:20:37.970411+00:00",
   "751cda16764f4be1": "2026-12-26T02:30:40.180982+00:00",
@@ -8372,6 +8374,7 @@
   "ad085400840cdf15": "2026-12-21T14:00:47.441033+00:00",
   "ad1a46e744a6af06": "2026-12-20T13:50:48.145031+00:00",
   "ad2076adb43263a7": "2026-12-23T16:30:55.068493+00:00",
+  "ad318546f01c1f56": "2026-12-27T04:30:41.329893+00:00",
   "ad327d63c1c6778c": "2026-12-21T22:20:31.813273+00:00",
   "ad3377d165bd692f": "2026-12-21T01:20:32.475342+00:00",
   "ad34435ba824ffb4": "2026-12-25T03:50:37.233873+00:00",
@@ -9211,6 +9214,7 @@
   "bdf6c97dd5bf6549": "2026-12-24T16:40:45.312053+00:00",
   "bdf9156562ad09cb": "2026-12-22T23:10:34.072424+00:00",
   "bdfa8b99e2b391f1": "2026-12-26T19:20:33.990244+00:00",
+  "bdfc01b86b4219a8": "2026-12-27T04:30:41.329893+00:00",
   "bdfc2cd4248fc78c": "2026-12-22T11:10:51.166438+00:00",
   "be00425a9efa17d5": "2026-12-23T20:50:50.827411+00:00",
   "be0074e7146c357d": "2026-12-25T06:30:48.154280+00:00",
@@ -13309,13 +13313,13 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 30,
-       "runs": 14,
+       "n": 32,
+       "runs": 15,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 3,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
@@ -13326,7 +13330,7 @@
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
@@ -13341,8 +13345,8 @@
        }
       }
      },
-     "llm": 67,
-     "runs": 28,
+     "llm": 68,
+     "runs": 29,
      "sent": {
       "news": 1,
       "performances": 1,
@@ -13354,7 +13358,7 @@
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 56,
+  "news_search_cursor": 14,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
