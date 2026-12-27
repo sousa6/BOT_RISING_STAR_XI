@@ -252,6 +252,7 @@
   "05339d74dc5bf0d4": "2026-12-22T16:00:48.199232+00:00",
   "053679b275f4e7d5": "2026-12-23T07:40:37.856851+00:00",
   "054121e19b4b169b": "2026-12-23T17:50:32.366772+00:00",
+  "0549c7ba022dab5b": "2026-12-27T04:10:47.552895+00:00",
   "054e7bc13cab043e": "2026-12-22T11:00:46.840582+00:00",
   "0555cd29f9b64b2a": "2026-12-26T09:20:33.189985+00:00",
   "055a18fe8ba77b69": "2026-12-25T22:40:45.353237+00:00",
@@ -3512,6 +3513,7 @@
   "48e362ebdba3b886": "2026-12-24T10:30:45.657930+00:00",
   "48e5e7f652d42b20": "2026-12-24T09:20:43.055744+00:00",
   "48efafb85ed3adc1": "2026-12-22T15:50:32.436941+00:00",
+  "48fcf0cca0ec561a": "2026-12-27T04:10:47.552895+00:00",
   "49069b2d72712bb1": "2026-12-23T08:50:34.761506+00:00",
   "490adcb693d4d470": "2026-12-20T18:50:34.441447+00:00",
   "491c0f32320fb708": "2026-12-20T17:30:42.585697+00:00",
@@ -12301,7 +12303,6 @@
   "ffd7c9a7a5d75365": "2026-12-23T01:10:34.547288+00:00",
   "ffd7d8c9834fdd4b": "2026-12-24T07:30:41.313696+00:00",
   "ffd8de217630fca9": "2026-12-25T23:00:45.553879+00:00",
-  "ffef7e7f747becc2": "2026-12-20T04:10:33.152035+00:00",
   "fff39032a79da2c7": "2026-12-26T14:00:47.520809+00:00",
   "fff40ef426625bd8": "2026-12-24T14:00:49.334900+00:00",
   "fff6328498e8afdc": "2026-12-22T11:10:51.166438+00:00",
@@ -13334,26 +13335,26 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 3,
-       "runs": 3,
+       "n": 4,
+       "runs": 4,
        "who": {
-        "Record": 3
+        "Record": 4
        }
       }
      },
-     "llm": 56,
-     "runs": 26,
+     "llm": 61,
+     "runs": 27,
      "sent": {
       "news": 1,
       "performances": 1,
-      "statistical": 2
+      "statistical": 5
      }
     }
    },
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 16,
+  "news_search_cursor": 36,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -24109,6 +24110,18 @@
      "qid": "Q142839219"
     }
    },
+   "yousef salech|cardiff city": {
+    "at": "2026-12-27",
+    "info": {
+     "birth_date": "2002-01-17",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yousef_Salech_05042025_%282%29.jpg?width=1080",
+     "label": "Yousef Salech",
+     "nationality": "Denmark",
+     "nationality_code": "DK",
+     "nationality_qid": "Q35",
+     "qid": "Q108330295"
+    }
+   },
    "zabiri|racing santander": {
     "at": "2026-12-12",
     "info": {
@@ -29940,6 +29953,11 @@
      "on": "2026-12-23",
      "pos": "LB"
     },
+    "1052686": {
+     "age": 26,
+     "on": "2026-12-27",
+     "pos": "CB"
+    },
     "1052689": {
      "age": 23,
      "on": "2026-12-23",
@@ -29949,6 +29967,11 @@
      "age": 27,
      "on": "2026-12-23",
      "pos": "DM"
+    },
+    "1052977": {
+     "age": 26,
+     "on": "2026-12-27",
+     "pos": "AM"
     },
     "1052987": {
      "age": 26,
@@ -30003,6 +30026,11 @@
     "1053727": {
      "age": 27,
      "on": "2026-12-23",
+     "pos": "AM"
+    },
+    "1053736": {
+     "age": 26,
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1053838": {
@@ -30212,7 +30240,7 @@
     },
     "1072068": {
      "age": 24,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "1072200": {
@@ -30287,7 +30315,7 @@
     },
     "1073742": {
      "age": 22,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1073941": {
@@ -30442,7 +30470,7 @@
     },
     "1079103": {
      "age": 26,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "107917": {
@@ -30727,7 +30755,7 @@
     },
     "1089645": {
      "age": 24,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "LW"
     },
     "1089685": {
@@ -30945,6 +30973,11 @@
      "on": "2026-12-23",
      "pos": "CM"
     },
+    "1107283": {
+     "age": 24,
+     "on": "2026-12-27",
+     "pos": "LW"
+    },
     "1107620": {
      "age": 23,
      "on": "2026-12-23",
@@ -31017,7 +31050,7 @@
     },
     "111027": {
      "age": 37,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "1110376": {
@@ -31142,7 +31175,7 @@
     },
     "1113915": {
      "age": 25,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "1114635": {
@@ -31382,7 +31415,7 @@
     },
     "1125874": {
      "age": 22,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1126058": {
@@ -31442,7 +31475,7 @@
     },
     "1129081": {
      "age": 26,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1129082": {
@@ -31687,7 +31720,7 @@
     },
     "1137106": {
      "age": 23,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "1137272": {
@@ -32252,7 +32285,7 @@
     },
     "1178514": {
      "age": 24,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "1178602": {
@@ -32307,8 +32340,8 @@
     },
     "1180718": {
      "age": 22,
-     "on": "2026-12-15",
-     "pos": "RW"
+     "on": "2026-12-27",
+     "pos": "ST"
     },
     "1180784": {
      "age": 26,
@@ -32797,7 +32830,7 @@
     },
     "1198007": {
      "age": 25,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1198071": {
@@ -33005,6 +33038,11 @@
      "on": "2026-12-23",
      "pos": "LB"
     },
+    "1203192": {
+     "age": 23,
+     "on": "2026-12-27",
+     "pos": "CB"
+    },
     "1203194": {
      "age": 23,
      "on": "2026-12-23",
@@ -33017,7 +33055,7 @@
     },
     "1203512": {
      "age": 23,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "1203521": {
@@ -33145,6 +33183,11 @@
      "on": "2026-12-15",
      "pos": "ST"
     },
+    "1209597": {
+     "age": 24,
+     "on": "2026-12-27",
+     "pos": "DM"
+    },
     "1209987": {
      "age": 23,
      "on": "2026-12-23",
@@ -33227,7 +33270,7 @@
     },
     "1214915": {
      "age": 22,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "1215014": {
@@ -33537,7 +33580,7 @@
     },
     "1231090": {
      "age": 24,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "1231596": {
@@ -33850,6 +33893,11 @@
      "on": "2026-12-23",
      "pos": "DM"
     },
+    "1249531": {
+     "age": 24,
+     "on": "2026-12-27",
+     "pos": "ST"
+    },
     "1249634": {
      "age": 22,
      "on": "2026-12-23",
@@ -34150,6 +34198,11 @@
      "on": "2026-12-15",
      "pos": "AM"
     },
+    "1260020": {
+     "age": 25,
+     "on": "2026-12-27",
+     "pos": "RW"
+    },
     "1260080": {
      "age": 22,
      "on": "2026-12-23",
@@ -34187,7 +34240,7 @@
     },
     "1265626": {
      "age": 22,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "1265963": {
@@ -34232,7 +34285,7 @@
     },
     "1272349": {
      "age": 24,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "LW"
     },
     "1272356": {
@@ -34997,7 +35050,7 @@
     },
     "1307961": {
      "age": 20,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "1307981": {
@@ -35242,7 +35295,7 @@
     },
     "1320949": {
      "age": 22,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "ST"
     },
     "1320958": {
@@ -35457,7 +35510,7 @@
     },
     "1331703": {
      "age": 23,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "1332217": {
@@ -35792,7 +35845,7 @@
     },
     "1343053": {
      "age": 21,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "RB"
     },
     "1343136": {
@@ -35934,6 +35987,11 @@
      "age": 20,
      "on": "2026-12-23",
      "pos": "RB"
+    },
+    "1351566": {
+     "age": 24,
+     "on": "2026-12-27",
+     "pos": "AM"
     },
     "1351569": {
      "age": 23,
@@ -36092,7 +36150,7 @@
     },
     "1356264": {
      "age": 22,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "1356299": {
@@ -36507,7 +36565,7 @@
     },
     "1377949": {
      "age": 21,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CM"
     },
     "1378819": {
@@ -36904,6 +36962,11 @@
      "age": 23,
      "on": "2026-12-20",
      "pos": "CM"
+    },
+    "1394109": {
+     "age": 22,
+     "on": "2026-12-27",
+     "pos": "RW"
     },
     "1394254": {
      "age": 25,
@@ -37597,7 +37660,7 @@
     },
     "1428427": {
      "age": 22,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "1428511": {
@@ -38792,7 +38855,7 @@
     },
     "1515977": {
      "age": 22,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "1516025": {
@@ -39200,6 +39263,11 @@
      "on": "2026-12-20",
      "pos": "ST"
     },
+    "1536401": {
+     "age": 22,
+     "on": "2026-12-27",
+     "pos": "RB"
+    },
     "1536436": {
      "age": 19,
      "on": "2026-12-23",
@@ -39506,8 +39574,8 @@
      "pos": "CB"
     },
     "1574198": {
-     "age": 19,
-     "on": "2026-12-15",
+     "age": 20,
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "1574200": {
@@ -39524,6 +39592,11 @@
      "age": 21,
      "on": "2026-12-15",
      "pos": "CB"
+    },
+    "1575429": {
+     "age": 21,
+     "on": "2026-12-27",
+     "pos": "AM"
     },
     "1575707": {
      "age": 19,
@@ -39890,6 +39963,11 @@
      "on": "2026-12-20",
      "pos": "CB"
     },
+    "1604809": {
+     "age": 20,
+     "on": "2026-12-27",
+     "pos": "CB"
+    },
     "1605725": {
      "age": 21,
      "on": "2026-12-15",
@@ -40244,6 +40322,11 @@
      "age": 23,
      "on": "2026-12-15",
      "pos": "RW"
+    },
+    "162458": {
+     "age": 37,
+     "on": "2026-12-27",
+     "pos": "GK"
     },
     "1624586": {
      "age": 20,
@@ -41215,6 +41298,11 @@
      "on": "2026-12-20",
      "pos": "RW"
     },
+    "1677188": {
+     "age": 17,
+     "on": "2026-12-27",
+     "pos": "RW"
+    },
     "1677224": {
      "age": 20,
      "on": "2026-12-15",
@@ -41340,6 +41428,11 @@
      "on": "2026-12-23",
      "pos": "GK"
     },
+    "1683874": {
+     "age": 21,
+     "on": "2026-12-27",
+     "pos": "RW"
+    },
     "1684401": {
      "age": 19,
      "on": "2026-12-23",
@@ -41392,7 +41485,7 @@
     },
     "1686118": {
      "age": 19,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "1686706": {
@@ -41692,7 +41785,7 @@
     },
     "1705134": {
      "age": 19,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "ST"
     },
     "1705649": {
@@ -45725,6 +45818,11 @@
      "on": "2026-12-19",
      "pos": "CB"
     },
+    "259809": {
+     "age": 32,
+     "on": "2026-12-27",
+     "pos": "CM"
+    },
     "263653": {
      "age": 32,
      "on": "2026-12-23",
@@ -45877,7 +45975,7 @@
     },
     "280507": {
      "age": 32,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "280758": {
@@ -45942,7 +46040,7 @@
     },
     "288880": {
      "age": 33,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "289137": {
@@ -45997,7 +46095,7 @@
     },
     "295062": {
      "age": 34,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "295067": {
@@ -46617,7 +46715,7 @@
     },
     "410836": {
      "age": 33,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "41087": {
@@ -46637,7 +46735,7 @@
     },
     "413158": {
      "age": 31,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "ST"
     },
     "414232": {
@@ -47270,6 +47368,11 @@
      "on": "2026-12-23",
      "pos": "CM"
     },
+    "501380": {
+     "age": 33,
+     "on": "2026-12-27",
+     "pos": "GK"
+    },
     "501543": {
      "age": 30,
      "on": "2026-12-23",
@@ -47312,7 +47415,7 @@
     },
     "509151": {
      "age": 30,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "ST"
     },
     "509189": {
@@ -47337,7 +47440,7 @@
     },
     "512013": {
      "age": 31,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "513072": {
@@ -47387,7 +47490,7 @@
     },
     "518500": {
      "age": 31,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "518525": {
@@ -47642,7 +47745,7 @@
     },
     "538112": {
      "age": 31,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "LB"
     },
     "538329": {
@@ -47792,7 +47895,7 @@
     },
     "556972": {
      "age": 30,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "557677": {
@@ -47915,6 +48018,11 @@
      "on": "2026-12-23",
      "pos": "ST"
     },
+    "564842": {
+     "age": 31,
+     "on": "2026-12-27",
+     "pos": "CB"
+    },
     "564847": {
      "age": 29,
      "on": "2026-12-15",
@@ -48027,7 +48135,7 @@
     },
     "575780": {
      "age": 31,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "575804": {
@@ -48242,7 +48350,7 @@
     },
     "605262": {
      "age": 29,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "605654": {
@@ -48267,7 +48375,7 @@
     },
     "609733": {
      "age": 31,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "RB"
     },
     "609755": {
@@ -48777,7 +48885,7 @@
     },
     "643228": {
      "age": 30,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "643229": {
@@ -49312,7 +49420,7 @@
     },
     "693599": {
      "age": 28,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "695405": {
@@ -49327,7 +49435,7 @@
     },
     "696443": {
      "age": 29,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "696646": {
@@ -49372,7 +49480,7 @@
     },
     "704138": {
      "age": 27,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "RW"
     },
     "704523": {
@@ -49412,7 +49520,7 @@
     },
     "709148": {
      "age": 31,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "RB"
     },
     "709734": {
@@ -49489,6 +49597,11 @@
      "age": 28,
      "on": "2026-12-20",
      "pos": "GK"
+    },
+    "722741": {
+     "age": 27,
+     "on": "2026-12-27",
+     "pos": "LB"
     },
     "723492": {
      "age": 29,
@@ -49587,8 +49700,8 @@
     },
     "728765": {
      "age": 29,
-     "on": "2026-12-19",
-     "pos": "LW"
+     "on": "2026-12-27",
+     "pos": "ST"
     },
     "729093": {
      "age": 29,
@@ -50007,7 +50120,7 @@
     },
     "760398": {
      "age": 30,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "760712": {
@@ -50285,6 +50398,11 @@
      "on": "2026-12-23",
      "pos": "RB"
     },
+    "776159": {
+     "age": 30,
+     "on": "2026-12-27",
+     "pos": "ST"
+    },
     "776584": {
      "age": 29,
      "on": "2026-12-23",
@@ -50447,7 +50565,7 @@
     },
     "789507": {
      "age": 28,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "789509": {
@@ -50470,6 +50588,11 @@
      "on": "2026-12-23",
      "pos": "DM"
     },
+    "789558": {
+     "age": 28,
+     "on": "2026-12-27",
+     "pos": "GK"
+    },
     "789571": {
      "age": 29,
      "on": "2026-12-15",
@@ -50482,7 +50605,7 @@
     },
     "789578": {
      "age": 27,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "CB"
     },
     "789590": {
@@ -50562,7 +50685,7 @@
     },
     "793255": {
      "age": 27,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "793256": {
@@ -50627,7 +50750,7 @@
     },
     "796398": {
      "age": 26,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "GK"
     },
     "796732": {
@@ -50647,7 +50770,7 @@
     },
     "797594": {
      "age": 28,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "797908": {
@@ -50792,7 +50915,7 @@
     },
     "807930": {
      "age": 27,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "809766": {
@@ -50817,7 +50940,7 @@
     },
     "812982": {
      "age": 27,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "LW"
     },
     "813039": {
@@ -50889,6 +51012,11 @@
      "age": 31,
      "on": "2026-12-23",
      "pos": "RB"
+    },
+    "816223": {
+     "age": 30,
+     "on": "2026-12-27",
+     "pos": "CM"
     },
     "816325": {
      "age": 27,
@@ -51384,6 +51512,11 @@
      "age": 26,
      "on": "2026-12-23",
      "pos": "DM"
+    },
+    "846009": {
+     "age": 25,
+     "on": "2026-12-27",
+     "pos": "ST"
     },
     "846033": {
      "age": 26,
@@ -51882,7 +52015,7 @@
     },
     "873559": {
      "age": 28,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "ST"
     },
     "873560": {
@@ -51964,6 +52097,11 @@
      "age": 26,
      "on": "2026-12-23",
      "pos": "CB"
+    },
+    "877763": {
+     "age": 27,
+     "on": "2026-12-27",
+     "pos": "RB"
     },
     "878296": {
      "age": 27,
@@ -52382,7 +52520,7 @@
     },
     "914402": {
      "age": 26,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "LW"
     },
     "914458": {
@@ -52397,7 +52535,7 @@
     },
     "915102": {
      "age": 31,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "DM"
     },
     "915111": {
@@ -52677,7 +52815,7 @@
     },
     "933635": {
      "age": 26,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "LB"
     },
     "933760": {
@@ -53020,6 +53158,11 @@
      "on": "2026-12-23",
      "pos": "GK"
     },
+    "948555": {
+     "age": 26,
+     "on": "2026-12-27",
+     "pos": "CB"
+    },
     "948567": {
      "age": 29,
      "on": "2026-12-26",
@@ -53342,7 +53485,7 @@
     },
     "956161": {
      "age": 24,
-     "on": "2026-12-15",
+     "on": "2026-12-27",
      "pos": "AM"
     },
     "956576": {
@@ -53787,7 +53930,7 @@
     },
     "980381": {
      "age": 26,
-     "on": "2026-12-19",
+     "on": "2026-12-27",
      "pos": "LB"
     },
     "980792": {
@@ -53930,9 +54073,9 @@
     "112": "2026-12-26T17:10:33.705000+00:00",
     "130": "2026-12-26T17:10:33.705000+00:00",
     "268": "2026-12-26T17:10:33.705000+00:00",
-    "40": "2026-12-26T16:10:34.766580+00:00",
-    "47": "2026-12-26T16:10:34.766580+00:00",
-    "48": "2026-12-26T16:10:34.766580+00:00",
+    "40": "2026-12-27T04:10:47.552895+00:00",
+    "47": "2026-12-27T04:10:47.552895+00:00",
+    "48": "2026-12-27T04:10:47.552895+00:00",
     "53": "2026-12-26T16:30:51.825381+00:00",
     "54": "2026-12-26T16:30:51.825381+00:00",
     "55": "2026-12-26T16:30:51.825381+00:00",
@@ -55703,11 +55846,11 @@
      "low": false,
      "name": "Marcos Peano",
      "player_id": 787458,
-     "sole": false,
+     "sole": true,
      "stat": "ball_recovery",
      "team": "RAAL La Louvi\u00e8re",
      "team_id": 1218969,
-     "value": "10.9"
+     "value": "11.1"
     },
     "40|big_chance_created": {
      "cc": null,
@@ -55727,13 +55870,13 @@
      "fmt": "number",
      "label": "Big chances missed",
      "low": false,
-     "name": "Nicol\u00f2 Tresoldi",
-     "player_id": 1334552,
-     "sole": false,
+     "name": "Goduine Koyalipou",
+     "player_id": 864154,
+     "sole": true,
      "stat": "big_chance_missed",
-     "team": "Club Brugge",
-     "team_id": 8342,
-     "value": "11"
+     "team": "Kortrijk",
+     "team_id": 8571,
+     "value": "12"
     },
     "40|clean_sheet": {
      "cc": null,
@@ -55742,11 +55885,11 @@
      "low": false,
      "name": "Herv\u00e9 Koffi",
      "player_id": 695405,
-     "sole": false,
+     "sole": true,
      "stat": "clean_sheet",
      "team": "Union St.Gilloise",
      "team_id": 7978,
-     "value": "8"
+     "value": "9"
     },
     "40|defensive_contributions": {
      "cc": null,
@@ -55759,20 +55902,20 @@
      "stat": "defensive_contributions",
      "team": "Union St.Gilloise",
      "team_id": 7978,
-     "value": "14.8"
+     "value": "14.7"
     },
     "40|effective_clearance": {
      "cc": null,
      "fmt": "fraction",
      "label": "Clearances per 90",
      "low": false,
-     "name": "Christian Burgess",
-     "player_id": 332300,
+     "name": "Ross Sykes",
+     "player_id": 768266,
      "sole": true,
      "stat": "effective_clearance",
-     "team": "Gent",
-     "team_id": 9991,
-     "value": "8.4"
+     "team": "Union St.Gilloise",
+     "team_id": 7978,
+     "value": "8.8"
     },
     "40|error_lead_to_shot": {
      "cc": null,
@@ -55924,36 +56067,36 @@
      "low": false,
      "name": "Roggerio Nyakossi",
      "player_id": 1270037,
-     "sole": true,
+     "sole": false,
      "stat": "interception",
      "team": "OH Leuven",
      "team_id": 1773,
-     "value": "3.0"
+     "value": "2.9"
     },
     "40|lbp_total": {
      "cc": null,
      "fmt": "fraction",
      "label": "Line-breaking passes per 90",
      "low": false,
-     "name": "Adem Zorgane",
-     "player_id": 972406,
+     "name": "Joris Kayembe Ditu",
+     "player_id": 500932,
      "sole": true,
      "stat": "lbp_total",
-     "team": "Union St.Gilloise",
-     "team_id": 7978,
-     "value": "16.8"
+     "team": "Genk",
+     "team_id": 9987,
+     "value": "16.3"
     },
     "40|mins_played": {
      "cc": null,
      "fmt": "number",
      "label": "Minutes played",
      "low": false,
-     "name": "Brandon Mechele",
-     "player_id": 445873,
+     "name": "Andreas Jungdal",
+     "player_id": 1183740,
      "sole": false,
      "stat": "mins_played",
-     "team": "Club Brugge",
-     "team_id": 8342,
+     "team": "Westerlo",
+     "team_id": 10001,
      "value": "1440"
     },
     "40|ontarget_scoring_att": {
@@ -56039,13 +56182,13 @@
      "fmt": "fraction",
      "label": "FotMob rating",
      "low": false,
-     "name": "Siebe Schrijvers",
-     "player_id": 354494,
+     "name": "Massir\u00e9 Sylla",
+     "player_id": 1670317,
      "sole": true,
      "stat": "rating",
-     "team": "OH Leuven",
-     "team_id": 1773,
-     "value": "7.95"
+     "team": "Union St.Gilloise",
+     "team_id": 7978,
+     "value": "7.99"
     },
     "40|red_card": {
      "cc": null,
@@ -56178,17 +56321,17 @@
      "value": "7"
     },
     "47|_expected_goals_and_expected_assists_per_90": {
-     "cc": "ENG",
+     "cc": "FRA",
      "fmt": "fraction",
      "label": "xG + xA per 90",
      "low": false,
-     "name": "Jack Hinshelwood",
-     "player_id": 1251334,
+     "name": "Jean-Philippe Mateta",
+     "player_id": 706297,
      "sole": true,
      "stat": "_expected_goals_and_expected_assists_per_90",
-     "team": "Brighton and Hove Albion",
-     "team_id": 10204,
-     "value": "0.93"
+     "team": "Crystal Palace",
+     "team_id": 9826,
+     "value": "0.91"
     },
     "47|_goals_and_goal_assist": {
      "cc": "NOR",
@@ -56201,7 +56344,7 @@
      "stat": "_goals_and_goal_assist",
      "team": "Manchester City",
      "team_id": 8456,
-     "value": "15"
+     "value": "17"
     },
     "47|_goals_prevented": {
      "cc": "NED",
@@ -56214,20 +56357,20 @@
      "stat": "_goals_prevented",
      "team": "Brighton and Hove Albion",
      "team_id": 10204,
-     "value": "7.6"
+     "value": "7.9"
     },
     "47|_save_percentage": {
-     "cc": "IRL",
+     "cc": "GRE",
      "fmt": "percent",
      "label": "Save percentage",
      "low": false,
-     "name": "Caoimh\u00edn Kelleher",
-     "player_id": 776689,
+     "name": "Konstantinos Tzolakis",
+     "player_id": 1072068,
      "sole": true,
      "stat": "_save_percentage",
-     "team": "Brentford",
-     "team_id": 9937,
-     "value": "81.2%"
+     "team": "Hull City",
+     "team_id": 8667,
+     "value": "81.3%"
     },
     "47|accurate_long_balls": {
      "cc": "SUI",
@@ -56253,7 +56396,7 @@
      "stat": "accurate_pass",
      "team": "Fulham",
      "team_id": 9879,
-     "value": "99.1"
+     "value": "94.4"
     },
     "47|ball_recovery": {
      "cc": "SCO",
@@ -56292,7 +56435,7 @@
      "stat": "big_chance_missed",
      "team": "Everton",
      "team_id": 8668,
-     "value": "21"
+     "value": "22"
     },
     "47|clean_sheet": {
      "cc": "NED",
@@ -56305,7 +56448,7 @@
      "stat": "clean_sheet",
      "team": "Brighton and Hove Albion",
      "team_id": 10204,
-     "value": "10"
+     "value": "11"
     },
     "47|defensive_contributions": {
      "cc": "SCO",
@@ -56347,17 +56490,17 @@
      "value": "5"
     },
     "47|expected_assists": {
-     "cc": "POR",
+     "cc": "GER",
      "fmt": "fraction",
      "label": "Expected assist (xA)",
      "low": false,
-     "name": "Bruno Fernandes",
-     "player_id": 422685,
-     "sole": false,
+     "name": "Pascal Gro\u00df",
+     "player_id": 167008,
+     "sole": true,
      "stat": "expected_assists",
-     "team": "Manchester United",
-     "team_id": 10260,
-     "value": "4.3"
+     "team": "Brighton and Hove Albion",
+     "team_id": 10204,
+     "value": "4.4"
     },
     "47|expected_assists_per_90": {
      "cc": "ENG",
@@ -56370,7 +56513,7 @@
      "stat": "expected_assists_per_90",
      "team": "Liverpool",
      "team_id": 8650,
-     "value": "0.39"
+     "value": "0.50"
     },
     "47|expected_goals": {
      "cc": "NOR",
@@ -56383,7 +56526,7 @@
      "stat": "expected_goals",
      "team": "Manchester City",
      "team_id": 8456,
-     "value": "12.7"
+     "value": "13.4"
     },
     "47|expected_goals_per_90": {
      "cc": "FRA",
@@ -56409,7 +56552,7 @@
      "stat": "expected_goalsontarget",
      "team": "Manchester City",
      "team_id": 8456,
-     "value": "13.9"
+     "value": "14.3"
     },
     "47|fouls": {
      "cc": "ESP",
@@ -56448,7 +56591,7 @@
      "stat": "goals",
      "team": "Manchester City",
      "team_id": 8456,
-     "value": "15"
+     "value": "16"
     },
     "47|goals_conceded": {
      "cc": "NED",
@@ -56461,7 +56604,7 @@
      "stat": "goals_conceded",
      "team": "Brighton and Hove Albion",
      "team_id": 10204,
-     "value": "0.7"
+     "value": "0.6"
     },
     "47|goals_per_90": {
      "cc": "BRA",
@@ -56500,33 +56643,33 @@
      "stat": "lbp_total",
      "team": "Fulham",
      "team_id": 9879,
-     "value": "25.5"
+     "value": "24.3"
     },
     "47|mins_played": {
-     "cc": "ENG",
+     "cc": "BRA",
      "fmt": "number",
      "label": "Minutes played",
      "low": false,
-     "name": "James Trafford",
-     "player_id": 1187213,
+     "name": "Alisson Becker",
+     "player_id": 319784,
      "sole": false,
      "stat": "mins_played",
-     "team": "Leeds United",
-     "team_id": 8463,
+     "team": "Liverpool",
+     "team_id": 8650,
      "value": "1530"
     },
     "47|ontarget_scoring_att": {
-     "cc": "WAL",
+     "cc": "ENG",
      "fmt": "fraction",
      "label": "Shots on target per 90",
      "low": false,
-     "name": "Lewis Koumas",
-     "player_id": 1364042,
-     "sole": false,
+     "name": "Joe Gelhardt",
+     "player_id": 956161,
+     "sole": true,
      "stat": "ontarget_scoring_att",
-     "team": "Liverpool",
-     "team_id": 8650,
-     "value": "2.4"
+     "team": "Hull City",
+     "team_id": 8667,
+     "value": "2.6"
     },
     "47|outfielder_block": {
      "cc": "AUS",
@@ -56591,7 +56734,7 @@
      "stat": "phys_sprints",
      "team": "Bournemouth",
      "team_id": 8678,
-     "value": "315"
+     "value": "332"
     },
     "47|phys_sprints_per_90": {
      "cc": "BEL",
@@ -56604,7 +56747,7 @@
      "stat": "phys_sprints_per_90",
      "team": "Newcastle United",
      "team_id": 10261,
-     "value": "27.1"
+     "value": "27.0"
     },
     "47|phys_tdc": {
      "cc": "GER",
@@ -56617,20 +56760,20 @@
      "stat": "phys_tdc",
      "team": "Brighton and Hove Albion",
      "team_id": 10204,
-     "value": "193.2 km"
+     "value": "205.7 km"
     },
     "47|phys_tdc_per_90": {
-     "cc": "GER",
+     "cc": "POR",
      "fmt": "meter",
      "label": "Distance per 90",
      "low": false,
-     "name": "Anton Stach",
-     "player_id": 881735,
+     "name": "Florentino",
+     "player_id": 793255,
      "sole": true,
      "stat": "phys_tdc_per_90",
-     "team": "Leeds United",
-     "team_id": 8463,
-     "value": "12.5 km"
+     "team": "Ipswich Town",
+     "team_id": 9902,
+     "value": "12.9 km"
     },
     "47|phys_ts": {
      "cc": "SWE",
@@ -56659,17 +56802,17 @@
      "value": "4.3"
     },
     "47|rating": {
-     "cc": "POR",
+     "cc": "NOR",
      "fmt": "fraction",
      "label": "FotMob rating",
      "low": false,
-     "name": "Bruno Fernandes",
-     "player_id": 422685,
+     "name": "Erling Haaland",
+     "player_id": 737066,
      "sole": true,
      "stat": "rating",
-     "team": "Manchester United",
-     "team_id": 10260,
-     "value": "7.80"
+     "team": "Manchester City",
+     "team_id": 8456,
+     "value": "7.81"
     },
     "47|red_card": {
      "cc": "BRA",
@@ -56708,7 +56851,7 @@
      "stat": "total_att_assist",
      "team": "Liverpool",
      "team_id": 8650,
-     "value": "52"
+     "value": "53"
     },
     "47|total_high_claim": {
      "cc": "GRE",
@@ -56717,11 +56860,11 @@
      "low": false,
      "name": "Konstantinos Tzolakis",
      "player_id": 1072068,
-     "sole": true,
+     "sole": false,
      "stat": "total_high_claim",
      "team": "Hull City",
      "team_id": 8667,
-     "value": "2.0"
+     "value": "1.9"
     },
     "47|total_keeper_sweeper": {
      "cc": "ENG",
@@ -56737,17 +56880,17 @@
      "value": "1.5"
     },
     "47|total_scoring_att": {
-     "cc": "BRA",
+     "cc": "ENG",
      "fmt": "fraction",
      "label": "Shots per 90",
      "low": false,
-     "name": "Est\u00eav\u00e3o",
-     "player_id": 1580774,
+     "name": "Joe Gelhardt",
+     "player_id": 956161,
      "sole": true,
      "stat": "total_scoring_att",
-     "team": "Chelsea",
-     "team_id": 8455,
-     "value": "4.7"
+     "team": "Hull City",
+     "team_id": 8667,
+     "value": "5.9"
     },
     "47|total_tackle": {
      "cc": "SCO",
@@ -56851,7 +56994,7 @@
      "stat": "_save_percentage",
      "team": "Birmingham City",
      "team_id": 8658,
-     "value": "77.6%"
+     "value": "78.3%"
     },
     "48|accurate_long_balls": {
      "cc": null,
@@ -56864,20 +57007,20 @@
      "stat": "accurate_long_balls",
      "team": "Wolverhampton Wanderers",
      "team_id": 8602,
-     "value": "6.9"
+     "value": "6.3"
     },
     "48|accurate_pass": {
      "cc": null,
      "fmt": "fraction",
      "label": "Accurate passes per 90",
      "low": false,
-     "name": "David Turnbull",
-     "player_id": 750845,
+     "name": "Adilson Malanda",
+     "player_id": 1218243,
      "sole": true,
      "stat": "accurate_pass",
-     "team": "Cardiff City",
-     "team_id": 8344,
-     "value": "76.9"
+     "team": "Middlesbrough",
+     "team_id": 8549,
+     "value": "73.5"
     },
     "48|ball_recovery": {
      "cc": null,
@@ -56916,7 +57059,7 @@
      "stat": "big_chance_missed",
      "team": "Cardiff City",
      "team_id": 8344,
-     "value": "13"
+     "value": "15"
     },
     "48|clean_sheet": {
      "cc": null,
@@ -57001,13 +57144,13 @@
      "fmt": "fraction",
      "label": "Expected goals (xG)",
      "low": false,
-     "name": "Will Lankshear",
-     "player_id": 1417094,
-     "sole": false,
+     "name": "Yousef Salech",
+     "player_id": 1183360,
+     "sole": true,
      "stat": "expected_goals",
-     "team": "Middlesbrough",
-     "team_id": 8549,
-     "value": "12.5"
+     "team": "Cardiff City",
+     "team_id": 8344,
+     "value": "12.9"
     },
     "48|expected_goals_per_90": {
      "cc": null,
@@ -57046,7 +57189,7 @@
      "stat": "fouls",
      "team": "Stoke City",
      "team_id": 10194,
-     "value": "4.0"
+     "value": "4.1"
     },
     "48|goal_assist": {
      "cc": null,
@@ -57078,14 +57221,14 @@
      "cc": null,
      "fmt": "fraction",
      "label": "Goals conceded per 90",
-     "low": false,
+     "low": true,
      "name": "James Beadle",
      "player_id": 1431281,
-     "sole": false,
+     "sole": true,
      "stat": "goals_conceded",
      "team": "Birmingham City",
      "team_id": 8658,
-     "value": "0.9"
+     "value": "0.8"
     },
     "48|goals_per_90": {
      "cc": null,
@@ -57111,7 +57254,7 @@
      "stat": "interception",
      "team": "Preston North End",
      "team_id": 8411,
-     "value": "3.0"
+     "value": "2.9"
     },
     "48|lbp_total": {
      "cc": null,
@@ -57131,12 +57274,12 @@
      "fmt": "number",
      "label": "Minutes played",
      "low": false,
-     "name": "Radek V\u00edtek",
-     "player_id": 1360352,
-     "sole": true,
+     "name": "Anthony Patterson",
+     "player_id": 968912,
+     "sole": false,
      "stat": "mins_played",
-     "team": "Middlesbrough",
-     "team_id": 8549,
+     "team": "Wrexham",
+     "team_id": 9841,
      "value": "2070"
     },
     "48|ontarget_scoring_att": {
@@ -57209,12 +57352,12 @@
      "fmt": "fraction",
      "label": "Possession won final 3rd per 90",
      "low": false,
-     "name": "Sonny Carey",
-     "player_id": 1081081,
-     "sole": false,
+     "name": "Adam Idah",
+     "player_id": 846009,
+     "sole": true,
      "stat": "poss_won_att_3rd",
-     "team": "Charlton Athletic",
-     "team_id": 8451,
+     "team": "Swansea City",
+     "team_id": 10003,
      "value": "1.4"
     },
     "48|rating": {
@@ -57250,11 +57393,11 @@
      "low": false,
      "name": "Daniel Peretz",
      "player_id": 949321,
-     "sole": false,
+     "sole": true,
      "stat": "saves",
      "team": "Southampton",
      "team_id": 8466,
-     "value": "4.2"
+     "value": "4.1"
     },
     "48|total_att_assist": {
      "cc": null,
@@ -57293,7 +57436,7 @@
      "stat": "total_keeper_sweeper",
      "team": "Portsmouth",
      "team_id": 8462,
-     "value": "1.6"
+     "value": "1.5"
     },
     "48|total_scoring_att": {
      "cc": null,
@@ -57319,7 +57462,7 @@
      "stat": "total_tackle",
      "team": "Portsmouth",
      "team_id": 8462,
-     "value": "4.3"
+     "value": "4.4"
     },
     "48|touches_in_opp_box": {
      "cc": null,
@@ -60855,8 +60998,8 @@
      "on": "2026-12-26"
     },
     "40|1670317": {
-     "min": 989,
-     "on": "2026-12-15"
+     "min": 1169,
+     "on": "2026-12-27"
     },
     "40|1916867": {
      "min": 358,
@@ -60867,8 +61010,8 @@
      "on": "2026-12-18"
     },
     "47|1072068": {
-     "min": 1350,
-     "on": "2026-12-15"
+     "min": 1530,
+     "on": "2026-12-27"
     },
     "47|1131987": {
      "min": 1350,
@@ -60929,6 +61072,10 @@
     "47|942368": {
      "min": 749,
      "on": "2026-12-15"
+    },
+    "47|956161": {
+     "min": 138,
+     "on": "2026-12-27"
     },
     "48|1254170": {
      "min": 1253,
@@ -61167,11 +61314,13 @@
     "40|goal_assist|1267276": "2026-12-15",
     "40|goals|1334552": "2026-12-15",
     "40|interception|1270037": "2026-12-26",
+    "40|rating|1670317": "2026-12-27",
     "40|total_high_claim|1134460": "2026-12-15",
     "40|total_keeper_sweeper|1229804": "2026-12-15",
     "40|total_tackle|1381856": "2026-12-26",
     "40|won_contest|1186529": "2026-12-15",
     "47|_goals_prevented|1131987": "2026-12-21",
+    "47|_save_percentage|1072068": "2026-12-27",
     "47|clean_sheet|1131987": "2026-12-15",
     "47|expected_assists_per_90|1597668": "2026-12-27",
     "47|goal_assist|1520063": "2026-12-22",
@@ -61187,7 +61336,7 @@
     "48|defensive_contributions|1524716": "2026-12-19",
     "48|effective_clearance|1524716": "2026-12-15",
     "48|expected_goalsontarget|1417094": "2026-12-15",
-    "48|expected_goals|1417094": "2026-12-15",
+    "48|expected_goals|1183360": "2026-12-27",
     "48|goals_conceded|1431281": "2026-12-15",
     "48|goals_per_90|1417094": "2026-12-15",
     "48|goals|1417094": "2026-12-15",
@@ -95689,11 +95838,14 @@
   "stats/nino:2026-12-26:adrian": "2026-12-26T14:10:33.130266+00:00",
   "stats/nyakossi:2026-12-26:roggerio": "2026-12-26T16:10:34.766580+00:00",
   "stats/nyoni:2026-12-20:trey": "2026-12-20T18:50:34.441447+00:00",
+  "stats/salech:2026-12-27:yousef": "2026-12-27T04:10:47.552895+00:00",
   "stats/spileers:2026-12-21:jorne": "2026-12-21T03:00:54.470585+00:00",
   "stats/stankovic:2026-12-20:filip": "2026-12-20T15:20:37.970411+00:00",
+  "stats/sylla:2026-12-27:massire": "2026-12-27T04:10:47.552895+00:00",
   "stats/tresoldi:2026-12-20:nicolo": "2026-12-20T15:00:44.184756+00:00",
   "stats/tresoldi:2026-12-26:nicolo": "2026-12-26T16:10:34.766580+00:00",
   "stats/trujillano:2026-12-24": "2026-12-24T23:10:32.653641+00:00",
+  "stats/tzolakis:2026-12-27:konstantinos": "2026-12-27T04:10:47.552895+00:00",
   "stats/verbruggen:2026-12-21:bart": "2026-12-21T03:00:54.470585+00:00",
   "stats/yamal:2026-12-23:lamine": "2026-12-23T20:10:35.945862+00:00",
   "stats/zalewski:2026-12-21:nicola": "2026-12-21T03:30:38.755069+00:00",
