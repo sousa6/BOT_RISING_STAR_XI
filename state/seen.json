@@ -3869,6 +3869,7 @@
   "500066a4c0660e4f": "2026-12-20T07:55:55.773174+00:00",
   "500c15ff95a3e9a8": "2026-12-21T14:10:36.528007+00:00",
   "500c55e017e71d18": "2026-12-25T21:00:46.590551+00:00",
+  "500de395a2256c01": "2026-12-27T02:20:33.896211+00:00",
   "50104e7f58630e0e": "2026-12-23T07:30:42.936033+00:00",
   "5024d38592e1268d": "2026-12-21T17:30:45.780685+00:00",
   "50268e927aceb6da": "2026-12-20T19:15:11.315954+00:00",
@@ -8683,6 +8684,7 @@
   "b324f1a8432eb441": "2026-12-25T22:50:37.105454+00:00",
   "b329665d2d6849ad": "2026-12-23T02:40:49.268718+00:00",
   "b32e164b6960286c": "2026-12-23T14:30:41.726945+00:00",
+  "b32e542b67e77ea1": "2026-12-27T02:20:33.896211+00:00",
   "b32fab56a844e365": "2026-12-23T21:50:47.826640+00:00",
   "b331f2eabafff66f": "2026-12-21T14:40:29.531773+00:00",
   "b338790fc5d570a8": "2026-12-24T00:00:45.726343+00:00",
@@ -12129,6 +12131,7 @@
   "fbab886dab42b299": "2026-12-22T18:00:46.986999+00:00",
   "fbad2faa42718472": "2026-12-20T22:20:31.548486+00:00",
   "fbb72ace57ce37c6": "2026-12-22T23:50:33.291579+00:00",
+  "fbc603de91800165": "2026-12-27T02:20:33.896211+00:00",
   "fbc6a45f219ddd52": "2026-12-23T20:10:35.945862+00:00",
   "fbc7817d76ddfc81": "2026-12-23T18:40:36.582097+00:00",
   "fbc9d9016380125a": "2026-12-26T02:50:37.673407+00:00",
@@ -12368,10 +12371,6 @@
    "b4403c86268e45c7": {
     "count": 1,
     "until": "2026-12-20T11:30:44.873088+00:00"
-   },
-   "c08680c60aa91ee5": {
-    "count": 1,
-    "until": "2026-12-20T01:30:40.081681+00:00"
    },
    "c8b12b4c90a9bec7": {
     "count": 1,
@@ -13356,13 +13355,13 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News it-IT (\"UEFA Youth League\" OR \"Youth League\") falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 17,
-       "runs": 7,
+       "n": 18,
+       "runs": 8,
        "who": {
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
@@ -13385,9 +13384,10 @@
        }
       }
      },
-     "llm": 34,
-     "runs": 15,
+     "llm": 39,
+     "runs": 16,
      "sent": {
+      "news": 1,
       "performances": 1,
       "statistical": 1
      }
@@ -13396,7 +13396,7 @@
    "reported": "2026-12-25",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25114,54 +25114,6 @@
   },
   "sent_news": [
    {
-    "category": "transfer",
-    "club": "Monza",
-    "event_date": "2026-12-22",
-    "facts": [
-     "Atletico have joined the race to sign Monza striker Varela.",
-     "The report says Varela faces competition from Serie A clubs."
-    ],
-    "names": [
-     "Varela",
-     "Gustavo Varela"
-    ],
-    "related_club": "Atletico",
-    "sent": "2026-12-23T00:20:58.993279+00:00",
-    "title": "Italian media: Atletico join race for Monza striker Varela as Serie A giants face competition - \u61c2\u7403\u5e1d"
-   },
-   {
-    "category": "transfer",
-    "club": "Dinamo Tbilisi",
-    "event_date": "2026-12-22",
-    "facts": [
-     "The 22 December 2026 article reports Juventus have identified 16-year-old Tornike Kvaratskhelia as a prospect.",
-     "He is the younger brother of Paris Saint-Germain star Khvicha Kvaratskhelia.",
-     "The article says he has impressed with Dinamo Tbilisi and Georgia's youth national teams.",
-     "Barcelona, Bayern Munich and Paris Saint-Germain are also reportedly interested."
-    ],
-    "names": [
-     "Tornike Kvaratskhelia"
-    ],
-    "related_club": "Juventus",
-    "sent": "2026-12-23T00:23:18.940150+00:00",
-    "title": "Juve, colpo a sorpresa dalla Georgia, Inter: Chivu sotto accusa dopo il ko in Supercoppa"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-22",
-    "facts": [
-     "Tornike is described as the younger brother of Khvicha Kvaratskhelia.",
-     "The article describes Tornike as a young talent who could soon become a prominent figure in European football.",
-     "Juventus is following Tornike."
-    ],
-    "names": [
-     "Tornike"
-    ],
-    "related_club": "Juventus",
-    "sent": "2026-12-23T00:23:18.940150+00:00",
-    "title": "Tutti pazzi per il fratello di Kvaratskhelia, anche la Juventus lo segue"
-   },
-   {
     "category": "performance",
     "club": "Sporting",
     "event_date": "2026-12-22",
@@ -29284,6 +29236,25 @@
     "opponent": "Fulham",
     "sent": "2026-12-27T00:20:37.348176+00:00",
     "title": "Fulham vs Brighton: Hinshelwood Double as Brighton Win 4-0 at Craven Cottage"
+   },
+   {
+    "category": "transfer",
+    "club": "ASC HLM Dakar",
+    "competition": "FIFA U-17 World Cup",
+    "event_date": "2026-12-26",
+    "facts": [
+     "Palmeiras submitted an official offer to ASC HLM Dakar for 17-year-old forward Ibrahima Dione.",
+     "ASC HLM Dakar responded with a counteroffer, and the clubs are negotiating.",
+     "Palmeiras hopes to bring Dione for a trial with its youth teams in early 2027 and is discussing a possible future purchase of his economic rights.",
+     "Barcelona has also made contact about bringing Dione into its youth setup, according to Sport and Africafoot.",
+     "At the U-17 World Cup, Dione scored 3 goals and provided 2 assists as Senegal finished third."
+    ],
+    "names": [
+     "Ibrahima Dione"
+    ],
+    "related_club": "Palmeiras and Barcelona",
+    "sent": "2026-12-27T02:20:33.896211+00:00",
+    "title": "Palmeiras disputa joia senegalesa com o Bar\u00e7a. Foto: Fran Santiago/Getty Images"
    }
   ],
   "stat_leaders": {
@@ -95309,6 +95280,7 @@
   "news/dione:2026-12-24:ibrahima": "2026-12-24T11:10:42.832516+00:00",
   "news/dione:2026-12-25:ibrahima": "2026-12-25T00:50:44.245832+00:00",
   "news/dione:2026-12-26:ibrahima": "2026-12-26T12:20:50.033323+00:00",
+  "news/dione:2026-12-27:ibrahima": "2026-12-27T02:20:33.896211+00:00",
   "news/doak:2026-12-26:ben": "2026-12-26T08:50:37.538312+00:00",
   "news/dominguez:2026-12-23:jorge": "2026-12-23T16:40:31.358418+00:00",
   "news/donato:2026-12-24:andrea": "2026-12-24T15:50:39.981974+00:00",
