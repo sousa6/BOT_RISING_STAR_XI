@@ -8642,6 +8642,7 @@
   "b5360e7c6cc41670": "2026-12-23T20:30:45.508506+00:00",
   "b538c77cbef4f92b": "2026-12-23T10:10:33.072089+00:00",
   "b541e7d76eefa865": "2026-12-21T12:10:36.434377+00:00",
+  "b542cdc304eef426": "2026-12-28T07:30:40.708098+00:00",
   "b54abf99739fc15c": "2026-12-26T09:40:38.030953+00:00",
   "b54d2ac30916022d": "2026-12-21T23:20:33.953371+00:00",
   "b54db61fe55e67ae": "2026-12-22T15:50:32.436941+00:00",
@@ -9877,6 +9878,7 @@
   "d030bf9d1813ac3f": "2026-12-21T08:50:41.131156+00:00",
   "d03d9230223aa2e1": "2026-12-22T17:08:42.200918+00:00",
   "d03dae6784226f21": "2026-12-24T14:40:38.418545+00:00",
+  "d0476ca2696dad34": "2026-12-28T07:30:40.708098+00:00",
   "d0480941f4c7a17e": "2026-12-23T09:10:31.286403+00:00",
   "d0495a1888c9734a": "2026-12-22T22:30:58.947974+00:00",
   "d049c11d725312c2": "2026-12-22T03:50:27.731706+00:00",
@@ -10562,6 +10564,7 @@
   "de6fbeff07f3239d": "2026-12-26T20:46:38.041593+00:00",
   "de74bd97c805f1c9": "2026-12-21T16:30:40.047440+00:00",
   "de7cb51b3c0b8253": "2026-12-24T09:00:48.483546+00:00",
+  "de80fcd34931d829": "2026-12-28T07:30:40.708098+00:00",
   "de9e08116e4da11e": "2026-12-26T14:10:33.130266+00:00",
   "dea0f4d666bdc06d": "2026-12-21T15:20:56.592262+00:00",
   "dea9f7f8d3f25281": "2026-12-27T20:20:34.824791+00:00",
@@ -10864,6 +10867,7 @@
   "e55d5c0cd63a71d4": "2026-12-27T11:50:32.670750+00:00",
   "e567362a6978d516": "2026-12-25T23:30:35.801367+00:00",
   "e56a287a3faf0d79": "2026-12-22T05:40:32.303526+00:00",
+  "e56f82ab5d126fe5": "2026-12-28T07:30:40.708098+00:00",
   "e572cbc068cd8257": "2026-12-24T22:40:32.831343+00:00",
   "e5788efa222bbf48": "2026-12-24T10:00:58.180162+00:00",
   "e582421870c14b3a": "2026-12-21T08:50:41.131156+00:00",
@@ -11202,6 +11206,7 @@
   "ecb09aeeb9210332": "2026-12-22T15:50:32.436941+00:00",
   "ecb1fd95615f954c": "2026-12-28T07:10:32.875894+00:00",
   "ecb20097fdf824b8": "2026-12-22T09:50:34.570330+00:00",
+  "ecb6b98ebd274706": "2026-12-28T07:30:40.708098+00:00",
   "ecb733c26aec6a88": "2026-12-24T04:50:29.895009+00:00",
   "ecb8aef894917bc4": "2026-12-27T21:50:36.111402+00:00",
   "ecbe6898b42da3c7": "2026-12-25T13:50:33.907325+00:00",
@@ -13137,26 +13142,26 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"U20 World Cup\" OR \"U-20 World Cup\") falhou: 429 Client Error: Too Many Requests for url: news.g\u2026",
-       "n": 60,
-       "runs": 25,
+       "n": 64,
+       "runs": 26,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
-        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 3,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 4,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 3,
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (\"wonderkid\" football)": 1,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 5,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 4,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 5,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 4,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 4,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 5,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 4,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 5,
@@ -13190,10 +13195,10 @@
        }
       }
      },
-     "llm": 87,
-     "runs": 46,
+     "llm": 91,
+     "runs": 47,
      "sent": {
-      "news": 3,
+      "news": 4,
       "season": 1,
       "statistical": 3
      }
@@ -13202,7 +13207,7 @@
    "reported": "2026-12-27",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 48,
+  "news_search_cursor": 6,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -29533,6 +29538,21 @@
     "related_club": "Legia Warsaw",
     "sent": "2026-12-28T06:50:33.061928+00:00",
     "title": "Legia Warsaw sign 19-year-old defender Nikodem Le\u015bniak-Paduch from Ruch Chorz\u00f3w - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "event_date": "2026-12-28",
+    "facts": [
+     "The headline reports that Gittens and Roma are getting closer to a deal.",
+     "It says a move by D\u2019Amico could unlock the negotiations.",
+     "The headline also mentions updates on Garnacho but gives no details."
+    ],
+    "names": [
+     "Gittens"
+    ],
+    "related_club": "Roma",
+    "sent": "2026-12-28T07:30:40.708098+00:00",
+    "title": "Gittens e la Roma si avvicinano: la mossa di D\u2019Amico che pu\u00f2 sbloccare la trattativa. E ci sono novit\u00e0 su Garnacho - Corriere dello Sport"
    }
   ],
   "stat_leaders": {
@@ -95748,6 +95768,7 @@
   "news/ghanem:2026-12-23:muawiya": "2026-12-23T19:50:34.553365+00:00",
   "news/ghilardi:2026-12-23": "2026-12-23T13:01:00.582324+00:00",
   "news/gittens:2026-12-21": "2026-12-21T09:00:45.149851+00:00",
+  "news/gittens:2026-12-28": "2026-12-28T07:30:40.708098+00:00",
   "news/gnonto:2026-12-25:wilfried": "2026-12-25T22:40:45.353237+00:00",
   "news/goffi:2026-12-27:maxima": "2026-12-27T17:10:37.983381+00:00",
   "news/gomez:2026-12-22:diego": "2026-12-22T16:00:48.199232+00:00",
