@@ -1646,6 +1646,7 @@
   "23c85c07c45047ff": "2026-12-26T18:20:37.920522+00:00",
   "23ca4b332df16367": "2026-12-27T16:30:44.820784+00:00",
   "23cbc3ea5dca9a24": "2026-12-23T17:40:43.023341+00:00",
+  "23cbe09c36bdf6c3": "2026-12-28T06:50:33.061928+00:00",
   "23cdb5401d12e679": "2026-12-22T22:20:36.541962+00:00",
   "23d0569820e495f7": "2026-12-22T18:50:31.072475+00:00",
   "23d187453bb1229e": "2026-12-25T00:30:52.706167+00:00",
@@ -3766,6 +3767,7 @@
   "4f32646c0a8d9fe4": "2026-12-25T01:30:39.003810+00:00",
   "4f32f8328f5dc4ec": "2026-12-28T02:50:36.418000+00:00",
   "4f4042f055c13e1c": "2026-12-25T14:50:39.221097+00:00",
+  "4f53419cd77e094f": "2026-12-28T06:50:33.061928+00:00",
   "4f5722346002d260": "2026-12-24T15:10:38.416144+00:00",
   "4f58610e6ad0fbba": "2026-12-22T10:10:38.757552+00:00",
   "4f61056060f51b8e": "2026-12-25T17:00:51.070090+00:00",
@@ -4151,6 +4153,7 @@
   "5717385956df0314": "2026-12-22T05:40:32.303526+00:00",
   "571b3ec0f97e4f51": "2026-12-26T09:20:33.189985+00:00",
   "571ee00e6ef6d6ec": "2026-12-26T11:10:44.895950+00:00",
+  "5721490cee1865e8": "2026-12-28T06:50:33.061928+00:00",
   "572682c677285573": "2026-12-27T10:10:34.509092+00:00",
   "572c7a9a67bbcec4": "2026-12-25T18:00:48.986637+00:00",
   "572c975392fa6e9a": "2026-12-22T15:50:32.436941+00:00",
@@ -4623,6 +4626,7 @@
   "6140382519af7826": "2026-12-22T16:10:38.076851+00:00",
   "61474a9de0b3e63a": "2026-12-24T04:10:33.966712+00:00",
   "61663ced5638d925": "2026-12-26T14:00:47.520809+00:00",
+  "616b7084406331ca": "2026-12-28T06:50:33.061928+00:00",
   "616c170a219cacad": "2026-12-23T06:40:37.135312+00:00",
   "6175d0f11e355cae": "2026-12-27T17:10:37.983381+00:00",
   "617a1ee71ca92cbc": "2026-12-24T09:20:43.055744+00:00",
@@ -8173,6 +8177,7 @@
   "abc8c51e8c956eeb": "2026-12-24T11:40:48.014891+00:00",
   "abdb6acff2cd1c1b": "2026-12-23T11:30:45.422556+00:00",
   "abdc5cf87fd69e89": "2026-12-24T12:40:33.837985+00:00",
+  "abe220bca9092b20": "2026-12-28T06:50:33.061928+00:00",
   "abe346ee78cab0e6": "2026-12-27T20:10:38.369290+00:00",
   "abe5192d87099838": "2026-12-25T14:50:39.221097+00:00",
   "abe7d4aae2dfb56f": "2026-12-27T20:40:35.043611+00:00",
@@ -9356,6 +9361,7 @@
   "c3665e066bc2d984": "2026-12-23T22:10:38.596940+00:00",
   "c36894c3836e1f20": "2026-12-27T14:50:38.194138+00:00",
   "c36c40cc38dfcf2a": "2026-12-23T08:40:36.774170+00:00",
+  "c372bcbff1ad9820": "2026-12-28T06:50:33.061928+00:00",
   "c378364d2496dec8": "2026-12-23T19:10:33.457143+00:00",
   "c379c0e2cb57dae2": "2026-12-24T18:30:42.727152+00:00",
   "c37c3da6048a0ce5": "2026-12-21T08:50:41.131156+00:00",
@@ -11268,6 +11274,7 @@
   "edc590dc16c92574": "2026-12-23T13:50:33.214646+00:00",
   "edd4b68655e53555": "2026-12-22T15:50:32.436941+00:00",
   "edd5335de7714604": "2026-12-27T21:40:34.553394+00:00",
+  "ede1c4f00b1fdec8": "2026-12-28T06:50:33.061928+00:00",
   "ede4fbc3babed5eb": "2026-12-21T09:40:35.845073+00:00",
   "ede6055f2f328bf8": "2026-12-26T21:30:38.540441+00:00",
   "ede93484f7f0a31d": "2026-12-27T15:30:57.912616+00:00",
@@ -13189,10 +13196,10 @@
        }
       }
      },
-     "llm": 78,
-     "runs": 42,
+     "llm": 82,
+     "runs": 43,
      "sent": {
-      "news": 2,
+      "news": 3,
       "season": 1,
       "statistical": 3
      }
@@ -13201,7 +13208,7 @@
    "reported": "2026-12-26",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 30,
+  "news_search_cursor": 50,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25507,23 +25514,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Benfica",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Benfica extended Prestianni's contract by two years, through 2031.",
-     "He signed the extension on Wednesday, December 23, 2026.",
-     "The 20-year-old Argentine winger has scored 15 goals and provided 8 assists from the left wing this season.",
-     "He joined Benfica from V\u00e9lez Sarsfield in 2024.",
-     "His performances have earned him places in recent Argentina senior-team squads selected by Lionel Scaloni."
-    ],
-    "names": [
-     "Gianluca Prestianni"
-    ],
-    "sent": "2026-12-24T06:30:43.411086+00:00",
-    "title": "\u00a1Atado hasta 2031! El Benfica renueva al delantero argentino Gianluca Prestianni tras su gran temporada"
-   },
-   {
-    "category": "transfer",
     "club": "Dinamo Tbilisi",
     "event_date": "2026-12-24",
     "facts": [
@@ -29534,6 +29524,21 @@
     "related_club": "Amedspor",
     "sent": "2026-12-28T05:30:40.459985+00:00",
     "title": "Amedspor want Be\u015fikta\u015f's Yasin \u00d6zcan: the 20-year-old centre-back played 7 minutes in 204 matches - G\u00fcndem Be\u015fikta\u015f"
+   },
+   {
+    "category": "transfer",
+    "club": "Legia Warsaw",
+    "event_date": "2026-12-28",
+    "facts": [
+     "Legia Warsaw signed defender Nikodem Le\u015bniak-Paduch from Ruch Chorz\u00f3w.",
+     "Le\u015bniak-Paduch is 19 years old."
+    ],
+    "names": [
+     "Nikodem Le\u015bniak-Paduch"
+    ],
+    "related_club": "Legia Warsaw",
+    "sent": "2026-12-28T06:50:33.061928+00:00",
+    "title": "Legia Warsaw sign 19-year-old defender Nikodem Le\u015bniak-Paduch from Ruch Chorz\u00f3w - \u61c2\u7403\u5e1d"
    }
   ],
   "stat_leaders": {
@@ -95886,6 +95891,7 @@
   "news/ovando:2026-12-24:ignacio": "2026-12-24T22:40:32.831343+00:00",
   "news/ozcan:2026-12-28:yasin": "2026-12-28T05:30:40.459985+00:00",
   "news/pachuca:2026-12-24:rodrigo": "2026-12-24T13:50:34.550157+00:00",
+  "news/paduch:2026-12-28:nikodem": "2026-12-28T06:50:33.061928+00:00",
   "news/padurariu:2026-12-23:ricardo": "2026-12-23T13:50:33.214646+00:00",
   "news/page:2026-12-25:louis": "2026-12-25T13:40:33.183383+00:00",
   "news/palma:2026-12-25:matteo": "2026-12-25T18:20:38.188240+00:00",
