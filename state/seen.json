@@ -1166,6 +1166,7 @@
   "19864d88df2a97b2": "2026-12-26T09:00:49.847881+00:00",
   "19940180492c095b": "2026-12-24T04:20:34.801476+00:00",
   "1998710278dc99f6": "2026-12-23T14:30:41.726945+00:00",
+  "19a06bc742dcce14": "2026-12-28T11:00:49.192688+00:00",
   "19a3308fbdb18b89": "2026-12-24T15:50:39.981974+00:00",
   "19ae7912f5485e78": "2026-12-25T18:20:38.188240+00:00",
   "19b90d4e52c7c570": "2026-12-24T05:10:37.086860+00:00",
@@ -1382,6 +1383,7 @@
   "1de7b9bb3b32cda8": "2026-12-27T03:10:35.356435+00:00",
   "1df2f7382f6541eb": "2026-12-22T17:08:42.200918+00:00",
   "1df8d8dfcdfc90e6": "2026-12-21T15:50:36.133730+00:00",
+  "1e036fb1e6a7fdd8": "2026-12-28T11:00:49.192688+00:00",
   "1e0446c985e48b0c": "2026-12-24T19:10:53.183945+00:00",
   "1e11273f2872fc88": "2026-12-26T19:50:36.545399+00:00",
   "1e13c55c40048a43": "2026-12-22T02:20:42.395092+00:00",
@@ -1671,6 +1673,7 @@
   "2422459926ac9db3": "2026-12-22T05:00:51.778008+00:00",
   "2423592bab4735ff": "2026-12-27T08:10:37.140842+00:00",
   "24251498be6b152b": "2026-12-23T17:10:34.907697+00:00",
+  "24255025c2539268": "2026-12-28T11:00:49.192688+00:00",
   "242607e7fa101673": "2026-12-23T12:30:44.746653+00:00",
   "2438e4fafba7cce5": "2026-12-24T22:50:32.757354+00:00",
   "243c2e19086bb474": "2026-12-27T07:10:34.653860+00:00",
@@ -1735,6 +1738,7 @@
   "25509cf705b12cf1": "2026-12-24T20:40:39.951055+00:00",
   "25510aabb897569c": "2026-12-24T17:30:54.486939+00:00",
   "255120564d38eff0": "2026-12-26T01:00:45.198392+00:00",
+  "2552682ed112f46b": "2026-12-28T11:00:49.192688+00:00",
   "25548214a5ca281f": "2026-12-28T01:20:43.702377+00:00",
   "2554d3ae44b8acd3": "2026-12-25T23:10:35.091432+00:00",
   "25601f0060259973": "2026-12-23T14:30:41.726945+00:00",
@@ -3313,6 +3317,7 @@
   "458c3e2c26e5fc99": "2026-12-23T05:10:29.636483+00:00",
   "4591f38e5cf404ea": "2026-12-23T14:30:41.726945+00:00",
   "45976df6dd4a2a51": "2026-12-23T11:30:45.422556+00:00",
+  "45a3fc557e3dceb8": "2026-12-28T11:00:49.192688+00:00",
   "45aae7854934b357": "2026-12-26T12:50:36.519947+00:00",
   "45ac633e367c8b86": "2026-12-26T18:50:35.537572+00:00",
   "45ada40d27c4bd5a": "2026-12-27T15:30:57.912616+00:00",
@@ -4476,6 +4481,7 @@
   "5e74bab42cd81b50": "2026-12-21T18:40:32.594121+00:00",
   "5e81bac4ede65bf8": "2026-12-21T15:30:43.161131+00:00",
   "5e82f7d71811609f": "2026-12-26T16:30:51.825381+00:00",
+  "5e86bcb6809c3ba3": "2026-12-28T11:00:49.192688+00:00",
   "5e8d2496198ea8e0": "2026-12-24T19:20:32.057742+00:00",
   "5e956cac69259443": "2026-12-25T15:40:37.939467+00:00",
   "5e973b40c985191f": "2026-12-24T18:40:35.674853+00:00",
@@ -8167,6 +8173,7 @@
   "ac00cf1b80b446a2": "2026-12-26T07:30:43.463833+00:00",
   "ac0627744a46cd29": "2026-12-27T15:20:33.259397+00:00",
   "ac0cd562afa61f0a": "2026-12-26T07:50:35.857528+00:00",
+  "ac0d348a5681db5a": "2026-12-28T11:00:49.192688+00:00",
   "ac0dc6078f0cfd56": "2026-12-22T01:50:35.296098+00:00",
   "ac0e5e5b67a87ac2": "2026-12-22T16:10:38.076851+00:00",
   "ac0eec108938a2d6": "2026-12-22T10:40:38.373814+00:00",
@@ -8521,6 +8528,7 @@
   "b331f2eabafff66f": "2026-12-21T14:40:29.531773+00:00",
   "b338790fc5d570a8": "2026-12-24T00:00:45.726343+00:00",
   "b339414683ff34ec": "2026-12-23T22:20:50.704717+00:00",
+  "b33c4507212dae10": "2026-12-28T11:00:49.192688+00:00",
   "b3433581ecf885b6": "2026-12-24T17:01:00.440718+00:00",
   "b343cd61c98c8287": "2026-12-22T15:50:32.436941+00:00",
   "b34da0586f6f4a10": "2026-12-22T16:00:48.199232+00:00",
@@ -9171,6 +9179,7 @@
   "c0172d9944b03e61": "2026-12-27T11:30:50.359355+00:00",
   "c0184482e3b6aab2": "2026-12-23T09:50:32.172374+00:00",
   "c01c34642c6e989c": "2026-12-25T20:10:35.977905+00:00",
+  "c024e809aa96ecb9": "2026-12-28T11:00:49.192688+00:00",
   "c0272be19f1626b1": "2026-12-26T15:20:36.283404+00:00",
   "c028715b8ce8a98c": "2026-12-23T14:40:35.504010+00:00",
   "c029d0725106ff76": "2026-12-24T17:20:33.979044+00:00",
@@ -10570,6 +10579,7 @@
   "ded626e25d5fef9a": "2026-12-22T17:20:29.810353+00:00",
   "dee59255ee3b8d38": "2026-12-24T16:10:41.019327+00:00",
   "def798de5d6b7aa2": "2026-12-22T19:40:35.956594+00:00",
+  "def998440855e22c": "2026-12-28T11:00:49.192688+00:00",
   "df0a58b98db57119": "2026-12-22T18:50:31.072475+00:00",
   "df108186a0173a0b": "2026-12-25T16:50:42.309449+00:00",
   "df22736a6a86ad23": "2026-12-23T20:40:35.996027+00:00",
@@ -11281,6 +11291,7 @@
   "ee758dcd1e0b2c4b": "2026-12-22T09:40:50.548493+00:00",
   "ee75aca5e26b0ea4": "2026-12-28T09:50:43.246680+00:00",
   "ee778235d209e9f8": "2026-12-23T16:10:31.238734+00:00",
+  "ee82ac4160aaeb96": "2026-12-28T11:00:49.192688+00:00",
   "ee83980afde78157": "2026-12-25T03:20:35.842536+00:00",
   "ee93a332d48e2fc8": "2026-12-25T13:00:44.716868+00:00",
   "ee998330195273da": "2026-12-28T05:30:40.459985+00:00",
@@ -11516,6 +11527,7 @@
   "f36b3602c85fb10e": "2026-12-24T08:50:39.434007+00:00",
   "f376c5692b68a003": "2026-12-24T20:30:41.185217+00:00",
   "f37f985361fe1b31": "2026-12-23T22:50:38.682067+00:00",
+  "f382b26bdc6f7057": "2026-12-28T11:00:49.192688+00:00",
   "f38337908a4891e5": "2026-12-21T11:00:50.619189+00:00",
   "f383f4c33c492fd0": "2026-12-25T18:00:48.986637+00:00",
   "f38fb11bc0ecc5a8": "2026-12-22T19:40:35.956594+00:00",
@@ -13129,26 +13141,26 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"U20 World Cup\" OR \"U-20 World Cup\") falhou: 429 Client Error: Too Many Requests for url: news.g\u2026",
-       "n": 107,
-       "runs": 38,
+       "n": 111,
+       "runs": 39,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 4,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 1,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
-        "Google News en-GB (\"Gradient Sports\" football)": 1,
+        "Google News en-GB (\"Gradient Sports\" football)": 2,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 5,
-        "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 4,
-        "Google News en-GB (\"academy graduate\" debut)": 5,
+        "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 5,
+        "Google News en-GB (\"academy graduate\" debut)": 6,
         "Google News en-GB (\"wonderkid\" football)": 2,
         "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
         "Google News en-US (\"wonderkid\" football)": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
-        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 9,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 10,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 6,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
@@ -13196,19 +13208,20 @@
        }
       }
      },
-     "llm": 177,
-     "runs": 67,
+     "llm": 186,
+     "runs": 68,
      "sent": {
-      "news": 10,
+      "news": 11,
       "season": 4,
-      "statistical": 3
+      "statistical": 3,
+      "talents": 1
      }
     }
    },
    "reported": "2026-12-27",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -20740,6 +20753,18 @@
      "qid": "Q129176438"
     }
    },
+   "mastantuono|real madrid": {
+    "at": "2026-12-28",
+    "info": {
+     "birth_date": "2007-08-14",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franco_Mastantuono_in_2025_%28cropped%29.jpg?width=1080",
+     "label": "Franco Mastantuono",
+     "nationality": "Argentina",
+     "nationality_code": "AR",
+     "nationality_qid": "Q414",
+     "qid": "Q123289726"
+    }
+   },
    "matanovi\u0107|sc freiburg": {
     "at": "2026-12-13",
     "info": {
@@ -25650,119 +25675,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Bayern Munich",
-    "event_date": "2026-12-24",
-    "facts": [
-     "Bayern talent David Santos Daiber could temporarily leave the club in January.",
-     "Espanyol is named as a possible destination.",
-     "The stated reason is a search for regular playing time.",
-     "The report cites Spanish newspaper SPORT."
-    ],
-    "names": [
-     "David Santos Daiber"
-    ],
-    "related_club": "Espanyol",
-    "sent": "2026-12-24T10:00:58.180162+00:00",
-    "title": "Auf der Suche nach Spielpraxis: Bayern-Talent David Santos k\u00f6nnte im Januar zu Espanyol wechseln"
-   },
-   {
-    "category": "transfer",
-    "club": "Rangers",
-    "event_date": "2026-12-24",
-    "facts": [
-     "Gassama signed a new Rangers contract through summer 2030, with the club holding an option for a further year.",
-     "The 23-year-old Mauritania international joined Rangers from Sheffield Wednesday in July 2025.",
-     "Since joining Rangers, he has scored 12 goals in 81 appearances.",
-     "He has scored 3 goals this season, including the opener in this month's Premier Sports Cup final victory.",
-     "He has featured in all 18 Rangers Premiership games this season, making 15 starts."
-    ],
-    "names": [
-     "Djeidi Gassama"
-    ],
-    "sent": "2026-12-24T10:10:44.216693+00:00",
-    "title": "'Right place for me' - winger Gassama extends Rangers stay"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-24",
-    "facts": [
-     "West Ham and Gent are reported to be eyeing Benjamin Fredrick.",
-     "The headline describes Fredrick as a Super Eagles star."
-    ],
-    "names": [
-     "Benjamin Fredrick"
-    ],
-    "related_club": "West Ham",
-    "sent": "2026-12-24T10:30:45.657930+00:00",
-    "title": "Benjamin Fredrick: West Ham, Gent eye Super Eagles star - Afrik-Foot"
-   },
-   {
-    "category": "transfer",
-    "club": "Goi\u00e1s",
-    "event_date": "2026-12-23",
-    "facts": [
-     "Goi\u00e1s midfielder Lucas Rodrigues is 19 and a regular in Brazil's U20 national team.",
-     "He recorded 33 appearances, 6 goals and 1 assist in his first full season, in 2026.",
-     "Athletico Paranaense is competing with Vasco and Red Bull Bragantino to sign him.",
-     "The proposed fee is reported at around R$28 million; the exact offer is not known.",
-     "Vasco is described as the player's first choice, but Goi\u00e1s reportedly did not accept its bank guarantees."
-    ],
-    "names": [
-     "Lucas Rodrigues"
-    ],
-    "related_club": "Athletico Paranaense",
-    "sent": "2026-12-24T10:30:45.657930+00:00",
-    "title": "Na briga com o Vasco joia, Athletico pode superar valor pago por Vitor Roque"
-   },
-   {
-    "category": "record",
-    "club": "Tottenham",
-    "competition": "U18 Premier League",
-    "event_date": "2026-12-24",
-    "facts": [
-     "Oliver Boast is described as Tottenham's next Harry Kane.",
-     "He became the U18 Premier League's record goalscorer; the article gives no goal total.",
-     "He takes the comparisons with Harry Kane calmly."
-    ],
-    "names": [
-     "Oliver Boast"
-    ],
-    "sent": "2026-12-24T10:40:38.012829+00:00",
-    "title": "Oliver Boast: Der n\u00e4chste Harry Kane bei Tottenham?"
-   },
-   {
-    "category": "stats",
-    "club": "Real Madrid",
-    "competition": "La Liga; UEFA Champions League",
-    "event_date": "2026-12-24",
-    "facts": [
-     "In the Champions League, he has 2 goals and 3 assists in 5 matches, contributing to a goal every 70 minutes.",
-     "His Champions League running average is 10.47 km per match, compared with Real Madrid's team average of 10.15 km.",
-     "UEFA cites a maximum speed of 34.69 km/h and an average of 32.05 km/h during his peak-speed efforts per game.",
-     "Across 17 La Liga rounds and 1,089 minutes, he has 3 goals, 3 assists, 23 chances created and 34 completed dribbles.",
-     "In La Liga, he has a 100% success rate on 20 attempted tackles and has made 55 ball recoveries, at a rate of 4.1\u20134.5 per 90 minutes."
-    ],
-    "names": [
-     "Yan Diomande"
-    ],
-    "sent": "2026-12-24T10:50:38.978801+00:00",
-    "title": "Valeu bem a pena o telefonema de Mourinho \u00e0s... 5 da manh\u00e3: Diomande afirma-se no Real Madrid e ultrapassa Vin\u00edcius"
-   },
-   {
-    "category": "record",
-    "event_date": "2026-12-24",
-    "facts": [
-     "The headline describes Luis Munoz as a 15-year-old wonderkid.",
-     "The headline says he set another record, but does not specify which record."
-    ],
-    "names": [
-     "Luis Munoz"
-    ],
-    "sent": "2026-12-24T10:50:38.978801+00:00",
-    "title": "Arsenal files: Wonderkid Luis Munoz, 15, sets another record and Emirates secret - The Irish Sun"
-   },
-   {
-    "category": "transfer",
     "club": "RB Leipzig",
     "event_date": "2026-12-24",
     "facts": [
@@ -29722,6 +29634,22 @@
     "related_club": "Brighton",
     "sent": "2026-12-28T10:00:46.140848+00:00",
     "title": "Svolta per il rinnovo di Cisse con il Milan: Cardinale accelera dopo il no al Brighton"
+   },
+   {
+    "category": "transfer",
+    "club": "Real Madrid",
+    "event_date": "2026-12-28",
+    "facts": [
+     "Paratici confirmed talks involving Mastantuono.",
+     "Fiorentina and Real Madrid are the clubs involved in the talks."
+    ],
+    "names": [
+     "Mastantuono",
+     "Franco Mastantuono"
+    ],
+    "related_club": "Fiorentina",
+    "sent": "2026-12-28T11:00:49.192688+00:00",
+    "title": "Mastantuono: Paratici confirms Fiorentina talks with Real Madrid - Tu Futbolero"
    }
   ],
   "stat_leaders": {
@@ -61845,9 +61773,9 @@
   },
   "talents": {
    "attempts": {
-    "2026-12-27": 1
+    "2026-12-28": 1
    },
-   "last_post": "2026-12-27",
+   "last_post": "2026-12-28",
    "leagues": {
     "112": "2026-12-22",
     "130": "2026-12-22",
@@ -94491,6 +94419,7 @@
     "club:8456": "2026-12-22",
     "club:8633": "2026-12-18",
     "club:8634": "2026-12-16",
+    "club:8650": "2026-12-28",
     "nation:BRA": "2026-12-25",
     "nation:ENG": "2026-12-19",
     "nation:ESP": "2026-12-17",
@@ -96005,6 +95934,7 @@
   "news/mastantuono:2026-12-24:franco": "2026-12-24T08:40:34.582851+00:00",
   "news/mastantuono:2026-12-26:franco": "2026-12-26T00:20:34.520144+00:00",
   "news/mastantuono:2026-12-27:franco": "2026-12-27T11:00:47.393714+00:00",
+  "news/mastantuono:2026-12-28": "2026-12-28T11:00:49.192688+00:00",
   "news/matanovic:2026-12-24:igor": "2026-12-24T09:40:37.356858+00:00",
   "news/mattar:2026-12-21:jeronimo": "2026-12-21T15:01:06.019846+00:00",
   "news/mattar:2026-12-24:jeronimo": "2026-12-24T15:40:33.729307+00:00",
@@ -96285,6 +96215,7 @@
   "talents/city:2026-12-22:manchester": "2026-12-22T11:00:46.840582+00:00",
   "talents/france:2026-12-21": "2026-12-21T11:00:50.619189+00:00",
   "talents/germany:2026-12-23": "2026-12-23T11:00:46.186772+00:00",
+  "talents/liverpool:2026-12-28": "2026-12-28T11:00:49.192688+00:00",
   "talents/portugal:2026-12-27": "2026-12-27T11:00:47.393714+00:00",
   "talents/united:2026-12-24:manchester": "2026-12-24T11:00:52.256157+00:00"
  }
