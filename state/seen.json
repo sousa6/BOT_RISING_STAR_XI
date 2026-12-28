@@ -1737,6 +1737,7 @@
   "25677b0d6952b019": "2026-12-21T23:10:30.139803+00:00",
   "2568c1f9113b21c0": "2026-12-21T20:51:01.154982+00:00",
   "256aab44addb1818": "2026-12-27T21:00:41.651626+00:00",
+  "256d662d21eac911": "2026-12-28T03:40:42.866707+00:00",
   "257576d1bc10bc1b": "2026-12-27T10:40:48.730836+00:00",
   "257c53e6ac8ce863": "2026-12-23T07:40:37.856851+00:00",
   "2580a14d27bb46df": "2026-12-21T11:20:35.290343+00:00",
@@ -13135,17 +13136,34 @@
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
        }
       },
+      "sources|503|Feed %s falhou: %s": {
+       "ex": "Feed Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"U20 World Cup\" OR \"U-20 World Cup\") falhou: 503 Server Error: Service Unavailable for url: news\u2026",
+       "n": 10,
+       "runs": 1,
+       "who": {
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
+        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1
+       }
+      },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 4,
-       "runs": 4,
+       "n": 5,
+       "runs": 5,
        "who": {
-        "Record": 4
+        "Record": 5
        }
       }
      },
-     "llm": 43,
-     "runs": 22,
+     "llm": 44,
+     "runs": 23,
      "sent": {
       "season": 1
      }
@@ -13154,7 +13172,7 @@
    "reported": "2026-12-26",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 2,
+  "news_search_cursor": 22,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
