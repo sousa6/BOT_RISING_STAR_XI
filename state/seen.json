@@ -12830,8 +12830,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 26,
-       "runs": 16,
+       "n": 28,
+       "runs": 17,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
@@ -12844,9 +12844,10 @@
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 4
@@ -12879,7 +12880,7 @@
       }
      },
      "llm": 68,
-     "runs": 30,
+     "runs": 31,
      "sent": {
       "news": 1,
       "season": 1,
@@ -12890,7 +12891,7 @@
    "reported": "2026-12-27",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -68162,7 +68163,7 @@
      "value": 576300
     },
     "1347947": {
-     "age": 21,
+     "age": 22,
      "cc": "SVN",
      "country": "Slovenia",
      "name": "Mitja Ileni\u010d",
@@ -77560,16 +77561,6 @@
      "team": "Kortrijk",
      "team_id": 8571,
      "value": 1402384
-    },
-    "1600848": {
-     "age": 23,
-     "cc": "SLE",
-     "country": "Sierra Leone",
-     "name": "Malachi Jones",
-     "pos": "LW",
-     "team": "New York City FC",
-     "team_id": 546238,
-     "value": 174757
     },
     "1600849": {
      "age": 18,
@@ -94856,12 +94847,12 @@
     "546238": {
      "league": 130,
      "name": "New York City FC",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "56453": {
      "league": 130,
      "name": "Toronto FC",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "568706": {
      "league": 112,
@@ -94871,7 +94862,7 @@
     "568727": {
      "league": 112,
      "name": "Gimnasia Mendoza",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "581838": {
      "league": 268,
