@@ -18,6 +18,7 @@
   "0056e928e9329155": "2026-12-27T01:40:54.887887+00:00",
   "006c45e2fa909686": "2026-12-26T20:30:37.430164+00:00",
   "00702542e265cec1": "2026-12-28T04:50:34.161883+00:00",
+  "0070b27a5932b5aa": "2026-12-29T21:40:33.003626+00:00",
   "0071012857e9fd80": "2026-12-26T01:40:31.310708+00:00",
   "0088c54ce46122ff": "2026-12-25T15:40:37.939467+00:00",
   "008a77cd8b642010": "2026-12-28T17:30:49.336325+00:00",
@@ -1319,6 +1320,7 @@
   "1d6076cea9c5bcb6": "2026-12-23T15:20:52.622226+00:00",
   "1d61f5284378e248": "2026-12-23T19:50:34.553365+00:00",
   "1d66f3c880ddd6d5": "2026-12-25T02:50:55.732665+00:00",
+  "1d74a9f3b2f8f0f8": "2026-12-29T21:40:33.003626+00:00",
   "1d79c629c26d839a": "2026-12-26T07:40:34.364257+00:00",
   "1d7e3cdcd2ef6421": "2026-12-23T17:30:40.055053+00:00",
   "1d82a58d98946df6": "2026-12-23T16:10:31.238734+00:00",
@@ -1721,6 +1723,7 @@
   "25cc154e2ac1643d": "2026-12-28T16:10:35.898353+00:00",
   "25ccbb5dca435204": "2026-12-24T18:40:35.674853+00:00",
   "25d3fdeb66458a02": "2026-12-27T00:20:37.348176+00:00",
+  "25e14bd874866dff": "2026-12-29T21:40:33.003626+00:00",
   "25e1e185e740f2bf": "2026-12-28T18:01:02.607684+00:00",
   "25ea7b32281115e5": "2026-12-24T02:40:37.815158+00:00",
   "25f19f594ca4de9d": "2026-12-24T22:40:32.831343+00:00",
@@ -1923,6 +1926,7 @@
   "297059a0d0fbe279": "2026-12-27T15:30:57.912616+00:00",
   "2975786c6f4f1f14": "2026-12-29T08:09:18.281353+00:00",
   "297e305eb993d3e7": "2026-12-24T13:10:57.422999+00:00",
+  "2985826f3a54171f": "2026-12-29T21:40:33.003626+00:00",
   "29897000324239a8": "2026-12-22T22:20:36.541962+00:00",
   "298b62fe0804d284": "2026-12-28T03:20:36.728415+00:00",
   "298dfdc9929ff4e8": "2026-12-27T04:50:34.702073+00:00",
@@ -2726,6 +2730,7 @@
   "39fb216f0ca6e94a": "2026-12-27T18:40:54.133460+00:00",
   "39fe5f62a4ad4ea6": "2026-12-24T16:20:33.816066+00:00",
   "3a05705881e2724f": "2026-12-28T16:40:35.651783+00:00",
+  "3a0d1d1cd32228bd": "2026-12-29T21:40:33.003626+00:00",
   "3a11e2f222e446d3": "2026-12-26T10:40:34.668594+00:00",
   "3a136f33fbfbc4b5": "2026-12-27T23:10:33.764284+00:00",
   "3a1968778c8cc736": "2026-12-29T16:30:43.685514+00:00",
@@ -4180,6 +4185,7 @@
   "599c8f44a877b561": "2026-12-25T13:20:34.575761+00:00",
   "59a0b37d884b37b8": "2026-12-25T23:50:41.360261+00:00",
   "59a0f4a8b3e1d8c4": "2026-12-28T17:10:35.819548+00:00",
+  "59a5442e71938806": "2026-12-29T21:40:33.003626+00:00",
   "59a89b81fc31a774": "2026-12-27T23:10:33.764284+00:00",
   "59acfb9c015f2703": "2026-12-23T19:00:46.143785+00:00",
   "59b153ba651c1e62": "2026-12-29T12:40:33.067688+00:00",
@@ -4214,6 +4220,7 @@
   "5a4190a56550efac": "2026-12-29T01:20:35.585786+00:00",
   "5a50c8c51b3e2525": "2026-12-29T14:50:36.898129+00:00",
   "5a59329f057428f4": "2026-12-27T03:10:35.356435+00:00",
+  "5a60b6c9bca81caa": "2026-12-29T21:40:33.003626+00:00",
   "5a634b041863a020": "2026-12-23T11:20:35.843973+00:00",
   "5a66af41c83f23f0": "2026-12-26T16:15:04.895106+00:00",
   "5a7145dcc780628e": "2026-12-24T13:40:34.363986+00:00",
@@ -4244,6 +4251,7 @@
   "5ae0fcd06bbf2616": "2026-12-24T23:30:53.567940+00:00",
   "5aea06774eca8626": "2026-12-28T20:40:33.978036+00:00",
   "5aed69462adaa504": "2026-12-23T09:20:38.210626+00:00",
+  "5aef90c4ca97489d": "2026-12-29T21:40:33.003626+00:00",
   "5afd2011983a7f38": "2026-12-29T00:10:39.671080+00:00",
   "5b0a3566bce929a9": "2026-12-27T17:40:34.826428+00:00",
   "5b0a81f9fd93bb73": "2026-12-26T16:20:28.498394+00:00",
@@ -4972,6 +4980,7 @@
   "69b7c49956220963": "2026-12-23T13:30:40.034735+00:00",
   "69bce2a4db5a93e7": "2026-12-28T10:50:36.823196+00:00",
   "69c1b467261fcd9f": "2026-12-24T06:40:33.257186+00:00",
+  "69c3c879aae7820b": "2026-12-29T21:40:33.003626+00:00",
   "69cf2882b43c49d5": "2026-12-27T05:40:39.318034+00:00",
   "69dbfa769b32ff44": "2026-12-25T00:20:39.703772+00:00",
   "69debd3d0de3cf59": "2026-12-26T16:00:48.506371+00:00",
@@ -6077,6 +6086,7 @@
   "81a6569af81c09cd": "2026-12-27T17:30:59.485544+00:00",
   "81ab43226a3e0f35": "2026-12-24T11:30:51.826411+00:00",
   "81b3d54a75552719": "2026-12-28T00:10:32.292244+00:00",
+  "81bc2499a9ff1032": "2026-12-29T21:40:33.003626+00:00",
   "81c0eb794cbc7907": "2026-12-27T09:30:42.653858+00:00",
   "81c61bea687e7928": "2026-12-28T13:30:41.148050+00:00",
   "81ca07a846ee9e78": "2026-12-29T16:50:43.701181+00:00",
@@ -6441,6 +6451,7 @@
   "8916b568cf9f01b3": "2026-12-29T11:40:33.191630+00:00",
   "89262f45546b3376": "2026-12-23T10:00:44.337342+00:00",
   "89345aa99cd7cbed": "2026-12-23T19:40:33.005695+00:00",
+  "8938ddd6d6149af5": "2026-12-29T21:40:33.003626+00:00",
   "893c8190b4fe75bd": "2026-12-25T16:00:47.221355+00:00",
   "893f2917a2ad2d5d": "2026-12-25T19:10:34.761305+00:00",
   "894030fbf2275bf4": "2026-12-23T22:00:42.638020+00:00",
@@ -7112,6 +7123,7 @@
   "984bbfe11bcdd939": "2026-12-23T15:50:35.094737+00:00",
   "984d2b74f2e899e9": "2026-12-29T00:40:33.854719+00:00",
   "984f897f1142b021": "2026-12-25T06:10:35.120720+00:00",
+  "9850128229167653": "2026-12-29T21:40:33.003626+00:00",
   "9856b8d29be4cbb9": "2026-12-23T16:40:31.358418+00:00",
   "9860f0c295cf64bc": "2026-12-24T08:30:38.514047+00:00",
   "9862c2bc08beec1e": "2026-12-27T21:10:39.514311+00:00",
@@ -7140,6 +7152,7 @@
   "98f4c8502eb5c4da": "2026-12-29T17:00:49.423761+00:00",
   "98f71eadc4aee965": "2026-12-23T02:31:05.676373+00:00",
   "98f8d54b204af052": "2026-12-23T15:50:35.094737+00:00",
+  "9900f3ffc13e9338": "2026-12-29T21:40:33.003626+00:00",
   "9904d728e7c7638a": "2026-12-24T02:30:52.810525+00:00",
   "990dab5fb535b900": "2026-12-24T19:20:32.057742+00:00",
   "991be9b5bf4dec59": "2026-12-23T13:50:33.214646+00:00",
@@ -7868,6 +7881,7 @@
   "a8601a5d4167e7c3": "2026-12-28T12:00:46.505150+00:00",
   "a86ec9e35d64d225": "2026-12-27T00:20:37.348176+00:00",
   "a872bad5f83c96a5": "2026-12-24T17:30:54.486939+00:00",
+  "a87ea60ba46d5bcd": "2026-12-29T21:40:33.003626+00:00",
   "a889f3d01335ab3b": "2026-12-27T16:20:38.926566+00:00",
   "a88ae8639cee4d53": "2026-12-25T18:10:36.790060+00:00",
   "a88c754d62fc1b67": "2026-12-23T21:20:37.142754+00:00",
@@ -8026,6 +8040,7 @@
   "abec5082e43d9d59": "2026-12-27T23:10:33.764284+00:00",
   "abed983986b49a3f": "2026-12-27T15:30:57.912616+00:00",
   "abf4ced1fbe44d62": "2026-12-29T19:20:38.989486+00:00",
+  "abf76a4ab09747c4": "2026-12-29T21:40:33.003626+00:00",
   "abfdfa1b4334b6c8": "2026-12-29T15:10:33.912446+00:00",
   "ac00cf1b80b446a2": "2026-12-26T07:30:43.463833+00:00",
   "ac0627744a46cd29": "2026-12-27T15:20:33.259397+00:00",
@@ -12400,7 +12415,7 @@
      "page_url": "/matches/cardiff-city-vs-birmingham-city/2e28e1#5837030"
     },
     "5837031": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
@@ -12409,7 +12424,7 @@
     },
     "5837032": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
      "match": "Burnley v Lincoln City",
@@ -12417,7 +12432,7 @@
     },
     "5837033": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
      "match": "Derby County v Sheffield United",
@@ -12425,14 +12440,14 @@
     },
     "5837034": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
      "match": "Middlesbrough v Bolton Wanderers",
      "page_url": "/matches/middlesbrough-vs-bolton-wanderers/2f4za9#5837034"
     },
     "5837035": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
@@ -12441,7 +12456,7 @@
     },
     "5837036": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
      "match": "Norwich City v Charlton Athletic",
@@ -12456,7 +12471,7 @@
      "page_url": "/matches/southampton-vs-west-ham-united/2f9dtq#5837037"
     },
     "5837038": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
@@ -12464,7 +12479,7 @@
      "page_url": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038"
     },
     "5837039": {
-     "attempts": 0,
+     "attempts": 1,
      "done": false,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
@@ -12473,7 +12488,7 @@
     },
     "5837040": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T19:45:00+00:00",
      "league": "Championship",
      "match": "West Bromwich Albion v Preston North End",
@@ -12849,8 +12864,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 188,
-       "runs": 72,
+       "n": 190,
+       "runs": 73,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 11,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
@@ -12858,7 +12873,7 @@
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 3,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 4,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 5,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 5,
@@ -12873,7 +12888,7 @@
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 7,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 8,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 8,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 11,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 12,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 8,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 10,
@@ -12915,11 +12930,11 @@
        }
       }
      },
-     "llm": 631,
-     "runs": 133,
+     "llm": 640,
+     "runs": 134,
      "sent": {
       "news": 57,
-      "performances": 5,
+      "performances": 11,
       "season": 3,
       "statistical": 2,
       "talents": 1
@@ -12929,7 +12944,7 @@
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 58,
+  "news_search_cursor": 16,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -13411,6 +13426,18 @@
      "qid": "Q131439429"
     }
    },
+   "alfie devine|preston north end": {
+    "at": "2026-12-29",
+    "info": {
+     "birth_date": "2004-08-01",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfie_Devine_05082025_%281%29.jpg?width=1080",
+     "label": "Alfie Devine",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q104772508"
+    }
+   },
    "alfie dorrington|tottenham hotspur": {
     "at": "2026-12-29",
     "info": {
@@ -13636,6 +13663,18 @@
      "nationality_code": "HU",
      "nationality_qid": "Q28",
      "qid": "Q139621424"
+    }
+   },
+   "andrew moran|preston north end": {
+    "at": "2026-12-29",
+    "info": {
+     "birth_date": "2003-10-15",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Moran_19092026_%281%29.jpg?width=1080",
+     "label": "Andrew Moran",
+     "nationality": "Republic of Ireland",
+     "nationality_code": "IE",
+     "nationality_qid": "Q27",
+     "qid": "Q108321883"
     }
    },
    "andrey fernandes|": {
@@ -23879,6 +23918,18 @@
      "qid": "Q85884126"
     }
    },
+   "sydie peck|sheffield united": {
+    "at": "2026-12-29",
+    "info": {
+     "birth_date": "2004-09-13",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydie_Peck.png?width=1080",
+     "label": "Sydie Peck",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q123736965"
+    }
+   },
    "sylla|fc schalke 04": {
     "at": "2026-12-11",
     "info": {
@@ -23997,6 +24048,18 @@
      "nationality_code": "ES",
      "nationality_qid": "Q29",
      "qid": "Q135682148"
+    }
+   },
+   "thierry small|preston north end": {
+    "at": "2026-12-29",
+    "info": {
+     "birth_date": "2004-08-01",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thierry_Small_02032025_%283%29.jpg?width=1080",
+     "label": "Thierry Small",
+     "nationality": "England",
+     "nationality_code": "GB-ENG",
+     "nationality_qid": "Q21",
+     "qid": "Q105068697"
     }
    },
    "thijs kraaijeveld|feyenoord": {
@@ -30200,6 +30263,22 @@
     "related_club": "Valencia",
     "sent": "2026-12-29T21:30:40.360270+00:00",
     "title": "LaLiga: Valencia de Javier \"Vasco\" Aguirre ficha a Ilias Akhomach y asegura su futuro con contrato hasta junio de 2031"
+   },
+   {
+    "category": "performance",
+    "club": "Benfica",
+    "event_date": "2026-12-29",
+    "facts": [
+     "Benfica completed a comeback against Sporting in the Lisbon derby at Est\u00e1dio da Luz.",
+     "Prestianni cut inside from the left and scored one goal in the match, putting Benfica ahead for the first time."
+    ],
+    "names": [
+     "Prestianni",
+     "Gianluca Prestianni"
+    ],
+    "opponent": "Sporting",
+    "sent": "2026-12-29T21:40:33.003626+00:00",
+    "title": "Prestianni completou reviravolta no d\u00e9rbi da Luz com jogada de assinatura"
    }
   ],
   "stat_leaders": {
@@ -96737,9 +96816,11 @@
   "performance/charlier:2026-12-25:alyssa": "2026-12-25T20:10:35.977905+00:00",
   "performance/delorge:2026-12-27:mathias": "2026-12-27T19:30:50.894926+00:00",
   "performance/devine:2026-12-26:alfie": "2026-12-26T17:00:40.919954+00:00",
+  "performance/devine:2026-12-29:alfie": "2026-12-29T21:40:33.003626+00:00",
   "performance/donovan:2026-12-26:colby": "2026-12-26T17:20:34.403996+00:00",
   "performance/dowman:2026-12-27": "2026-12-27T21:50:36.111402+00:00",
   "performance/doyle:2026-12-26:callum": "2026-12-26T17:00:40.919954+00:00",
+  "performance/duberry:2026-12-29:amario": "2026-12-29T21:40:33.003626+00:00",
   "performance/ekomie:2026-12-26:jacques": "2026-12-26T17:00:40.919954+00:00",
   "performance/felicissimo:2026-12-22:eduardo": "2026-12-22T23:00:47.838376+00:00",
   "performance/fernando:2026-12-27:luis": "2026-12-27T17:30:59.485544+00:00",
@@ -96763,17 +96844,21 @@
   "performance/mane:2026-12-27:mateus": "2026-12-27T08:40:32.826143+00:00",
   "performance/manzambi:2026-12-26:johan": "2026-12-26T14:30:40.215672+00:00",
   "performance/manzambi:2026-12-27:johan": "2026-12-27T07:40:34.929455+00:00",
+  "performance/moran:2026-12-29:andrew": "2026-12-29T21:40:33.003626+00:00",
   "performance/moreira:2026-12-25:diego": "2026-12-25T22:40:45.353237+00:00",
   "performance/munoz:2026-12-23:luis": "2026-12-23T10:40:35.684142+00:00",
   "performance/munoz:2026-12-24:luis": "2026-12-24T10:50:38.978801+00:00",
   "performance/ngumoha:2026-12-26:rio": "2026-12-26T19:40:34.525876+00:00",
   "performance/ngumoha:2026-12-28": "2026-12-28T12:30:58.824350+00:00",
   "performance/obaidi:2026-12-24:louay": "2026-12-24T23:00:48.918811+00:00",
+  "performance/peck:2026-12-29:sydie": "2026-12-29T21:40:33.003626+00:00",
   "performance/perre:2026-12-26:kamiel": "2026-12-26T21:40:36.190808+00:00",
+  "performance/prestianni:2026-12-29": "2026-12-29T21:40:33.003626+00:00",
   "performance/pugno:2026-12-26:diego": "2026-12-26T11:20:35.960230+00:00",
   "performance/sadiki:2026-12-26:noah": "2026-12-26T17:00:40.919954+00:00",
   "performance/sadio:2026-12-26:emile": "2026-12-26T21:30:38.540441+00:00",
   "performance/samu:2026-12-28": "2026-12-28T22:00:44.734864+00:00",
+  "performance/small:2026-12-29:thierry": "2026-12-29T21:40:33.003626+00:00",
   "performance/sonko:2026-12-27:momodou": "2026-12-27T19:30:50.894926+00:00",
   "performance/su:2026-12-26:kim": "2026-12-26T23:50:28.326757+00:00",
   "performance/sylla:2026-12-26:massire": "2026-12-26T21:40:36.190808+00:00",
