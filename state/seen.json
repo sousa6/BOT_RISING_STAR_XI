@@ -1441,6 +1441,7 @@
   "20a3225c87cd5a7c": "2026-12-23T16:10:31.238734+00:00",
   "20a657f30ad8f029": "2026-12-27T09:50:37.050119+00:00",
   "20ab53802eb44c26": "2026-12-24T21:20:42.362712+00:00",
+  "20af2eb7a48d011f": "2026-12-29T10:00:49.771569+00:00",
   "20b3d1d7b0a1e19c": "2026-12-28T09:20:43.342413+00:00",
   "20c56a336d96c8a2": "2026-12-26T15:10:32.813887+00:00",
   "20c7422670dad18a": "2026-12-29T01:40:37.739623+00:00",
@@ -4688,6 +4689,7 @@
   "655d065944cac245": "2026-12-27T16:50:30.925681+00:00",
   "655e63d1c5c4ae52": "2026-12-28T07:50:41.313526+00:00",
   "656661349bd95300": "2026-12-23T11:20:35.843973+00:00",
+  "656819546e5d6ac6": "2026-12-29T10:00:49.771569+00:00",
   "656ec700d597043e": "2026-12-26T13:20:37.766532+00:00",
   "65711f20c5f16dbf": "2026-12-24T15:10:38.416144+00:00",
   "6573f73b6e45e318": "2026-12-24T17:40:34.098571+00:00",
@@ -4753,6 +4755,7 @@
   "667d101e8e7e3fb9": "2026-12-28T06:10:40.377122+00:00",
   "667da6faa1df40e1": "2026-12-22T15:50:32.436941+00:00",
   "668908d8cf826971": "2026-12-25T18:00:48.986637+00:00",
+  "668aff305350d795": "2026-12-29T10:00:49.771569+00:00",
   "66a6fd9ea0a313ff": "2026-12-22T16:10:38.076851+00:00",
   "66a86e60f137445e": "2026-12-23T19:00:46.143785+00:00",
   "66a9a5b184fcce21": "2026-12-28T10:40:37.146096+00:00",
@@ -9294,6 +9297,7 @@
   "c8bd07bdecd8a90f": "2026-12-27T00:20:37.348176+00:00",
   "c8c7238fec3b9085": "2026-12-22T18:50:31.072475+00:00",
   "c8c7981dcd4279e1": "2026-12-26T13:00:48.157778+00:00",
+  "c8cd254aad62f382": "2026-12-29T10:00:49.771569+00:00",
   "c8d01cfbf8f9e637": "2026-12-24T00:30:46.053318+00:00",
   "c8d673e3c40a2681": "2026-12-28T01:00:44.990004+00:00",
   "c8d92f89de609cf3": "2026-12-22T16:00:48.199232+00:00",
@@ -9861,6 +9865,7 @@
   "d64188e8b39d4f8e": "2026-12-23T22:30:45.676933+00:00",
   "d6497e5049f4fbd8": "2026-12-28T15:30:45.175334+00:00",
   "d64c34f16b7aba9f": "2026-12-28T22:20:31.331153+00:00",
+  "d65089e906f05303": "2026-12-29T10:00:49.771569+00:00",
   "d65a5aa92cb8f4f6": "2026-12-24T12:50:32.522479+00:00",
   "d663ea60a94e8125": "2026-12-26T13:00:48.157778+00:00",
   "d668fc8bb40e0a19": "2026-12-28T17:20:55.783470+00:00",
@@ -10601,6 +10606,7 @@
   "e67805e1c5b9cb35": "2026-12-25T02:20:34.978622+00:00",
   "e6879e3d38006719": "2026-12-28T12:00:46.505150+00:00",
   "e68f06fd78d4512a": "2026-12-28T18:20:36.151027+00:00",
+  "e691df3e48e10855": "2026-12-29T10:00:49.771569+00:00",
   "e695c70b77e93a8d": "2026-12-23T13:30:40.034735+00:00",
   "e69950d6ec349247": "2026-12-23T23:50:32.711969+00:00",
   "e69b83f08bced3d6": "2026-12-23T17:00:49.624196+00:00",
@@ -12761,8 +12767,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 71,
-       "runs": 31,
+       "n": 75,
+       "runs": 32,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 4,
@@ -12770,6 +12776,7 @@
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 1,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 2,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News en-GB (\"academy graduate\" debut)": 3,
@@ -12779,7 +12786,7 @@
         "Google News en-GB (teenager scores OR assist football)": 2,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-US (\"wonderkid\" football)": 1,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
@@ -12787,8 +12794,8 @@
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 5,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 3,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 4,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 4,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 5,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 5,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
@@ -12823,10 +12830,10 @@
        }
       }
      },
-     "llm": 162,
-     "runs": 62,
+     "llm": 168,
+     "runs": 63,
      "sent": {
-      "news": 10,
+      "news": 11,
       "season": 3,
       "statistical": 2
      }
@@ -12835,7 +12842,7 @@
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 2,
+  "news_search_cursor": 22,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -23605,6 +23612,18 @@
      "qid": "Q106645526"
     }
    },
+   "thiago pitarch|racing": {
+    "at": "2026-12-29",
+    "info": {
+     "birth_date": "2007-08-03",
+     "image_url": null,
+     "label": "Thiago Pitarch",
+     "nationality": "Spain",
+     "nationality_code": "ES",
+     "nationality_qid": "Q29",
+     "qid": "Q135682148"
+    }
+   },
    "thiago pitarch|real madrid": {
     "at": "2026-12-14",
     "info": {
@@ -24890,6 +24909,7 @@
      "ga": 10,
      "min": 1186,
      "name": "Don-Angelo Konadu",
+     "posted": 0,
      "team": "Lommel"
     },
     "40|892709": {
@@ -25587,6 +25607,7 @@
     "40|1334552": "2026-12-29",
     "40|1393483": "2026-12-27",
     "40|1471333": "2026-12-29",
+    "40|1665407": "2026-12-29",
     "47|1520063": "2026-12-29",
     "47|1656860": "2026-12-29",
     "48|1417094": "2026-12-29",
@@ -29644,6 +29665,21 @@
     ],
     "sent": "2026-12-29T09:50:35.609249+00:00",
     "title": "Globe Soccer Awards: Nico Paz tra i migliori centrocampisti al mondo. A Dubai il premio va a Vitinha"
+   },
+   {
+    "category": "transfer",
+    "club": "Racing",
+    "event_date": "2026-12-29",
+    "facts": [
+     "Racing and Real Madrid agreed a loan deal for Thiago Pitarch.",
+     "Real Racing Club published the announcement on 29 December 2026."
+    ],
+    "names": [
+     "Thiago Pitarch"
+    ],
+    "related_club": "Real Madrid",
+    "sent": "2026-12-29T10:00:49.771569+00:00",
+    "title": "Racing y Real Madrid acuerdan la cesi\u00f3n de Thiago Pitarch - Real Racing Club"
    }
   ],
   "stat_leaders": {
@@ -96074,6 +96110,7 @@
   "news/pisilli:2026-12-26:niccolo": "2026-12-26T17:10:33.705000+00:00",
   "news/pitarch:2026-12-27:thiago": "2026-12-27T11:20:33.729372+00:00",
   "news/pitarch:2026-12-28:thiago": "2026-12-28T13:30:41.148050+00:00",
+  "news/pitarch:2026-12-29:thiago": "2026-12-29T10:00:49.771569+00:00",
   "news/popov:2026-12-22:bogdan": "2026-12-22T20:20:36.850448+00:00",
   "news/prates:2026-12-22:kaua": "2026-12-22T18:20:31.297296+00:00",
   "news/prestianni:2026-12-23:gianluca": "2026-12-23T14:30:41.726945+00:00",
