@@ -1988,9 +1988,11 @@
   "2ab1288a175488ce": "2026-12-29T16:30:43.685514+00:00",
   "2ab40059f73e32a4": "2026-12-23T16:20:36.495730+00:00",
   "2ab50347183f7061": "2026-12-23T18:10:35.648958+00:00",
+  "2ab5e0e2f95de351": "2026-12-29T20:00:45.375910+00:00",
   "2abb16de15050d0e": "2026-12-28T04:50:34.161883+00:00",
   "2abd5fd09504af12": "2026-12-29T19:30:41.958792+00:00",
   "2abe7c73e1894c95": "2026-12-28T12:30:58.824350+00:00",
+  "2abf51a770e49587": "2026-12-29T20:00:45.375910+00:00",
   "2ac5be1ee1004bc4": "2026-12-26T20:30:37.430164+00:00",
   "2ac6ad281879818e": "2026-12-22T21:50:34.125554+00:00",
   "2ac83306294c4c34": "2026-12-24T11:40:48.014891+00:00",
@@ -2923,6 +2925,7 @@
   "3e4a9baa97cf3291": "2026-12-24T10:00:58.180162+00:00",
   "3e4c9bca42f4ff32": "2026-12-24T00:40:40.203060+00:00",
   "3e4dd278f55f318f": "2026-12-29T05:00:44.489347+00:00",
+  "3e5b427d1700a98e": "2026-12-29T20:00:45.375910+00:00",
   "3e60b5ef2f0d1c73": "2026-12-25T14:30:39.251159+00:00",
   "3e61ee31f87d926c": "2026-12-26T19:10:31.966728+00:00",
   "3e669f47fd9a563b": "2026-12-24T18:30:42.727152+00:00",
@@ -3457,6 +3460,7 @@
   "4a084937f4dd45fa": "2026-12-27T19:00:49.195649+00:00",
   "4a0f2c67a7952379": "2026-12-23T22:20:50.704717+00:00",
   "4a10a91ae8b7e8bf": "2026-12-29T00:10:39.671080+00:00",
+  "4a15ce64dbe4606c": "2026-12-29T20:00:45.375910+00:00",
   "4a170868847c442d": "2026-12-28T20:40:33.978036+00:00",
   "4a197bf2e4b5cf4b": "2026-12-25T12:10:59.164212+00:00",
   "4a1e610488e7b025": "2026-12-28T20:10:34.881359+00:00",
@@ -4514,6 +4518,7 @@
   "60dae92a9dbe48b6": "2026-12-28T18:01:02.607684+00:00",
   "60e7279dc4153334": "2026-12-27T21:10:39.514311+00:00",
   "60f44773d1348ba8": "2026-12-25T18:10:36.790060+00:00",
+  "610d25b32ed119e1": "2026-12-29T20:00:45.375910+00:00",
   "611051dcbff0fe7b": "2026-12-23T19:30:55.836336+00:00",
   "61188e110990232d": "2026-12-24T12:30:44.737815+00:00",
   "6119b1bceac5f8be": "2026-12-28T13:40:52.551061+00:00",
@@ -4713,6 +4718,7 @@
   "64a0bc5a272a5df4": "2026-12-29T08:20:39.942258+00:00",
   "64ad375f2b8110c4": "2026-12-27T07:20:32.678885+00:00",
   "64ae676bec0a2b19": "2026-12-26T17:40:36.071256+00:00",
+  "64bd25761ce03f94": "2026-12-29T20:00:45.375910+00:00",
   "64c40c1a2b8108f9": "2026-12-28T14:30:43.027090+00:00",
   "64cf9ceb82f05bf1": "2026-12-29T19:00:47.503915+00:00",
   "64d143180eaff0aa": "2026-12-28T19:50:47.423365+00:00",
@@ -4910,6 +4916,7 @@
   "6891f725f0df1f82": "2026-12-27T18:50:32.768604+00:00",
   "6892cd3fd7f0b06d": "2026-12-29T18:00:45.166332+00:00",
   "68990ab3ff8bdeb3": "2026-12-26T19:10:31.966728+00:00",
+  "689d356b0b5cd44b": "2026-12-29T20:00:45.375910+00:00",
   "689d8c406d1799ae": "2026-12-27T16:50:30.925681+00:00",
   "689e78389ada5845": "2026-12-26T17:40:36.071256+00:00",
   "68a876de2b561888": "2026-12-25T12:30:42.540905+00:00",
@@ -4994,6 +5001,7 @@
   "6a9536cc8ccc28c2": "2026-12-26T12:50:36.519947+00:00",
   "6aaca00d5ecca546": "2026-12-28T13:30:41.148050+00:00",
   "6aae65d1c97db84c": "2026-12-27T16:50:30.925681+00:00",
+  "6aaefd825af2f2cb": "2026-12-29T20:00:45.375910+00:00",
   "6abde1727b6cfc54": "2026-12-23T15:40:36.981264+00:00",
   "6ac17b4d9a6ebce6": "2026-12-29T19:20:38.989486+00:00",
   "6ac36e976b3e79b0": "2026-12-22T20:30:38.797097+00:00",
@@ -6998,6 +7006,7 @@
   "9585008977e2bb95": "2026-12-28T23:40:42.309894+00:00",
   "958728fc0dd49f69": "2026-12-26T17:10:33.705000+00:00",
   "958dc84a4738ad56": "2026-12-26T11:10:44.895950+00:00",
+  "958fd3fc88745ae6": "2026-12-29T20:00:45.375910+00:00",
   "959b13c0f22ee453": "2026-12-26T05:00:48.771635+00:00",
   "959f2fed8649125d": "2026-12-29T13:30:40.123260+00:00",
   "95b4a7716ea692a6": "2026-12-29T08:30:38.932985+00:00",
@@ -7060,6 +7069,7 @@
   "96e221a8af1bcaa3": "2026-12-27T17:40:34.826428+00:00",
   "96e9e1401baf2804": "2026-12-29T08:20:39.942258+00:00",
   "96eaee0d12e22b91": "2026-12-26T22:20:46.188556+00:00",
+  "96f235d8023fd7a4": "2026-12-29T20:00:45.375910+00:00",
   "9700f9221a9957da": "2026-12-25T15:20:34.727345+00:00",
   "970882254017dba2": "2026-12-28T14:40:36.785411+00:00",
   "9709956df0b33c1e": "2026-12-23T22:50:38.682067+00:00",
@@ -7984,6 +7994,7 @@
   "ab224d828ccd794e": "2026-12-24T05:40:38.339504+00:00",
   "ab3016ef115b67ed": "2026-12-23T12:50:35.298372+00:00",
   "ab39f82a2132bcf0": "2026-12-24T10:20:36.101640+00:00",
+  "ab3c166d0f00d683": "2026-12-29T20:00:45.375910+00:00",
   "ab3c306143756e14": "2026-12-23T15:50:35.094737+00:00",
   "ab3d087e5d2949cd": "2026-12-26T09:50:33.562151+00:00",
   "ab47154eb0e7a26a": "2026-12-29T04:02:08.545525+00:00",
@@ -8398,6 +8409,7 @@
   "b394e059f0851c11": "2026-12-27T12:00:39.644637+00:00",
   "b39a2174a66fed8f": "2026-12-23T16:40:31.358418+00:00",
   "b3a42eb02c572ae1": "2026-12-26T07:20:50.236525+00:00",
+  "b3a7e1329faf6974": "2026-12-29T20:00:45.375910+00:00",
   "b3aa0189a5987da8": "2026-12-26T16:10:34.766580+00:00",
   "b3ae3c17e3781ef5": "2026-12-23T19:20:35.168639+00:00",
   "b3b4703cf506dd88": "2026-12-26T09:30:38.818556+00:00",
@@ -9262,6 +9274,7 @@
   "c5aefa751233f262": "2026-12-24T17:01:00.440718+00:00",
   "c5b849fa01a56f2b": "2026-12-25T16:10:47.496890+00:00",
   "c5bab4006066d589": "2026-12-23T23:10:33.666485+00:00",
+  "c5c12e9b9b975887": "2026-12-29T20:00:45.375910+00:00",
   "c5d82052d9d2ddce": "2026-12-27T15:00:49.187331+00:00",
   "c5d9cc1b4fedb78b": "2026-12-29T08:40:31.578963+00:00",
   "c5e1dd09053ccd5a": "2026-12-28T12:10:31.157799+00:00",
@@ -10403,6 +10416,7 @@
   "df2d4cafb87b55d5": "2026-12-27T12:00:39.644637+00:00",
   "df2e9f79a87a16a7": "2026-12-24T17:50:32.018202+00:00",
   "df3171fa02a66e32": "2026-12-25T09:10:37.240021+00:00",
+  "df338320bbb1243b": "2026-12-29T20:00:45.375910+00:00",
   "df34c67f4b27ff98": "2026-12-24T15:30:42.890056+00:00",
   "df36880abae66e47": "2026-12-28T18:01:02.607684+00:00",
   "df3aa04d2096e208": "2026-12-25T11:40:38.397863+00:00",
@@ -11123,6 +11137,7 @@
   "eec2e3ca8a2ea88b": "2026-12-25T14:20:33.903716+00:00",
   "eec6dbf581ecc7d2": "2026-12-28T06:10:40.377122+00:00",
   "eeccd0105e397141": "2026-12-23T08:20:31.675148+00:00",
+  "eed32cbcf89a7e48": "2026-12-29T20:00:45.375910+00:00",
   "eedbc75c054607c6": "2026-12-24T12:40:33.837985+00:00",
   "eee99b2aa5969a69": "2026-12-23T10:20:33.499270+00:00",
   "eeebaf7124fb15ce": "2026-12-23T07:40:37.856851+00:00",
@@ -12509,7 +12524,7 @@
     },
     "5837041": {
      "attempts": 0,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-29T18:00:00+00:00",
      "league": "Championship",
      "match": "Wrexham v Blackburn Rovers",
@@ -12876,10 +12891,10 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 168,
-       "runs": 64,
+       "n": 173,
+       "runs": 65,
        "who": {
-        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 9,
+        "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 10,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
         "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 1,
@@ -12892,7 +12907,7 @@
         "Google News en-GB (\"academy graduate\" debut)": 4,
         "Google News en-GB (\"wonderkid\" football)": 3,
         "Google News en-GB (\"youngest\" record football)": 3,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 4,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 5,
         "Google News en-GB (teenager scores OR assist football)": 3,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 7,
         "Google News en-US (\"wonderkid\" football)": 1,
@@ -12903,13 +12918,13 @@
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 10,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 6,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 4,
-        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 9,
+        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 10,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 11,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 6,
-        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 4,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 5,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 11,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 8,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 6
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 7
        }
       },
       "sources|503|Feed %s falhou: %s": {
@@ -12942,10 +12957,10 @@
        }
       }
      },
-     "llm": 574,
-     "runs": 123,
+     "llm": 579,
+     "runs": 124,
      "sent": {
-      "news": 51,
+      "news": 52,
       "performances": 1,
       "season": 3,
       "statistical": 2,
@@ -12956,7 +12971,7 @@
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25984,63 +25999,6 @@
   },
   "sent_news": [
    {
-    "category": "quote",
-    "club": "Lommel SK",
-    "competition": "Jupiler Pro League",
-    "event_date": "2026-12-25",
-    "facts": [
-     "The 20-year-old Dutch striker is playing for Lommel SK.",
-     "Lommel signed Konadu on loan from Ajax at the end of the summer transfer window, with an option to buy.",
-     "So far this season, he has scored 8 goals and provided 1 assist in 13 Jupiler Pro League matches.",
-     "His 8 league goals put him in the upper part of the scoring table, 3 behind Nicolo Tresoldi.",
-     "Konadu says he can now play for 90 minutes at full intensity after adjusting to the league's physical demands."
-    ],
-    "names": [
-     "Don-Angelo Konadu"
-    ],
-    "related_club": "Ajax",
-    "sent": "2026-12-25T19:20:52.646598+00:00",
-    "title": "Smaakmaker Lommel verovert JPL: \"Ajax? Een droom\""
-   },
-   {
-    "category": "transfer",
-    "club": "Stuttgart",
-    "competition": "Bundesliga",
-    "event_date": "2026-12-25",
-    "facts": [
-     "Leeds United are exploring a January deal for Stuttgart playmaker Bilal El Khannouss, according to GIVEMESPORT citing the Daily Mail.",
-     "In 14 Bundesliga appearances this season, he has scored 3 goals and made 1 assist in 788 minutes.",
-     "This season, his expected assists total is 4.62; he has created 18 chances, roughly 2 per 90 minutes.",
-     "Leeds see him as a potential creative partner for Dominic Calvert-Lewin, operating behind the striker in a 3-4-2-1 shape.",
-     "A \u00a333m valuation has been reported amid Newcastle interest; Sky Germany suggested about \u20ac40m in November."
-    ],
-    "names": [
-     "Bilal El Khannouss"
-    ],
-    "related_club": "Leeds United",
-    "sent": "2026-12-25T19:40:31.580718+00:00",
-    "title": "Leeds United And A \u00a333m January Question: Is This The Spark Calvert-Lewin Needs?"
-   },
-   {
-    "category": "transfer",
-    "club": "Amus College FC",
-    "competition": "U-17 World Cup",
-    "event_date": "2026-12-25",
-    "facts": [
-     "Africafoot reports that Chelsea scouts have contacted Henry Muhoozi's family.",
-     "Chelsea wants to offer him a contract and follow his development until he reaches adulthood.",
-     "The 15-year-old recently took part in the U-17 World Cup in Qatar.",
-     "He plays as a defensive midfielder for Amus College FC.",
-     "The article gives his height as 1.70 m."
-    ],
-    "names": [
-     "Henry Muhoozi"
-    ],
-    "related_club": "Chelsea",
-    "sent": "2026-12-25T20:00:44.881122+00:00",
-    "title": "Chelsea sous le charme de Henry Muhoozi"
-   },
-   {
     "category": "record",
     "club": "PSG",
     "competition": "Champions League",
@@ -30231,6 +30189,21 @@
     "related_club": "Liverpool",
     "sent": "2026-12-29T19:10:32.346979+00:00",
     "title": "Liverpool acc\u00e9l\u00e8re pour un attaquant fran\u00e7ais de 18 ans pr\u00eat\u00e9 \u00e0 Brest"
+   },
+   {
+    "category": "transfer",
+    "club": "Corinthians",
+    "event_date": "2026-12-29",
+    "facts": [
+     "Corinthians is close to agreeing a permanent sale of Gui Neg\u00e3o to Erzurumspor.",
+     "The reported fee is 4 million dollars, approximately R$22.7 million."
+    ],
+    "names": [
+     "Gui Neg\u00e3o"
+    ],
+    "related_club": "Erzurumspor",
+    "sent": "2026-12-29T20:00:45.375910+00:00",
+    "title": "Corinthians encaminha venda de Gui Neg\u00e3o ao Erzurumspo"
    }
   ],
   "stat_leaders": {
@@ -96621,6 +96594,7 @@
   "news/ndjantou:2026-12-23:quentin": "2026-12-23T13:01:00.582324+00:00",
   "news/negao:2026-12-26:gui": "2026-12-26T20:30:37.430164+00:00",
   "news/negao:2026-12-28:gui": "2026-12-28T17:00:50.867512+00:00",
+  "news/negao:2026-12-29:gui": "2026-12-29T20:00:45.375910+00:00",
   "news/neto:2026-12-27:jose": "2026-12-27T15:50:34.147284+00:00",
   "news/nguessan:2026-12-24:djylian": "2026-12-24T12:40:33.837985+00:00",
   "news/nguessan:2026-12-29:djylian": "2026-12-29T19:10:32.346979+00:00",
