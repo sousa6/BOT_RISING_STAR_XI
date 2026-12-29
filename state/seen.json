@@ -3082,6 +3082,7 @@
   "426b9e3ef38fdb64": "2026-12-25T23:00:45.553879+00:00",
   "426c103a0cad100c": "2026-12-22T16:00:48.199232+00:00",
   "426ec75aa3523e72": "2026-12-27T20:40:35.043611+00:00",
+  "427b420ccf0576b5": "2026-12-29T07:20:35.376752+00:00",
   "427f6fcfe90cbe88": "2026-12-22T17:08:42.200918+00:00",
   "4281c45a51038cf6": "2026-12-22T23:10:34.072424+00:00",
   "428368f0c1a1e1e1": "2026-12-28T18:10:50.267102+00:00",
@@ -3683,6 +3684,7 @@
   "4ffade65466ec581": "2026-12-26T20:00:46.363156+00:00",
   "4ffb7a01a8625263": "2026-12-28T00:20:35.013888+00:00",
   "4ffbc53101db9161": "2026-12-27T02:10:35.371114+00:00",
+  "500b02ea06d6e34b": "2026-12-29T07:20:35.376752+00:00",
   "500c55e017e71d18": "2026-12-25T21:00:46.590551+00:00",
   "500de395a2256c01": "2026-12-27T02:20:33.896211+00:00",
   "50104e7f58630e0e": "2026-12-23T07:30:42.936033+00:00",
@@ -8418,6 +8420,7 @@
   "b550bda97b0128bc": "2026-12-24T11:10:42.832516+00:00",
   "b554796b70730dd5": "2026-12-26T02:10:36.038895+00:00",
   "b565751e7e344323": "2026-12-27T23:50:35.332748+00:00",
+  "b566f7a94a3905e4": "2026-12-29T07:20:35.376752+00:00",
   "b56e22da278d4260": "2026-12-28T00:10:32.292244+00:00",
   "b5740be030647697": "2026-12-24T10:50:38.978801+00:00",
   "b574c8af09164029": "2026-12-26T16:40:33.023470+00:00",
@@ -9547,6 +9550,7 @@
   "ce4df89f2084f33e": "2026-12-22T07:40:47.447598+00:00",
   "ce530d7fb94b78a4": "2026-12-29T02:40:37.695414+00:00",
   "ce53ec6388419632": "2026-12-24T21:01:01.722226+00:00",
+  "ce55fbbcb7c532e7": "2026-12-29T07:20:35.376752+00:00",
   "ce577ddd3fc436f5": "2026-12-26T16:40:33.023470+00:00",
   "ce5bee7d2b55f3cc": "2026-12-23T23:50:32.711969+00:00",
   "ce5d204845821446": "2026-12-28T03:20:36.728415+00:00",
@@ -9696,6 +9700,7 @@
   "d195b276356cb741": "2026-12-29T00:40:33.854719+00:00",
   "d19766077feb350d": "2026-12-29T00:40:33.854719+00:00",
   "d19ac16110e0ba63": "2026-12-26T12:50:36.519947+00:00",
+  "d19ad323b74f5150": "2026-12-29T07:20:35.376752+00:00",
   "d1b40797799f30bf": "2026-12-24T19:40:42.868662+00:00",
   "d1b90b538b023508": "2026-12-22T20:30:38.797097+00:00",
   "d1c898c375249063": "2026-12-24T06:40:33.257186+00:00",
@@ -12807,8 +12812,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue 1) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 48,
-       "runs": 23,
+       "n": 50,
+       "runs": 24,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
@@ -12820,7 +12825,7 @@
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News en-GB (\"academy graduate\" debut)": 2,
         "Google News en-GB (\"wonderkid\" football)": 1,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 2,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
@@ -12834,7 +12839,7 @@
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 3,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 5,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
       },
       "sources|503|Feed %s falhou: %s": {
@@ -12867,10 +12872,10 @@
        }
       }
      },
-     "llm": 92,
-     "runs": 45,
+     "llm": 97,
+     "runs": 46,
      "sent": {
-      "news": 1,
+      "news": 2,
       "season": 1,
       "statistical": 2
      }
@@ -12879,7 +12884,7 @@
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 34,
+  "news_search_cursor": 54,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -29511,6 +29516,21 @@
     ],
     "sent": "2026-12-29T04:10:34.312512+00:00",
     "title": "Behruz Karimov ranks among Europe's four best young full-backs - Zamin.uz"
+   },
+   {
+    "category": "transfer",
+    "club": "Palmeiras",
+    "event_date": "2026-12-29",
+    "facts": [
+     "Palmeiras is signing Cauan Baptistella.",
+     "The headline describes him as a former Cruzeiro prospect."
+    ],
+    "names": [
+     "Cauan Baptistella"
+    ],
+    "related_club": "Palmeiras",
+    "sent": "2026-12-29T07:20:35.376752+00:00",
+    "title": "Qual \u00e9 a estrat\u00e9gia do Palmeiras ao contratar Cauan Baptistella, joia ex-Cruzeiro - R\u00e1dio Itatiaia"
    }
   ],
   "stat_leaders": {
@@ -71112,7 +71132,7 @@
      "value": 0
     },
     "1413843": {
-     "age": 22,
+     "age": 23,
      "cc": "GNB",
      "country": "Guinea-Bissau",
      "name": "Gilberto Batista",
@@ -93152,7 +93172,7 @@
      "value": 0
     },
     "2131166": {
-     "age": 18,
+     "age": 19,
      "cc": "BRA",
      "country": "Brazil",
      "name": "Pedro Jesus",
@@ -95056,17 +95076,17 @@
     "8342": {
      "league": 40,
      "name": "Club Brugge",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "8344": {
      "league": 48,
      "name": "Cardiff City",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "8348": {
      "league": 61,
      "name": "Moreirense",
-     "refreshed": "2026-12-22"
+     "refreshed": "2026-12-29"
     },
     "8358": {
      "league": 54,
@@ -95707,6 +95727,7 @@
   "news/balde:2026-12-28:alejandro": "2026-12-28T16:40:35.651783+00:00",
   "news/baptistella:2026-12-23:cauan": "2026-12-23T22:30:45.676933+00:00",
   "news/baptistella:2026-12-24:cauan": "2026-12-24T18:10:31.561647+00:00",
+  "news/baptistella:2026-12-29:cauan": "2026-12-29T07:20:35.376752+00:00",
   "news/barnett:2026-12-22:luca": "2026-12-22T19:30:44.793328+00:00",
   "news/baroni:2026-12-23:giovanni": "2026-12-23T11:00:46.186772+00:00",
   "news/baroni:2026-12-24:giovanni": "2026-12-24T12:20:33.724249+00:00",
