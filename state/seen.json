@@ -12780,16 +12780,16 @@
      "issues": {
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
        "ex": "LLMError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at platform.openai.com",
-       "n": 5,
-       "runs": 5,
+       "n": 6,
+       "runs": 6,
        "who": {
-        "LLMError": 5
+        "LLMError": 6
        }
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 83,
-       "runs": 40,
+       "n": 85,
+       "runs": 41,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 5,
@@ -12798,11 +12798,11 @@
         "Google News en-GB (\"Gradient Sports\" football)": 3,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
         "Google News en-GB (\"academy graduate\" debut)": 3,
-        "Google News en-GB (\"wonderkid\" football)": 2,
+        "Google News en-GB (\"wonderkid\" football)": 3,
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 3,
         "Google News en-GB (teenager scores OR assist football)": 5,
-        "Google News en-US (\"wonderkid\" football)": 2,
+        "Google News en-US (\"wonderkid\" football)": 3,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 4,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 8,
@@ -12852,8 +12852,8 @@
        }
       }
      },
-     "llm": 274,
-     "runs": 76,
+     "llm": 275,
+     "runs": 77,
      "sent": {
       "news": 18,
       "season": 1,
@@ -12865,7 +12865,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 18,
+  "news_search_cursor": 38,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
