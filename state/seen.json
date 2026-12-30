@@ -2616,6 +2616,7 @@
   "389af9b06866be0c": "2026-12-27T09:30:42.653858+00:00",
   "38a0550f9f51b696": "2026-12-26T17:00:40.919954+00:00",
   "38a151eea94779ef": "2026-12-25T18:40:37.373710+00:00",
+  "38a3f58ee61aeeb8": "2026-12-30T16:20:34.650266+00:00",
   "38a596d4053fc239": "2026-12-23T21:10:35.008510+00:00",
   "38af65b4a84e17db": "2026-12-24T19:00:49.537446+00:00",
   "38b016a50deb55c5": "2026-12-29T19:40:32.527131+00:00",
@@ -4630,6 +4631,7 @@
   "651caef107f46735": "2026-12-29T11:10:32.448650+00:00",
   "6522a2b3245f8d9b": "2026-12-28T18:40:40.461943+00:00",
   "65238865c168db5d": "2026-12-28T13:10:32.146699+00:00",
+  "6529930bf765c172": "2026-12-30T16:20:34.650266+00:00",
   "652de939a2f4aef7": "2026-12-27T14:25:53.573735+00:00",
   "652e092cd577b176": "2026-12-23T16:30:55.068493+00:00",
   "652e49e993b34154": "2026-12-26T08:40:34.465518+00:00",
@@ -6868,6 +6870,7 @@
   "970fac6ed036a86f": "2026-12-29T15:30:42.216682+00:00",
   "97159c8050115239": "2026-12-27T01:10:35.564710+00:00",
   "971a95aa6340dddb": "2026-12-28T10:20:33.799415+00:00",
+  "971bfc1411fe5699": "2026-12-30T16:20:34.650266+00:00",
   "9726134b227767e7": "2026-12-27T00:20:37.348176+00:00",
   "972e76ea411c7b9b": "2026-12-29T06:30:56.503248+00:00",
   "97387d828f8428d2": "2026-12-24T02:10:30.818141+00:00",
@@ -8014,6 +8017,7 @@
   "b02c5ec0104e2a1b": "2026-12-30T04:20:34.539067+00:00",
   "b060c103b6d06f9b": "2026-12-28T05:30:40.459985+00:00",
   "b06634a3a28ee1f3": "2026-12-28T21:00:51.933926+00:00",
+  "b06b168d4687921a": "2026-12-30T16:20:34.650266+00:00",
   "b06b1c14926ef8ad": "2026-12-29T18:20:32.752230+00:00",
   "b06f7bae30c5b7e7": "2026-12-27T15:10:36.572082+00:00",
   "b0750f06d2928d38": "2026-12-28T19:30:39.886297+00:00",
@@ -9144,6 +9148,7 @@
   "c8d673e3c40a2681": "2026-12-28T01:00:44.990004+00:00",
   "c8da28381936e3e9": "2026-12-23T20:10:35.945862+00:00",
   "c8e15213ca93fb02": "2026-12-23T20:20:34.647396+00:00",
+  "c8e21656d3951591": "2026-12-30T16:20:34.650266+00:00",
   "c8ebae9d9f71acd5": "2026-12-30T11:00:46.843245+00:00",
   "c8f5deff1971096a": "2026-12-23T19:30:55.836336+00:00",
   "c8f64c1f0650d043": "2026-12-28T20:10:34.881359+00:00",
@@ -9858,6 +9863,7 @@
   "d8e6a244167630d9": "2026-12-28T23:40:42.309894+00:00",
   "d8e758b9de2f75e8": "2026-12-25T08:01:07.942703+00:00",
   "d8eddbdcdc8c6364": "2026-12-26T12:10:31.231524+00:00",
+  "d8eeef1f8dfea513": "2026-12-30T16:20:34.650266+00:00",
   "d8f9899a2d7da44f": "2026-12-28T20:00:47.904813+00:00",
   "d90628a66ac19b61": "2026-12-30T08:20:38.939833+00:00",
   "d9089f8a16cd077e": "2026-12-23T17:20:38.468706+00:00",
@@ -10448,6 +10454,7 @@
   "e62f3d90bdfbc268": "2026-12-28T00:40:38.531236+00:00",
   "e62fb1892f836bc8": "2026-12-27T03:00:47.700218+00:00",
   "e639e0e69201c2be": "2026-12-28T17:40:36.218300+00:00",
+  "e63a2e7e39d30ddd": "2026-12-30T16:20:34.650266+00:00",
   "e63b2f8a9f9b15eb": "2026-12-23T21:20:37.142754+00:00",
   "e63ee8960dec7328": "2026-12-24T20:00:41.260719+00:00",
   "e6419f5b9428b570": "2026-12-27T08:40:32.826143+00:00",
@@ -11283,6 +11290,7 @@
   "f89f3cfe0649d5e2": "2026-12-24T10:00:58.180162+00:00",
   "f8a3e360b52411dc": "2026-12-26T20:00:46.363156+00:00",
   "f8abbda2d61f3cc3": "2026-12-29T06:20:42.532432+00:00",
+  "f8ac2fe047a56812": "2026-12-30T16:20:34.650266+00:00",
   "f8b8ef1ac52e0029": "2026-12-23T18:20:32.959647+00:00",
   "f8c4630123b2ff92": "2026-12-24T01:10:36.822406+00:00",
   "f8c849ad0c23e9ae": "2026-12-28T18:20:36.151027+00:00",
@@ -12688,10 +12696,10 @@
        }
       }
      },
-     "llm": 391,
-     "runs": 100,
+     "llm": 400,
+     "runs": 101,
      "sent": {
-      "news": 30,
+      "news": 32,
       "performances": 1,
       "season": 1,
       "statistical": 5,
@@ -12702,7 +12710,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 2,
+  "news_search_cursor": 22,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16105,6 +16113,18 @@
      "nationality_code": "SN",
      "nationality_qid": "Q1041",
      "qid": "Q141416610"
+    }
+   },
+   "emre \u00fcn\u00fcvar|ajax": {
+    "at": "2026-12-30",
+    "info": {
+     "birth_date": "2008-03-18",
+     "image_url": null,
+     "label": "Emre \u00dcn\u00fcvar",
+     "nationality": "Turkey",
+     "nationality_code": "TR",
+     "nationality_qid": "Q43",
+     "qid": "Q125897141"
     }
    },
    "emre \u00fcn\u00fcvar|jong ajax": {
@@ -25753,7 +25773,6 @@
      "ga": 9,
      "min": 840,
      "name": "Ricardo Pepi",
-     "posted": 0,
      "team": "PSV"
     },
     "57|1060542": {
@@ -25782,7 +25801,6 @@
      "ga": 11,
      "min": 1271,
      "name": "Ily\u00e8s Hamache",
-     "posted": 0,
      "team": "SC Cambuur"
     },
     "57|1291881": {
@@ -25790,7 +25808,6 @@
      "ga": 11,
      "min": 1140,
      "name": "Milan Zonneveld",
-     "posted": 0,
      "team": "Sparta Rotterdam"
     },
     "57|1337911": {
@@ -25798,7 +25815,6 @@
      "ga": 10,
      "min": 1122,
      "name": "Oscar Gloukh",
-     "posted": 0,
      "team": "Ajax"
     },
     "57|1353293": {
@@ -25806,7 +25822,6 @@
      "ga": 12,
      "min": 1061,
      "name": "Sondre \u00d8rjas\u00e6ter",
-     "posted": 0,
      "team": "FC Twente"
     },
     "57|1359970": {
@@ -25814,7 +25829,6 @@
      "ga": 11,
      "min": 1126,
      "name": "Ruben van Bommel",
-     "posted": 0,
      "team": "PSV"
     },
     "57|1382019": {
@@ -25822,7 +25836,6 @@
      "ga": 10,
      "min": 959,
      "name": "Nacho Ferri",
-     "posted": 0,
      "team": "Feyenoord"
     },
     "57|1412105": {
@@ -25830,7 +25843,6 @@
      "ga": 18,
      "min": 1510,
      "name": "Thom van Bergen",
-     "posted": 2,
      "team": "FC Groningen"
     },
     "57|1434603": {
@@ -25838,7 +25850,6 @@
      "ga": 12,
      "min": 1398,
      "name": "Irakli Yegoian",
-     "posted": 0,
      "team": "Excelsior"
     },
     "57|1523822": {
@@ -25846,7 +25857,6 @@
      "ga": 12,
      "min": 1305,
      "name": "Gjivai Zechi\u00ebl",
-     "posted": 0,
      "team": "Feyenoord"
     },
     "57|1684420": {
@@ -25854,7 +25864,6 @@
      "ga": 8,
      "min": 813,
      "name": "Artem Stepanov",
-     "posted": 0,
      "team": "FC Utrecht"
     },
     "57|351999": {
@@ -25880,8 +25889,8 @@
     },
     "61|1070776": {
      "cc": "URU",
-     "ga": 8,
-     "min": 753,
+     "ga": 9,
+     "min": 821,
      "name": "Rodrigo Zalazar",
      "team": "Sporting Lisbon"
     },
@@ -25901,23 +25910,22 @@
     },
     "61|1363660": {
      "cc": "ARG",
-     "ga": 12,
-     "min": 1261,
+     "ga": 13,
+     "min": 1351,
      "name": "Gianluca Prestianni",
-     "posted": 1,
      "team": "Benfica"
     },
     "61|637749": {
      "cc": "GRE",
-     "ga": 23,
-     "min": 1247,
+     "ga": 24,
+     "min": 1327,
      "name": "Vangelis Pavlidis",
      "team": "Benfica"
     },
     "61|792303": {
      "cc": "COL",
      "ga": 11,
-     "min": 1073,
+     "min": 1163,
      "name": "Luis Su\u00e1rez",
      "team": "Sporting Lisbon"
     },
@@ -26055,8 +26063,8 @@
     "53": "2026-12-30T16:00:47.141416+00:00",
     "54": "2026-12-30T16:10:34.906239+00:00",
     "55": "2026-12-30T16:10:34.906239+00:00",
-    "57": "2026-12-29T16:20:34.136498+00:00",
-    "61": "2026-12-29T16:20:34.136498+00:00",
+    "57": "2026-12-30T16:20:34.650266+00:00",
+    "61": "2026-12-30T16:20:34.650266+00:00",
     "87": "2026-12-29T16:30:43.685514+00:00"
    },
    "days": {
@@ -26144,26 +26152,6 @@
    }
   },
   "sent_news": [
-   {
-    "category": "transfer",
-    "club": "Torino",
-    "competition": "Campionato Primavera",
-    "event_date": "2026-12-26",
-    "facts": [
-     "Bonacina is a Torino Primavera forward born in 2008.",
-     "He has scored 6 league goals so far this season and is Torino Primavera's second-highest scorer.",
-     "He scored 5 of Torino's 6 goals across the team's last 6 league matches.",
-     "He scored a brace in Torino's victory over AlbinoLeffe.",
-     "Modena, Padova and Pisa are reportedly interested in signing him for the second half of the season."
-    ],
-    "names": [
-     "David Bonacina"
-    ],
-    "opponent": "AlbinoLeffe",
-    "related_club": "Modena, Padova and Pisa",
-    "sent": "2026-12-26T16:00:48.506371+00:00",
-    "title": "Torino, Bonacina continua a convincere: \u00e8 un perno della Primavera ma per lui si muove la B"
-   },
    {
     "category": "transfer",
     "club": "Aston Villa",
@@ -30300,6 +30288,40 @@
     ],
     "sent": "2026-12-30T15:40:49.856407+00:00",
     "title": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'"
+   },
+   {
+    "category": "transfer",
+    "club": "Como",
+    "competition": "FIFA U-17 World Cup",
+    "event_date": "2026-12-30",
+    "facts": [
+     "Como officially extended Cassano's contract until 2029.",
+     "Cassano is described as a FIFA U-17 World Cup champion."
+    ],
+    "names": [
+     "Cassano",
+     "Riccardo Cassano"
+    ],
+    "sent": "2026-12-30T16:20:34.650266+00:00",
+    "title": "OFICIAL: Como extiende hasta 2029 el contrato de Cassano, campe\u00f3n del Mundial Sub 17 - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "club": "Ajax",
+    "event_date": "2026-12-30",
+    "facts": [
+     "The 19-year-old Turkish-origin striker is part of Ajax's U19 team.",
+     "This season, he has recorded 11 goals and 1 assist in 18 Ajax appearances.",
+     "This season, he played 11 matches on the right wing and 7 as a centre-forward.",
+     "Fenerbah\u00e7e, Be\u015fikta\u015f and unspecified Spanish clubs are reportedly monitoring him.",
+     "Ajax reportedly does not plan to sell him in the winter transfer window."
+    ],
+    "names": [
+     "Emre \u00dcn\u00fcvar"
+    ],
+    "related_club": "Fenerbah\u00e7e; Be\u015fikta\u015f",
+    "sent": "2026-12-30T16:20:34.650266+00:00",
+    "title": "Fenerbah\u00e7e ve Be\u015fikta\u015f'\u0131n radar\u0131nda Emre \u00dcn\u00fcvar"
    }
   ],
   "stat_leaders": {
@@ -96784,6 +96806,7 @@
   "news/carreras:2026-12-23:alvaro": "2026-12-23T16:40:31.358418+00:00",
   "news/carreras:2026-12-28:alvaro": "2026-12-28T20:20:34.075825+00:00",
   "news/carrillo:2026-12-23:stephano": "2026-12-23T20:30:45.508506+00:00",
+  "news/cassano:2026-12-30": "2026-12-30T16:20:34.650266+00:00",
   "news/castaldo:2026-12-30:francesco": "2026-12-30T09:10:30.920578+00:00",
   "news/cerrato:2026-12-28:alba": "2026-12-28T23:30:39.567386+00:00",
   "news/cherki:2026-12-29:rayan": "2026-12-29T11:20:29.858299+00:00",
@@ -97066,6 +97089,7 @@
   "news/tunkara:2026-12-26:ebrima": "2026-12-26T11:10:44.895950+00:00",
   "news/tunkara:2026-12-27:ebrima": "2026-12-27T13:40:40.372947+00:00",
   "news/tzimas:2026-12-28:stefanos": "2026-12-28T12:00:46.505150+00:00",
+  "news/unuvar:2026-12-30:emre": "2026-12-30T16:20:34.650266+00:00",
   "news/uzun:2026-12-26:can": "2026-12-26T13:50:36.841175+00:00",
   "news/vampiro:2026-12-27": "2026-12-27T15:20:33.259397+00:00",
   "news/varela:2026-12-24:gustavo": "2026-12-24T13:30:58.772431+00:00",
