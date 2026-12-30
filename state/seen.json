@@ -2621,6 +2621,7 @@
   "379fc6f25994528a": "2026-12-27T23:01:02.002913+00:00",
   "37a2965f6366c761": "2026-12-24T05:20:34.933720+00:00",
   "37a2cd9b80991bac": "2026-12-29T14:30:43.516346+00:00",
+  "37a32de990927cb9": "2026-12-30T03:10:36.814980+00:00",
   "37a4c4709d8fb274": "2026-12-27T14:20:34.155710+00:00",
   "37a6bc510f0f372f": "2026-12-26T18:10:30.388592+00:00",
   "37ac194dd6659018": "2026-12-26T06:10:30.380863+00:00",
@@ -2755,6 +2756,7 @@
   "3a960cfc2661ae75": "2026-12-24T20:20:36.045951+00:00",
   "3a9768b5720c30ea": "2026-12-23T13:50:33.214646+00:00",
   "3a9983eb00277f55": "2026-12-29T17:07:55.504902+00:00",
+  "3aa3d0da3b787b47": "2026-12-30T03:10:36.814980+00:00",
   "3aa5b541ff2582e4": "2026-12-25T11:30:46.887197+00:00",
   "3aa8a27b60e3709c": "2026-12-25T03:20:35.842536+00:00",
   "3aabd7b71f38d496": "2026-12-24T18:40:35.674853+00:00",
@@ -6009,6 +6011,7 @@
   "8040871df194b7ac": "2026-12-23T17:00:49.624196+00:00",
   "8044abdbc5194f2d": "2026-12-28T22:50:28.031696+00:00",
   "80503fed0b123a02": "2026-12-23T10:30:59.119640+00:00",
+  "8055cb50452ac8d6": "2026-12-30T03:10:36.814980+00:00",
   "805ee49c6245d8fc": "2026-12-28T13:30:41.148050+00:00",
   "8067b60ae7bed0b1": "2026-12-29T17:07:55.504902+00:00",
   "806904bc811cc0f8": "2026-12-27T10:40:48.730836+00:00",
@@ -7530,6 +7533,7 @@
   "a2087667a6634a8c": "2026-12-24T19:00:49.537446+00:00",
   "a209be9a15cb3046": "2026-12-24T19:30:39.709420+00:00",
   "a20c54a631590763": "2026-12-25T13:40:33.183383+00:00",
+  "a212ce6672e9b712": "2026-12-30T03:10:36.814980+00:00",
   "a21a6b399076bc83": "2026-12-28T18:30:41.300189+00:00",
   "a21ec8b0600973de": "2026-12-26T23:10:32.368616+00:00",
   "a242ccce0458e5f6": "2026-12-23T16:01:14.531794+00:00",
@@ -12906,8 +12910,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 19,
-       "runs": 8,
+       "n": 20,
+       "runs": 9,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
@@ -12915,6 +12919,7 @@
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 4,
@@ -12932,17 +12937,17 @@
        }
       }
      },
-     "llm": 56,
-     "runs": 19,
+     "llm": 60,
+     "runs": 20,
      "sent": {
-      "news": 3
+      "news": 4
      }
     }
    },
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 56,
+  "news_search_cursor": 14,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -16070,6 +16075,18 @@
      "nationality_code": "NO",
      "nationality_qid": "Q20",
      "qid": "Q68362571"
+    }
+   },
+   "el hadary raheriniaina|as nancy lorraine": {
+    "at": "2026-12-30",
+    "info": {
+     "birth_date": "2006-08-19",
+     "image_url": null,
+     "label": "El Hadary Raheriniaina",
+     "nationality": "Madagascar",
+     "nationality_code": "MG",
+     "nationality_qid": "Q1019",
+     "qid": "Q131322217"
     }
    },
    "el hadji ibrahima sow|": {
@@ -30317,6 +30334,24 @@
     "related_club": "Universidad de Chile",
     "sent": "2026-12-30T03:00:49.761449+00:00",
     "title": "Aseguran que la U se fij\u00f3 en una joven promesa del f\u00fatbol colombiano"
+   },
+   {
+    "category": "award",
+    "club": "AS Nancy Lorraine",
+    "competition": "Ligue 2",
+    "event_date": "2026-12-29",
+    "facts": [
+     "The 20-year-old Barea attacking midfielder was named Ligue 2's best young player for November and December.",
+     "He received more than 80,000 votes in the online poll for the award.",
+     "Two weeks before publication, he was selected for the Ligue 2 Team of the Week for the first time, following matchday 15.",
+     "In the match against Clermont Foot, he scored a free-kick equalizer in a 1-1 draw.",
+     "At the time of the article, Nancy had 30 points and was second in the Ligue 2 standings, three points behind Saint-\u00c9tienne on 33."
+    ],
+    "names": [
+     "El Hadary Raheriniaina"
+    ],
+    "sent": "2026-12-30T03:10:36.814980+00:00",
+    "title": "FOOTBALL \u2013 LIGUE 2 - El Hadary boucle l\u2019ann\u00e9e avec plein de succ\u00e8s"
    }
   ],
   "stat_leaders": {
@@ -83238,7 +83273,7 @@
      "value": 6734422
     },
     "1696050": {
-     "age": 18,
+     "age": 19,
      "cc": "ITA",
      "country": "Italy",
      "name": "Massimo Pessina",
@@ -96403,17 +96438,17 @@
     "9857": {
      "league": 55,
      "name": "Bologna",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9863": {
      "league": 268,
      "name": "Fluminense",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9864": {
      "league": 87,
      "name": "M\u00e1laga",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9866": {
      "league": 87,
@@ -96830,6 +96865,7 @@
   "news/quansah:2026-12-27:jarell": "2026-12-27T08:40:32.826143+00:00",
   "news/quenda:2026-12-28:geovany": "2026-12-28T16:10:35.898353+00:00",
   "news/rabbaj:2026-12-26:ibrahim": "2026-12-26T17:00:40.919954+00:00",
+  "news/raheriniaina:2026-12-30:el": "2026-12-30T03:10:36.814980+00:00",
   "news/raimondo:2026-12-29": "2026-12-29T08:20:39.942258+00:00",
   "news/ramon:2026-12-25:jacobo": "2026-12-25T11:40:38.397863+00:00",
   "news/rijo:2026-12-26:joao": "2026-12-26T21:20:33.939590+00:00",
