@@ -12586,16 +12586,16 @@
      "issues": {
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
        "ex": "LLMError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at platform.openai.com",
-       "n": 16,
-       "runs": 16,
+       "n": 17,
+       "runs": 17,
        "who": {
-        "LLMError": 16
+        "LLMError": 17
        }
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 94,
-       "runs": 46,
+       "n": 95,
+       "runs": 47,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
@@ -12621,6 +12621,7 @@
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 3,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 6
        }
@@ -12659,8 +12660,8 @@
        }
       }
      },
-     "llm": 285,
-     "runs": 87,
+     "llm": 286,
+     "runs": 88,
      "sent": {
       "news": 18,
       "season": 1,
@@ -12672,7 +12673,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 52,
+  "news_search_cursor": 10,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
