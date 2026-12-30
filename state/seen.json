@@ -570,6 +570,7 @@
   "0d4c15ab3cb148a6": "2026-12-29T12:20:37.227108+00:00",
   "0d5206c602ef3f36": "2026-12-29T17:20:39.933205+00:00",
   "0d528af9796dac65": "2026-12-27T22:40:40.834691+00:00",
+  "0d56bfc151023012": "2026-12-30T22:20:40.404431+00:00",
   "0d6ba192da052590": "2026-12-28T18:40:40.461943+00:00",
   "0d6dff244ebbe3ab": "2026-12-30T09:10:30.920578+00:00",
   "0d6e21f5e7ad0bdd": "2026-12-24T12:01:04.066715+00:00",
@@ -5819,6 +5820,7 @@
   "7f1707005a3f17ef": "2026-12-26T21:40:36.190808+00:00",
   "7f17e55ad1aa3a2b": "2026-12-24T20:50:49.331324+00:00",
   "7f1c3e9df574eea2": "2026-12-26T14:30:40.215672+00:00",
+  "7f1e4ea3339dc6be": "2026-12-30T22:20:40.404431+00:00",
   "7f22883bd370266a": "2026-12-29T19:10:32.346979+00:00",
   "7f2f80a8bca06d31": "2026-12-24T21:40:35.182776+00:00",
   "7f34b12d9012e925": "2026-12-28T10:30:53.159136+00:00",
@@ -6149,6 +6151,7 @@
   "8650a5c050b99daf": "2026-12-25T20:10:35.977905+00:00",
   "8661dafad3d4f354": "2026-12-28T20:00:47.904813+00:00",
   "866407fe4ea9c4fa": "2026-12-28T02:20:35.599096+00:00",
+  "866a468131ea9039": "2026-12-30T22:20:40.404431+00:00",
   "8670d1d11645a3e3": "2026-12-29T10:10:34.659273+00:00",
   "8678b712ee1a04fd": "2026-12-23T23:20:36.654365+00:00",
   "867962c2650b3482": "2026-12-29T08:50:31.731018+00:00",
@@ -9072,6 +9075,7 @@
   "c6c23c4064cd59ba": "2026-12-28T16:00:49.053676+00:00",
   "c6c347fd83da2b57": "2026-12-30T15:00:48.518575+00:00",
   "c6c5ab37288737f4": "2026-12-27T10:10:34.509092+00:00",
+  "c6c7263b772b4203": "2026-12-30T22:20:40.404431+00:00",
   "c6c98867e8970887": "2026-12-28T14:40:36.785411+00:00",
   "c6cf4253837bb515": "2026-12-29T09:10:33.945318+00:00",
   "c6cf8818688f1396": "2026-12-28T21:40:36.941334+00:00",
@@ -9946,6 +9950,7 @@
   "da2d60eecc916865": "2026-12-24T10:40:38.012829+00:00",
   "da3007b56c2c4a04": "2026-12-30T05:40:29.548661+00:00",
   "da3683d6c3cb746f": "2026-12-25T01:00:47.136256+00:00",
+  "da46c9c5589deb9b": "2026-12-30T22:20:40.404431+00:00",
   "da4835ecab4d98f3": "2026-12-30T11:30:54.100403+00:00",
   "da51fbdc3fcbd619": "2026-12-24T19:30:39.709420+00:00",
   "da557acbe31d9d62": "2026-12-28T10:20:33.799415+00:00",
@@ -10132,6 +10137,7 @@
   "de2f3c9db51739ab": "2026-12-27T10:00:47.863992+00:00",
   "de35cebe7577a3af": "2026-12-26T17:10:33.705000+00:00",
   "de3986b71f99e123": "2026-12-25T18:00:48.986637+00:00",
+  "de3b8a3ef3e76de1": "2026-12-30T22:20:40.404431+00:00",
   "de405d210b21ceeb": "2026-12-28T12:10:31.157799+00:00",
   "de4882b09c21e125": "2026-12-30T19:50:32.588376+00:00",
   "de4f9becf39e3cdc": "2026-12-27T15:20:33.259397+00:00",
@@ -10978,6 +10984,7 @@
   "f0ec4d7b146dea7a": "2026-12-27T11:00:47.393714+00:00",
   "f0ee79f1b3352a6f": "2026-12-28T20:30:45.109622+00:00",
   "f0f2e530a5953fcd": "2026-12-28T17:00:50.867512+00:00",
+  "f0f67f52751c3200": "2026-12-30T22:20:40.404431+00:00",
   "f0ff1229ee832aeb": "2026-12-27T00:10:38.505884+00:00",
   "f103c5a8939f2c22": "2026-12-26T19:20:33.990244+00:00",
   "f10499e2379f417c": "2026-12-24T19:30:39.709420+00:00",
@@ -12136,7 +12143,7 @@
    "fixtures": {
     "5795585": {
      "attempts": 1,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-30T20:15:00+00:00",
      "league": "Premier League",
      "match": "Aston Villa v Liverpool",
@@ -12184,7 +12191,7 @@
     },
     "5795591": {
      "attempts": 1,
-     "done": false,
+     "done": true,
      "kickoff": "2026-12-30T20:15:00+00:00",
      "league": "Premier League",
      "match": "Ipswich Town v Chelsea",
@@ -12718,43 +12725,43 @@
       },
       "sources|503|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (CIES young players OR U23 OR U21) falhou: 503 Server Error: Service Unavailable for url: news.google.com",
-       "n": 20,
-       "runs": 2,
+       "n": 30,
+       "runs": 3,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
-        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
+        "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
-        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
-        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
+        "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 2,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 1,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 2,
-        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 3,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
-        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 1,
+        "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
        }
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 19,
-       "runs": 19,
+       "n": 20,
+       "runs": 20,
        "who": {
-        "Record": 19
+        "Record": 20
        }
       }
      },
-     "llm": 682,
-     "runs": 137,
+     "llm": 687,
+     "runs": 138,
      "sent": {
       "news": 62,
-      "performances": 6,
+      "performances": 9,
       "season": 1,
       "statistical": 6,
       "talents": 1
@@ -12764,7 +12771,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 60,
+  "news_search_cursor": 18,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -23340,6 +23347,18 @@
      "nationality_code": "AR",
      "nationality_qid": "Q414",
      "qid": "Q192965"
+    }
+   },
+   "rom\u00e9o lavia|chelsea": {
+    "at": "2026-12-30",
+    "info": {
+     "birth_date": "2004-01-06",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rom%C3%A9o_Lavia_20042025_%281%29_cropped.jpg?width=1080",
+     "label": "Rom\u00e9o Lavia",
+     "nationality": "Belgium",
+     "nationality_code": "BE",
+     "nationality_qid": "Q31",
+     "qid": "Q108649714"
     }
    },
    "ruan pablo|bahia": {
@@ -97441,6 +97460,7 @@
   "performance/kostoulas:2026-12-29": "2026-12-29T20:30:59.552824+00:00",
   "performance/koutsias:2026-12-29:georgios": "2026-12-29T20:40:47.082307+00:00",
   "performance/kricfalusi:2026-12-26:ondrej": "2026-12-26T21:40:36.190808+00:00",
+  "performance/lavia:2026-12-30:romeo": "2026-12-30T22:20:40.404431+00:00",
   "performance/lawal:2026-12-29:bosun": "2026-12-29T21:50:31.662036+00:00",
   "performance/mainoo:2026-12-27:kobbie": "2026-12-27T18:40:54.133460+00:00",
   "performance/mane:2026-12-26:mateus": "2026-12-26T17:00:40.919954+00:00",
@@ -97452,6 +97472,7 @@
   "performance/munoz:2026-12-24:luis": "2026-12-24T10:50:38.978801+00:00",
   "performance/ngumoha:2026-12-26:rio": "2026-12-26T19:40:34.525876+00:00",
   "performance/ngumoha:2026-12-28": "2026-12-28T12:30:58.824350+00:00",
+  "performance/nyoni:2026-12-30:trey": "2026-12-30T22:20:40.404431+00:00",
   "performance/obaidi:2026-12-24:louay": "2026-12-24T23:00:48.918811+00:00",
   "performance/peck:2026-12-29:sydie": "2026-12-29T21:40:33.003626+00:00",
   "performance/perre:2026-12-26:kamiel": "2026-12-26T21:40:36.190808+00:00",
@@ -97468,6 +97489,7 @@
   "performance/tresoldi:2026-12-26:nicolo": "2026-12-26T14:30:40.215672+00:00",
   "performance/vergara:2026-12-27:josue": "2026-12-27T19:30:50.894926+00:00",
   "performance/vuskovic:2026-12-26:luka": "2026-12-26T17:00:40.919954+00:00",
+  "performance/wirtz:2026-12-30:florian": "2026-12-30T22:20:40.404431+00:00",
   "performance/yamal:2026-12-27:lamine": "2026-12-27T14:40:38.156460+00:00",
   "performance/yohannes:2026-12-25:lily": "2026-12-25T20:10:35.977905+00:00",
   "performance/zhivkov:2026-12-29:pavlin": "2026-12-29T17:07:55.504902+00:00",
