@@ -591,6 +591,7 @@
   "0dfbdce1a6e9e439": "2026-12-26T16:20:28.498394+00:00",
   "0e0658852521b0be": "2026-12-26T09:10:36.900473+00:00",
   "0e0ab6fb0f505efe": "2026-12-27T08:40:32.826143+00:00",
+  "0e0dd1a1d67bb103": "2026-12-30T20:43:54.815229+00:00",
   "0e0e498890954226": "2026-12-29T11:50:35.155631+00:00",
   "0e10fabb9d34c11e": "2026-12-26T18:20:37.920522+00:00",
   "0e176cdc3b0346d9": "2026-12-27T18:20:35.237670+00:00",
@@ -1398,6 +1399,7 @@
   "200157f51f8cb8ee": "2026-12-27T20:40:35.043611+00:00",
   "20034142c2c305e8": "2026-12-29T09:30:40.166251+00:00",
   "20036dc88eab732b": "2026-12-26T19:30:56.952670+00:00",
+  "2016b6658a0afba8": "2026-12-30T20:43:54.815229+00:00",
   "201963fc84cb5c57": "2026-12-25T02:26:04.092920+00:00",
   "201fd4b1db9f96d8": "2026-12-28T19:30:39.886297+00:00",
   "20202eab51738918": "2026-12-30T07:30:52.442063+00:00",
@@ -1730,6 +1732,7 @@
   "26807b5552f2c4a1": "2026-12-24T12:30:44.737815+00:00",
   "268324cfbe151902": "2026-12-25T04:00:57.759589+00:00",
   "2684d02194d96e80": "2026-12-27T15:20:33.259397+00:00",
+  "268d515a2b0ef04c": "2026-12-30T20:43:54.815229+00:00",
   "268f2ec06c78ff00": "2026-12-26T19:20:33.990244+00:00",
   "268fe3f386923044": "2026-12-26T18:30:40.429649+00:00",
   "2690317e0ca724c8": "2026-12-25T10:50:34.945327+00:00",
@@ -3676,6 +3679,7 @@
   "509859573f3fe255": "2026-12-25T21:40:34.211287+00:00",
   "5099a82077aff56c": "2026-12-26T20:30:37.430164+00:00",
   "509a71e07b774d21": "2026-12-27T19:50:32.887073+00:00",
+  "50a333049492cebe": "2026-12-30T20:43:54.815229+00:00",
   "50a3d14cb134cf9f": "2026-12-26T09:44:03.728138+00:00",
   "50b4496dae6699dc": "2026-12-25T15:50:33.417801+00:00",
   "50b7f3c8addafc8b": "2026-12-28T12:30:58.824350+00:00",
@@ -4536,6 +4540,7 @@
   "6316ec8361d6c51f": "2026-12-28T16:40:35.651783+00:00",
   "631bab9d25c79199": "2026-12-26T23:30:37.682104+00:00",
   "6325858b2880c5e2": "2026-12-26T12:20:50.033323+00:00",
+  "6326ebdc1710acd9": "2026-12-30T20:43:54.815229+00:00",
   "63278b3b88a2d97e": "2026-12-28T09:20:43.342413+00:00",
   "6328eeadb071bde3": "2026-12-28T19:20:39.472471+00:00",
   "63338579ad09cfde": "2026-12-28T06:00:23.468323+00:00",
@@ -6903,6 +6908,7 @@
   "97eda9c8acab44e5": "2026-12-28T10:00:46.140848+00:00",
   "97f0f81e5ea55f0d": "2026-12-27T18:30:39.246292+00:00",
   "97f9b05993d85601": "2026-12-30T19:50:32.588376+00:00",
+  "97f9e0173dc4c089": "2026-12-30T20:43:54.815229+00:00",
   "97faac7a6b66b821": "2026-12-24T04:50:29.895009+00:00",
   "97fb757047b9f861": "2026-12-25T14:30:39.251159+00:00",
   "97fd056c7fc962ad": "2026-12-25T15:20:34.727345+00:00",
@@ -8695,6 +8701,7 @@
   "bef9452f484728d6": "2026-12-28T14:10:36.546185+00:00",
   "bf028cc8f2a6bc20": "2026-12-28T23:40:42.309894+00:00",
   "bf04318be3bbf882": "2026-12-26T03:40:28.171086+00:00",
+  "bf0fd702029080aa": "2026-12-30T20:43:54.815229+00:00",
   "bf14c5f4b3622dfc": "2026-12-26T19:20:33.990244+00:00",
   "bf1b31ff6b3eb4d2": "2026-12-27T16:50:30.925681+00:00",
   "bf28c41f04d22fc9": "2026-12-26T05:50:35.162537+00:00",
@@ -10247,6 +10254,7 @@
   "e15360e7ac67ab02": "2026-12-25T19:40:31.580718+00:00",
   "e157d0b78a0790f1": "2026-12-30T19:10:35.018529+00:00",
   "e15ba879ed9db62c": "2026-12-30T15:00:48.518575+00:00",
+  "e16cb4dd8850c75a": "2026-12-30T20:43:54.815229+00:00",
   "e173b9a15dcfc252": "2026-12-27T14:25:53.573735+00:00",
   "e1740e72ecf3c759": "2026-12-23T21:50:47.826640+00:00",
   "e1794f72f60986ff": "2026-12-26T22:20:46.188556+00:00",
@@ -10685,6 +10693,7 @@
   "eb294abbfbc605f3": "2026-12-27T07:20:32.678885+00:00",
   "eb2d16bcaefbf9c7": "2026-12-24T07:20:39.061323+00:00",
   "eb33191b7ca579ab": "2026-12-26T14:40:35.493493+00:00",
+  "eb36a93017b4e299": "2026-12-30T20:43:54.815229+00:00",
   "eb3b05fe9a757f9b": "2026-12-24T00:20:40.710818+00:00",
   "eb3e14923e308a07": "2026-12-29T02:40:37.695414+00:00",
   "eb40cc1779a2b3ae": "2026-12-29T08:40:31.578963+00:00",
@@ -10703,6 +10712,7 @@
   "eba3f80955d3cfdd": "2026-12-28T13:10:32.146699+00:00",
   "ebb01fe1f8145e7c": "2026-12-28T15:00:50.536182+00:00",
   "ebb1490b3645a774": "2026-12-27T20:40:35.043611+00:00",
+  "ebb1a5639696c7fd": "2026-12-30T20:43:54.815229+00:00",
   "ebb7e9164beda9db": "2026-12-30T19:40:35.405766+00:00",
   "ebbd2c5fc3e9a4a8": "2026-12-30T15:10:36.465611+00:00",
   "ebbef55ee1027b9c": "2026-12-26T18:10:30.388592+00:00",
@@ -11644,6 +11654,10 @@
    "used": 1
   },
   "copy_backoff": {
+   "50a333049492cebe": {
+    "count": 1,
+    "until": "2026-12-30T21:43:54.815229+00:00"
+   },
    "882d478472f50576": {
     "count": 1,
     "until": "2026-12-30T20:10:35.018529+00:00"
@@ -12613,18 +12627,20 @@
      "issues": {
       "copywriter||Sem tweet v\u00e1lido para %s: %s": {
        "ex": "Sem tweet v\u00e1lido para Endrick: Field too long (101 > 100 chars): Milan have reserved their one non-EU slo\u2026",
-       "n": 1,
-       "runs": 1,
+       "n": 2,
+       "runs": 2,
        "who": {
-        "Endrick": 1
+        "Endrick": 1,
+        "Franco Mastantuono": 1
        }
       },
       "publisher||Copy vazio para %s": {
        "ex": "Copy vazio para Endrick",
-       "n": 1,
-       "runs": 1,
+       "n": 2,
+       "runs": 2,
        "who": {
-        "Endrick": 1
+        "Endrick": 1,
+        "Franco Mastantuono": 1
        }
       },
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
@@ -12707,10 +12723,10 @@
        }
       }
      },
-     "llm": 601,
-     "runs": 127,
+     "llm": 613,
+     "runs": 128,
      "sent": {
-      "news": 52,
+      "news": 54,
       "performances": 2,
       "season": 1,
       "statistical": 5,
@@ -12721,7 +12737,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 46,
+  "news_search_cursor": 4,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -25181,6 +25197,18 @@
      "qid": "Q108330295"
     }
    },
+   "yury oyarzo|atl\u00e9tico san luis": {
+    "at": "2026-12-30",
+    "info": {
+     "birth_date": "2007-12-13",
+     "image_url": null,
+     "label": "Yury Oyarzo",
+     "nationality": null,
+     "nationality_code": null,
+     "nationality_qid": null,
+     "qid": "Q135623276"
+    }
+   },
    "zabiri|racing santander": {
     "at": "2026-12-12",
     "info": {
@@ -30351,6 +30379,43 @@
     "related_club": "Tottenham",
     "sent": "2026-12-30T20:40:41.590513+00:00",
     "title": "Tottenham insiste no interesse em Gustavo Varela"
+   },
+   {
+    "category": "transfer",
+    "club": "Como",
+    "event_date": "2026-12-30",
+    "facts": [
+     "The article says Chelsea showed interest during the summer and is reportedly set to return for Ramon in 2027.",
+     "Ramon is valued at around \u20ac45 million.",
+     "He was born in Madrid in 2005 and spent 11 years in Real Madrid's youth academy.",
+     "He made 13 UEFA Youth League appearances during his youth career.",
+     "In 2023-24, he made 10 appearances combined for Real Madrid and Castilla."
+    ],
+    "names": [
+     "Jacobo Ramon"
+    ],
+    "related_club": "Chelsea",
+    "sent": "2026-12-30T20:43:54.815229+00:00",
+    "title": "The Shortlist: perch\u00e9 il difensore del Como Jacobo Ramon \u00e8 diventato un obiettivo prioritario del Chelsea"
+   },
+   {
+    "category": "transfer",
+    "club": "Atl\u00e9tico San Luis",
+    "competition": "Liga MX",
+    "event_date": "2026-12-30",
+    "facts": [
+     "Atl\u00e9tico Madrid is sending 19-year-old Uruguayan right-back Yury Oyarzo to Atl\u00e9tico San Luis.",
+     "The move is a one-year loan, with a possible extension depending on his performances.",
+     "He could play in both the Clausura and Apertura 2027 Liga MX tournaments.",
+     "Atl\u00e9tico Madrid recently acquired 100% of his federative rights.",
+     "Oyarzo previously played for Racing Club de Montevideo."
+    ],
+    "names": [
+     "Yury Oyarzo"
+    ],
+    "related_club": "Atl\u00e9tico San Luis",
+    "sent": "2026-12-30T20:43:54.815229+00:00",
+    "title": "\u00bfQu\u00e9 jugador del Atl\u00e9tico de Madrid llegar\u00e1 a la Liga MX este invierno?"
    }
   ],
   "stat_leaders": {
@@ -97053,6 +97118,7 @@
   "news/ovando:2026-12-24:ignacio": "2026-12-24T22:40:32.831343+00:00",
   "news/ovando:2026-12-30:ignacio": "2026-12-30T19:40:35.405766+00:00",
   "news/owusu:2026-12-29:augusto": "2026-12-29T16:30:43.685514+00:00",
+  "news/oyarzo:2026-12-30:yury": "2026-12-30T20:43:54.815229+00:00",
   "news/ozcan:2026-12-28:yasin": "2026-12-28T05:30:40.459985+00:00",
   "news/pachuca:2026-12-24:rodrigo": "2026-12-24T13:50:34.550157+00:00",
   "news/paduch:2026-12-28:nikodem": "2026-12-28T06:50:33.061928+00:00",
@@ -97085,6 +97151,7 @@
   "news/raheriniaina:2026-12-30:el": "2026-12-30T03:10:36.814980+00:00",
   "news/raimondo:2026-12-29": "2026-12-29T08:20:39.942258+00:00",
   "news/ramon:2026-12-25:jacobo": "2026-12-25T11:40:38.397863+00:00",
+  "news/ramon:2026-12-30:jacobo": "2026-12-30T20:43:54.815229+00:00",
   "news/rijo:2026-12-26:joao": "2026-12-26T21:20:33.939590+00:00",
   "news/robson:2026-12-26": "2026-12-26T18:30:40.429649+00:00",
   "news/rodrigues:2026-12-24:lucas": "2026-12-24T10:30:45.657930+00:00",
