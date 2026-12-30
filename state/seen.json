@@ -3146,6 +3146,7 @@
   "432f9ead534f166a": "2026-12-24T16:22:47.191951+00:00",
   "4331e8ad8604d482": "2026-12-29T12:00:50.712784+00:00",
   "4338b624b975fc5a": "2026-12-27T19:40:52.066874+00:00",
+  "4347c07dae070461": "2026-12-30T01:00:44.439710+00:00",
   "434a0054436434ce": "2026-12-29T23:10:33.413432+00:00",
   "435021d8d7c4be41": "2026-12-28T05:50:34.130451+00:00",
   "43593cab531d6f92": "2026-12-23T20:50:50.827411+00:00",
@@ -6514,6 +6515,7 @@
   "8adc7e4772c4277a": "2026-12-29T16:20:34.136498+00:00",
   "8ae8503c824bb42e": "2026-12-24T20:40:39.951055+00:00",
   "8ae8577c9ca956fc": "2026-12-24T09:50:30.601207+00:00",
+  "8af9430f69247a25": "2026-12-30T01:00:44.439710+00:00",
   "8afb4738273551aa": "2026-12-23T11:20:35.843973+00:00",
   "8afc25c0bc9401a9": "2026-12-28T22:30:39.960149+00:00",
   "8b0215ffb3e51aa4": "2026-12-29T18:30:39.724694+00:00",
@@ -10087,6 +10089,7 @@
   "d8cf5ed3bb6bdf37": "2026-12-25T17:38:28.787157+00:00",
   "d8dd273df398358c": "2026-12-25T11:10:33.461725+00:00",
   "d8df8433e12c42bd": "2026-12-27T04:20:35.524197+00:00",
+  "d8e16f1ebf556a15": "2026-12-30T01:00:44.439710+00:00",
   "d8e2ea17142b6b0c": "2026-12-28T15:40:34.792360+00:00",
   "d8e561e4fecfefa7": "2026-12-28T21:10:30.952864+00:00",
   "d8e6a244167630d9": "2026-12-28T23:40:42.309894+00:00",
@@ -12890,23 +12893,26 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 2,
-       "runs": 2,
+       "n": 5,
+       "runs": 3,
        "who": {
+        "Google News en-GB (\"Gradient Sports\" football)": 1,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 1,
-        "Google News en-GB (teenager scores OR assist football)": 1
+        "Google News en-GB (teenager scores OR assist football)": 1,
+        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1
        }
       }
      },
-     "llm": 16,
-     "runs": 6,
+     "llm": 18,
+     "runs": 7,
      "sent": {}
     }
    },
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -64372,7 +64378,7 @@
      "value": 499753
     },
     "1202070": {
-     "age": 22,
+     "age": 23,
      "cc": "DEN",
      "country": "Denmark",
      "name": "Isak Steiner Jensen",
@@ -96102,17 +96108,17 @@
     "8682": {
      "league": 53,
      "name": "Le Mans",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "8686": {
      "league": 55,
      "name": "Roma",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "8689": {
      "league": 53,
      "name": "Lorient",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "8696": {
      "league": 87,
