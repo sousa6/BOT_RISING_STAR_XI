@@ -302,6 +302,7 @@
   "06b3acd9e93f4c6c": "2026-12-23T14:20:40.853024+00:00",
   "06b6111c54a18998": "2026-12-29T22:30:41.400132+00:00",
   "06b6949b4dad7429": "2026-12-24T20:30:41.185217+00:00",
+  "06b75c58c4c24226": "2026-12-30T03:40:33.438418+00:00",
   "06b9568be2f7d49a": "2026-12-28T22:10:35.793772+00:00",
   "06bc8becaf2e44fc": "2026-12-28T16:30:45.877966+00:00",
   "06bf9978de787a0c": "2026-12-29T13:50:41.057370+00:00",
@@ -1406,7 +1407,6 @@
   "1fa3bde0ba73c5ee": "2026-12-29T11:50:35.155631+00:00",
   "1fa45868bfacd469": "2026-12-23T07:40:37.856851+00:00",
   "1fb200b1da747a90": "2026-12-23T12:10:34.496154+00:00",
-  "1fb2348ac4ce9d68": "2026-12-23T03:30:41.933752+00:00",
   "1fbcdb554b44716d": "2026-12-27T23:40:35.945382+00:00",
   "1fccc9e552663dcc": "2026-12-26T14:50:37.413578+00:00",
   "1fcd2f6658af4608": "2026-12-29T00:31:06.869139+00:00",
@@ -1734,6 +1734,7 @@
   "263da7a4f6780d1e": "2026-12-28T18:40:40.461943+00:00",
   "264323a1ffcbe27a": "2026-12-27T12:10:39.241603+00:00",
   "264dbb65847a1fec": "2026-12-28T21:30:39.160929+00:00",
+  "264e2751b6051712": "2026-12-30T03:40:33.438418+00:00",
   "264ff889b8cb5e3d": "2026-12-26T19:20:33.990244+00:00",
   "264ffcebad8ce13c": "2026-12-29T02:10:35.313036+00:00",
   "26506ec0f9ac2eb7": "2026-12-27T16:10:34.786055+00:00",
@@ -2421,6 +2422,7 @@
   "335a3a56e0020afb": "2026-12-24T12:30:44.737815+00:00",
   "335a7b9f8b167514": "2026-12-23T20:30:45.508506+00:00",
   "335ad8cde436b7b8": "2026-12-24T06:20:30.182507+00:00",
+  "335fc66541b647b2": "2026-12-30T03:40:33.438418+00:00",
   "33613f7d5faf1ac3": "2026-12-23T20:00:49.799814+00:00",
   "337428285c392cd6": "2026-12-25T13:30:44.751491+00:00",
   "3377b29e9002afea": "2026-12-24T23:00:48.918811+00:00",
@@ -12906,8 +12908,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 21,
-       "runs": 10,
+       "n": 23,
+       "runs": 11,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
@@ -12915,11 +12917,12 @@
         "Google News en-GB (\"academy graduate\" debut)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 3,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 4,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
+        "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
        }
@@ -12933,8 +12936,8 @@
        }
       }
      },
-     "llm": 64,
-     "runs": 22,
+     "llm": 65,
+     "runs": 23,
      "sent": {
       "news": 4
      }
@@ -12943,7 +12946,7 @@
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 54,
+  "news_search_cursor": 12,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -96479,17 +96482,17 @@
     "9902": {
      "league": 47,
      "name": "Ipswich Town",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9905": {
      "league": 54,
      "name": "Mainz 05",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9906": {
      "league": 87,
      "name": "Atl\u00e9tico Madrid",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9908": {
      "league": 57,
