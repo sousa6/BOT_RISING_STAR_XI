@@ -2428,6 +2428,7 @@
   "3488ba83df871412": "2026-12-24T02:30:52.810525+00:00",
   "3488f87152c000b8": "2026-12-30T09:00:50.354066+00:00",
   "348e4ca13bb37ae9": "2026-12-28T21:10:30.952864+00:00",
+  "348f5b915b0c4ee9": "2026-12-30T20:50:35.096545+00:00",
   "34913ae030ac4445": "2026-12-24T09:00:48.483546+00:00",
   "3495668ef36a031c": "2026-12-27T21:40:34.553394+00:00",
   "3495777648a590d0": "2026-12-27T15:50:34.147284+00:00",
@@ -5932,6 +5933,7 @@
   "81c61bea687e7928": "2026-12-28T13:30:41.148050+00:00",
   "81c665c11087e726": "2026-12-30T00:00:44.343145+00:00",
   "81ca07a846ee9e78": "2026-12-29T16:50:43.701181+00:00",
+  "81d5d620dfb7c811": "2026-12-30T20:50:35.096545+00:00",
   "81de9a10dff4dfe7": "2026-12-27T12:20:34.952254+00:00",
   "81dedf25b5f08d10": "2026-12-25T08:30:37.939828+00:00",
   "81df99977e592998": "2026-12-26T15:00:44.309837+00:00",
@@ -7778,6 +7780,7 @@
   "ab7395e10372e8d8": "2026-12-24T13:30:58.772431+00:00",
   "ab7bfe8cba3cae03": "2026-12-26T09:40:38.030953+00:00",
   "ab7fe8e102ce336e": "2026-12-28T18:01:02.607684+00:00",
+  "ab8147962180176f": "2026-12-30T20:50:35.096545+00:00",
   "ab823fff97cc0d73": "2026-12-28T14:10:36.546185+00:00",
   "ab82990afa258612": "2026-12-28T14:40:36.785411+00:00",
   "ab87f0a184774f6e": "2026-12-30T09:10:30.920578+00:00",
@@ -12299,14 +12302,6 @@
      "match": "Estoril v Alverca",
      "page_url": "/matches/estoril-vs-alverca/2kgbgx#5887718"
     },
-    "5887722": {
-     "attempts": 0,
-     "done": true,
-     "kickoff": "2026-12-28T20:45:00+00:00",
-     "league": "Liga Portugal",
-     "match": "FC Porto v Nacional",
-     "page_url": "/matches/fc-porto-vs-nacional/3axjor#5887722"
-    },
     "5887724": {
      "attempts": 2,
      "done": true,
@@ -12653,8 +12648,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 139,
-       "runs": 68,
+       "n": 140,
+       "runs": 69,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 8,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
@@ -12676,7 +12671,7 @@
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 5,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 11,
-        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 2,
+        "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 3,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 10,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 6,
@@ -12723,8 +12718,8 @@
        }
       }
      },
-     "llm": 613,
-     "runs": 128,
+     "llm": 614,
+     "runs": 129,
      "sent": {
       "news": 54,
       "performances": 2,
@@ -12737,7 +12732,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 4,
+  "news_search_cursor": 24,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
