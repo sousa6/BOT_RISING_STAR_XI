@@ -12586,16 +12586,16 @@
      "issues": {
       "run|429|Execu\u00e7\u00e3o interrompida (LLMError)": {
        "ex": "LLMError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at platform.openai.com",
-       "n": 15,
-       "runs": 15,
+       "n": 16,
+       "runs": 16,
        "who": {
-        "LLMError": 15
+        "LLMError": 16
        }
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 93,
-       "runs": 45,
+       "n": 94,
+       "runs": 46,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
@@ -12608,7 +12608,7 @@
         "Google News en-GB (\"wonderkid\" football)": 5,
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 3,
-        "Google News en-GB (teenager scores OR assist football)": 5,
+        "Google News en-GB (teenager scores OR assist football)": 6,
         "Google News en-US (\"wonderkid\" football)": 3,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 5,
@@ -12652,15 +12652,15 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 12,
-       "runs": 12,
+       "n": 13,
+       "runs": 13,
        "who": {
-        "Record": 12
+        "Record": 13
        }
       }
      },
-     "llm": 284,
-     "runs": 86,
+     "llm": 285,
+     "runs": 87,
      "sent": {
       "news": 18,
       "season": 1,
@@ -12672,7 +12672,7 @@
    "reported": "2026-12-29",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 32,
+  "news_search_cursor": 52,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
