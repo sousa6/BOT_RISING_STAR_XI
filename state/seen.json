@@ -2434,6 +2434,7 @@
   "33893be0a6f89b69": "2026-12-25T17:10:31.914897+00:00",
   "338ad763ec6a443b": "2026-12-26T21:40:36.190808+00:00",
   "33962ddb82ebc337": "2026-12-24T17:10:34.364386+00:00",
+  "339c274444665d5f": "2026-12-30T05:40:29.548661+00:00",
   "339e2b12fc8c5110": "2026-12-27T11:30:50.359355+00:00",
   "33a94072956d0e23": "2026-12-28T08:40:32.218172+00:00",
   "33aa4e231394500a": "2026-12-25T15:10:35.613883+00:00",
@@ -5117,6 +5118,7 @@
   "6d02b6d08670b01f": "2026-12-26T18:10:30.388592+00:00",
   "6d03e67637a74a49": "2026-12-24T19:20:32.057742+00:00",
   "6d0a8a015cf78149": "2026-12-27T15:30:57.912616+00:00",
+  "6d1557493f7b35e2": "2026-12-30T05:40:29.548661+00:00",
   "6d16139714e98b14": "2026-12-29T17:20:39.933205+00:00",
   "6d273c8c1e5d17aa": "2026-12-29T00:40:33.854719+00:00",
   "6d28da717ac6b6d0": "2026-12-26T19:50:36.545399+00:00",
@@ -9959,6 +9961,7 @@
   "d591d08bde39560c": "2026-12-29T20:50:33.782910+00:00",
   "d5940a5c81d71efb": "2026-12-27T10:40:48.730836+00:00",
   "d59b82eafcde306b": "2026-12-26T05:40:35.750678+00:00",
+  "d59ef5845b7fcccb": "2026-12-30T05:40:29.548661+00:00",
   "d59fca676e3cbfe6": "2026-12-28T06:10:40.377122+00:00",
   "d5a55a60be84693d": "2026-12-29T16:10:31.069712+00:00",
   "d5b7e13f1f645c71": "2026-12-28T17:10:35.819548+00:00",
@@ -10171,6 +10174,7 @@
   "da2370daf6325553": "2026-12-27T21:40:34.553394+00:00",
   "da2ce5794093573f": "2026-12-28T13:10:32.146699+00:00",
   "da2d60eecc916865": "2026-12-24T10:40:38.012829+00:00",
+  "da3007b56c2c4a04": "2026-12-30T05:40:29.548661+00:00",
   "da3683d6c3cb746f": "2026-12-25T01:00:47.136256+00:00",
   "da39332f57f48c8a": "2026-12-23T19:00:46.143785+00:00",
   "da49afc659e51a1e": "2026-12-23T08:50:34.761506+00:00",
@@ -10795,6 +10799,7 @@
   "e800d7d120e84ee9": "2026-12-25T21:20:33.598681+00:00",
   "e80aedbb35367284": "2026-12-25T21:50:34.532140+00:00",
   "e813fea43410fb51": "2026-12-29T14:40:32.750115+00:00",
+  "e823c0634999f6d2": "2026-12-30T05:40:29.548661+00:00",
   "e826792d77d3dcc8": "2026-12-27T13:20:32.815163+00:00",
   "e832089f02f5e121": "2026-12-24T16:10:41.019327+00:00",
   "e83817341b36db94": "2026-12-26T00:40:46.449832+00:00",
@@ -12947,18 +12952,18 @@
        }
       }
      },
-     "llm": 93,
-     "runs": 34,
+     "llm": 96,
+     "runs": 35,
      "sent": {
       "news": 6,
-      "statistical": 3
+      "statistical": 4
      }
     }
    },
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 46,
+  "news_search_cursor": 4,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -13222,6 +13227,18 @@
      "nationality_code": null,
      "nationality_qid": null,
      "qid": "Q137690844"
+    }
+   },
+   "alajbegovic|juventus": {
+    "at": "2026-12-30",
+    "info": {
+     "birth_date": "2007-09-21",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?width=1080",
+     "label": "Kerim Alajbegovi\u0107",
+     "nationality": "Bosnia and Herzegovina",
+     "nationality_code": "BA",
+     "nationality_qid": "Q225",
+     "qid": "Q130741313"
     }
    },
    "alara \u015fehitler|bayern munich": {
@@ -30406,6 +30423,23 @@
     "related_club": "Barcelona, Real Madrid and Chelsea",
     "sent": "2026-12-30T04:10:37.749625+00:00",
     "title": "Bar\u00e7a, Real Madrid, Chelsea\u2026 Un crack du Paris FC affole l\u2019Europe"
+   },
+   {
+    "category": "stats",
+    "club": "Juventus",
+    "competition": "Serie A",
+    "event_date": "2026-12-30",
+    "facts": [
+     "The headline credits Alajbegovic with 15 Serie A appearances; the period is not specified.",
+     "The headline credits him with 695 minutes in Serie A; the period is not specified.",
+     "The headline describes him as a talent Juventus has found."
+    ],
+    "names": [
+     "Alajbegovic",
+     "Kerim Alajbegovi\u0107"
+    ],
+    "sent": "2026-12-30T05:40:29.548661+00:00",
+    "title": "Alajbegovic, 15 gare e 695 minuti in Serie A: la Juventus ha trovato il suo talento - \u61c2\u7403\u5e1d"
    }
   ],
   "stat_leaders": {
@@ -97309,6 +97343,7 @@
   "season/yegoian:2026-12-28:irakli": "2026-12-28T10:00:46.140848+00:00",
   "season/zechiel:2026-12-26:gjivai": "2026-12-26T09:44:03.728138+00:00",
   "season/zonneveld:2026-12-25:milan": "2026-12-25T09:50:34.299087+00:00",
+  "stats/alajbegovic:2026-12-30": "2026-12-30T05:40:29.548661+00:00",
   "stats/aranda:2026-12-27:tomas": "2026-12-27T02:40:33.203415+00:00",
   "stats/arena:2026-12-27:antonio": "2026-12-27T18:00:59.185639+00:00",
   "stats/banjaqui:2026-12-28:daniel": "2026-12-28T17:00:50.867512+00:00",
