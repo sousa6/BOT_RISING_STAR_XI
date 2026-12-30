@@ -1340,7 +1340,6 @@
   "1e360fd40a17fcae": "2026-12-29T01:10:56.208090+00:00",
   "1e3955b15c88de5f": "2026-12-28T12:20:47.988857+00:00",
   "1e46aff8afe8aa7c": "2026-12-25T17:20:32.706071+00:00",
-  "1e4ad108b0a2411e": "2026-12-23T02:31:05.676373+00:00",
   "1e4c43dd60908603": "2026-12-23T12:00:47.564068+00:00",
   "1e5103ae09d3ddda": "2026-12-23T19:20:35.168639+00:00",
   "1e52d53f6370c2fd": "2026-12-23T17:00:49.624196+00:00",
@@ -1501,6 +1500,7 @@
   "21a807ac97d8c582": "2026-12-26T18:10:30.388592+00:00",
   "21ae7a575b032633": "2026-12-28T04:50:34.161883+00:00",
   "21ae8e47566d188a": "2026-12-24T22:00:48.584287+00:00",
+  "21c30a9788bd783a": "2026-12-30T02:40:37.405460+00:00",
   "21c33c794a9b8075": "2026-12-24T08:50:39.434007+00:00",
   "21c444d6294e4c76": "2026-12-27T02:40:33.203415+00:00",
   "21c4c63f039813f7": "2026-12-23T12:30:44.746653+00:00",
@@ -3371,6 +3371,7 @@
   "47cb0e913c14d8f9": "2026-12-29T16:20:34.136498+00:00",
   "47d7f1d5161ac35b": "2026-12-28T21:20:44.013434+00:00",
   "47dd2769a59d70dd": "2026-12-28T13:40:52.551061+00:00",
+  "47dff7437b041212": "2026-12-30T02:40:37.405460+00:00",
   "47e46296e22db765": "2026-12-23T18:20:32.959647+00:00",
   "47e6155c50548689": "2026-12-25T10:40:33.760303+00:00",
   "47ef74ec32888b85": "2026-12-29T10:10:34.659273+00:00",
@@ -4426,6 +4427,7 @@
   "5ed56cc19a6439e7": "2026-12-29T13:50:41.057370+00:00",
   "5eda7088babe7093": "2026-12-25T17:20:32.706071+00:00",
   "5ee5fb26707d1d0b": "2026-12-28T14:30:43.027090+00:00",
+  "5ee62dceb7412202": "2026-12-30T02:40:37.405460+00:00",
   "5ef0680b54d7dabb": "2026-12-28T16:40:35.651783+00:00",
   "5ef1aacca7d77e45": "2026-12-24T05:40:38.339504+00:00",
   "5f02361e7a1db424": "2026-12-23T17:50:32.366772+00:00",
@@ -4875,7 +4877,6 @@
   "67fad2393d8611bb": "2026-12-27T17:30:59.485544+00:00",
   "68028de9a5d8d8a9": "2026-12-24T17:20:33.979044+00:00",
   "6807223efa8b19b1": "2026-12-24T15:50:39.981974+00:00",
-  "68073365f187ccad": "2026-12-23T02:31:05.676373+00:00",
   "6810541670013cbf": "2026-12-29T15:10:33.912446+00:00",
   "68173cff126b5756": "2026-12-27T01:40:54.887887+00:00",
   "6818dd5388e08cca": "2026-12-24T19:30:39.709420+00:00",
@@ -6895,7 +6896,6 @@
   "9371c3d5c5a728d5": "2026-12-23T17:30:40.055053+00:00",
   "9372c929a7e577fb": "2026-12-30T01:40:35.198720+00:00",
   "937b7f4b87ddc630": "2026-12-24T20:10:32.668214+00:00",
-  "9385acf22a116a3e": "2026-12-23T02:31:05.676373+00:00",
   "9385bc30434a60fd": "2026-12-29T18:20:32.752230+00:00",
   "938a1253490962a0": "2026-12-23T12:50:35.298372+00:00",
   "938a372bd2dc1b23": "2026-12-23T10:30:59.119640+00:00",
@@ -7134,7 +7134,6 @@
   "98e8b3b0e637fc0e": "2026-12-27T22:10:37.180206+00:00",
   "98f328785ade16e8": "2026-12-25T13:30:44.751491+00:00",
   "98f4c8502eb5c4da": "2026-12-29T17:00:49.423761+00:00",
-  "98f71eadc4aee965": "2026-12-23T02:31:05.676373+00:00",
   "98f8d54b204af052": "2026-12-23T15:50:35.094737+00:00",
   "9900f3ffc13e9338": "2026-12-29T21:40:33.003626+00:00",
   "9904d728e7c7638a": "2026-12-24T02:30:52.810525+00:00",
@@ -7727,7 +7726,6 @@
   "a5ff3e567024f47d": "2026-12-29T10:10:34.659273+00:00",
   "a5fff3027f3554fd": "2026-12-29T00:40:33.854719+00:00",
   "a60dc854d1a0a147": "2026-12-23T06:40:37.135312+00:00",
-  "a6105ef10139ca82": "2026-12-23T02:31:05.676373+00:00",
   "a618b439531e6590": "2026-12-30T02:20:42.966435+00:00",
   "a61be21e5edc0780": "2026-12-28T07:10:32.875894+00:00",
   "a61bfecb991e249a": "2026-12-28T15:10:37.194829+00:00",
@@ -8039,6 +8037,7 @@
   "ac366efaaaa4809a": "2026-12-24T23:50:33.812671+00:00",
   "ac40d81f1c5bf30d": "2026-12-23T05:10:29.636483+00:00",
   "ac4128771031559a": "2026-12-24T11:30:51.826411+00:00",
+  "ac4446445fc3d0e0": "2026-12-30T02:40:37.405460+00:00",
   "ac45e9b7b18c9fbe": "2026-12-23T16:50:54.519069+00:00",
   "ac4c2a0576b88622": "2026-12-29T23:00:47.943851+00:00",
   "ac503746d8b9cb77": "2026-12-26T20:46:38.041593+00:00",
@@ -8787,6 +8786,7 @@
   "bb80f7af00ee4460": "2026-12-29T10:10:34.659273+00:00",
   "bb8449794b48e82f": "2026-12-29T07:00:45.888971+00:00",
   "bb87a7247bfe8634": "2026-12-23T16:10:31.238734+00:00",
+  "bb9229fd58ddeeaf": "2026-12-30T02:40:37.405460+00:00",
   "bb9546fc481ebe69": "2026-12-24T08:40:34.582851+00:00",
   "bb9bd4f371d4605a": "2026-12-28T22:00:44.734864+00:00",
   "bba081aebff36c52": "2026-12-26T06:40:29.949244+00:00",
@@ -12904,8 +12904,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (teenager scores OR assist football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 16,
-       "runs": 6,
+       "n": 17,
+       "runs": 7,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 2,
         "Google News en-GB (\"Gradient Sports\" football)": 1,
@@ -12914,7 +12914,7 @@
         "Google News en-GB (CIES young players OR U23 OR U21)": 1,
         "Google News en-GB (teenager scores OR assist football)": 1,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 1,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 4,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
@@ -12930,17 +12930,17 @@
        }
       }
      },
-     "llm": 42,
-     "runs": 16,
+     "llm": 46,
+     "runs": 17,
      "sent": {
-      "news": 1
+      "news": 2
      }
     }
    },
    "reported": "2026-12-28",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 58,
+  "news_search_cursor": 16,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -26137,53 +26137,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Botafogo",
-    "event_date": "2026-12-25",
-    "facts": [
-     "Botafogo signed Peralta on a four-year contract.",
-     "He was due to arrive in Rio de Janeiro on Friday, December 25, 2026.",
-     "Peralta is 20 years old and is Uruguayan.",
-     "In his last season at Danubio, he played 38 matches and scored 8 goals, becoming the team's top scorer.",
-     "Across his time at Danubio, he made 100 appearances, scored 11 goals and recorded 4 assists."
-    ],
-    "names": [
-     "Mateo Peralta"
-    ],
-    "related_club": "Botafogo",
-    "sent": "2026-12-26T02:20:45.169230+00:00",
-    "title": "Botafogo contrata jovem promessa uruguaia Mateo Peralta"
-   },
-   {
-    "category": "transfer",
-    "competition": "U-17 World Cup",
-    "event_date": "2026-12-25",
-    "facts": [
-     "Nkeng Etam\u00e9 is reportedly a target of several clubs.",
-     "The reported interest follows the U-17 World Cup."
-    ],
-    "names": [
-     "Nkeng Etam\u00e9"
-    ],
-    "sent": "2026-12-26T02:30:40.180982+00:00",
-    "title": "Nkeng Etam\u00e9, objetivo de varios clubes tras el Mundial sub-17 - jadwallive.com"
-   },
-   {
-    "category": "debut",
-    "club": "Malm\u00f6",
-    "competition": "Allsvenskan",
-    "event_date": "2026-12-26",
-    "facts": [
-     "Jovan Milosavljevic is set for an Allsvenskan debut with Malm\u00f6.",
-     "Helstrup described a cup match as a \u201cgood cup match.\u201d"
-    ],
-    "names": [
-     "Jovan Milosavljevic"
-    ],
-    "sent": "2026-12-26T02:40:32.739817+00:00",
-    "title": "Malm\u00f6's Jovan Milosavljevic set for Allsvenskan debut as Helstrup hails 'good cup match' - \u61c2\u7403\u5e1d"
-   },
-   {
-    "category": "transfer",
     "club": "Girona",
     "event_date": "2026-12-26",
     "facts": [
@@ -30314,6 +30267,24 @@
     "related_club": "Atlas",
     "sent": "2026-12-30T02:10:42.002162+00:00",
     "title": "Cade Cowell, tercer refuerzo oficial del Atlas - Quadratin Jalisco"
+   },
+   {
+    "category": "transfer",
+    "club": "Boca Juniors",
+    "event_date": "2026-12-30",
+    "facts": [
+     "Tom\u00e1s Aranda is a 19-year-old Boca Juniors attacking midfielder.",
+     "Tottenham sent scouts to Argentina to assess him; the report says no official offer has been made.",
+     "He made 39 senior appearances during his breakthrough season.",
+     "He fractured his fibula in August and returned sooner than initially expected.",
+     "His Boca Juniors contract runs until December 2029."
+    ],
+    "names": [
+     "Tom\u00e1s Aranda"
+    ],
+    "related_club": "Tottenham Hotspur",
+    "sent": "2026-12-30T02:40:37.405460+00:00",
+    "title": "Tottenham step up pursuit of Argentine wonderkid after sending scouts to South America"
    }
   ],
   "stat_leaders": {
@@ -96355,17 +96326,17 @@
     "9825": {
      "league": 47,
      "name": "Arsenal",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9826": {
      "league": 47,
      "name": "Crystal Palace",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9829": {
      "league": 53,
      "name": "Monaco",
-     "refreshed": "2026-12-23"
+     "refreshed": "2026-12-30"
     },
     "9831": {
      "league": 53,
@@ -96527,6 +96498,7 @@
   "news/amass:2026-12-23:harry": "2026-12-23T13:20:32.196765+00:00",
   "news/andrada:2026-12-23:tobias": "2026-12-23T07:40:37.856851+00:00",
   "news/andre:2026-12-28": "2026-12-28T10:00:46.140848+00:00",
+  "news/aranda:2026-12-30:tomas": "2026-12-30T02:40:37.405460+00:00",
   "news/armstrong:2026-12-27:harrison": "2026-12-27T21:50:36.111402+00:00",
   "news/arrasco:2026-12-25:mauricio": "2026-12-25T22:20:34.004770+00:00",
   "news/asumu:2026-12-23:hector": "2026-12-23T10:20:33.499270+00:00",
