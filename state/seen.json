@@ -335,6 +335,7 @@
   "06fbac5a6a31ade2": "2026-12-25T16:50:42.309449+00:00",
   "0701608287e3a796": "2026-12-31T08:00:42.905111+00:00",
   "070391d802dd7ec8": "2026-12-28T07:10:32.875894+00:00",
+  "0703933bfa08ec96": "2026-12-31T22:00:42.819696+00:00",
   "07067252a73b801f": "2026-12-26T05:00:48.771635+00:00",
   "070a0939bfcf0ffa": "2026-12-27T18:30:39.246292+00:00",
   "070fb81df244cae3": "2026-12-31T16:30:39.277163+00:00",
@@ -1494,6 +1495,7 @@
   "1fe5677738f7b348": "2026-12-27T23:30:43.215383+00:00",
   "1ff20d6778cd8896": "2026-12-31T18:40:30.438551+00:00",
   "1ff6b5b48be66a69": "2026-12-29T17:07:55.504902+00:00",
+  "1ff8c2537d21d7a7": "2026-12-31T22:00:42.819696+00:00",
   "1ffa47fecba29d22": "2026-12-28T08:10:40.611132+00:00",
   "200157f51f8cb8ee": "2026-12-27T20:40:35.043611+00:00",
   "20034142c2c305e8": "2026-12-29T09:30:40.166251+00:00",
@@ -2051,7 +2053,6 @@
   "2a33474aa25e8f75": "2026-12-29T14:00:47.704611+00:00",
   "2a3fb406ffd7b04d": "2026-12-27T16:10:34.786055+00:00",
   "2a41413baef0d487": "2026-12-26T18:50:35.537572+00:00",
-  "2a46d17952200d72": "2026-12-24T21:50:34.327263+00:00",
   "2a4cb890c9e7c51d": "2026-12-30T17:40:39.793158+00:00",
   "2a50f23a42186f56": "2026-12-29T13:30:40.123260+00:00",
   "2a58b8fce4bbbb3a": "2026-12-26T21:40:36.190808+00:00",
@@ -2141,6 +2142,7 @@
   "2c0b23758a772edb": "2026-12-27T22:00:47.041526+00:00",
   "2c0ff127c2cc59fb": "2026-12-28T17:20:55.783470+00:00",
   "2c1226ee7e7b5090": "2026-12-31T13:40:34.831738+00:00",
+  "2c21edc3680bd993": "2026-12-31T22:00:42.819696+00:00",
   "2c28c8422c0ba6f4": "2026-12-30T20:01:02.581685+00:00",
   "2c28db59a1e8988f": "2026-12-27T03:10:35.356435+00:00",
   "2c29807cee171dce": "2026-12-31T15:00:46.124933+00:00",
@@ -2202,7 +2204,6 @@
   "2d43824954b5b8e3": "2026-12-26T20:40:34.042548+00:00",
   "2d490193fd872e66": "2026-12-27T07:10:34.653860+00:00",
   "2d495c26c291630a": "2026-12-25T00:50:44.245832+00:00",
-  "2d4ec5ce9fc1b8e4": "2026-12-24T21:50:34.327263+00:00",
   "2d4ed4ca5c758cfd": "2026-12-30T16:30:46.829464+00:00",
   "2d55c2a96e7685e2": "2026-12-29T02:30:42.950056+00:00",
   "2d57c64cb509f6e7": "2026-12-27T11:00:47.393714+00:00",
@@ -2624,7 +2625,6 @@
   "35626301d4cd8cac": "2026-12-27T14:20:34.155710+00:00",
   "3565beeb1467c570": "2026-12-30T20:10:36.171697+00:00",
   "3567bcb7dfee4495": "2026-12-28T18:40:40.461943+00:00",
-  "356824ae4ba81fec": "2026-12-24T21:50:34.327263+00:00",
   "356917f746c47594": "2026-12-29T21:50:31.662036+00:00",
   "356d467127a63fdd": "2026-12-25T16:50:42.309449+00:00",
   "357b16ed5d5a1c9f": "2026-12-30T18:00:44.510833+00:00",
@@ -3534,6 +3534,7 @@
   "48a8e975aced13a9": "2026-12-30T02:50:34.485051+00:00",
   "48b52a57f586231f": "2026-12-30T11:40:31.026602+00:00",
   "48b54b787f9f26b5": "2026-12-31T05:10:27.984231+00:00",
+  "48b6f37a2580b5fd": "2026-12-31T22:00:42.819696+00:00",
   "48b74345e6a91656": "2026-12-31T16:10:35.282691+00:00",
   "48bd5c67f66ba1bb": "2026-12-31T11:40:45.880107+00:00",
   "48c2d8c20f7c4db1": "2026-12-30T03:00:49.761449+00:00",
@@ -3948,6 +3949,7 @@
   "51f0b3f86a4ab268": "2026-12-31T11:30:37.839955+00:00",
   "51f1a1dafe5f6c56": "2026-12-28T12:50:30.987163+00:00",
   "51f1ec9f0d7c1eeb": "2026-12-31T19:20:50.916850+00:00",
+  "5201df1e9f0ad488": "2026-12-31T22:00:42.819696+00:00",
   "520396374610527a": "2026-12-30T22:00:45.120393+00:00",
   "52074114d5db2b02": "2026-12-26T21:10:33.501880+00:00",
   "5207e4d39aec0c8e": "2026-12-30T18:40:34.463952+00:00",
@@ -4128,6 +4130,7 @@
   "55a33f110375a13c": "2026-12-26T14:40:35.493493+00:00",
   "55a72442f3329812": "2026-12-28T17:40:36.218300+00:00",
   "55aa170cbf57c8d8": "2026-12-31T13:10:34.416169+00:00",
+  "55af2cd52a4bb1ca": "2026-12-31T22:00:42.819696+00:00",
   "55b3bf9e813c055f": "2026-12-29T20:40:47.082307+00:00",
   "55b4c080bb0ad97a": "2026-12-27T15:30:57.912616+00:00",
   "55be4cd7fb5948a8": "2026-12-26T16:20:28.498394+00:00",
@@ -4633,6 +4636,7 @@
   "5ff500bdfc9acb54": "2026-12-25T05:00:49.879446+00:00",
   "5ffaad8b4df530b5": "2026-12-27T00:40:33.362705+00:00",
   "600184f197669968": "2026-12-27T17:20:32.680499+00:00",
+  "60029af4dced0e9e": "2026-12-31T22:00:42.819696+00:00",
   "600a5ee40d088df0": "2026-12-26T23:20:31.337240+00:00",
   "601fab6faf3e101f": "2026-12-28T18:01:02.607684+00:00",
   "6022a4644917b748": "2026-12-26T14:40:35.493493+00:00",
@@ -5300,7 +5304,6 @@
   "6d760e5d9e3375fa": "2026-12-29T15:30:42.216682+00:00",
   "6d8cd3a5bd9a5624": "2026-12-27T14:00:41.346125+00:00",
   "6d8fcc5523475f8a": "2026-12-28T13:30:41.148050+00:00",
-  "6d901e8e80c9298d": "2026-12-24T21:50:34.327263+00:00",
   "6d993899ed13d3b6": "2026-12-26T21:30:38.540441+00:00",
   "6d9d738c83e4ea9f": "2026-12-31T11:30:37.839955+00:00",
   "6da0a5ce024da8a4": "2026-12-29T12:20:37.227108+00:00",
@@ -6093,6 +6096,7 @@
   "7e7d30e323dbdab9": "2026-12-25T12:30:42.540905+00:00",
   "7e7fd534789c0093": "2026-12-31T09:16:26.373977+00:00",
   "7e837ba57176d34a": "2026-12-31T09:00:47.923797+00:00",
+  "7e83fb7728b8457a": "2026-12-31T22:00:42.819696+00:00",
   "7e90143bb39c1ae7": "2026-12-26T00:40:46.449832+00:00",
   "7e92062e5c9ba99b": "2026-12-26T17:40:36.071256+00:00",
   "7e95cbf93b0aea56": "2026-12-25T03:00:44.954962+00:00",
@@ -6225,7 +6229,6 @@
   "80e7c0e141036fb1": "2026-12-31T11:40:45.880107+00:00",
   "80ef1e43c65ca8bd": "2026-12-27T23:50:35.332748+00:00",
   "80ef533f2ba3fa34": "2026-12-29T08:50:31.731018+00:00",
-  "8102e5081a533cc3": "2026-12-24T21:50:34.327263+00:00",
   "810f5ca077f0522f": "2026-12-29T12:00:50.712784+00:00",
   "8114923963ee81dd": "2026-12-31T18:30:44.449679+00:00",
   "81192c94ec7c3bb1": "2026-12-30T15:20:36.149990+00:00",
@@ -7060,7 +7063,6 @@
   "92f09af09f608310": "2026-12-26T10:50:33.491945+00:00",
   "92f5437bfec23ef9": "2026-12-25T12:30:42.540905+00:00",
   "92f5fcd373024eb0": "2026-12-25T09:30:36.297714+00:00",
-  "92f680cdcec6b0ca": "2026-12-24T21:50:34.327263+00:00",
   "92f9d9a33fb70cda": "2026-12-29T20:40:47.082307+00:00",
   "92fcd9f08a434ef9": "2026-12-31T00:30:40.400727+00:00",
   "9302b9a6cb144feb": "2026-12-27T13:30:46.717085+00:00",
@@ -7701,6 +7703,7 @@
   "a10f5d0913995b14": "2026-12-25T02:10:34.242803+00:00",
   "a11ab8932de43c1e": "2026-12-31T10:40:34.668263+00:00",
   "a11b7315c9e95dfe": "2026-12-25T14:10:33.980740+00:00",
+  "a12086aa28d1f556": "2026-12-31T22:00:42.819696+00:00",
   "a122571e83bad713": "2026-12-30T15:40:49.856407+00:00",
   "a1268dd60f5369c0": "2026-12-25T15:10:35.613883+00:00",
   "a131de65218b3e80": "2026-12-31T17:00:49.653614+00:00",
@@ -7708,6 +7711,7 @@
   "a13723ed58e0fb76": "2026-12-29T19:10:32.346979+00:00",
   "a138fc721fc1f7b7": "2026-12-30T07:40:32.902677+00:00",
   "a13e90cbe4c73722": "2026-12-27T08:40:32.826143+00:00",
+  "a14109dbc36a83f4": "2026-12-31T22:00:42.819696+00:00",
   "a14a878b20169d01": "2026-12-29T17:00:49.423761+00:00",
   "a1530a2b04ab054e": "2026-12-31T17:54:01.736918+00:00",
   "a1551751e2cc0470": "2026-12-26T03:10:33.685705+00:00",
@@ -7830,6 +7834,7 @@
   "a400346cd8359d20": "2026-12-26T03:10:33.685705+00:00",
   "a40a47d75db5cbe0": "2026-12-25T22:00:43.622223+00:00",
   "a40d0b93bac34370": "2026-12-31T08:50:34.487315+00:00",
+  "a40feddb2603777e": "2026-12-31T22:00:42.819696+00:00",
   "a416138abb58e1a3": "2026-12-31T02:20:42.051895+00:00",
   "a416178160736281": "2026-12-27T13:10:36.179176+00:00",
   "a41ac5fdb502731c": "2026-12-29T01:40:37.739623+00:00",
@@ -10000,7 +10005,6 @@
   "d0a2ad2c937fb3a3": "2026-12-29T13:00:51.452996+00:00",
   "d0a70298859f151d": "2026-12-27T20:30:42.798583+00:00",
   "d0af8dd3060c671a": "2026-12-28T16:10:35.898353+00:00",
-  "d0bf9475d3f119bc": "2026-12-24T21:50:34.327263+00:00",
   "d0c1082aad5e63be": "2026-12-28T19:30:39.886297+00:00",
   "d0c6de6caf5bf711": "2026-12-28T19:30:39.886297+00:00",
   "d0c7dc61c3e68af0": "2026-12-26T21:20:33.939590+00:00",
@@ -10232,6 +10236,7 @@
   "d59b82eafcde306b": "2026-12-26T05:40:35.750678+00:00",
   "d59ef5845b7fcccb": "2026-12-30T05:40:29.548661+00:00",
   "d59fca676e3cbfe6": "2026-12-28T06:10:40.377122+00:00",
+  "d5a140a81ba44c73": "2026-12-31T22:00:42.819696+00:00",
   "d5a55a60be84693d": "2026-12-29T16:10:31.069712+00:00",
   "d5b5cc60dd501698": "2026-12-30T07:00:46.519712+00:00",
   "d5b7e13f1f645c71": "2026-12-28T17:10:35.819548+00:00",
@@ -10295,6 +10300,7 @@
   "d70a38f269aebcde": "2026-12-29T12:40:33.067688+00:00",
   "d7222241a6769eeb": "2026-12-28T06:40:45.662940+00:00",
   "d72d5ed68aa10117": "2026-12-30T20:10:36.171697+00:00",
+  "d7335004c4bc9967": "2026-12-31T22:00:42.819696+00:00",
   "d736cbfeba35438c": "2026-12-27T21:20:32.133059+00:00",
   "d73a3604e151099f": "2026-12-31T14:40:34.265589+00:00",
   "d73b27e8fc6b40f2": "2026-12-28T10:30:53.159136+00:00",
@@ -11476,7 +11482,6 @@
   "eff5f1d9000d48cd": "2026-12-30T23:10:35.342315+00:00",
   "eff677287252d0a6": "2026-12-26T08:40:34.465518+00:00",
   "eff751c091d849f4": "2026-12-30T20:30:40.616991+00:00",
-  "eff9559e4b80eb2e": "2026-12-24T21:50:34.327263+00:00",
   "effc4ad2fa462ddd": "2026-12-30T21:30:40.134606+00:00",
   "effec26c20a8329e": "2026-12-25T12:10:59.164212+00:00",
   "f00339203fd0a04b": "2026-12-26T09:40:38.030953+00:00",
@@ -13136,13 +13141,13 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 213,
-       "runs": 85,
+       "n": 217,
+       "runs": 86,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 5,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
-        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 3,
-        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 3,
+        "Google News en-GB (\"17-year-old\" OR \"18-year-old\" OR \"19-ye\u2026": 4,
+        "Google News en-GB (\"20-year-old\" OR \"21-year-old\" football)": 4,
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 7,
         "Google News en-GB (\"Gradient Sports\" football)": 3,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 7,
@@ -13151,11 +13156,11 @@
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 5,
         "Google News en-GB (\"academy graduate\" debut)": 2,
         "Google News en-GB (\"wonderkid\" football)": 8,
-        "Google News en-GB (\"youngest\" record football)": 1,
+        "Google News en-GB (\"youngest\" record football)": 2,
         "Google News en-GB (CIES young players OR U23 OR U21)": 6,
         "Google News en-GB (teenager scores OR assist football)": 4,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
-        "Google News en-US (\"wonderkid\" football)": 2,
+        "Google News en-US (\"wonderkid\" football)": 3,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 11,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 12,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 7,
@@ -13212,10 +13217,10 @@
        }
       }
      },
-     "llm": 1035,
-     "runs": 134,
+     "llm": 1040,
+     "runs": 135,
      "sent": {
-      "news": 54,
+      "news": 55,
       "performances": 3,
       "season": 2,
       "statistical": 5,
@@ -13226,7 +13231,7 @@
    "reported": "2026-12-30",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 26,
+  "news_search_cursor": 46,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -27268,51 +27273,6 @@
    {
     "category": "transfer",
     "club": "Barcelona",
-    "competition": "FIFA U-17 World Cup",
-    "event_date": "2026-12-27",
-    "facts": [
-     "Mayans was part of Spain's Under-17 World Cup squad, which reached the final and finished as runner-up after losing to Italy.",
-     "Barcelona reportedly wants to offer Mayans and two teammates new, improved contracts with increased release clauses.",
-     "The trio's existing release clauses range from \u20ac6 million to \u20ac12 million.",
-     "Barcelona reportedly views Mayans, a centre-back, as the most likely of the trio to break into the first team."
-    ],
-    "names": [
-     "Sergi Mayans"
-    ],
-    "sent": "2026-12-27T21:30:41.434510+00:00",
-    "title": "Barcelona working on new and improved contracts for Spain U17 World Cup stars Jordi Pesquer, Sergi Mayans and \u00cfu Mart\u00ednez"
-   },
-   {
-    "category": "record",
-    "competition": "Premier League",
-    "event_date": "2026-12-27",
-    "facts": [
-     "Aged 16, Dowman became the third player to make two Premier League starts.",
-     "The text does not name the match or opponent."
-    ],
-    "names": [
-     "Dowman"
-    ],
-    "sent": "2026-12-27T21:50:36.111402+00:00",
-    "title": "Dowman becomes third player to make two Premier League starts aged 16 - Yahoo Sports"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-27",
-    "facts": [
-     "Chelsea remain interested in signing Harrison Armstrong.",
-     "The report was published on 27 December 2026."
-    ],
-    "names": [
-     "Harrison Armstrong"
-    ],
-    "related_club": "Chelsea",
-    "sent": "2026-12-27T21:50:36.111402+00:00",
-    "title": "Chelsea remain interested in signing Harrison Armstrong - Football-Talk"
-   },
-   {
-    "category": "transfer",
-    "club": "Barcelona",
     "competition": "U-17 World Cup",
     "event_date": "2026-12-27",
     "facts": [
@@ -31569,6 +31529,25 @@
     ],
     "sent": "2026-12-31T21:20:32.838020+00:00",
     "title": "Y\u00e1\u00f1ez y Ciria, los dos canteranos que firman el 44% de los goles del Real Madrid en la Youth League - Defensa Central"
+   },
+   {
+    "category": "transfer",
+    "club": "Oxford United",
+    "competition": "League One",
+    "event_date": "2026-12-31",
+    "facts": [
+     "Mail Sport reports that Leeds United are tracking Oxford United winger Mo Missanga; Arsenal and Chelsea are also reported to be interested.",
+     "Standard Sport reports that Chelsea have made several offers in recent days, beginning with an offer before Christmas that Oxford judged too low.",
+     "Oxford would prefer not to sell in January and, according to Mail Sport, will not discuss a fee below \u00a31 million.",
+     "The Telegraph previously listed Leeds among interested clubs, though its sources did not expect a formal bid at that stage; other reports have since played down the link.",
+     "The 18-year-old Englishman made his senior debut on the opening day of this season."
+    ],
+    "names": [
+     "Mo Missanga"
+    ],
+    "related_club": "Leeds United",
+    "sent": "2026-12-31T22:00:42.819696+00:00",
+    "title": "\u00a31m Teenager Catches Leeds United\u2019s Eye: Should They Make A January Bid?"
    }
   ],
   "stat_leaders": {
@@ -98283,6 +98262,7 @@
   "news/mike:2026-12-26:wisdom": "2026-12-26T22:40:40.128895+00:00",
   "news/milosavljevic:2026-12-26:jovan": "2026-12-26T02:40:32.739817+00:00",
   "news/missanga:2026-12-30:mo": "2026-12-30T15:00:48.518575+00:00",
+  "news/missanga:2026-12-31:mo": "2026-12-31T22:00:42.819696+00:00",
   "news/moerstedt:2026-12-29:max": "2026-12-29T15:20:41.117402+00:00",
   "news/mohya:2026-12-27:wael": "2026-12-27T18:50:32.768604+00:00",
   "news/montoro:2026-12-26:alvaro": "2026-12-26T11:50:35.572038+00:00",
