@@ -1731,7 +1731,6 @@
   "245e4f07af3cd3e6": "2026-12-30T15:10:36.465611+00:00",
   "24674a0b15a3af2f": "2026-12-28T10:00:46.140848+00:00",
   "24681a876d166d77": "2026-12-30T20:40:41.590513+00:00",
-  "24701fb5acca1b38": "2026-12-24T23:20:32.417566+00:00",
   "24704db296abbb8e": "2026-12-31T13:20:35.612796+00:00",
   "247062932a34d476": "2026-12-29T15:10:33.912446+00:00",
   "24719e0abd8223ff": "2026-12-26T09:00:49.847881+00:00",
@@ -2880,7 +2879,6 @@
   "3ac9a0539d6a2698": "2026-12-28T14:10:36.546185+00:00",
   "3acad2b025aa8ed7": "2026-12-31T08:50:34.487315+00:00",
   "3acdd17b04406b17": "2026-12-25T09:30:36.297714+00:00",
-  "3ad5b1524aff04e5": "2026-12-24T23:20:32.417566+00:00",
   "3adcdf221671a713": "2026-12-28T12:10:31.157799+00:00",
   "3ae0c4b0fe08fe9d": "2026-12-31T15:00:46.124933+00:00",
   "3aebf82c11a44362": "2026-12-31T08:10:36.174569+00:00",
@@ -4024,7 +4022,6 @@
   "534ebcdcc591eb43": "2026-12-26T02:40:32.739817+00:00",
   "534ed159fcacd5b2": "2026-12-25T18:40:37.373710+00:00",
   "535239604595b6c7": "2026-12-28T08:20:31.650500+00:00",
-  "53523ddf99b39a48": "2026-12-24T23:20:32.417566+00:00",
   "535d605facc0171c": "2026-12-29T04:40:34.637202+00:00",
   "535d6ad8cb0daf78": "2026-12-26T20:00:46.363156+00:00",
   "535e24434b5244e6": "2026-12-30T17:20:38.284597+00:00",
@@ -6346,6 +6343,7 @@
   "83521e65417220a4": "2026-12-28T11:30:43.627783+00:00",
   "8356c0226441c069": "2026-12-26T09:40:38.030953+00:00",
   "8365a1ca6a68ad23": "2026-12-26T10:00:46.094556+00:00",
+  "8367f6e63cf82ba9": "2026-12-31T23:20:37.856650+00:00",
   "8374623defcbe6be": "2026-12-27T12:50:32.852722+00:00",
   "838009541906846f": "2026-12-25T09:10:37.240021+00:00",
   "83837d355ce029dc": "2026-12-27T21:40:34.553394+00:00",
@@ -6609,6 +6607,7 @@
   "88c07446b8dbd05b": "2026-12-27T19:00:49.195649+00:00",
   "88c100c712a4520a": "2026-12-28T17:20:55.783470+00:00",
   "88c6c802229b0993": "2026-12-29T17:10:34.747021+00:00",
+  "88c8d0b649952c53": "2026-12-31T23:20:37.856650+00:00",
   "88d6a12ee9140216": "2026-12-28T01:40:35.514149+00:00",
   "88d9a963f716e454": "2026-12-26T17:10:33.705000+00:00",
   "88dd727e00dc86a9": "2026-12-26T15:50:29.300468+00:00",
@@ -10063,6 +10062,7 @@
   "d1d1db4e80543ac5": "2026-12-31T13:40:34.831738+00:00",
   "d1d3509397957b50": "2026-12-31T09:30:47.487596+00:00",
   "d1d3ed33871db11a": "2026-12-25T16:10:47.496890+00:00",
+  "d1d669a4021f959d": "2026-12-31T23:20:37.856650+00:00",
   "d1d9843f6c28ebbe": "2026-12-27T15:10:36.572082+00:00",
   "d1daf3c11f129ce4": "2026-12-29T23:00:47.943851+00:00",
   "d1e266dbcf4ec16d": "2026-12-27T11:00:47.393714+00:00",
@@ -11752,7 +11752,6 @@
   "f4d73ccbdd9a6561": "2026-12-28T08:20:31.650500+00:00",
   "f4dc37fc571ca93f": "2026-12-26T11:20:35.960230+00:00",
   "f4de879ac84740c5": "2026-12-26T18:10:30.388592+00:00",
-  "f4e0b0e11104567d": "2026-12-24T23:20:32.417566+00:00",
   "f4e1e577f9a1b39c": "2026-12-27T00:20:37.348176+00:00",
   "f4e5b6db20318747": "2026-12-29T23:00:47.943851+00:00",
   "f4ee572b61770ecf": "2026-12-30T15:10:36.465611+00:00",
@@ -13148,8 +13147,8 @@
       },
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 224,
-       "runs": 88,
+       "n": 226,
+       "runs": 89,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 6,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
@@ -13168,12 +13167,12 @@
         "Google News en-GB (teenager scores OR assist football)": 5,
         "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 5,
         "Google News en-US (\"wonderkid\" football)": 3,
-        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 11,
+        "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 12,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 12,
         "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 7,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 14,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 10,
-        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 9,
+        "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 10,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 8,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 10,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 9,
@@ -13224,13 +13223,13 @@
        }
       }
      },
-     "llm": 1076,
-     "runs": 142,
+     "llm": 1080,
+     "runs": 143,
      "sent": {
       "news": 56,
       "performances": 3,
       "season": 2,
-      "statistical": 5,
+      "statistical": 6,
       "talents": 1
      }
     }
@@ -13238,7 +13237,7 @@
    "reported": "2026-12-30",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 0,
+  "news_search_cursor": 20,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -31578,6 +31577,20 @@
     "related_club": "Sunderland",
     "sent": "2026-12-31T23:00:46.378513+00:00",
     "title": "Sunderland eye January loan for Mohamed Kader Me\u00eft\u00e9 after Al-Hilal exit push - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "stats",
+    "competition": "U-17 World Cup",
+    "event_date": "2026-12-31",
+    "facts": [
+     "Trujillano and Cruz are named as the leaders of the U-17 World Cup Golden Boot race.",
+     "Both are listed with 6 goals in the tournament."
+    ],
+    "names": [
+     "Trujillano"
+    ],
+    "sent": "2026-12-31T23:20:37.856650+00:00",
+    "title": "Trujillano, Cruz Lead U-17 World Cup Golden Boot Race With 6 Goals - LEADERSHIP Newspapers"
    }
   ],
   "stat_leaders": {
@@ -98575,6 +98588,7 @@
   "stats/tel:2026-12-30:mathys": "2026-12-30T04:40:30.347468+00:00",
   "stats/tresoldi:2026-12-26:nicolo": "2026-12-26T16:10:34.766580+00:00",
   "stats/tresoldi:2026-12-28:nicolo": "2026-12-28T04:20:39.828625+00:00",
+  "stats/trujillano:2026-12-31": "2026-12-31T23:20:37.856650+00:00",
   "stats/tzolakis:2026-12-27:konstantinos": "2026-12-27T04:10:47.552895+00:00",
   "stats/wirtz:2026-12-28:florian": "2026-12-28T12:30:58.824350+00:00",
   "stats/yamal:2026-12-31": "2026-12-31T11:10:33.515487+00:00",
