@@ -1947,6 +1947,7 @@
   "27e71be70e9eeacc": "2026-12-28T16:50:36.261188+00:00",
   "27ead1d93175ec1d": "2026-12-29T05:10:33.773249+00:00",
   "27ef2cac7385b1e8": "2026-12-29T08:20:39.942258+00:00",
+  "2800e5f9a2f04f0c": "2027-01-01T08:40:30.141473+00:00",
   "2805bb2f03afa2be": "2026-12-27T14:25:53.573735+00:00",
   "28086c9824c7b69c": "2026-12-30T02:30:41.785745+00:00",
   "280b53ac3fed9e2b": "2026-12-30T15:00:48.518575+00:00",
@@ -4272,6 +4273,7 @@
   "582af8d08d59bd30": "2026-12-30T17:10:35.068796+00:00",
   "583197a5eb735f9c": "2026-12-30T20:10:36.171697+00:00",
   "583aa7b4fc538a13": "2026-12-27T08:40:32.826143+00:00",
+  "583ac22d4738e5d5": "2027-01-01T08:40:30.141473+00:00",
   "5843b14b01771820": "2026-12-29T01:00:46.549076+00:00",
   "584658a7a14227db": "2026-12-28T06:20:32.844744+00:00",
   "58484976154cbc30": "2026-12-29T14:00:47.704611+00:00",
@@ -4911,6 +4913,7 @@
   "64e053f3e5f2bf9f": "2026-12-31T20:40:44.672631+00:00",
   "64e78ce12995ab10": "2026-12-28T09:30:43.055778+00:00",
   "64e8cd4f56e69a47": "2026-12-31T06:50:33.248088+00:00",
+  "64eaab7504664bd9": "2027-01-01T08:40:30.141473+00:00",
   "64eab2ddb9eb3dd6": "2026-12-25T12:00:46.417564+00:00",
   "64efae90bdc2aca9": "2026-12-25T16:50:42.309449+00:00",
   "64f740ee97cf806b": "2026-12-27T12:20:34.952254+00:00",
@@ -5446,6 +5449,7 @@
   "6f9b42db1bab2142": "2026-12-29T15:00:49.753823+00:00",
   "6f9ba4869606a7e1": "2026-12-29T00:50:37.851404+00:00",
   "6fa5d2fca99e069f": "2026-12-29T15:50:42.616158+00:00",
+  "6fa7b9429d1b1a75": "2027-01-01T08:40:30.141473+00:00",
   "6fa9a26afd70d817": "2027-01-01T00:30:38.246497+00:00",
   "6fb0f075ac76da45": "2026-12-26T14:50:37.413578+00:00",
   "6fb14ec607182c5c": "2026-12-26T21:20:33.939590+00:00",
@@ -5750,6 +5754,7 @@
   "75d65dd099acf805": "2026-12-27T23:30:43.215383+00:00",
   "75d75749c0686a65": "2026-12-28T20:00:47.904813+00:00",
   "75d92a37ff8a0ae7": "2026-12-29T17:50:37.030990+00:00",
+  "75dc6934acc4c195": "2027-01-01T08:40:30.141473+00:00",
   "75e86b9a75b3c472": "2026-12-27T07:02:36.257505+00:00",
   "7601297ab364796a": "2026-12-29T14:30:43.516346+00:00",
   "760819b1890b9636": "2026-12-28T15:00:50.536182+00:00",
@@ -7264,6 +7269,7 @@
   "95efe243ff210b7f": "2026-12-30T18:00:44.510833+00:00",
   "95f20aa3da8b5c6f": "2026-12-25T09:10:37.240021+00:00",
   "95f21e347a505386": "2026-12-28T14:20:33.650237+00:00",
+  "95f548fb818b0e70": "2027-01-01T08:40:30.141473+00:00",
   "95fac10a7fdf32a9": "2026-12-27T21:30:41.434510+00:00",
   "95fe541bca06a655": "2026-12-29T19:20:38.989486+00:00",
   "96044b04853737c9": "2026-12-29T15:30:42.216682+00:00",
@@ -8707,6 +8713,7 @@
   "b3aa0189a5987da8": "2026-12-26T16:10:34.766580+00:00",
   "b3b17900c94109d2": "2026-12-31T18:00:45.211617+00:00",
   "b3b4703cf506dd88": "2026-12-26T09:30:38.818556+00:00",
+  "b3b9c165d9e4cb71": "2027-01-01T08:40:30.141473+00:00",
   "b3bafdfe4fdb1159": "2026-12-31T09:10:37.868204+00:00",
   "b3c4ed9b29a9454e": "2026-12-27T14:00:41.346125+00:00",
   "b3c59d51168136bb": "2026-12-31T18:40:30.438551+00:00",
@@ -10611,6 +10618,7 @@
   "db08166cf92a0df5": "2026-12-25T22:20:34.004770+00:00",
   "db0e8c0be2b24488": "2026-12-31T18:50:28.844436+00:00",
   "db1130f4d4e8ff26": "2026-12-28T11:20:35.743357+00:00",
+  "db1483efee255370": "2027-01-01T08:40:30.141473+00:00",
   "db1a86f6b0fb836f": "2026-12-29T16:30:43.685514+00:00",
   "db2f32a90c95f452": "2026-12-29T10:30:47.503548+00:00",
   "db35c03f9b4b79cc": "2026-12-27T13:50:48.351708+00:00",
@@ -11970,6 +11978,7 @@
   "f7024197d8a23594": "2026-12-29T11:20:29.858299+00:00",
   "f7078cb7b8a15250": "2026-12-26T11:20:35.960230+00:00",
   "f70c296015395219": "2026-12-31T09:10:37.868204+00:00",
+  "f70cf681fa6f1ab3": "2027-01-01T08:40:30.141473+00:00",
   "f7149505970464c1": "2026-12-29T08:40:31.578963+00:00",
   "f7280026cfcae01d": "2026-12-29T16:10:31.069712+00:00",
   "f72b84e7942f0261": "2026-12-26T20:30:37.430164+00:00",
@@ -13358,8 +13367,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"Gradient Sports\" football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 39,
-       "runs": 25,
+       "n": 41,
+       "runs": 26,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 4,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
@@ -13374,11 +13383,11 @@
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 2,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
         "Google News fr-FR (\"Coupe du monde U17\" OR \"Coupe du monde\u2026": 1,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 1,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 4,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 5,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 2,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1
@@ -13393,10 +13402,10 @@
        }
       }
      },
-     "llm": 188,
-     "runs": 53,
+     "llm": 192,
+     "runs": 54,
      "sent": {
-      "news": 8,
+      "news": 9,
       "performances": 1,
       "statistical": 1
      }
@@ -13405,7 +13414,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -31913,6 +31922,24 @@
     "related_club": "Manchester City, Tottenham Hotspur and Barcelona",
     "sent": "2027-01-01T08:30:45.916489+00:00",
     "title": "\u00a3120m or forget it! Bournemouth warn off City, Spurs and Barca for Kroupi as Big Six scrap over Scott - LiveScore"
+   },
+   {
+    "category": "transfer",
+    "club": "Dinamo Tbilisi",
+    "event_date": "2027-01-01",
+    "facts": [
+     "The article reports that 16-year-old Tornike Kvaratskhelia has made his professional football debut for Dinamo Tbilisi.",
+     "Paris Saint-Germain is described as being in a strong position in the reported transfer interest.",
+     "Barcelona has reportedly intensified contacts with the player in recent weeks.",
+     "Juventus is also described as interested in the young Georgian talent.",
+     "A possible move is discussed for next summer, subject to international rules on transfers of minors."
+    ],
+    "names": [
+     "Tornike Kvaratskhelia"
+    ],
+    "related_club": "Paris Saint-Germain",
+    "sent": "2027-01-01T08:40:30.141473+00:00",
+    "title": "Juventus-PSG, nuova sfida di mercato per il piccolo Kvaratskhelia: i francesi partono in vantaggio"
    }
   ],
   "stat_leaders": {
@@ -98587,6 +98614,7 @@
   "news/kvaratskhelia:2026-12-26:tornike": "2026-12-26T11:50:35.572038+00:00",
   "news/kvaratskhelia:2026-12-29:tornike": "2026-12-29T15:00:49.753823+00:00",
   "news/kvaratskhelia:2026-12-30:tornike": "2026-12-30T17:20:38.284597+00:00",
+  "news/kvaratskhelia:2027-01-01:tornike": "2027-01-01T08:40:30.141473+00:00",
   "news/lampman:2026-12-31:tate": "2026-12-31T23:30:39.384461+00:00",
   "news/lavega:2026-12-27:joaquin": "2026-12-27T14:50:38.194138+00:00",
   "news/lavega:2026-12-30:joaquin": "2026-12-30T16:40:39.127738+00:00",
