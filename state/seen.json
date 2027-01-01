@@ -537,6 +537,7 @@
   "0adc8ab7f2b77fab": "2026-12-29T22:00:44.864963+00:00",
   "0ae0f95656bd6572": "2026-12-31T15:40:27.054018+00:00",
   "0ae742e955783b2f": "2026-12-29T14:50:36.898129+00:00",
+  "0ae76a1cdb2904ce": "2027-01-01T08:00:52.311744+00:00",
   "0af2531bd23ac97f": "2026-12-25T18:00:48.986637+00:00",
   "0af68f8c94d2dc4f": "2026-12-29T11:20:29.858299+00:00",
   "0af9fa313fe2dc85": "2026-12-26T07:00:47.388430+00:00",
@@ -724,6 +725,7 @@
   "0ef9dcc571fabec9": "2026-12-27T17:20:32.680499+00:00",
   "0f032099c2ec115c": "2026-12-25T13:20:34.575761+00:00",
   "0f0d5ffef79a257c": "2026-12-31T05:10:27.984231+00:00",
+  "0f1141d3de450ee9": "2027-01-01T08:00:52.311744+00:00",
   "0f18620742ba6edc": "2026-12-30T20:10:36.171697+00:00",
   "0f1e3656b53986e3": "2026-12-26T16:15:04.895106+00:00",
   "0f1f70e5051442b1": "2026-12-25T16:20:36.394250+00:00",
@@ -3281,6 +3283,7 @@
   "429f990ffa8c82dd": "2026-12-31T15:50:30.720692+00:00",
   "42acb19176b5034c": "2026-12-30T15:00:48.518575+00:00",
   "42beda38d7ebebcc": "2026-12-31T19:20:50.916850+00:00",
+  "42c9fe21bee0471d": "2027-01-01T08:00:52.311744+00:00",
   "42ca560fba0a6020": "2026-12-29T21:30:40.360270+00:00",
   "42d077fa34f1a738": "2026-12-27T14:00:41.346125+00:00",
   "42dee73e5915322c": "2026-12-31T14:10:32.188581+00:00",
@@ -4676,6 +4679,7 @@
   "60690cd873b588c6": "2026-12-27T11:50:32.670750+00:00",
   "607642980a15a6ec": "2026-12-26T11:30:39.127996+00:00",
   "60812bc6cf4d732e": "2026-12-30T17:20:38.284597+00:00",
+  "60812eb5a7f1c054": "2027-01-01T08:00:52.311744+00:00",
   "6088bc40b5b04b8a": "2026-12-28T00:50:39.804523+00:00",
   "60a93d61495689f2": "2026-12-31T07:50:52.776574+00:00",
   "60aedc8a81da53cc": "2026-12-30T15:00:48.518575+00:00",
@@ -6294,6 +6298,7 @@
   "811f5989b06949fa": "2026-12-28T01:10:30.252512+00:00",
   "81396bcf4d9ade2b": "2026-12-29T08:30:38.932985+00:00",
   "814047d9776f22ff": "2026-12-26T14:10:33.130266+00:00",
+  "81426b73040783ec": "2027-01-01T08:00:52.311744+00:00",
   "814b2beb12eddd49": "2026-12-30T18:20:36.370414+00:00",
   "814df2a3a25ba792": "2026-12-30T08:40:34.510388+00:00",
   "815bafa733ec1b84": "2026-12-28T00:20:35.013888+00:00",
@@ -9454,6 +9459,7 @@
   "c2ec114f890a7e88": "2026-12-28T22:10:35.793772+00:00",
   "c2ee854bca191db4": "2026-12-31T02:30:43.939119+00:00",
   "c2ef391115cb8947": "2026-12-30T11:30:54.100403+00:00",
+  "c2efd3eae128dff2": "2027-01-01T08:00:52.311744+00:00",
   "c2f9ffb96bc7df54": "2027-01-01T01:20:30.871993+00:00",
   "c2fe36f4d4d4c49c": "2026-12-27T03:00:47.700218+00:00",
   "c3087290400e6075": "2026-12-31T15:40:27.054018+00:00",
@@ -10276,6 +10282,7 @@
   "d4403ce8fd3d081c": "2026-12-25T12:30:42.540905+00:00",
   "d4453a0d48aa0767": "2026-12-29T08:00:50.660993+00:00",
   "d445e6dde4d78ee2": "2026-12-29T13:20:38.675036+00:00",
+  "d4479defce0229f3": "2027-01-01T08:00:52.311744+00:00",
   "d44992b7323a6b02": "2026-12-30T11:10:31.568944+00:00",
   "d44fb989bfcaf6be": "2026-12-26T14:00:47.520809+00:00",
   "d451a5b7afee92b8": "2026-12-29T19:10:32.346979+00:00",
@@ -12056,6 +12063,7 @@
   "f90f143881867b34": "2026-12-28T20:40:33.978036+00:00",
   "f9124aca78d4628d": "2026-12-29T20:30:59.552824+00:00",
   "f91937b36c85128f": "2026-12-26T21:20:33.939590+00:00",
+  "f91cb9b988f610e4": "2027-01-01T08:00:52.311744+00:00",
   "f92106a2f75bd0ad": "2026-12-28T20:30:45.109622+00:00",
   "f92134315ddd76eb": "2026-12-27T16:01:06.646735+00:00",
   "f9251cd6355f451b": "2026-12-26T19:50:36.545399+00:00",
@@ -13350,8 +13358,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"Gradient Sports\" football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 35,
-       "runs": 22,
+       "n": 36,
+       "runs": 23,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 4,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 2,
@@ -13360,7 +13368,7 @@
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 2,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 2,
         "Google News en-GB (\"youngest\" record football)": 1,
-        "Google News en-GB (CIES young players OR U23 OR U21)": 1,
+        "Google News en-GB (CIES young players OR U23 OR U21)": 2,
         "Google News en-GB (teenager scores OR assist football)": 3,
         "Google News en-US (\"wonderkid\" football)": 2,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 1,
@@ -13385,10 +13393,10 @@
        }
       }
      },
-     "llm": 172,
-     "runs": 49,
+     "llm": 177,
+     "runs": 50,
      "sent": {
-      "news": 6,
+      "news": 7,
       "performances": 1,
       "statistical": 1
      }
@@ -13397,7 +13405,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 26,
+  "news_search_cursor": 46,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -14487,6 +14495,18 @@
      "nationality_code": "TR",
      "nationality_qid": "Q43",
      "qid": "Q108159340"
+    }
+   },
+   "arda \u00fcnyay|galatasaray": {
+    "at": "2027-01-01",
+    "info": {
+     "birth_date": "2007-01-18",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arda_%C3%9Cnyay_Galatasaray_20261123_%285%29_%28cropped%29.JPG?width=1080",
+     "label": "Arda \u00dcnyay",
+     "nationality": "Turkey",
+     "nationality_code": "TR",
+     "nationality_qid": "Q43",
+     "qid": "Q119217732"
     }
    },
    "arijon ibrahimovic|fc augsburg": {
@@ -27522,36 +27542,6 @@
   "sent_news": [
    {
     "category": "transfer",
-    "club": "Legia Warsaw",
-    "event_date": "2026-12-28",
-    "facts": [
-     "Legia Warsaw signed defender Nikodem Le\u015bniak-Paduch from Ruch Chorz\u00f3w.",
-     "Le\u015bniak-Paduch is 19 years old."
-    ],
-    "names": [
-     "Nikodem Le\u015bniak-Paduch"
-    ],
-    "related_club": "Legia Warsaw",
-    "sent": "2026-12-28T06:50:33.061928+00:00",
-    "title": "Legia Warsaw sign 19-year-old defender Nikodem Le\u015bniak-Paduch from Ruch Chorz\u00f3w - \u61c2\u7403\u5e1d"
-   },
-   {
-    "category": "transfer",
-    "event_date": "2026-12-28",
-    "facts": [
-     "The headline reports that Gittens and Roma are getting closer to a deal.",
-     "It says a move by D\u2019Amico could unlock the negotiations.",
-     "The headline also mentions updates on Garnacho but gives no details."
-    ],
-    "names": [
-     "Gittens"
-    ],
-    "related_club": "Roma",
-    "sent": "2026-12-28T07:30:40.708098+00:00",
-    "title": "Gittens e la Roma si avvicinano: la mossa di D\u2019Amico che pu\u00f2 sbloccare la trattativa. E ci sono novit\u00e0 su Garnacho - Corriere dello Sport"
-   },
-   {
-    "category": "transfer",
     "club": "Hull City",
     "event_date": "2026-12-28",
     "facts": [
@@ -31909,6 +31899,22 @@
     "related_club": "Real Madrid",
     "sent": "2027-01-01T06:00:42.818474+00:00",
     "title": "Nusa, el extremo relacionado con el Madrid, marca cada 169 minutos en Champions: Vinicius necesita 387 - Defensa Central"
+   },
+   {
+    "category": "transfer",
+    "club": "Galatasaray",
+    "competition": "S\u00fcper Lig",
+    "event_date": "2027-01-01",
+    "facts": [
+     "Galatasaray's Arda \u00dcnyay has chosen the S\u00fcper Lig over Real Betis.",
+     "\u00dcnyay is set to join Ba\u015fak\u015fehir."
+    ],
+    "names": [
+     "Arda \u00dcnyay"
+    ],
+    "related_club": "Ba\u015fak\u015fehir",
+    "sent": "2027-01-01T08:00:52.311744+00:00",
+    "title": "Galatasaray's Arda \u00dcnyay chooses S\u00fcper Lig over Real Betis, set for Ba\u015fak\u015fehir - \u61c2\u7403\u5e1d"
    }
   ],
   "stat_leaders": {
@@ -98763,6 +98769,7 @@
   "news/tytens:2026-12-30:renzo": "2026-12-30T22:10:50.017140+00:00",
   "news/tzimas:2026-12-28:stefanos": "2026-12-28T12:00:46.505150+00:00",
   "news/unuvar:2026-12-30:emre": "2026-12-30T16:20:34.650266+00:00",
+  "news/unyay:2027-01-01:arda": "2027-01-01T08:00:52.311744+00:00",
   "news/uzun:2026-12-26:can": "2026-12-26T13:50:36.841175+00:00",
   "news/vampiro:2026-12-27": "2026-12-27T15:20:33.259397+00:00",
   "news/varela:2026-12-26:gustavo": "2026-12-26T10:40:34.668594+00:00",
