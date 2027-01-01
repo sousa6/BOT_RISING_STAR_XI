@@ -8787,6 +8787,7 @@
   "b6264b4abd5e483a": "2026-12-31T07:20:31.726742+00:00",
   "b62b232a344884bc": "2026-12-31T14:30:58.230398+00:00",
   "b62f9739071784e3": "2026-12-30T03:50:35.522887+00:00",
+  "b62ff7b22009180f": "2027-01-01T03:40:32.623342+00:00",
   "b634f8861c7fe3b1": "2026-12-29T00:31:06.869139+00:00",
   "b63abfe58af5d808": "2026-12-25T21:10:36.479922+00:00",
   "b63edf6bbc12fafe": "2026-12-26T04:30:37.814823+00:00",
@@ -10168,6 +10169,7 @@
   "d303dba777a1bc13": "2026-12-31T15:10:36.546722+00:00",
   "d3163a52cdab70ca": "2026-12-26T20:30:37.430164+00:00",
   "d31ad0bbc19aa128": "2026-12-25T16:00:47.221355+00:00",
+  "d31b74c75484fc3a": "2027-01-01T03:40:32.623342+00:00",
   "d3242195835890e6": "2026-12-27T21:30:41.434510+00:00",
   "d32ac6c610529d24": "2026-12-25T12:20:38.315386+00:00",
   "d330da1ac79bad72": "2026-12-30T00:50:34.630473+00:00",
@@ -13309,17 +13311,17 @@
        }
       }
      },
-     "llm": 85,
-     "runs": 22,
+     "llm": 88,
+     "runs": 23,
      "sent": {
-      "news": 4
+      "news": 5
      }
     }
    },
    "reported": "2026-12-30",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 44,
+  "news_search_cursor": 2,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -31795,6 +31797,20 @@
     ],
     "sent": "2027-01-01T02:50:30.115291+00:00",
     "title": "Barcelone veut prolonger Iu Martinez, 17 ans, meilleur passeur du Mondial U17 avec cinq passes d\u00e9cisives - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "event_date": "2026-12-31",
+    "facts": [
+     "Barcelona have opened talks over Ibrahima Dione.",
+     "Newcastle are also interested in Dione."
+    ],
+    "names": [
+     "Ibrahima Dione"
+    ],
+    "related_club": "Barcelona; Newcastle",
+    "sent": "2027-01-01T03:40:32.623342+00:00",
+    "title": "Ibrahima Dione: Barcelona open talks amid Newcastle interest - Six Sports"
    }
   ],
   "stat_leaders": {
@@ -98368,6 +98384,7 @@
   "news/diomande:2026-12-25:yan": "2026-12-25T15:10:35.613883+00:00",
   "news/dione:2026-12-26:ibrahima": "2026-12-26T12:20:50.033323+00:00",
   "news/dione:2026-12-27:ibrahima": "2026-12-27T02:20:33.896211+00:00",
+  "news/dione:2027-01-01:ibrahima": "2027-01-01T03:40:32.623342+00:00",
   "news/doak:2026-12-26:ben": "2026-12-26T08:50:37.538312+00:00",
   "news/domenech:2026-12-29:camilo": "2026-12-29T13:30:40.123260+00:00",
   "news/dominguez:2026-12-30:jorge": "2026-12-30T15:00:48.518575+00:00",
