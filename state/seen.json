@@ -61,7 +61,6 @@
   "00f4f67c495a4d78": "2026-12-31T14:50:35.845585+00:00",
   "00fa9241f04ca869": "2026-12-30T09:40:39.714604+00:00",
   "00fd73efc186629f": "2026-12-27T18:10:53.172488+00:00",
-  "00fe900033656350": "2026-12-25T22:10:40.262733+00:00",
   "00ff23faf44399c5": "2026-12-28T14:00:49.766531+00:00",
   "011daac681712b53": "2026-12-27T16:20:38.926566+00:00",
   "0120ad15b7fa5f54": "2027-01-01T11:10:27.659923+00:00",
@@ -296,6 +295,7 @@
   "055a18fe8ba77b69": "2026-12-25T22:40:45.353237+00:00",
   "055a4bfae35dd489": "2026-12-31T14:10:32.188581+00:00",
   "055b1d42e56ef2d4": "2026-12-29T13:00:51.452996+00:00",
+  "055c29163a439e7c": "2027-01-01T22:20:29.988604+00:00",
   "056c44ef344b5aa5": "2026-12-29T18:40:33.844761+00:00",
   "056deaf7c564e5de": "2026-12-30T22:00:45.120393+00:00",
   "056f03e2afb4f503": "2026-12-31T16:00:52.594675+00:00",
@@ -688,7 +688,6 @@
   "0d869f4c0328f469": "2026-12-30T04:20:34.539067+00:00",
   "0d891bbc349143b1": "2027-01-01T14:50:45.685515+00:00",
   "0d8bf94f1d847a1f": "2026-12-28T11:10:51.232819+00:00",
-  "0d91cea0039ccf14": "2026-12-25T22:10:40.262733+00:00",
   "0da056ef3c9ba654": "2026-12-31T17:54:01.736918+00:00",
   "0da1f69d203e9609": "2027-01-01T09:10:45.314169+00:00",
   "0da4442a0ed6efb5": "2026-12-31T09:00:47.923797+00:00",
@@ -933,6 +932,7 @@
   "1267f798e9e977a2": "2027-01-01T13:00:43.123820+00:00",
   "126c8e80523db442": "2026-12-31T08:10:36.174569+00:00",
   "126d31d12c74cae7": "2026-12-30T06:20:37.561965+00:00",
+  "126d76a59058c822": "2027-01-01T22:20:29.988604+00:00",
   "127673f4eed9b1b4": "2026-12-27T15:20:33.259397+00:00",
   "1284b95186cfdef3": "2027-01-01T13:10:36.505573+00:00",
   "128cb05b276230ea": "2026-12-26T08:40:34.465518+00:00",
@@ -1020,7 +1020,6 @@
   "1459854d80f1a2e4": "2026-12-29T10:20:35.322129+00:00",
   "145aacde10875408": "2026-12-28T21:00:51.933926+00:00",
   "14656dd39992639c": "2026-12-31T16:30:39.277163+00:00",
-  "1465b4d15f7cafc3": "2026-12-25T22:10:40.262733+00:00",
   "146c4aa217b63f83": "2026-12-26T17:00:40.919954+00:00",
   "1471d4d85defacb3": "2026-12-27T18:50:32.768604+00:00",
   "14898c4278e8c000": "2026-12-26T16:15:04.895106+00:00",
@@ -3050,7 +3049,6 @@
   "3b6f7041d29ffcc9": "2027-01-01T21:10:28.347328+00:00",
   "3b720dc8a80ff313": "2026-12-29T12:30:45.409374+00:00",
   "3b7595a6e8e45348": "2027-01-01T06:30:38.015823+00:00",
-  "3b76647ded2b134c": "2026-12-25T22:10:40.262733+00:00",
   "3b7bd0c31d6ca9b0": "2026-12-27T14:20:34.155710+00:00",
   "3b7e494fa8d58666": "2026-12-29T09:00:41.694857+00:00",
   "3b7f9d9767659d94": "2026-12-29T20:50:33.782910+00:00",
@@ -3292,7 +3290,6 @@
   "3fbb554ce51d54e1": "2026-12-30T15:00:48.518575+00:00",
   "3fbcdfde5afb87fc": "2026-12-31T07:10:40.174611+00:00",
   "3fbf8a517688eed1": "2026-12-27T04:40:29.688002+00:00",
-  "3fbffb2f559a4a08": "2026-12-25T22:10:40.262733+00:00",
   "3fc199e4773a0885": "2026-12-26T17:50:35.024752+00:00",
   "3fcc19ac8cdaaa85": "2026-12-28T11:50:34.493310+00:00",
   "3fd1cdbfa8879d5b": "2026-12-26T16:30:51.825381+00:00",
@@ -3733,7 +3730,6 @@
   "48b74345e6a91656": "2026-12-31T16:10:35.282691+00:00",
   "48bd5c67f66ba1bb": "2026-12-31T11:40:45.880107+00:00",
   "48c2d8c20f7c4db1": "2026-12-30T03:00:49.761449+00:00",
-  "48c69eef34486d6f": "2026-12-25T22:10:40.262733+00:00",
   "48cfecbcf3eb32b3": "2027-01-01T10:40:28.955498+00:00",
   "48d579a364e9a6c9": "2026-12-26T02:50:37.673407+00:00",
   "48d67f1e21cab3a1": "2026-12-30T16:00:47.141416+00:00",
@@ -4595,6 +4591,7 @@
   "5a59329f057428f4": "2026-12-27T03:10:35.356435+00:00",
   "5a5e48bbe219a199": "2026-12-31T16:20:30.302357+00:00",
   "5a60b6c9bca81caa": "2026-12-29T21:40:33.003626+00:00",
+  "5a65139224ae625b": "2027-01-01T22:20:29.988604+00:00",
   "5a66af41c83f23f0": "2026-12-26T16:15:04.895106+00:00",
   "5a67158ee49398db": "2027-01-01T13:40:35.498182+00:00",
   "5a69a5b6f89e5a14": "2027-01-01T12:20:29.463159+00:00",
@@ -5691,6 +5688,7 @@
   "6f99051b8b57489a": "2026-12-31T04:00:46.739911+00:00",
   "6f9b42db1bab2142": "2026-12-29T15:00:49.753823+00:00",
   "6f9ba4869606a7e1": "2026-12-29T00:50:37.851404+00:00",
+  "6fa1c6ca9b38b852": "2027-01-01T22:20:29.988604+00:00",
   "6fa5d2fca99e069f": "2026-12-29T15:50:42.616158+00:00",
   "6fa7b9429d1b1a75": "2027-01-01T08:40:30.141473+00:00",
   "6fa9a26afd70d817": "2027-01-01T00:30:38.246497+00:00",
@@ -5770,6 +5768,7 @@
   "7107b06a4db3b42b": "2027-01-01T10:40:28.955498+00:00",
   "71115e83e28dad8f": "2026-12-31T08:50:34.487315+00:00",
   "711165109c2dd0b1": "2026-12-28T08:50:35.247130+00:00",
+  "7111dfdb2795f2d4": "2027-01-01T22:20:29.988604+00:00",
   "7116389f8b89ea72": "2026-12-29T11:10:32.448650+00:00",
   "7118211aa86fd14b": "2027-01-01T11:30:38.023235+00:00",
   "711b90c8c765c34c": "2026-12-27T13:50:48.351708+00:00",
@@ -6613,6 +6612,7 @@
   "822a01dfce4975c1": "2026-12-30T19:30:42.558372+00:00",
   "822a4edd6ff01365": "2026-12-31T20:50:30.634836+00:00",
   "822adcaf672158c1": "2026-12-27T20:00:45.789051+00:00",
+  "8235906bc0eed846": "2027-01-01T22:20:29.988604+00:00",
   "823785ad6c475b3e": "2026-12-26T09:30:38.818556+00:00",
   "823851e888db6484": "2026-12-27T22:40:40.834691+00:00",
   "823c4e2455e400fa": "2026-12-29T10:30:47.503548+00:00",
@@ -8393,6 +8393,7 @@
   "a69467155c05a37e": "2026-12-30T19:40:35.405766+00:00",
   "a69ac00a2ba10e86": "2026-12-31T18:50:28.844436+00:00",
   "a69dfa53ef8513f7": "2026-12-31T08:00:42.905111+00:00",
+  "a6a3b7521f5c5bc4": "2027-01-01T22:20:29.988604+00:00",
   "a6a4c30cc0ae19d6": "2026-12-31T15:50:30.720692+00:00",
   "a6a83f21935058e7": "2026-12-28T01:50:40.289111+00:00",
   "a6ae43db9d832aa8": "2026-12-30T23:10:35.342315+00:00",
@@ -9486,6 +9487,7 @@
   "bbd804d9dcc68af2": "2026-12-31T22:20:30.340259+00:00",
   "bbddf4002e76997e": "2026-12-30T22:10:50.017140+00:00",
   "bbdecfab7459bf3e": "2026-12-27T00:10:38.505884+00:00",
+  "bbe750de560e6a4e": "2027-01-01T22:20:29.988604+00:00",
   "bbec1daf3fa41950": "2026-12-28T18:40:40.461943+00:00",
   "bbf45dd1a9d41abb": "2027-01-01T11:30:38.023235+00:00",
   "bbf492f90ad39a51": "2026-12-29T16:00:48.171625+00:00",
@@ -9715,6 +9717,7 @@
   "c024e809aa96ecb9": "2026-12-28T11:00:49.192688+00:00",
   "c0272be19f1626b1": "2026-12-26T15:20:36.283404+00:00",
   "c02a5ce9f3974924": "2026-12-28T22:00:44.734864+00:00",
+  "c034b85bae577a21": "2027-01-01T22:20:29.988604+00:00",
   "c035adb690fa9a0d": "2026-12-30T08:10:33.498081+00:00",
   "c047be906007e608": "2026-12-29T09:30:40.166251+00:00",
   "c04e1eef631805a8": "2027-01-01T14:20:28.016816+00:00",
@@ -11528,7 +11531,6 @@
   "e40207a0a9483379": "2026-12-31T16:10:35.282691+00:00",
   "e4026416a893912b": "2027-01-01T09:50:29.395416+00:00",
   "e4056cc3fb24cc7b": "2026-12-30T00:50:34.630473+00:00",
-  "e40f17e88a5cd8d9": "2026-12-25T22:10:40.262733+00:00",
   "e40f4e37a2f83ffc": "2026-12-26T20:10:33.604937+00:00",
   "e411a1a7cf3111a8": "2026-12-31T19:20:50.916850+00:00",
   "e415df83a53272b6": "2026-12-29T16:40:34.093065+00:00",
@@ -12238,7 +12240,6 @@
   "f2cf2e3f74ed7b4f": "2027-01-01T17:40:30.324475+00:00",
   "f2cf98f7a9414bf0": "2026-12-27T16:10:34.786055+00:00",
   "f2cff0c590cc4a5d": "2026-12-27T16:10:34.786055+00:00",
-  "f2d5c60727b97df3": "2026-12-25T22:10:40.262733+00:00",
   "f2d8904c8e1bbbce": "2026-12-28T23:10:32.363607+00:00",
   "f2da93796e9bdfad": "2026-12-28T12:20:47.988857+00:00",
   "f2df7a54b01c8b5d": "2026-12-29T16:20:34.136498+00:00",
@@ -12426,6 +12427,7 @@
   "f634d9b47d4adcd4": "2026-12-26T22:20:46.188556+00:00",
   "f63bab267d1a3b95": "2027-01-01T20:20:30.795628+00:00",
   "f647b5062b7335d8": "2026-12-28T12:20:47.988857+00:00",
+  "f65111b076213e8a": "2027-01-01T22:20:29.988604+00:00",
   "f6555267a230b88d": "2026-12-31T07:01:07.590557+00:00",
   "f6575a373e07c7e8": "2026-12-30T15:30:42.693449+00:00",
   "f6577f758a3a6c82": "2027-01-01T10:50:29.371694+00:00",
@@ -12681,6 +12683,7 @@
   "fb6106c40d326c13": "2026-12-28T07:10:32.875894+00:00",
   "fb6bf6bdcf8768fc": "2026-12-28T02:40:32.711144+00:00",
   "fb6fcbf06a2c2835": "2026-12-27T15:20:33.259397+00:00",
+  "fb719c8926cce433": "2027-01-01T22:20:29.988604+00:00",
   "fb72b565edee5b52": "2026-12-26T18:10:30.388592+00:00",
   "fb750175716c5b88": "2026-12-28T18:40:40.461943+00:00",
   "fb873148f9952eeb": "2026-12-28T16:20:11.858249+00:00",
@@ -13804,8 +13807,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"Gradient Sports\" football) falhou: 429 Client Error: Too Many Requests for url: news.google.com",
-       "n": 151,
-       "runs": 72,
+       "n": 154,
+       "runs": 73,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 7,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 9,
@@ -13814,14 +13817,14 @@
         "Google News en-GB (\"Champions League\" teenager OR wonderkid\u2026": 5,
         "Google News en-GB (\"Gradient Sports\" football)": 3,
         "Google News en-GB (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
-        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 6,
+        "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 7,
         "Google News en-GB (\"U21\" OR \"under-21\" call-up)": 3,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News en-GB (\"wonderkid\" football)": 2,
         "Google News en-GB (\"youngest\" record football)": 1,
         "Google News en-GB (CIES young players OR U23 OR U21)": 5,
         "Google News en-GB (teenager scores OR assist football)": 3,
-        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 3,
+        "Google News en-US (\"U17 World Cup\" OR \"U-17 World Cup\" OR \"\u2026": 4,
         "Google News en-US (\"wonderkid\" football)": 6,
         "Google News es-ES (\"Mundial Sub-17\" OR \"Mundial sub-20\" OR\u2026": 7,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 8,
@@ -13831,7 +13834,7 @@
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 9,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 9,
         "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 3,
-        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 11,
+        "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 12,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 12,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 4,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 4,
@@ -13871,10 +13874,10 @@
        }
       }
      },
-     "llm": 795,
-     "runs": 137,
+     "llm": 802,
+     "runs": 138,
      "sent": {
-      "news": 57,
+      "news": 59,
       "performances": 14,
       "season": 2,
       "statistical": 5,
@@ -13885,7 +13888,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 50,
+  "news_search_cursor": 8,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -15395,6 +15398,18 @@
      "nationality_code": "IT",
      "nationality_qid": "Q38",
      "qid": "Q20090225"
+    }
+   },
+   "baroni|talleres": {
+    "at": "2027-01-01",
+    "info": {
+     "birth_date": "2009-01-21",
+     "image_url": null,
+     "label": "Giovanni Baroni",
+     "nationality": "Argentina",
+     "nationality_code": "AR",
+     "nationality_qid": "Q414",
+     "qid": "Q137883472"
     }
    },
    "bart verbruggen|brighton and hove albion": {
@@ -22365,6 +22380,18 @@
      "qid": "Q140047971"
     }
    },
+   "l\u00e9o paul bouyer|milan": {
+    "at": "2027-01-01",
+    "info": {
+     "birth_date": "2008-08-14",
+     "image_url": null,
+     "label": "L\u00e9o-Paul Bouyer",
+     "nationality": "France",
+     "nationality_code": "FR",
+     "nationality_qid": "Q142",
+     "qid": "Q134614623"
+    }
+   },
    "maalik hashi|arsenal": {
     "at": "2026-12-20",
     "info": {
@@ -22771,6 +22798,18 @@
      "nationality_code": "BA",
      "nationality_qid": "Q225",
      "qid": "Q138333571"
+    }
+   },
+   "mateo ch\u00e1vez|az alkmaar": {
+    "at": "2027-01-01",
+    "info": {
+     "birth_date": "2004-05-12",
+     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mateo_Ch%C3%A1vez.png?width=1080",
+     "label": "Mateo Ch\u00e1vez",
+     "nationality": "Mexico",
+     "nationality_code": "MX",
+     "nationality_qid": "Q96",
+     "qid": "Q124420330"
     }
    },
    "mateo del blanco|racing de estrasburgo": {
@@ -28459,24 +28498,6 @@
   },
   "sent_news": [
    {
-    "category": "transfer",
-    "club": "FC Porto",
-    "event_date": "2026-12-28",
-    "facts": [
-     "TeamTalk reports that Tottenham sent scouts to watch Samu this season and were impressed.",
-     "Since returning in September, he has scored 8 goals in 15 games across all competitions this season.",
-     "He has had league campaigns of 19 goals and 12 goals; the article does not specify the seasons.",
-     "An ACL tear kept him out for much of the second half of last season.",
-     "Porto reportedly have no intention of entertaining offers; his contract runs until 2029 and includes a \u20ac100 million release clause (\u00a383.5 million)."
-    ],
-    "names": [
-     "Samu Aghehowa"
-    ],
-    "related_club": "Tottenham Hotspur",
-    "sent": "2026-12-28T22:10:35.793772+00:00",
-    "title": "Tottenham Send Scouts to Watch Powerhouse Striker Samu Aghehowa"
-   },
-   {
     "category": "award",
     "event_date": "2026-12-28",
     "facts": [
@@ -33089,6 +33110,44 @@
     ],
     "sent": "2027-01-01T22:10:35.762361+00:00",
     "title": "Manchester United recall Chido Obi after 86 goalless minutes in Eredivisie loan - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "transfer",
+    "club": "AZ Alkmaar",
+    "competition": "Eredivisie",
+    "event_date": "2027-01-01",
+    "facts": [
+     "Porto are monitoring Ch\u00e1vez, but have not made a formal offer to AZ Alkmaar.",
+     "Chivas retained 40\u201350% of his rights, which could give the club that share of a future transfer fee.",
+     "FotMob records 3 goals and 5 assists in 17 league matches during the 2026\u201327 season.",
+     "He played 1,253 league minutes in those matches and had an average rating of 7.35.",
+     "ScoutingStats.ai places his attacking goal-and-assist contribution in the 98th percentile among Eredivisie left-backs."
+    ],
+    "names": [
+     "Mateo Ch\u00e1vez"
+    ],
+    "related_club": "Porto",
+    "sent": "2027-01-01T22:20:29.988604+00:00",
+    "title": "Mateo Ch\u00e1vez dejar\u00eda Pa\u00edses Bajos para ir a Portugal y Chivas cobrar\u00eda parte del traspaso"
+   },
+   {
+    "category": "callup",
+    "club": "Milan",
+    "competition": "Serie A",
+    "event_date": "2027-01-01",
+    "facts": [
+     "Bouyer and Matteo Pittarella, both born in 2008, were set to be Milan's substitute goalkeepers for the Monza match on 2 January.",
+     "Bouyer is 194 cm tall.",
+     "He joined Milan from Paris FC in 2024.",
+     "He started 4 Milan Futuro matches this season.",
+     "He was on the first-team bench 8 times this season across Serie A and the Europa League."
+    ],
+    "names": [
+     "L\u00e9o Paul Bouyer"
+    ],
+    "opponent": "Monza",
+    "sent": "2027-01-01T22:20:29.988604+00:00",
+    "title": "Il Milan porta a Monza due portieri classe 2008 alle spalle di Maignan"
    }
   ],
   "stat_leaders": {
@@ -99778,6 +99837,7 @@
   "news/bonacina:2026-12-26:david": "2026-12-26T16:00:48.506371+00:00",
   "news/boteli:2026-12-27:winsley": "2026-12-27T10:50:35.350454+00:00",
   "news/boudlal:2026-12-26:ait": "2026-12-26T07:50:35.857528+00:00",
+  "news/bouyer:2027-01-01:leo": "2027-01-01T22:20:29.988604+00:00",
   "news/brugts:2026-12-28:esmee": "2026-12-28T13:10:32.146699+00:00",
   "news/cacciamani:2026-12-30:alessio": "2026-12-30T08:00:47.376305+00:00",
   "news/calabrese:2026-12-29:filippo": "2026-12-29T16:30:43.685514+00:00",
@@ -99796,6 +99856,7 @@
   "news/cassano:2026-12-30": "2026-12-30T16:20:34.650266+00:00",
   "news/castaldo:2026-12-30:francesco": "2026-12-30T09:10:30.920578+00:00",
   "news/cerrato:2026-12-28:alba": "2026-12-28T23:30:39.567386+00:00",
+  "news/chavez:2027-01-01:mateo": "2027-01-01T22:20:29.988604+00:00",
   "news/cherki:2026-12-29:rayan": "2026-12-29T11:20:29.858299+00:00",
   "news/cisse:2026-12-28:alphadjo": "2026-12-28T10:00:46.140848+00:00",
   "news/colwill:2026-12-31:levi": "2026-12-31T17:20:36.346208+00:00",
