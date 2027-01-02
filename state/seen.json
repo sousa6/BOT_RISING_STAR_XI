@@ -1916,6 +1916,7 @@
   "25e32e7fa3589f44": "2026-12-31T15:10:36.546722+00:00",
   "25e543f3425b3dd9": "2026-12-29T21:50:31.662036+00:00",
   "25f46934c2b9995f": "2026-12-27T12:00:39.644637+00:00",
+  "25f8d3f98d4cf15d": "2027-01-02T06:50:29.312181+00:00",
   "2605dff8cdd9fa06": "2026-12-31T13:50:33.144297+00:00",
   "260630669182f67f": "2027-01-01T12:50:50.703539+00:00",
   "260ad62e318d07c7": "2026-12-31T05:30:43.215700+00:00",
@@ -2184,6 +2185,7 @@
   "2ae40621694292ff": "2026-12-28T13:10:32.146699+00:00",
   "2aeb9c76513c0216": "2027-01-01T11:20:30.368395+00:00",
   "2af484b3e1802797": "2026-12-28T12:00:46.505150+00:00",
+  "2af4879bcdc138a3": "2027-01-02T06:50:29.312181+00:00",
   "2afc2c227e0885ed": "2026-12-28T20:10:34.881359+00:00",
   "2afc39ef124f21b2": "2026-12-31T01:38:24.899930+00:00",
   "2afcedfec80a75e1": "2026-12-29T11:20:29.858299+00:00",
@@ -3054,6 +3056,7 @@
   "3b43c3dd25893b45": "2026-12-31T17:50:20.723619+00:00",
   "3b5abde3910b8e30": "2027-01-01T23:50:30.040892+00:00",
   "3b5bb6e5272209b8": "2027-01-01T02:50:30.115291+00:00",
+  "3b5f0dccb5bc8091": "2027-01-02T06:50:29.312181+00:00",
   "3b69c6f27404e021": "2026-12-29T21:00:41.983513+00:00",
   "3b6f7041d29ffcc9": "2027-01-01T21:10:28.347328+00:00",
   "3b720dc8a80ff313": "2026-12-29T12:30:45.409374+00:00",
@@ -4690,6 +4693,7 @@
   "5c426d03baeb6c48": "2026-12-30T16:40:39.127738+00:00",
   "5c46a828ecbbec8a": "2027-01-01T13:10:36.505573+00:00",
   "5c4a8bafee99c324": "2026-12-28T11:50:34.493310+00:00",
+  "5c4bd50fb3569514": "2027-01-02T06:50:29.312181+00:00",
   "5c56d521697cad75": "2027-01-02T06:00:40.806919+00:00",
   "5c56db8dc33e2c9a": "2026-12-27T16:30:44.820784+00:00",
   "5c635880d24e2433": "2026-12-26T14:50:37.413578+00:00",
@@ -10968,6 +10972,7 @@
   "d8151e7bc3a005fe": "2026-12-28T18:30:41.300189+00:00",
   "d816c7e14df45f61": "2027-01-02T02:50:32.031022+00:00",
   "d8178ddfd537b64b": "2026-12-26T11:10:44.895950+00:00",
+  "d81c02cc908cf711": "2027-01-02T06:50:29.312181+00:00",
   "d81d8fb445f1c445": "2026-12-30T15:50:33.330511+00:00",
   "d81db6e1196ae418": "2026-12-29T11:01:11.221150+00:00",
   "d81e9021250d5be0": "2026-12-27T19:40:52.066874+00:00",
@@ -11179,6 +11184,7 @@
   "dc28f9670dcc562b": "2026-12-30T06:00:05.167971+00:00",
   "dc29df0587fd7266": "2026-12-26T16:00:48.506371+00:00",
   "dc30c6a52ff17421": "2026-12-27T17:00:48.720174+00:00",
+  "dc31966ce222fe8b": "2027-01-02T06:50:29.312181+00:00",
   "dc337031c4b45df0": "2027-01-01T20:50:30.843589+00:00",
   "dc33fcb5795e45de": "2027-01-01T17:50:30.865373+00:00",
   "dc349e8a428a9ed5": "2026-12-26T16:15:04.895106+00:00",
@@ -14001,8 +14007,8 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Euro\" OR \"Under-21 Euro\" OR \"U17 Euro\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 45,
-       "runs": 20,
+       "n": 48,
+       "runs": 21,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 5,
@@ -14018,13 +14024,13 @@
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 2,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 3,
-        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
+        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 2,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 4,
-        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
+        "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 2,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 5,
         "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 2
+        "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 3
        }
       },
       "sources|503|Feed %s falhou: %s": {
@@ -14071,10 +14077,11 @@
        }
       }
      },
-     "llm": 105,
-     "runs": 42,
+     "llm": 108,
+     "runs": 43,
      "sent": {
       "news": 6,
+      "performances": 1,
       "season": 1
      }
     }
@@ -14082,7 +14089,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 36,
+  "news_search_cursor": 56,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -33427,6 +33434,21 @@
     "related_club": "VfB Stuttgart",
     "sent": "2027-01-02T04:40:32.329702+00:00",
     "title": "VfB Stuttgart to sign 16-year-old Filip Fras, who has 7 goals in 16 youth games this season - \u61c2\u7403\u5e1d"
+   },
+   {
+    "category": "performance",
+    "club": "Kashima Antlers",
+    "event_date": "2027-01-01",
+    "facts": [
+     "17-year-old Anthony Motosuna started for Kashima Antlers.",
+     "Kashima Antlers beat Gamba Osaka on penalties to win their 22nd title."
+    ],
+    "names": [
+     "Anthony Motosuna"
+    ],
+    "opponent": "Gamba Osaka",
+    "sent": "2027-01-02T06:50:29.312181+00:00",
+    "title": "17-year-old Anthony Motosuna starts as Kashima Antlers beat Gamba Osaka on penalties for 22nd title - \u61c2\u7403\u5e1d"
    }
   ],
   "stat_leaders": {
@@ -100537,6 +100559,7 @@
   "performance/manzambi:2026-12-27:johan": "2026-12-27T07:40:34.929455+00:00",
   "performance/mcqueen:2027-01-01:ryan": "2027-01-01T17:10:50.482530+00:00",
   "performance/moran:2026-12-29:andrew": "2026-12-29T21:40:33.003626+00:00",
+  "performance/motosuna:2027-01-02:anthony": "2027-01-02T06:50:29.312181+00:00",
   "performance/ngumoha:2026-12-26:rio": "2026-12-26T19:40:34.525876+00:00",
   "performance/ngumoha:2026-12-28": "2026-12-28T12:30:58.824350+00:00",
   "performance/nyoni:2026-12-30:trey": "2026-12-30T22:20:40.404431+00:00",
