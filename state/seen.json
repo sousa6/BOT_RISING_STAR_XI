@@ -2971,6 +2971,7 @@
   "3985559eef7f78ee": "2026-12-26T20:50:40.536754+00:00",
   "3985de11bbf017a1": "2027-01-01T12:40:30.874032+00:00",
   "3987620b0efcd0c4": "2026-12-31T11:20:29.211201+00:00",
+  "3988dd7ac80d50d5": "2027-01-02T03:20:03.404138+00:00",
   "398aaa3290f4c36e": "2026-12-29T16:50:43.701181+00:00",
   "399b690d6ea38408": "2026-12-27T14:25:53.573735+00:00",
   "399b6b9b056fd37d": "2026-12-31T17:54:01.736918+00:00",
@@ -10817,6 +10818,7 @@
   "d523915a95f89903": "2027-01-02T01:40:29.704560+00:00",
   "d52407dc37ed321a": "2026-12-29T17:50:37.030990+00:00",
   "d52a32c7b10e33f4": "2026-12-27T19:20:33.520583+00:00",
+  "d52c4e8d2b327711": "2027-01-02T03:20:03.404138+00:00",
   "d52f55d7a6520331": "2027-01-01T12:10:48.735550+00:00",
   "d536639a81a6c8fc": "2026-12-31T14:00:44.281236+00:00",
   "d5392404b668703e": "2026-12-30T08:00:47.376305+00:00",
@@ -10895,6 +10897,7 @@
   "d69d29c8ee01813e": "2027-01-01T12:10:48.735550+00:00",
   "d6a07a9148bcc612": "2026-12-28T03:30:43.701364+00:00",
   "d6a0b788213480f4": "2026-12-26T09:00:49.847881+00:00",
+  "d6aa77921a6bfe11": "2027-01-02T03:20:03.404138+00:00",
   "d6b2da9a6c0a4052": "2027-01-01T17:20:30.575706+00:00",
   "d6b65838def64026": "2026-12-26T14:30:40.215672+00:00",
   "d6b713a787360870": "2026-12-29T16:30:43.685514+00:00",
@@ -11438,6 +11441,7 @@
   "e103e877158d993f": "2026-12-29T04:20:34.573913+00:00",
   "e1045ba81e636d01": "2026-12-27T00:20:37.348176+00:00",
   "e106ae840b08e6d9": "2026-12-31T13:10:34.416169+00:00",
+  "e1076eeec32c49c4": "2027-01-02T03:20:03.404138+00:00",
   "e1085b89051abca6": "2026-12-31T13:20:35.612796+00:00",
   "e10fcda24a069255": "2027-01-01T23:40:28.575895+00:00",
   "e1169244cc5e5cff": "2026-12-29T17:20:39.933205+00:00",
@@ -11875,6 +11879,7 @@
   "ea4f10babe8e902d": "2026-12-31T17:40:36.596959+00:00",
   "ea52603b5bbd7db3": "2026-12-26T20:00:46.363156+00:00",
   "ea6521dc6193f528": "2027-01-01T17:50:30.865373+00:00",
+  "ea7462b8f7a7edf5": "2027-01-02T03:20:03.404138+00:00",
   "ea7b1eb50a1e8a24": "2026-12-28T20:10:34.881359+00:00",
   "ea7edadd471e5ab7": "2026-12-28T15:40:34.792360+00:00",
   "ea8533d5651f6005": "2026-12-29T12:10:37.579439+00:00",
@@ -12794,6 +12799,7 @@
   "fc6373c3e78c16d5": "2026-12-26T09:50:33.562151+00:00",
   "fc69aa07e29a0054": "2026-12-27T11:40:32.800785+00:00",
   "fc6e025f5381b513": "2026-12-28T15:40:34.792360+00:00",
+  "fc7505858f155b87": "2027-01-02T03:20:03.404138+00:00",
   "fc8441fdd9b4809d": "2027-01-01T19:40:40.391324+00:00",
   "fc97c5558058459f": "2027-01-01T20:10:31.161104+00:00",
   "fca2ff06c35def65": "2027-01-01T18:30:36.318202+00:00",
@@ -14025,17 +14031,17 @@
       },
       "sources||Feed %s falhou: %s": {
        "ex": "Feed Record falhou: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: \u2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=\u2026",
-       "n": 1,
-       "runs": 1,
+       "n": 2,
+       "runs": 2,
        "who": {
-        "Record": 1
+        "Record": 2
        }
       }
      },
-     "llm": 59,
-     "runs": 20,
+     "llm": 62,
+     "runs": 21,
      "sent": {
-      "news": 3,
+      "news": 4,
       "season": 1
      }
     }
@@ -14043,7 +14049,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 30,
+  "news_search_cursor": 50,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -33339,6 +33345,24 @@
     "related_club": "Chelsea",
     "sent": "2027-01-02T02:10:29.518107+00:00",
     "title": "I went to watch the 18-year-old wonderkid Chelsea and Arsenal are desperate to sign: KIERAN GILL reveals why top clubs want Mo Missanga, how he is dealing with the interest and ..."
+   },
+   {
+    "category": "transfer",
+    "club": "Al-Ittihad",
+    "event_date": "2027-01-01",
+    "facts": [
+     "Galatasaray are reportedly interested in signing 20-year-old Al-Ittihad striker George Ilenikhena.",
+     "In the Saudi Pro League this season, he has scored 7 goals and provided 4 assists in 15 appearances.",
+     "He scored 2 goals in his one King\u2019s Cup appearance.",
+     "He scored 2 goals in 6 AFC Champions League appearances.",
+     "This season, he has started 47% of Al-Ittihad\u2019s league matches and contributed to 33% of the club\u2019s league goals in his recorded appearances."
+    ],
+    "names": [
+     "George Ilenikhena"
+    ],
+    "related_club": "Galatasaray",
+    "sent": "2027-01-02T03:20:03.404138+00:00",
+    "title": "Galatasaray target Al-Ittihad striker George Ilenikhena"
    }
   ],
   "stat_leaders": {
@@ -100148,6 +100172,7 @@
   "news/ibrahim:2026-12-30:ife": "2026-12-30T09:20:36.509977+00:00",
   "news/ibrahimovic:2026-12-28:arijon": "2026-12-28T13:40:52.551061+00:00",
   "news/idder:2026-12-29:younes": "2026-12-29T00:50:37.851404+00:00",
+  "news/ilenikhena:2027-01-02:george": "2027-01-02T03:20:03.404138+00:00",
   "news/ilicevic:2026-12-26:niko": "2026-12-26T22:40:40.128895+00:00",
   "news/in:2026-12-28:lee": "2026-12-28T12:00:46.505150+00:00",
   "news/iribarne:2027-01-01:bruno": "2027-01-01T12:00:45.249204+00:00",
