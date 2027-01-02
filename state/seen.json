@@ -2425,6 +2425,7 @@
   "2fc0c5754303e0fd": "2026-12-30T15:00:48.518575+00:00",
   "2fcefb84ab2a4c6a": "2027-01-01T16:10:26.788267+00:00",
   "2fd31ff810c48a1a": "2026-12-28T15:30:45.175334+00:00",
+  "2fd75de8d6d44bbc": "2027-01-02T03:30:40.179382+00:00",
   "2fd9f4edbfb78ffb": "2026-12-30T15:30:42.693449+00:00",
   "2fe418785d61886f": "2026-12-26T17:30:39.218216+00:00",
   "2feb67624067ed1a": "2026-12-29T21:30:40.360270+00:00",
@@ -2706,6 +2707,7 @@
   "34870bfcc9422243": "2026-12-31T17:20:36.346208+00:00",
   "3488f87152c000b8": "2026-12-30T09:00:50.354066+00:00",
   "348a325e6325f681": "2027-01-01T19:10:29.637932+00:00",
+  "348a79ff7893de62": "2027-01-02T03:30:40.179382+00:00",
   "348e4ca13bb37ae9": "2026-12-28T21:10:30.952864+00:00",
   "348f5b915b0c4ee9": "2026-12-30T20:50:35.096545+00:00",
   "349289cd83b20557": "2027-01-01T08:50:27.135331+00:00",
@@ -3694,6 +3696,7 @@
   "47cb0e913c14d8f9": "2026-12-29T16:20:34.136498+00:00",
   "47cea93a68f0f3c7": "2026-12-30T15:00:48.518575+00:00",
   "47d7f1d5161ac35b": "2026-12-28T21:20:44.013434+00:00",
+  "47d99f920ab2c1db": "2027-01-02T03:30:40.179382+00:00",
   "47dd2769a59d70dd": "2026-12-28T13:40:52.551061+00:00",
   "47dff7437b041212": "2026-12-30T02:40:37.405460+00:00",
   "47ef74ec32888b85": "2026-12-29T10:10:34.659273+00:00",
@@ -3778,6 +3781,7 @@
   "49bb0040dc5471ea": "2026-12-31T15:20:41.127699+00:00",
   "49bd3a1411c46002": "2027-01-01T14:10:30.824826+00:00",
   "49c0242330a62922": "2026-12-27T23:42:33.736340+00:00",
+  "49c57f6027cde013": "2027-01-02T03:30:40.179382+00:00",
   "49c9895fd16c1524": "2026-12-30T21:50:37.964474+00:00",
   "49cc7ea550865e21": "2026-12-27T18:00:59.185639+00:00",
   "49ced240d9595e43": "2026-12-27T19:20:33.520583+00:00",
@@ -4908,6 +4912,7 @@
   "60812eb5a7f1c054": "2027-01-01T08:00:52.311744+00:00",
   "6084563b632bc88a": "2027-01-02T01:50:29.902577+00:00",
   "6088bc40b5b04b8a": "2026-12-28T00:50:39.804523+00:00",
+  "6099cfea1884855a": "2027-01-02T03:30:40.179382+00:00",
   "60a93d61495689f2": "2026-12-31T07:50:52.776574+00:00",
   "60aedc8a81da53cc": "2026-12-30T15:00:48.518575+00:00",
   "60b0c233bf7609f9": "2026-12-30T16:10:34.906239+00:00",
@@ -14011,14 +14016,14 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Euro\" OR \"Under-21 Euro\" OR \"U17 Euro\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 18,
-       "runs": 10,
+       "n": 21,
+       "runs": 11,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
-        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 3,
+        "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
@@ -14026,7 +14031,7 @@
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
         "Google News pt-PT (\"Mundial Sub-17\" OR \"Mundial Sub-20\" OR\u2026": 2,
-        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 1,
+        "Google News pt-PT (\"UEFA Youth League\" OR \"Youth League\")": 2,
         "Google News pt-PT (\"jovem promessa\" OR \"joia\" futebol)": 1
        }
       },
@@ -14039,8 +14044,8 @@
        }
       }
      },
-     "llm": 63,
-     "runs": 22,
+     "llm": 64,
+     "runs": 23,
      "sent": {
       "news": 4,
       "season": 1
@@ -14050,7 +14055,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 8,
+  "news_search_cursor": 28,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
