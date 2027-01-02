@@ -6143,6 +6143,7 @@
   "77ffe3da27931399": "2026-12-31T08:10:36.174569+00:00",
   "7801847e0175d9dd": "2026-12-31T17:30:38.649109+00:00",
   "780317cd707dc42b": "2026-12-30T02:50:34.485051+00:00",
+  "7807146bbe4ada34": "2027-01-02T03:50:33.874007+00:00",
   "7808ca5a982863b6": "2026-12-29T14:00:47.704611+00:00",
   "7812310fa47ceec7": "2026-12-28T19:20:39.472471+00:00",
   "7813632e70c2c829": "2026-12-29T18:20:32.752230+00:00",
@@ -9434,6 +9435,7 @@
   "ba0ad0bfa8ba0bec": "2026-12-27T16:10:34.786055+00:00",
   "ba0ae7d5c64ea4ac": "2026-12-26T19:20:33.990244+00:00",
   "ba1050c517220556": "2026-12-26T17:40:36.071256+00:00",
+  "ba19386c9caa6c04": "2027-01-02T03:50:33.874007+00:00",
   "ba19ef368ad5f0c7": "2027-01-01T13:00:43.123820+00:00",
   "ba2288a12c474f03": "2026-12-30T16:30:46.829464+00:00",
   "ba2310a003f10155": "2026-12-27T01:50:32.891614+00:00",
@@ -9601,6 +9603,7 @@
   "bd56cd3d98a9f305": "2026-12-29T17:40:32.057927+00:00",
   "bd640179a5aea9c9": "2026-12-28T13:00:47.710197+00:00",
   "bd6c571a1d8dc9c1": "2027-01-01T19:00:41.852641+00:00",
+  "bd725ffa6af95f73": "2027-01-02T03:50:33.874007+00:00",
   "bd73257086ef92b1": "2026-12-27T12:20:34.952254+00:00",
   "bd77619da58a822d": "2026-12-26T18:30:40.429649+00:00",
   "bd827741f7e30e00": "2026-12-29T13:20:38.675036+00:00",
@@ -14003,17 +14006,19 @@
      "issues": {
       "sources|429|Feed %s falhou: %s": {
        "ex": "Feed Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Euro\" OR \"Under-21 Euro\" OR \"U17 Euro\") falhou: 429 Client Error: Too Many Requests for url: news\u2026",
-       "n": 21,
-       "runs": 11,
+       "n": 24,
+       "runs": 12,
        "who": {
         "Google News de-DE (Talent Deb\u00fct Bundesliga OR \"Nachwuchs\" F\u2026": 1,
         "Google News de-DE (U17-WM OR U20-WM OR U19-EM OR U21-EM)": 1,
         "Google News en-GB (\"U19 Euro\" OR \"Under-19 Euro\" OR \"U21 Eu\u2026": 1,
         "Google News en-GB (\"UEFA Youth League\" OR \"Youth League\")": 3,
         "Google News es-ES (\"UEFA Youth League\" OR \"Youth League\")": 2,
-        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 2,
+        "Google News es-ES (canterano debut OR \"joven promesa\" f\u00fatbo\u2026": 1,
+        "Google News fr-FR (\"jeune p\u00e9pite\" football OR \"titi\" Ligue\u2026": 3,
         "Google News it-IT (\"Mondiale U17\" OR \"Mondiale U20\" OR \"Eur\u2026": 1,
         "Google News it-IT (\"UEFA Youth League\" OR \"Youth League\")": 2,
+        "Google News it-IT (\"giovane talento\" calcio OR \"classe 2007\u2026": 1,
         "Google News nl-NL (talent debuut Eredivisie OR \"Jong Oranje\u2026": 1,
         "Google News pt-BR (\"Copa do Mundo Sub-17\" OR \"Mundial Sub-1\u2026": 1,
         "Google News pt-BR (\"jovem promessa\" OR \"joia\" futebol)": 1,
@@ -14048,10 +14053,10 @@
        }
       }
      },
-     "llm": 65,
-     "runs": 24,
+     "llm": 68,
+     "runs": 25,
      "sent": {
-      "news": 4,
+      "news": 5,
       "season": 1
      }
     }
@@ -14059,7 +14064,7 @@
    "reported": "2026-12-31",
    "since": "2026-12-16T15:40+00:00"
   },
-  "news_search_cursor": 48,
+  "news_search_cursor": 6,
   "players": {
    "abdelkarim|barcelona": {
     "at": "2026-12-15",
@@ -33373,6 +33378,24 @@
     "related_club": "Galatasaray",
     "sent": "2027-01-02T03:20:03.404138+00:00",
     "title": "Galatasaray target Al-Ittihad striker George Ilenikhena"
+   },
+   {
+    "category": "transfer",
+    "club": "Estrela da Amadora",
+    "event_date": "2027-01-02",
+    "facts": [
+     "Benfica contacted Estrela da Amadora to ask about the conditions for a possible signing.",
+     "The Benfica coaching staff likes Antonetti.",
+     "The clubs discussed a possible transfer, but Benfica did not submit an official offer.",
+     "A potential deal could take place in the summer.",
+     "Benfica's attack could be reshaped, with Pavlidis and Dur\u00e1n possible departures."
+    ],
+    "names": [
+     "Leandro Antonetti"
+    ],
+    "related_club": "Benfica",
+    "sent": "2027-01-02T03:50:33.874007+00:00",
+    "title": "Leandro Antonetti na agenda do Benfica: \u00e1guias fizeram contactos pelo jogador do E. Amadora"
    }
   ],
   "stat_leaders": {
@@ -100031,6 +100054,7 @@
   "news/amondarain:2027-01-01:mikel": "2027-01-01T11:20:30.368395+00:00",
   "news/andre:2026-12-28": "2026-12-28T10:00:46.140848+00:00",
   "news/andre:2026-12-31": "2026-12-31T15:30:48.468154+00:00",
+  "news/antonetti:2027-01-02:leandro": "2027-01-02T03:50:33.874007+00:00",
   "news/aouadene:2027-01-01:aksel": "2027-01-01T18:30:36.318202+00:00",
   "news/aranda:2026-12-30:tomas": "2026-12-30T02:40:37.405460+00:00",
   "news/armstrong:2026-12-27:harrison": "2026-12-27T21:50:36.111402+00:00",
